@@ -1,12 +1,12 @@
 /* ============================================================================
    오루 아케이드 · Service Worker (오프라인 + 홈 화면 추가(PWA) 지원)
    ----------------------------------------------------------------------------
-   · 포털(index.html), 게임 7종, 미니툴 3종을 모두 캐시에 저장해, 한 번 방문한 뒤에는
+   · 포털(index.html), 게임 8종, 미니툴 4종(2027 고급 사주 살롱 포함)을 모두 캐시에 저장해, 한 번 방문한 뒤에는
      비행기 모드에서도 바로 실행됩니다.
    · 광고 스크립트(AdSense 등 외부 도메인) 요청은 절대 가로채지 않습니다.
    · 파일을 수정해 다시 배포할 때는 아래 VERSION 문자열을 올려 주세요.
    ============================================================================ */
-const VERSION = 'oroo-arcade-v2.1.0';
+const VERSION = 'oroo-arcade-v2.2.0';
 const BASE = new URL('./', self.location.href);
 const url = (p) => new URL(p, BASE).href;
 
@@ -31,11 +31,14 @@ const SHELL = [
   './games/mystery-escape.html',
   './games/neon-defender.html',
   './games/jelly-merge.html',
+  './games/duel-battle.html',
+  './games/share-reward.js',
   './tools/assets/tools.css',
   './tools/assets/tools.js',
   './tools/tax-calculator.html',
   './tools/lucky-card.html',
-  './tools/party-games.html'
+  './tools/party-games.html',
+  './tools/saju-salon.html'
 ];
 
 self.addEventListener('install', (event) => {

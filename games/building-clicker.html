@@ -726,6 +726,7 @@ button:focus-visible{outline:2px solid #fff; outline-offset:2px;}
 </div>
 <p class="desk-hint" aria-hidden="true">PC에서도 플레이 가능 · 스페이스로 콩콩!</p>
 
+<script src="./share-reward.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1468,6 +1469,7 @@ button:focus-visible{outline:2px solid #fff; outline-offset:2px;}
   btnPresGo.addEventListener('click', doPrestige);
 
   function doPrestige() {
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
     var gain = sharesGain();
     if (gain < 1) { prestigeSheet.classList.add('hidden'); return; }
     state.shares += gain;
@@ -1770,6 +1772,23 @@ button:focus-visible{outline:2px solid #fff; outline-offset:2px;}
     },
     grant: function (n) { addIncome(Math.max(0, Math.floor(Number(n) || 0))); }
   };
+
+  /* ── 친구 공유 리워드 (공통 모듈) ─────────────────────────────────── */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'building-clicker',
+      gameTitle: '알바생에서 건물주까지!',
+      benefit: '피버 타임 ×5 즉시 발동',
+      shareText: '알바생에서 건물주까지! — ₩ 버튼을 콩콩 두드려 건물주 되기! 같이 해볼래?',
+      onGrant: function () {
+        startFever();
+        sfxReward();
+        toast('공유 보상! 피버 타임 ×5 즉시 발동!', 2400);
+        saveState();
+        return '피버 타임 ×5가 즉시 발동됐어요!';
+      }
+    });
+  }
 
   init();
 })();

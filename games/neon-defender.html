@@ -659,6 +659,7 @@ button:focus-visible{outline:2px solid var(--cyan); outline-offset:2px;}
 </div>
 <p class="desk-hint">PC에서도 플레이 가능 · 마우스로 끌어서 이동, 적을 짚으면 그 적을 우선 조준</p>
 
+<script src="./share-reward.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1057,6 +1058,7 @@ button:focus-visible{outline:2px solid var(--cyan); outline-offset:2px;}
   //  게임 흐름
   // =========================================================================
   function resetRun() {
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
     score = 0; wave = 0; combo = 0; comboTimer = 0; kills = 0; runCores = 0; runTime = 0;
     coreBoost = 1; doubleUsed = false; revived = false; bestAtStart = best;
     lvRate = 1; lvMulti = 1; shieldMax = BASE_SHIELD; shield = BASE_SHIELD;
@@ -2056,6 +2058,42 @@ button:focus-visible{outline:2px solid var(--cyan); outline-offset:2px;}
   // =========================================================================
   //  버튼 · 초기화 · 메인 루프
   // =========================================================================
+  /* ── 친구 공유 리워드 (공통 모듈) ─────────────────────────────────── */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'neon-defender',
+      gameTitle: '네온 스타 디펜더',
+      benefit: '풀실드 부활권 1회',
+      shareText: '네온 스타 디펜더 — 우주선을 끌어 소행성을 격추! 같이 한 판 해볼래?',
+      onGrant: function () {
+        if (state === 'ready') {
+          startRun();
+          shield = shieldMax;
+          ship.invuln = 3.5;
+          updateShieldHud();
+          floatText(ship.x, ship.y - 40 * k, '풀실드 + 무적!', '#ffe08a', 16);
+          showBanner('SHARE REWARD', '풀실드 + 무적으로 출격!', 'gold');
+          SFX.play('revive');
+          return '풀실드와 무적으로 바로 출격했어요!';
+        }
+        if (state === 'over') {
+          grantRevive();
+          return '풀실드 부활권이 지급됐어요!';
+        }
+        if (state === 'playing' || state === 'paused') {
+          shield = shieldMax;
+          ship.invuln = Math.max(ship.invuln, 2.8);
+          updateShieldHud();
+          floatText(ship.x, ship.y - 40 * k, '실드 풀 충전!', '#a6ff5c', 16);
+          spark(ship.x, ship.y, 18, '#a6ff5c', 220, 2);
+          SFX.play('revive');
+          return '실드가 풀 충전되고 무적이 지급됐어요!';
+        }
+        return false;
+      }
+    });
+  }
+
   el.btnStart.addEventListener('click', function () { SFX.unlock(); SFX.play('ui'); startRun(); });
   el.btnRetry.addEventListener('click', function () { SFX.unlock(); SFX.play('ui'); startRun(); });
   el.btnResume.addEventListener('click', function () { SFX.play('ui'); resumeGame(); });

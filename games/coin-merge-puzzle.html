@@ -662,6 +662,7 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
 </div>
 <p class="desk-hint" aria-hidden="true">PC에서도 플레이 가능 · 방향키로 밀기!</p>
 
+<script src="./share-reward.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1231,6 +1232,7 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
 
   // ------------------------------ 게임 시작 / 홈 ------------------------------
   function startRun() {
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
     clearTimeout(overShowTimer);
     hideOverlay(startScreen); hideOverlay(gameoverScreen); hideOverlay(adOverlay); hideOverlay(shareScreen);
     clearTiles();
@@ -1472,6 +1474,38 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
       if (state === 'ready') { e.preventDefault(); audioCtx(); startRun(); }
     }
   });
+
+  /* ── 친구 공유 리워드 (공통 모듈) ─────────────────────────────────── */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'coin-merge-puzzle',
+      gameTitle: '2048 텅장 탈출',
+      benefit: '폭탄 1칸 지우기 부활',
+      shareText: '2048 텅장 탈출 — 100원부터 골드바까지 합치는 두뇌 퍼즐! 같이 한 판 해볼래?',
+      onGrant: function () {
+        if (state === 'ready') {
+          startRun();
+          score += 2000;
+          updateScoreUI();
+          toast('공유 보상! 시작 점수 +₩2,000 지급!', 1800);
+          return '시작 점수 +₩2,000이 지급됐어요!';
+        }
+        if (state === 'over') {
+          revivedUsed = true;
+          beginBombMode();
+          toast('공유 보상! 폭탄 1칸 지우기 지급!', 1800);
+          return '폭탄 1칸이 지급됐어요! 지울 타일을 탭하세요.';
+        }
+        if (state === 'playing') {
+          score += 2000;
+          updateScoreUI();
+          toast('공유 보상! 점수 +₩2,000 즉시 지급!', 1800);
+          return '점수 +₩2,000이 즉시 지급됐어요!';
+        }
+        return false;
+      }
+    });
+  }
 
   btnStart.addEventListener('click', function () { audioCtx(); sfx.click(); startRun(); });
   btnRetry.addEventListener('click', function () { audioCtx(); sfx.click(); startRun(); });

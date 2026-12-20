@@ -1050,6 +1050,7 @@ button:focus-visible{outline:2px solid var(--gold); outline-offset:2px;}
 </div>
 <p class="desk-hint">PC에서도 플레이 가능 · 금고는 숫자 키보드로도 입력할 수 있어요</p>
 
+<script src="./share-reward.js"></script>
 <script>
 (function () {
   'use strict';
@@ -2408,6 +2409,7 @@ button:focus-visible{outline:2px solid var(--gold); outline-offset:2px;}
 
   // ------------------------------ 새 게임 ------------------------------
   function newRun() {
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
     stopTimer();
     state.phase = 'playing';
     state.remaining = TIME_LIMIT;
@@ -2473,6 +2475,50 @@ button:focus-visible{outline:2px solid var(--gold); outline-offset:2px;}
   }
 
   // ------------------------------ 이벤트 바인딩 ------------------------------
+  /* ── 친구 공유 리워드 (공통 모듈) ─────────────────────────────────── */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'mystery-escape',
+      gameTitle: '심야 폐교 304호: 3분의 밀실 탈출',
+      benefit: '시간 연장 부활 (+60초)',
+      shareText: '심야 폐교 304호 — 3분 안에 교실을 탈출하는 미스터리 방탈출! 같이 풀어볼래?',
+      onGrant: function () {
+        if (state.phase === 'timeout') {
+          state.reviveUsed = true;
+          state.remaining = REVIVE_ADD;
+          state.tickSec = -1;
+          $('timeoutScreen').hidden = true;
+          state.phase = 'playing';
+          state.lastTick = Date.now();
+          updateTimer();
+          updateHud();
+          startRain();
+          sfx('pickup');
+          toast('공유 보상! 제한 시간 +60초 지급! 서둘러 탈출하자!', 2300);
+          startTimer();
+          return '제한 시간 +60초가 지급됐어요!';
+        }
+        if (state.phase !== 'playing') {
+          newRun();
+          state.remaining += 30;
+          state.hints += 1;
+          state.tickSec = -1;
+          updateTimer();
+          updateHud();
+          toast('공유 보상! 제한 시간 +30초 · 힌트 +1 지급!', 2200);
+          return '새 판에 제한 시간 +30초와 힌트 1개가 지급됐어요!';
+        }
+        state.remaining += 30;
+        state.hints += 1;
+        state.tickSec = -1;
+        updateTimer();
+        updateHud();
+        toast('공유 보상! 제한 시간 +30초 · 힌트 +1 즉시 지급!', 2200);
+        return '제한 시간 +30초와 힌트 1개가 즉시 지급됐어요!';
+      }
+    });
+  }
+
   $('btnStart').addEventListener('click', function () {
     ensureAudio();
     sfx('start');

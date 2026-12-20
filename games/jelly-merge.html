@@ -507,6 +507,7 @@ button:focus-visible{outline:2px solid var(--mint); outline-offset:2px;}
 </div>
 <p class="desk-hint">PC에서도 플레이 가능 · 마우스 이동 후 클릭, 방향키 + 스페이스</p>
 
+<script src="./share-reward.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1179,6 +1180,7 @@ button:focus-visible{outline:2px solid var(--mint); outline-offset:2px;}
   }
 
   function startRun() {
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
     bodies.length = 0; particles.length = 0; rings.length = 0; texts.length = 0; mergeQueue.length = 0;
     score = 0; merges = 0; combo = 0; comboT = 0; maxCombo = 1; runMaxTier = -1;
     boostLeft = 0; boostUsed = false; revived = false;
@@ -1894,6 +1896,37 @@ button:focus-visible{outline:2px solid var(--mint); outline-offset:2px;}
       }
       list.innerHTML = lh;
     }
+  }
+
+  /* ── 친구 공유 리워드 (공통 모듈) ─────────────────────────────────── */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'jelly-merge',
+      gameTitle: '네온 젤리 머지',
+      benefit: '부활권 1회',
+      shareText: '네온 젤리 머지 — 같은 젤리끼리 합쳐 네온 스타 젤리까지! 같이 해볼래?',
+      onGrant: function () {
+        if (state === 'ready') {
+          startRun();
+          activateBoost();
+          return '다음 3개 젤리 업그레이드로 바로 시작했어요!';
+        }
+        if (state === 'over') {
+          grantRevive();
+          return '부활권 1회가 지급됐어요!';
+        }
+        if (state === 'paused') resumeGame();
+        if (state === 'playing') {
+          if (!boostUsed) {
+            activateBoost();
+            return '다음 3개 젤리 업그레이드가 지급됐어요!';
+          }
+          addScore(500);
+          return '보너스 500점이 지급됐어요!';
+        }
+        return false;
+      }
+    });
   }
 
   el.btnStart.addEventListener('click', function () { SFX.unlock(); startRun(); });

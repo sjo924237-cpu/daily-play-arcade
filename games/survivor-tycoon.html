@@ -633,6 +633,7 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
 </div>
 <p class="desk-hint" aria-hidden="true">PC에서도 플레이 가능 · ← → 방향키로 이동</p>
 
+<script src="./share-reward.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1092,6 +1093,7 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
 
   // ------------------------------ 게임 루프 ------------------------------
   function startRun() {
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
     for (var i = 0; i < items.length; i++) if (items[i].el.parentNode) items[i].el.remove();
     items = [];
     elapsed = 0; score = 0; lives = MAX_LIVES; combo = 0;
@@ -1430,6 +1432,43 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
     else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') keys.right = false;
   });
   window.addEventListener('blur', function () { keys.left = false; keys.right = false; endPointer(); });
+
+  /* ── 친구 공유 리워드 (공통 모듈) ─────────────────────────────────── */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'survivor-tycoon',
+      gameTitle: '1,240원 생존 타이쿤',
+      benefit: '부활권 1회',
+      shareText: '1,240원 생존 타이쿤 — 자동이체를 피해 월급을 지켜라! 같이 한 판 해볼래?',
+      onGrant: function () {
+        if (state === 'ready') {
+          startRun();
+          score += 1000;
+          player.invincible = 4;
+          playerEl.classList.add('invincible');
+          updateScore(true);
+          showToast('공유 보상! 시작 잔고 +1,000원 · 4초 무적!', 2000);
+          return '시작 잔고 +1,000원과 무적이 지급됐어요!';
+        }
+        if (state === 'over') {
+          reviveRun();
+          return '부활권 1회가 지급됐어요!';
+        }
+        if (lives < MAX_LIVES) {
+          lives += 1;
+          showToast('공유 보상! 생명 +1 지급!', 1800);
+        } else {
+          score += 1000;
+          updateScore(true);
+          showToast('공유 보상! 잔고 +1,000원 지급!', 1800);
+        }
+        player.invincible = Math.max(player.invincible, REVIVE_INVINCIBLE);
+        playerEl.classList.add('invincible');
+        updateLives();
+        return '생명과 무적이 즉시 지급됐어요!';
+      }
+    });
+  }
 
   btnStart.addEventListener('click', function () { audioCtx(); startRun(); });
   btnRetry.addEventListener('click', function () { sfx.click(); startRun(); });

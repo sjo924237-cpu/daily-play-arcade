@@ -621,6 +621,7 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
 </div>
 <p class="desk-hint" aria-hidden="true">PC에서도 플레이 가능 · 스페이스로 익절!</p>
 
+<script src="./share-reward.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1244,6 +1245,7 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
 
   // ------------------------------ 게임 진행 ------------------------------
   function startRun() {
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
     runCount += 1;
     profit = 0; combo = 0; bestCombo = 0; elapsed = 0;
     revivedUsed = false; doubleUsed = false;
@@ -1599,6 +1601,33 @@ button{font:inherit; color:inherit; border:0; background:none; padding:0; cursor
       else if (state === 'playing') trySell();
     }
   });
+
+  /* ── 친구 공유 리워드 (공통 모듈) ─────────────────────────────────── */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'timing-rocket',
+      gameTitle: '1초 컷! 떡상 타이밍',
+      benefit: '청산 방어 부활권 1회',
+      shareText: '1초 컷! 떡상 타이밍 — 황금존에서 원터치 익절! 같이 한 판 해볼래?',
+      onGrant: function () {
+        if (state === 'ready') {
+          startRun();
+          profit += 20000;
+          updateProfitUI();
+          toast('공유 보상! 시작 수익 +₩20,000 지급!', 1800);
+          return '시작 수익 +₩20,000이 지급됐어요!';
+        }
+        if (state === 'over') {
+          reviveRun();
+          return '청산 방어 부활권이 지급됐어요!';
+        }
+        profit += 20000;
+        updateProfitUI();
+        toast('공유 보상! 수익 +₩20,000 즉시 지급!', 1800);
+        return '수익 +₩20,000이 즉시 지급됐어요!';
+      }
+    });
+  }
 
   btnSell.addEventListener('click', function () {
     audioCtx();

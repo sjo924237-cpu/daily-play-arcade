@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>1초 컷! 친구 대전 &amp; 도전장 배틀 | 오루 아케이드</title>
+<meta name="description" content="같은 폰을 위·아래로 나눠 마주 보고 즐기는 2P 실시간 대결, 그리고 카톡으로 도전장을 보내 같은 판으로 겨루는 1:1 배틀! 반응속도·스피드 탭·숫자 퀴즈 5라운드 무료 웹게임.">
+<meta name="keywords" content="친구 대전 게임, 2인 게임, 2P 게임, 도전장 게임, 반응속도 게임, 스피드 탭, 숫자 퀴즈, 가족 게임, 커플 게임, 무료 웹게임, HTML5 게임">
+<meta property="og:type" content="website">
+<meta property="og:title" content="1초 컷! 친구 대전 &amp; 도전장 배틀">
+<meta property="og:description" content="같은 폰 2P 맞대결 또는 카톡 도전장으로 1:1 승부! 5라운드 반응속도·스피드 탭·숫자 퀴즈.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/games/duel-battle.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="1초 컷! 친구 대전 &amp; 도전장 배틀">
+<meta name="twitter:description" content="같은 폰 2P 대결 + 카톡 도전장 1:1 배틀! 5라운드 반응속도·스피드 탭·숫자 퀴즈.">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/games/duel-battle.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#060a18; --panel:#0f1733; --panel2:#151f44; --line:rgba(255,255,255,.11); --line2:rgba(255,255,255,.2);
+  --ink:#f5f7ff; --dim:#a9b2d6; --faint:#737da8;
+  --cyan:#35e0ff; --pink:#ff4d9d; --gold:#ffd84d; --lime:#8dff5c; --violet:#b388ff; --red:#ff5b72;
+  --font-black:"Black Han Sans","Jua","Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif;
+  --font-body:"Pretendard","Pretendard Variable","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono","D2Coding","Noto Sans Mono CJK KR",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--font-body); line-height:1.55; letter-spacing:-.005em;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden; padding-top:env(safe-area-inset-top);
+  background-image:
+    radial-gradient(60vw 38vh at 90% -5%, rgba(255,77,157,.22), transparent 70%),
+    radial-gradient(55vw 40vh at 5% 8%, rgba(53,224,255,.18), transparent 70%),
+    radial-gradient(70vw 45vh at 50% 110%, rgba(179,136,255,.17), transparent 70%);
+}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px;border-radius:8px}
+.topbar{
+  position:fixed;left:0;right:0;top:0;z-index:80;height:calc(54px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding-left:10px;padding-right:10px;
+  background:rgba(6,10,24,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+}
+.back{display:inline-flex;align-items:center;gap:5px;min-height:42px;padding:0 12px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.05);text-decoration:none;font-weight:800;font-size:13px;white-space:nowrap}
+.back:hover{background:rgba(255,255,255,.12)}
+.top-title{font-family:var(--font-black);font-weight:900;font-size:15px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-right{display:flex;align-items:center;gap:6px}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.05);font-size:17px;display:grid;place-items:center}
+.icon-btn:hover{background:rgba(255,255,255,.12)}
+.app{min-height:100dvh;padding-top:calc(54px + env(safe-area-inset-top))}
+.screen{width:min(1080px,100% - 28px);margin:0 auto;padding:22px 0 calc(34px + env(safe-area-inset-bottom))}
+.kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 10px;font:800 11px/1 var(--font-mono);letter-spacing:.15em;color:var(--cyan)}
+.kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.lobby h1{margin:0 0 10px;font-family:var(--font-black);font-weight:900;font-size:clamp(34px,7vw,58px);line-height:1.04;letter-spacing:-.035em}
+.lobby h1 span{display:block;font-size:clamp(22px,4.4vw,36px);color:var(--gold);letter-spacing:-.03em;margin-top:5px}
+.lead{margin:0;max-width:640px;color:var(--dim);font-size:clamp(14px,1.7vw,16px);line-height:1.7;word-break:keep-all}
+.challenge-banner{
+  margin:16px 0 0;padding:15px 16px;border-radius:18px;border:1.5px solid rgba(255,216,77,.6);
+  background:linear-gradient(135deg,rgba(255,216,77,.17),rgba(255,77,157,.10));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  box-shadow:0 16px 40px -24px rgba(255,216,77,.65);
+}
+.challenge-banner .cb-copy{min-width:0;flex:1 1 240px}
+.challenge-banner strong{display:block;font-family:var(--font-black);font-weight:900;font-size:clamp(18px,2.7vw,23px);line-height:1.3;letter-spacing:-.02em;word-break:keep-all}
+.challenge-banner p{margin:4px 0 0;color:var(--dim);font-size:12.5px;line-height:1.55;word-break:keep-all}
+.mode-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:20px}
+@media (min-width:760px){.mode-grid{grid-template-columns:1fr 1fr}}
+.mode-card{
+  position:relative;display:flex;flex-direction:column;gap:9px;padding:20px 18px;border-radius:22px;
+  border:1.5px solid var(--line);background:linear-gradient(165deg,var(--panel2),var(--panel));
+  box-shadow:0 24px 46px -32px rgba(0,0,0,.85);overflow:hidden;
+}
+.mode-card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--accent)}
+.mode-card--2p{--accent:var(--cyan)}
+.mode-card--solo{--accent:var(--gold)}
+.mode-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:color-mix(in srgb,var(--accent) 18%,#0b1233);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.mode-card h2{margin:0;font-family:var(--font-black);font-weight:900;font-size:23px;line-height:1.25;letter-spacing:-.02em}
+.mode-card p{margin:0 0 4px;color:var(--dim);font-size:13.5px;line-height:1.6;word-break:keep-all}
+.field{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 13px;border-radius:13px;border:1.5px solid var(--line2);background:rgba(3,6,16,.5)}
+.field:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)}
+.field input{flex:1;min-width:0;height:44px;border:0;outline:0;background:none;font-weight:800;font-size:15px}
+.field input::placeholder{color:var(--faint);font-weight:700}
+.field + .field{margin-top:-2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 18px;border-radius:14px;border:0;font-weight:900;font-size:15px;letter-spacing:-.01em;transition:transform .1s,filter .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn:hover{filter:brightness(1.06)}
+.btn:disabled{opacity:.55;cursor:default;filter:none}
+.btn-cyan{background:var(--cyan);color:#041a21;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}
+.btn-gold{background:var(--gold);color:#1b1400;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}
+.btn-soft{background:rgba(255,255,255,.08);border:1.5px solid var(--line2);color:var(--ink)}
+.btn-ghost{background:none;border:1.5px solid var(--line);color:var(--dim)}
+.btn-sm{min-height:42px;font-size:13.5px;padding:0 13px;border-radius:12px}
+.rules{margin:20px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:9px}
+.rules li{padding:12px 13px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.035);font-size:12.5px;line-height:1.55;color:var(--dim);font-weight:600;word-break:keep-all}
+.rules li b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
+.seed-note{margin:14px 2px 0;color:var(--faint);font-size:11.5px;line-height:1.6}
+
+/* ── 아레나 (2P 상·하 분할 / 솔로 전체 화면) ───────────────────────────── */
+.arena{
+  position:fixed;left:0;right:0;top:0;bottom:0;z-index:50;width:100%;max-width:none;margin:0;padding:0;
+  height:100dvh;background:#050815;overflow:hidden;touch-action:manipulation;user-select:none;-webkit-user-select:none;
+  padding-top:calc(54px + env(safe-area-inset-top));
+}
+.arena.solo{padding-top:calc(54px + env(safe-area-inset-top))}
+#split{position:absolute;left:0;right:0;top:calc(54px + env(safe-area-inset-top));bottom:0;display:flex;flex-direction:column}
+.arena.solo #split{bottom:env(safe-area-inset-bottom)}
+.pane{position:relative;flex:1 1 50%;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding:8px 10px 10px}
+.pane-p1{background:linear-gradient(180deg,rgba(53,224,255,.12),rgba(7,12,30,.2) 55%)}
+.pane-p2{background:linear-gradient(180deg,rgba(255,77,157,.14),rgba(7,12,30,.2) 55%);transform:rotate(180deg);border-top:2px solid rgba(255,255,255,.16)}
+.arena.solo .pane-p2{display:none}
+.arena.solo .pane-p1{background:linear-gradient(180deg,rgba(255,216,77,.10),rgba(7,12,30,.2) 55%)}
+.pane-top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 4px 5px}
+.pane-name{font-family:var(--font-black);font-weight:900;font-size:clamp(15px,2.2vw,19px);letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62%}
+.pane-score{font-family:var(--font-mono);font-weight:900;font-size:clamp(17px,2.5vw,22px);color:var(--gold);white-space:nowrap}
+.pane-p1 .pane-name{color:var(--cyan)}
+.pane-p2 .pane-name{color:var(--pink)}
+.pane-prompt{flex:none;text-align:center;min-height:26px;padding:0 4px;color:var(--dim);font-size:clamp(12px,2.7vw,14px);font-weight:700;line-height:1.35;word-break:keep-all}
+.pane-prompt b{color:var(--ink)}
+.pane-stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding-top:6px}
+.pane-stage > *{max-width:100%}
+.reaction-btn{
+  width:100%;height:100%;min-height:92px;border-radius:20px;border:2px solid rgba(255,255,255,.18);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:10px;
+  font-family:var(--font-black);font-weight:900;font-size:clamp(22px,6vw,42px);line-height:1.1;letter-spacing:-.02em;
+  background:linear-gradient(145deg,#4a1524,#2c0c18);color:#ffd0d7;transition:background .08s,transform .06s,filter .08s;
+}
+.reaction-btn small{font-family:var(--font-body);font-size:12px;font-weight:800;color:rgba(255,255,255,.65);letter-spacing:0}
+.reaction-btn:active{transform:scale(.985)}
+.reaction-btn.go{background:linear-gradient(145deg,#1b8f4b,#0d6a35);color:#f2fff5;border-color:#8dffb0;box-shadow:0 0 34px rgba(80,255,130,.45) inset}
+.reaction-btn.done{filter:brightness(.72);pointer-events:none}
+.reaction-btn.early{background:linear-gradient(145deg,#551d28,#331018);color:#ff9bab}
+.tap-btn{
+  width:100%;height:100%;min-height:88px;border-radius:20px;border:2px solid rgba(255,255,255,.2);
+  background:radial-gradient(circle at 50% 30%,rgba(255,255,255,.16),transparent 55%),linear-gradient(145deg,#1a3164,#0e1b3d);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  font-family:var(--font-black);font-weight:900;font-size:clamp(22px,5vw,36px);color:#fff;transition:transform .05s,filter .08s;
+}
+.tap-btn:active{transform:scale(.975);filter:brightness(1.2)}
+.tap-btn small{font-family:var(--font-body);font-size:11.5px;font-weight:800;color:var(--dim)}
+.tap-btn.is-locked{opacity:.6}
+.quiz-wrap{width:100%;height:100%;display:flex;flex-direction:column;gap:6px;min-height:0}
+.quiz-q{flex:none;text-align:center;font-family:var(--font-mono);font-weight:900;font-size:clamp(22px,6vw,38px);line-height:1.1;color:#fff;padding:2px 0}
+.quiz-grid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px}
+.quiz-opt{
+  border-radius:14px;border:2px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:#fff;
+  font-family:var(--font-mono);font-weight:900;font-size:clamp(18px,4.8vw,28px);transition:transform .06s,background .12s,opacity .12s;
+  display:flex;align-items:center;justify-content:center;min-height:42px;
+}
+.quiz-opt:active{transform:scale(.97);background:rgba(255,255,255,.16)}
+.quiz-opt.correct{background:#1a8f4c;border-color:#a5ffc0;color:#fff}
+.quiz-opt.wrong{background:#7d1f31;border-color:#ff9eae;color:#ffe6ea;opacity:.85}
+.quiz-opt.is-off{opacity:.36}
+.round-chip{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:25;pointer-events:none;
+  padding:6px 12px;border-radius:999px;background:rgba(5,8,20,.88);border:1px solid rgba(255,255,255,.22);
+  font:800 11.5px/1 var(--font-mono);letter-spacing:.02em;color:#fff;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.45);
+}
+.arena.solo .round-chip{top:10px;transform:translateX(-50%)}
+.round-intro{
+  position:absolute;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;
+  background:rgba(4,7,18,.8);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);pointer-events:none;text-align:center;padding:18px;
+}
+.round-intro-card{max-width:360px}
+.round-intro-kicker{font:800 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--gold);margin-bottom:8px}
+.round-intro-title{font-family:var(--font-black);font-weight:900;font-size:clamp(27px,6vw,44px);line-height:1.15;letter-spacing:-.02em}
+.round-intro-desc{margin-top:8px;color:var(--dim);font-size:13.5px;font-weight:700;line-height:1.55;word-break:keep-all}
+.big-count{font-family:var(--font-black);font-weight:900;font-size:clamp(64px,18vw,120px);line-height:1;color:var(--gold);text-shadow:0 0 34px rgba(255,216,77,.45)}
+
+/* ── 결과 화면 ─────────────────────────────────────────────────────────── */
+.result{padding-top:18px}
+.result-card{
+  position:relative;padding:22px 18px;border-radius:24px;overflow:hidden;
+  border:1.5px solid rgba(255,216,77,.45);background:linear-gradient(165deg,#172250,#0d1431);
+  box-shadow:0 28px 60px -34px rgba(0,0,0,.9);
+}
+.result-card::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 45% at 50% 0%,rgba(255,216,77,.16),transparent 70%)}
+.result-head{position:relative;text-align:center}
+.result-kicker{font:800 10.5px/1 var(--font-mono);letter-spacing:.18em;color:var(--gold);margin-bottom:8px}
+.result-title{margin:0;font-family:var(--font-black);font-weight:900;font-size:clamp(26px,5vw,38px);line-height:1.16;letter-spacing:-.025em;word-break:keep-all}
+.result-title em{font-style:normal;color:var(--gold)}
+.result-sub{margin:6px 0 0;color:var(--dim);font-size:13px;line-height:1.55;word-break:keep-all}
+.score-vs{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:18px 0 14px}
+.score-side{padding:13px 10px;border-radius:16px;border:1px solid var(--line);background:rgba(3,6,16,.35);text-align:center;min-width:0}
+.score-side.is-winner{border-color:rgba(255,216,77,.7);background:rgba(255,216,77,.10);box-shadow:0 0 0 2px rgba(255,216,77,.12)}
+.score-side .sn{display:block;font-weight:900;font-size:14px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.score-side .sv{display:block;font-family:var(--font-mono);font-weight:900;font-size:clamp(24px,5vw,36px);line-height:1.15;color:#fff;margin-top:3px}
+.score-side.is-winner .sv{color:var(--gold)}
+.vs-mark{font-family:var(--font-black);font-weight:900;font-size:20px;color:var(--faint)}
+.rounds-list{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px}
+.rounds-list li{display:grid;grid-template-columns:64px 1fr 1fr;align-items:center;gap:8px;padding:8px 10px;border-radius:11px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-size:12px;font-weight:800}
+.rounds-list .rname{color:var(--faint);font-family:var(--font-mono);font-size:11px}
+.rounds-list .rscore{text-align:right;font-family:var(--font-mono);color:var(--ink)}
+.rounds-list .rscore b{color:var(--gold)}
+.bonus-note{margin:10px 0 0;text-align:center;color:var(--lime);font-size:11.5px;font-weight:800}
+.challenge-link-box{margin-top:12px;padding:11px 12px;border-radius:12px;border:1px dashed rgba(255,216,77,.5);background:rgba(255,216,77,.06);font-size:11.5px;line-height:1.55;color:var(--dim);word-break:break-all}
+.result-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:9px;margin-top:14px}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:99;max-width:calc(100% - 32px);padding:11px 17px;border-radius:999px;background:#f4f6ff;color:#0b1030;font-weight:800;font-size:13px;box-shadow:0 16px 36px rgba(0,0,0,.5);text-align:center}
+@media (min-width:760px){
+  .screen{padding-top:32px}
+  .top-title{font-size:17px}
+  .mode-card{padding:24px 22px}
+  .result-card{padding:28px 26px}
+}
+@media (max-width:390px){
+  .pane{padding-left:7px;padding-right:7px}
+  .result-actions{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="back" href="../index.html" aria-label="오루 아케이드로 돌아가기">← 아케이드</a>
+  <span class="top-title">1초 컷! 친구 대전</span>
+  <div class="top-right">
+    <button class="icon-btn" id="muteBtn" type="button" aria-label="소리 끄기" aria-pressed="false">🔊</button>
+  </div>
+</header>
+
+<main class="app" id="app">
+  <!-- ── 로비 ─────────────────────────────────────────────────────────── -->
+  <section class="screen lobby" id="lobby">
+    <p class="kicker">GAME 08 · DUEL BATTLE</p>
+    <h1>1초 컷!<span>친구 대전 &amp; 도전장 배틀</span></h1>
+    <p class="lead">같은 폰을 위·아래로 나눠 마주 보고 5라운드 대결! 또는 카톡으로 도전장을 보내 친구와 <b>같은 판</b>으로 1:1 승부를 겨뤄 보세요.</p>
+
+    <div class="challenge-banner" id="challengeBanner" hidden>
+      <div class="cb-copy">
+        <strong id="challengeTitle">도전장이 도착했어요!</strong>
+        <p id="challengeDesc">같은 판으로 깰 수 있나요?</p>
+      </div>
+      <button class="btn btn-gold btn-sm" id="btnAcceptChallenge" type="button">⚡ 도전 받기</button>
+    </div>
+
+    <div class="mode-grid">
+      <article class="mode-card mode-card--2p">
+        <div class="mode-icon" aria-hidden="true">⚔️</div>
+        <h2>같은 폰 2P 대결</h2>
+        <p>폰을 탁자에 놓고 마주 앉아 위·아래 화면으로 5라운드 승부! 반응속도 · 스피드 탭 · 숫자 퀴즈.</p>
+        <div class="field"><input id="p1Name" type="text" maxlength="10" placeholder="P1 닉네임 (예: 승희)" autocomplete="off"></div>
+        <div class="field"><input id="p2Name" type="text" maxlength="10" placeholder="P2 닉네임 (예: 친구)" autocomplete="off"></div>
+        <button class="btn btn-cyan" id="btnStart2P" type="button">⚔️ 2P 대결 시작</button>
+      </article>
+
+      <article class="mode-card mode-card--solo">
+        <div class="mode-icon" aria-hidden="true">💌</div>
+        <h2>친구 도전장 1:1</h2>
+        <p>5라운드 점수로 도전장 링크를 만들어 카톡으로 보내세요. 친구가 링크를 열면 같은 문제로 겨루게 돼요.</p>
+        <div class="field"><input id="soloName" type="text" maxlength="10" placeholder="내 닉네임 (예: 승희)" autocomplete="off"></div>
+        <button class="btn btn-gold" id="btnStartSolo" type="button">💌 도전장 만들기</button>
+      </article>
+    </div>
+
+    <ul class="rules">
+      <li><b>① 반응속도</b>초록불이 켜지는 순간 먼저 터치! 성급하면 실격.</li>
+      <li><b>② 스피드 탭</b>4초 동안 최대한 많이 두드리면 점수가 쌓여요.</li>
+      <li><b>③ 숫자 퀴즈</b>빨리 맞힐수록 높은 점수! 오답은 0점.</li>
+      <li><b>④ 도전장</b>같은 seed라서 친구와 완전히 같은 판으로 겨뤄요.</li>
+      <li><b>⑤ 공유 혜택</b>게임 중 친구 공유 시 200점 보너스 1회!</li>
+    </ul>
+    <p class="seed-note">모든 기록은 이 기기에서만 계산되며 서버에 저장되지 않아요. 도전장 점수는 링크에 담겨 전달됩니다.</p>
+  </section>
+
+  <!-- ── 아레나 ───────────────────────────────────────────────────────── -->
+  <section class="arena" id="arena" hidden aria-label="대결 화면">
+    <div id="split">
+      <div class="pane pane-p1" id="p1Pane">
+        <div class="pane-top"><span class="pane-name" id="p1NameLabel">P1</span><span class="pane-score" id="p1ScoreLabel">0점</span></div>
+        <div class="pane-prompt" id="p1Prompt"></div>
+        <div class="pane-stage" id="p1Stage"></div>
+      </div>
+      <div class="pane pane-p2" id="p2Pane">
+        <div class="pane-top"><span class="pane-name" id="p2NameLabel">P2</span><span class="pane-score" id="p2ScoreLabel">0점</span></div>
+        <div class="pane-prompt" id="p2Prompt"></div>
+        <div class="pane-stage" id="p2Stage"></div>
+      </div>
+    </div>
+    <div class="round-chip" id="roundChip">ROUND 1/5</div>
+    <div class="round-intro" id="roundIntro" hidden><div class="round-intro-card" id="roundIntroCard"></div></div>
+  </section>
+
+  <!-- ── 결과 ─────────────────────────────────────────────────────────── -->
+  <section class="screen result" id="result" hidden>
+    <div class="result-card" id="resultCard"></div>
+    <div class="result-actions" id="resultActions"></div>
+    <canvas id="resultCanvas" width="1080" height="1350" hidden></canvas>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<style>
+/* 이 게임은 상단바 오른쪽에 공유 보상 버튼을 작은 아이콘으로 통합 */
+#osr-fab{top:calc(6px + env(safe-area-inset-top)) !important;right:54px !important;transform:none !important;width:42px !important;height:42px;min-height:0 !important;padding:0 !important;border-radius:50% !important;border:1.5px solid rgba(255,216,77,.65) !important;gap:0 !important;font-size:0 !important;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+#osr-fab .osr-fab-ico{font-size:19px !important}
+#osr-fab .osr-fab-txt{display:none !important}
+#osr-fab:active{transform:scale(.96) !important}
+@media (max-width:380px){#osr-fab{right:50px !important;width:38px !important;height:38px;top:calc(8px + env(safe-area-inset-top)) !important}}
+</style>
+
+<script src="./share-reward.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (id) { return document.getElementById(id); };
+  var lobby = $('lobby'), arena = $('arena'), resultScreen = $('result');
+  var roundChip = $('roundChip'), roundIntro = $('roundIntro'), roundIntroCard = $('roundIntroCard');
+  var challengeBanner = $('challengeBanner'), challengeTitle = $('challengeTitle'), challengeDesc = $('challengeDesc');
+  var btnAcceptChallenge = $('btnAcceptChallenge');
+  var p1Stage = $('p1Stage'), p2Stage = $('p2Stage'), p1Prompt = $('p1Prompt'), p2Prompt = $('p2Prompt');
+  var p1NameLabel = $('p1NameLabel'), p2NameLabel = $('p2NameLabel');
+  var p1ScoreLabel = $('p1ScoreLabel'), p2ScoreLabel = $('p2ScoreLabel');
+  var resultCard = $('resultCard'), resultActions = $('resultActions'), resultCanvas = $('resultCanvas');
+  var toastEl = $('toast'), muteBtn = $('muteBtn');
+  var p1NameInput = $('p1Name'), p2NameInput = $('p2Name'), soloNameInput = $('soloName');
+
+  var ROUND_LABEL = { reaction: '반응속도', tap: '스피드 탭', quiz: '숫자 퀴즈' };
+  var ROUND_DESC = {
+    reaction: '초록불이 켜지면 가장 먼저 터치! 빨간불에 누르면 그 라운드는 0점.',
+    tap: '4초 동안 버튼을 최대한 많이 두드리세요! 한 번에 20점.',
+    quiz: '정답을 가장 빠르게! 오답은 0점, 빨리 맞힐수록 높은 점수.'
+  };
+
+  var mode = '2p';
+  var state = 'lobby'; // lobby | playing | roundEnd | result
+  var currentSeed = 0;
+  var rounds = [];
+  var roundIndex = 0;
+  var players = [
+    { name: '플레이어 1', score: 0, bonus: 0, roundScores: [0, 0, 0, 0, 0] },
+    { name: '플레이어 2', score: 0, bonus: 0, roundScores: [0, 0, 0, 0, 0] }
+  ];
+  var challenger = null;
+  var activeRound = null;
+  var timers = [];
+  var muted = false;
+  var actx = null;
+  var lastResult = null;
+
+  /* ── 유틸 ─────────────────────────────────────────────────────────── */
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function fmt(n) { return Math.round(Number(n) || 0).toLocaleString('ko-KR'); }
+  function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+  function showToast(msg, ms) {
+    toastEl.textContent = msg;
+    toastEl.hidden = false;
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function () { toastEl.hidden = true; }, ms || 2400);
+  }
+  function later(fn, ms) {
+    var id = setTimeout(function () {
+      timers = timers.filter(function (t) { return t !== id; });
+      fn();
+    }, ms);
+    timers.push(id);
+    return id;
+  }
+  function clearTimers() {
+    timers.forEach(function (id) { clearTimeout(id); });
+    timers = [];
+  }
+  function sanitizeName(raw, fallback) {
+    var s = String(raw == null ? '' : raw).replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 10);
+    return s || fallback;
+  }
+  function randomSeed() {
+    try {
+      var a = new Uint32Array(1);
+      (window.crypto || window.msCrypto).getRandomValues(a);
+      return (a[0] % 900000000) + 100000;
+    } catch (e) { return Math.floor(Math.random() * 900000000) + 100000; }
+  }
+  function mulberry32(seed) {
+    var t = seed >>> 0;
+    return function () {
+      t += 0x6D2B79F5;
+      var r = Math.imul(t ^ (t >>> 15), 1 | t);
+      r ^= r + Math.imul(r ^ (r >>> 7), 61 | r);
+      return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function shuffle(arr, rng) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(rng() * (i + 1));
+      var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+  }
+
+  /* ── 사운드(선택) ─────────────────────────────────────────────────── */
+  function unlockAudio() {
+    if (muted) return null;
+    try {
+      var C = window.AudioContext || window.webkitAudioContext;
+      if (!C) return null;
+      if (!actx) actx = new C();
+      if (actx.state === 'suspended') actx.resume().catch(function () {});
+      return actx;
+    } catch (e) { return null; }
+  }
+  function beep(freq, dur, type, delay, gain) {
+    var c = unlockAudio();
+    if (!c) return;
+    try {
+      var t0 = c.currentTime + (delay || 0);
+      var o = c.createOscillator(), g = c.createGain();
+      o.type = type || 'sine';
+      o.frequency.setValueAtTime(freq || 440, t0);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(gain == null ? 0.08 : gain, t0 + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + (dur || 0.12));
+      o.connect(g); g.connect(c.destination);
+      o.start(t0); o.stop(t0 + (dur || 0.12) + 0.03);
+    } catch (e) {}
+  }
+  function sfx(kind) {
+    if (kind === 'go') { beep(880, 0.18, 'triangle', 0, 0.09); }
+    else if (kind === 'tap') { beep(520, 0.05, 'square', 0, 0.04); }
+    else if (kind === 'good') { beep(660, 0.1, 'triangle', 0, 0.07); beep(990, 0.16, 'triangle', 0.08, 0.06); }
+    else if (kind === 'bad') { beep(190, 0.16, 'sawtooth', 0, 0.05); }
+    else if (kind === 'win') { [523, 659, 784, 1046].forEach(function (f, i) { beep(f, 0.2, 'triangle', i * 0.09, 0.07); }); }
+    else if (kind === 'tick') { beep(420, 0.06, 'sine', 0, 0.05); }
+  }
+  muteBtn.addEventListener('click', function () {
+    muted = !muted;
+    muteBtn.textContent = muted ? '🔇' : '🔊';
+    muteBtn.setAttribute('aria-label', muted ? '소리 켜기' : '소리 끄기');
+    muteBtn.setAttribute('aria-pressed', muted ? 'true' : 'false');
+  });
+
+  /* ── 라운드 생성 (seed로 완전히 동일한 판) ─────────────────────────── */
+  function makeQuiz(rng) {
+    var kind = Math.floor(rng() * 3);
+    var a, b, op, ans, text;
+    if (kind === 0) {
+      a = 12 + Math.floor(rng() * 78); b = 11 + Math.floor(rng() * 79); op = '+';
+      ans = a + b; text = a + ' + ' + b;
+    } else if (kind === 1) {
+      a = 40 + Math.floor(rng() * 89); b = 11 + Math.floor(rng() * 38); op = '−'; ans = a - b; text = a + ' − ' + b;
+    } else {
+      a = 12 + Math.floor(rng() * 19); b = 3 + Math.floor(rng() * 7); op = '×'; ans = a * b; text = a + ' × ' + b;
+    }
+    var opts = [ans];
+    var guard = 0;
+    while (opts.length < 4 && guard < 80) {
+      guard++;
+      var delta = Math.floor(rng() * 13) - 6;
+      if (delta === 0) delta = (rng() < 0.5 ? 1 : -1) * (1 + Math.floor(rng() * 9));
+      var cand = ans + delta;
+      if (cand > 0 && opts.indexOf(cand) < 0) opts.push(cand);
+    }
+    while (opts.length < 4) opts.push(ans + opts.length * 3);
+    return { text: text + ' = ?', answer: ans, options: shuffle(opts, rng) };
+  }
+  function buildRounds(seed) {
+    var rng = mulberry32(seed);
+    var types = shuffle(['reaction', 'tap', 'quiz', 'reaction', 'quiz'], rng);
+    var out = [];
+    for (var i = 0; i < types.length; i++) {
+      var type = types[i];
+      var r = { type: type, label: ROUND_LABEL[type] };
+      if (type === 'reaction') r.delay = 900 + Math.floor(rng() * 1400);
+      else if (type === 'tap') { r.duration = 4000; r.perTap = 20; r.max = 1000; }
+      else r.quiz = makeQuiz(rng);
+      out.push(r);
+    }
+    return out;
+  }
+
+  /* ── 화면 전환 ─────────────────────────────────────────────────────── */
+  function showScreen(name) {
+    lobby.hidden = name !== 'lobby';
+    arena.hidden = name !== 'arena';
+    resultScreen.hidden = name !== 'result';
+    if (name !== 'arena') clearTimers();
+    window.scrollTo(0, 0);
+  }
+  function updateHud() {
+    p1ScoreLabel.textContent = fmt(players[0].score) + '점';
+    p2ScoreLabel.textContent = fmt(players[1].score) + '점';
+    p1NameLabel.textContent = players[0].name;
+    p2NameLabel.textContent = players[1].name;
+  }
+
+  /* ── URL 도전장 파라미터 ───────────────────────────────────────────── */
+  function parseChallengeParams() {
+    try {
+      var q = new URLSearchParams(location.search);
+      var c = q.get('c'), s = q.get('s'), seed = q.get('seed');
+      if (!c || s == null || s === '' || !seed) return null;
+      var score = parseInt(s, 10), sd = parseInt(seed, 10);
+      if (!isFinite(score) || score < 0 || !isFinite(sd)) return null;
+      return { name: sanitizeName(c, '친구'), score: score, seed: sd >>> 0 };
+    } catch (e) { return null; }
+  }
+  function challengeUrl(name, score, seed) {
+    var base = location.origin + location.pathname;
+    return base + '?c=' + encodeURIComponent(name) + '&s=' + encodeURIComponent(String(Math.round(score))) + '&seed=' + encodeURIComponent(String(seed));
+  }
+
+  /* ── 게임 시작 ─────────────────────────────────────────────────────── */
+  function startMatch(opts) {
+    clearTimers();
+    mode = opts.mode;
+    challenger = opts.challenger || null;
+    currentSeed = opts.seed >>> 0;
+    rounds = buildRounds(currentSeed);
+    roundIndex = 0;
+    state = 'playing';
+    activeRound = null;
+    players[0] = { name: sanitizeName(opts.p1, '플레이어 1'), score: 0, bonus: 0, roundScores: [0, 0, 0, 0, 0] };
+    players[1] = { name: sanitizeName(opts.p2, '플레이어 2'), score: 0, bonus: 0, roundScores: [0, 0, 0, 0, 0] };
+    if (opts.bonus) {
+      players[0].bonus += opts.bonus; players[0].score += opts.bonus;
+      if (mode === '2p') { players[1].bonus += opts.bonus; players[1].score += opts.bonus; }
+    }
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
+    arena.classList.toggle('solo', mode !== '2p');
+    p1Stage.innerHTML = ''; p2Stage.innerHTML = '';
+    p1Prompt.textContent = ''; p2Prompt.textContent = '';
+    updateHud();
+    showScreen('arena');
+    unlockAudio();
+    runRound(0);
+  }
+
+  function start2P() {
+    startMatch({
+      mode: '2p',
+      seed: randomSeed(),
+      p1: p1NameInput.value || '플레이어 1',
+      p2: p2NameInput.value || '플레이어 2'
+    });
+  }
+  function startSoloGame(opts) {
+    startMatch({
+      mode: opts.challenger ? 'challenge' : 'solo',
+      seed: opts.seed,
+      p1: opts.p1 || soloNameInput.value || '도전자',
+      challenger: opts.challenger || null,
+      bonus: opts.bonus || 0
+    });
+  }
+
+  /* ── 라운드 진행 ───────────────────────────────────────────────────── */
+  function showIntro(html, ms, cb) {
+    roundIntroCard.innerHTML = html;
+    roundIntro.hidden = false;
+    if (ms > 0) {
+      later(function () {
+        roundIntro.hidden = true;
+        if (cb) cb();
+      }, ms);
+    }
+  }
+  function runRound(i) {
+    clearTimers();
+    roundIndex = i;
+    state = 'playing';
+    activeRound = null;
+    var r = rounds[i];
+    roundChip.textContent = 'ROUND ' + (i + 1) + '/5 · ' + r.label;
+    p1Stage.innerHTML = ''; p2Stage.innerHTML = '';
+    p1Prompt.textContent = ''; p2Prompt.textContent = '';
+    showIntro(
+      '<div class="round-intro-kicker">ROUND ' + (i + 1) + ' / 5</div>' +
+      '<div class="round-intro-title">' + esc(r.label) + '</div>' +
+      '<div class="round-intro-desc">' + esc(ROUND_DESC[r.type]) + '</div>',
+      1000,
+      function () { beginRound(r); }
+    );
+  }
+
+  function setPrompts(text) {
+    p1Prompt.innerHTML = text;
+    if (mode === '2p') p2Prompt.innerHTML = text;
+  }
+
+  function beginRound(r) {
+    if (r.type === 'reaction') beginReaction(r);
+    else if (r.type === 'tap') beginTap(r);
+    else beginQuiz(r);
+  }
+
+  /* ── ① 반응속도 ─────────────────────────────────────────────────────── */
+  function reactionButtons(promptText) {
+    var html = '<button class="reaction-btn waiting" type="button" data-act="reaction" data-p="0" aria-label="반응속도 버튼">준비…<small>초록불을 기다리세요</small></button>';
+    p1Stage.innerHTML = html;
+    if (mode === '2p') {
+      p2Stage.innerHTML = '<button class="reaction-btn waiting" type="button" data-act="reaction" data-p="1" aria-label="반응속도 버튼">준비…<small>초록불을 기다리세요</small></button>';
+    }
+    setPrompts(promptText || '아직 빨간불이에요. <b>초록불이 켜지면</b> 터치!');
+  }
+  function beginReaction(r) {
+    reactionButtons();
+    activeRound = {
+      type: 'reaction', round: r, green: false, t0: 0,
+      done: [false, false], times: [0, 0], falseStart: [false, false], ended: false
+    };
+    var ar = activeRound;
+    p1Stage.querySelectorAll('[data-act="reaction"]').forEach(bindReaction);
+    if (mode === '2p') p2Stage.querySelectorAll('[data-act="reaction"]').forEach(bindReaction);
+    later(function () {
+      if (activeRound !== ar || ar.ended) return;
+      ar.green = true;
+      ar.t0 = performance.now();
+      [p1Stage, p2Stage].forEach(function (st, idx) {
+        if (idx === 1 && mode !== '2p') return;
+        var b = st.querySelector('[data-act="reaction"]');
+        if (b && !ar.done[idx]) {
+          b.classList.remove('waiting', 'early');
+          b.classList.add('go');
+          b.innerHTML = '지금 터치!<small>초록불!</small>';
+        }
+      });
+      setPrompts('<b>지금!</b> 가장 먼저 터치!');
+      sfx('go');
+      later(function () {
+        if (activeRound !== ar || ar.ended) return;
+        ar.ended = true;
+        if (!ar.done[0]) { ar.done[0] = true; finishPaneReaction(0, 0, true); }
+        if (mode === '2p' && !ar.done[1]) { ar.done[1] = true; finishPaneReaction(1, 0, true); }
+        endRound();
+      }, 2600);
+    }, r.delay);
+  }
+  function bindReaction(btn) {
+    btn.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var p = Number(btn.getAttribute('data-p'));
+      onReactionTap(p, btn);
+    });
+  }
+  function onReactionTap(p, btn) {
+    var ar = activeRound;
+    if (!ar || ar.type !== 'reaction' || ar.ended || ar.done[p]) return;
+    if (!ar.green) {
+      ar.done[p] = true; ar.falseStart[p] = true; ar.times[p] = -1;
+      btn.classList.remove('waiting', 'go');
+      btn.classList.add('early', 'done');
+      btn.innerHTML = '너무 빨라요!<small>빨간불 터치 = 0점</small>';
+      finishPaneReaction(p, 0, true);
+      sfx('bad');
+      if (mode !== '2p' || (ar.done[0] && ar.done[1])) {
+        ar.ended = true;
+        endRound();
+      }
+      return;
+    }
+    var ms = Math.max(0, performance.now() - ar.t0);
+    ar.done[p] = true; ar.times[p] = ms;
+    var pts = Math.max(200, 1000 - Math.round(ms));
+    btn.classList.add('go', 'done');
+    btn.innerHTML = ms.toFixed(2) + '초<small>+' + fmt(pts) + '점</small>';
+    players[p].roundScores[roundIndex] = pts;
+    players[p].score += pts;
+    updateHud();
+    sfx('good');
+    if (mode !== '2p' || (ar.done[0] && ar.done[1])) {
+      ar.ended = true;
+      later(function () { if (activeRound === ar) endRound(); }, 520);
+    }
+  }
+  function finishPaneReaction(p, pts, timeout) {
+    var stage = p === 0 ? p1Stage : p2Stage;
+    var btn = stage.querySelector('[data-act="reaction"]');
+    if (btn) {
+      btn.classList.add('done');
+      if (timeout && !btn.classList.contains('early')) {
+        btn.classList.remove('go'); btn.classList.add('waiting');
+        btn.innerHTML = '시간 초과<small>0점</small>';
+      }
+    }
+    players[p].roundScores[roundIndex] = pts;
+    if (pts > 0) { players[p].score += pts; updateHud(); }
+  }
+
+  /* ── ② 스피드 탭 ────────────────────────────────────────────────────── */
+  function tapButtons() {
+    var html = '<button class="tap-btn" type="button" data-act="tap" data-p="0">빠르게 탭!<small>0회 · 4초</small></button>';
+    p1Stage.innerHTML = html;
+    if (mode === '2p') p2Stage.innerHTML = '<button class="tap-btn" type="button" data-act="tap" data-p="1">빠르게 탭!<small>0회 · 4초</small></button>';
+    setPrompts('<b>4초 동안</b> 최대한 많이 두드리세요! 1회 = 20점');
+  }
+  function beginTap(r) {
+    activeRound = { type: 'tap', round: r, active: false, ended: false, taps: [0, 0], startedAt: 0 };
+    var ar = activeRound;
+    tapButtons();
+    var tapBtns = [p1Stage.querySelector('[data-act="tap"]')];
+    if (mode === '2p') tapBtns.push(p2Stage.querySelector('[data-act="tap"]'));
+    tapBtns.forEach(function (b) {
+      if (b) b.classList.add('is-locked');
+    });
+    // 3-2-1 카운트다운
+    var count = 3;
+    showIntro('<div class="big-count" id="tapCount">3</div>', 0);
+    sfx('tick');
+    var interval = setInterval(function () {
+      if (activeRound !== ar) { clearInterval(interval); return; }
+      count--;
+      var el = document.getElementById('tapCount');
+      if (count > 0) {
+        if (el) el.textContent = String(count);
+        sfx('tick');
+      } else {
+        clearInterval(interval);
+        if (el) el.textContent = 'GO!';
+        sfx('go');
+        later(function () {
+          if (activeRound !== ar) return;
+          roundIntro.hidden = true;
+          ar.active = true;
+          ar.startedAt = performance.now();
+          tapBtns.forEach(function (b) { if (b) { b.classList.remove('is-locked'); bindTap(b); } });
+          later(function () { finishTap(); }, r.duration);
+        }, 480);
+      }
+    }, 520);
+    timers.push(interval);
+  }
+  function bindTap(btn) {
+    if (btn._duelBound) return;
+    btn._duelBound = true;
+    btn.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var ar = activeRound;
+      if (!ar || ar.type !== 'tap' || !ar.active || ar.ended) return;
+      var p = Number(btn.getAttribute('data-p'));
+      if (ar.taps[p] >= 50) return;
+      ar.taps[p]++;
+      var count = ar.taps[p];
+      btn.querySelector('small').textContent = count + '회 · ' + Math.min(1000, count * ar.round.perTap) + '점';
+      btn.style.transform = 'scale(.985)';
+      setTimeout(function () { btn.style.transform = ''; }, 55);
+      sfx('tap');
+    });
+  }
+  function finishTap() {
+    var ar = activeRound;
+    if (!ar || ar.type !== 'tap' || ar.ended) return;
+    ar.ended = true;
+    var r = ar.round;
+    var pts0 = Math.min(r.max, ar.taps[0] * r.perTap);
+    players[0].roundScores[roundIndex] = pts0;
+    players[0].score += pts0;
+    if (mode === '2p') {
+      var pts1 = Math.min(r.max, ar.taps[1] * r.perTap);
+      players[1].roundScores[roundIndex] = pts1;
+      players[1].score += pts1;
+    }
+    updateHud();
+    sfx('good');
+    endRound();
+  }
+
+  /* ── ③ 숫자 퀴즈 ────────────────────────────────────────────────────── */
+  function quizHTML(p, q) {
+    var opts = q.options.map(function (o, idx) {
+      return '<button class="quiz-opt" type="button" data-act="quiz" data-p="' + p + '" data-v="' + o + '">' + o + '</button>';
+    }).join('');
+    return '<div class="quiz-wrap"><div class="quiz-q">' + esc(q.text) + '</div><div class="quiz-grid">' + opts + '</div></div>';
+  }
+  function beginQuiz(r) {
+    activeRound = { type: 'quiz', round: r, t0: performance.now(), done: [false, false], ended: false };
+    var ar = activeRound;
+    p1Stage.innerHTML = quizHTML(0, r.quiz);
+    if (mode === '2p') p2Stage.innerHTML = quizHTML(1, r.quiz);
+    setPrompts('정답을 <b>가장 빠르게</b> 터치! 오답은 0점');
+    [p1Stage, p2Stage].forEach(function (st, idx) {
+      if (idx === 1 && mode !== '2p') return;
+      st.querySelectorAll('[data-act="quiz"]').forEach(function (b) {
+        b.addEventListener('click', function (ev) {
+          ev.preventDefault();
+          onQuizAnswer(Number(b.getAttribute('data-p')), b);
+        });
+      });
+    });
+    later(function () {
+      if (activeRound !== ar || ar.ended) return;
+      ar.ended = true;
+      if (!ar.done[0]) finishQuizPane(0, false);
+      if (mode === '2p' && !ar.done[1]) finishQuizPane(1, false);
+      endRound();
+    }, 6000);
+  }
+  function onQuizAnswer(p, btn) {
+    var ar = activeRound;
+    if (!ar || ar.type !== 'quiz' || ar.ended || ar.done[p]) return;
+    ar.done[p] = true;
+    var elapsed = Math.max(0, performance.now() - ar.t0);
+    var chosen = Number(btn.getAttribute('data-v'));
+    var correct = chosen === ar.round.quiz.answer;
+    var stage = p === 0 ? p1Stage : p2Stage;
+    stage.querySelectorAll('.quiz-opt').forEach(function (b) {
+      b.disabled = true;
+      var v = Number(b.getAttribute('data-v'));
+      if (v === ar.round.quiz.answer) b.classList.add('correct');
+      else if (b === btn) b.classList.add('wrong');
+      else b.classList.add('is-off');
+    });
+    if (correct) {
+      var pts = Math.max(300, 1000 - Math.round(elapsed / 7));
+      players[p].roundScores[roundIndex] = pts;
+      players[p].score += pts;
+      updateHud();
+      btn.innerHTML = btn.textContent + ' ✓ +' + fmt(pts);
+      sfx('good');
+    } else {
+      players[p].roundScores[roundIndex] = 0;
+      btn.innerHTML = btn.textContent + ' ✕';
+      sfx('bad');
+    }
+    if (mode !== '2p' || (ar.done[0] && ar.done[1])) {
+      ar.ended = true;
+      later(function () { if (activeRound === ar) endRound(); }, 620);
+    }
+  }
+  function finishQuizPane(p, timeout) {
+    var stage = p === 0 ? p1Stage : p2Stage;
+    stage.querySelectorAll('.quiz-opt').forEach(function (b) {
+      b.disabled = true;
+      if (Number(b.getAttribute('data-v')) === activeRound.round.quiz.answer) b.classList.add('correct');
+      else b.classList.add('is-off');
+    });
+    players[p].roundScores[roundIndex] = 0;
+  }
+
+  /* ── 라운드 종료 ────────────────────────────────────────────────────── */
+  function endRound() {
+    if (state === 'result') return;
+    clearTimers();
+    var r = rounds[roundIndex];
+    var s0 = players[0].roundScores[roundIndex] || 0;
+    var s1 = mode === '2p' ? (players[1].roundScores[roundIndex] || 0) : null;
+    updateHud();
+    var title = 'ROUND ' + (roundIndex + 1) + ' 결과';
+    var desc = '<b>' + esc(players[0].name) + '</b> +' + fmt(s0) + '점';
+    if (mode === '2p') {
+      desc += '<br><b>' + esc(players[1].name) + '</b> +' + fmt(s1) + '점';
+      if (s0 === s1) desc += '<br>이번 라운드는 무승부!';
+      else desc += '<br>이번 라운드 승자: <b>' + esc(s0 > s1 ? players[0].name : players[1].name) + '</b>!';
+    }
+    state = 'roundEnd';
+    showIntro(
+      '<div class="round-intro-kicker">' + title + '</div>' +
+      '<div class="round-intro-title">' + esc(r.label) + '</div>' +
+      '<div class="round-intro-desc">' + desc + '</div>',
+      1100,
+      function () {
+        if (roundIndex >= rounds.length - 1) finishMatch();
+        else runRound(roundIndex + 1);
+      }
+    );
+  }
+
+  /* ── 최종 결과 ─────────────────────────────────────────────────────── */
+  function finishMatch() {
+    clearTimers();
+    state = 'result';
+    activeRound = null;
+    roundIntro.hidden = true;
+    var p0 = players[0], p1 = players[1];
+    var data = {
+      mode: mode,
+      seed: currentSeed,
+      challenger: challenger,
+      p1: { name: p0.name, score: p0.score, bonus: p0.bonus, roundScores: p0.roundScores.slice() },
+      p2: { name: p1.name, score: p1.score, bonus: p1.bonus, roundScores: p1.roundScores.slice() },
+      rounds: rounds.map(function (r) { return r.type; })
+    };
+    lastResult = data;
+    renderResult(data);
+    showScreen('result');
+    if (mode === '2p') {
+      if (p0.score === p1.score) sfx('good');
+      else sfx('win');
+    } else if (challenger) {
+      if (p0.score > challenger.score) sfx('win');
+      else if (p0.score === challenger.score) sfx('good');
+      else sfx('bad');
+    } else sfx('win');
+  }
+
+  function renderResult(data) {
+    var html = '';
+    var title = '', sub = '', winnerSide = -1;
+    var p1Winner = false, p2Winner = false;
+    if (data.mode === '2p') {
+      if (data.p1.score === data.p2.score) {
+        title = '⚔️ 무승부!';
+        sub = '두 분의 합이 정확히 같아요. 한 판 더 해볼까요?';
+      } else if (data.p1.score > data.p2.score) {
+        title = '🏆 <em>' + esc(data.p1.name) + '</em> 승리!';
+        sub = fmt(data.p1.score - data.p2.score) + '점 차 승부! 다음엔 엎치락뒤치락!';
+        p1Winner = true;
+      } else {
+        title = '🏆 <em>' + esc(data.p2.name) + '</em> 승리!';
+        sub = fmt(data.p2.score - data.p1.score) + '점 차 승부! 다음엔 엎치락뒤치락!';
+        p2Winner = true;
+      }
+    } else if (data.challenger) {
+      if (data.p1.score > data.challenger.score) {
+        title = '🏆 <em>도전 성공!</em>';
+        sub = esc(data.challenger.name) + '님의 ' + fmt(data.challenger.score) + '점을 <b>' + fmt(data.p1.score - data.challenger.score) + '점 차</b>로 깼습니다!';
+        p1Winner = true;
+      } else if (data.p1.score === data.challenger.score) {
+        title = '🤝 <em>무승부!</em>';
+        sub = esc(data.challenger.name) + '님과 정확히 같은 ' + fmt(data.p1.score) + '점!';
+      } else {
+        title = '💌 <em>아쉬운 패배…</em>';
+        sub = esc(data.challenger.name) + '님의 ' + fmt(data.challenger.score) + '점까지 <b>' + fmt(data.challenger.score - data.p1.score) + '점</b> 남았어요. 같은 판으로 다시 도전!';
+        p2Winner = true;
+      }
+    } else {
+      title = '💌 <em>도전장 완성!</em>';
+      sub = '아래 링크를 친구에게 보내면, 친구가 <b>같은 판</b>으로 도전할 수 있어요.';
+      p1Winner = true;
+    }
+
+    html += '<div class="result-head">' +
+      '<div class="result-kicker">DUEL RESULT · SEED ' + esc(String(data.seed)) + '</div>' +
+      '<h2 class="result-title">' + title + '</h2>' +
+      '<p class="result-sub">' + sub + '</p>' +
+    '</div>';
+
+    if (data.mode === '2p') {
+      html += '<div class="score-vs">' +
+        '<div class="score-side' + (p1Winner ? ' is-winner' : '') + '"><span class="sn">' + esc(data.p1.name) + '</span><span class="sv">' + fmt(data.p1.score) + '점</span></div>' +
+        '<span class="vs-mark">VS</span>' +
+        '<div class="score-side' + (p2Winner ? ' is-winner' : '') + '"><span class="sn">' + esc(data.p2.name) + '</span><span class="sv">' + fmt(data.p2.score) + '점</span></div>' +
+      '</div>';
+    } else if (data.challenger) {
+      html += '<div class="score-vs">' +
+        '<div class="score-side' + (!p1Winner && !p2Winner ? '' : (p1Winner ? ' is-winner' : '')) + '"><span class="sn">' + esc(data.p1.name) + ' (나)</span><span class="sv">' + fmt(data.p1.score) + '점</span></div>' +
+        '<span class="vs-mark">VS</span>' +
+        '<div class="score-side' + (p2Winner ? ' is-winner' : '') + '"><span class="sn">' + esc(data.challenger.name) + ' (도전장)</span><span class="sv">' + fmt(data.challenger.score) + '점</span></div>' +
+      '</div>';
+    } else {
+      html += '<div class="score-vs" style="grid-template-columns:1fr">' +
+        '<div class="score-side is-winner"><span class="sn">' + esc(data.p1.name) + '의 도전장 점수</span><span class="sv">' + fmt(data.p1.score) + '점</span></div>' +
+      '</div>';
+    }
+
+    html += '<ul class="rounds-list">';
+    for (var i = 0; i < 5; i++) {
+      var type = data.rounds[i];
+      html += '<li><span class="rname">R' + (i + 1) + ' ' + esc(ROUND_LABEL[type]) + '</span>' +
+        '<span class="rscore">' + esc(data.mode === '2p' ? data.p1.name : '나') + ' <b>+' + fmt(data.p1.roundScores[i]) + '</b></span>' +
+        (data.mode === '2p'
+          ? '<span class="rscore">' + esc(data.p2.name) + ' <b>+' + fmt(data.p2.roundScores[i]) + '</b></span>'
+          : '<span class="rscore">' + (data.challenger ? esc(data.challenger.name) + ' <b>' + fmt(data.challenger.score) + '점 도전장</b>' : '총점 <b>' + fmt(data.p1.score) + '</b>') + '</span>') +
+      '</li>';
+    }
+    html += '</ul>';
+    if (data.p1.bonus > 0 || data.p2.bonus > 0) {
+      html += '<p class="bonus-note">🎁 친구 공유 보너스 +' + fmt(Math.max(data.p1.bonus, data.p2.bonus)) + '점 포함</p>';
+    }
+
+    // 도전장 링크 박스
+    var link = '';
+    if (data.mode !== '2p') {
+      link = challengeUrl(data.p1.name, data.p1.score, data.seed);
+      html += '<div class="challenge-link-box" id="challengeLinkBox">' + esc(link) + '</div>';
+    }
+    resultCard.innerHTML = html;
+
+    // 액션 버튼
+    var actions = '';
+    if (data.mode !== '2p') {
+      var shareLabel = data.challenger ? '⚡ 내 기록으로 도전장 보내기' : '💌 도전장 공유하기';
+      actions += '<button class="btn btn-gold" id="btnShareResult" type="button">' + shareLabel + '</button>';
+      actions += '<button class="btn btn-soft" id="btnCopyLink" type="button">🔗 도전장 링크 복사</button>';
+    } else {
+      actions += '<button class="btn btn-gold" id="btnShareResult" type="button">📲 결과 공유하기</button>';
+    }
+    actions += '<button class="btn btn-soft" id="btnSavePng" type="button">🖼 결과 카드 저장</button>';
+    actions += '<button class="btn btn-cyan" id="btnRematch" type="button">🔄 같은 판 다시 도전</button>';
+    actions += '<button class="btn btn-ghost" id="btnLobby" type="button">← 로비로</button>';
+    resultActions.innerHTML = actions;
+
+    var btnShareResult = $('btnShareResult'), btnCopyLink = $('btnCopyLink'), btnSavePng = $('btnSavePng'), btnRematch = $('btnRematch'), btnLobby = $('btnLobby');
+    if (btnShareResult) {
+      btnShareResult.addEventListener('click', function () {
+        if (data.mode === '2p') {
+          shareOrCopy('1초 컷! 친구 대전에서 ' + data.p1.name + ' vs ' + data.p2.name + ' 승부! 나도 도전해 볼래?', location.origin + location.pathname);
+        } else {
+          var url = challengeUrl(data.p1.name, data.p1.score, data.seed);
+          var text = data.p1.name + '님이 ' + fmt(data.p1.score) + '점으로 도전장을 보냈습니다! 같은 판으로 깰 수 있나요?';
+          shareOrCopy(text, url);
+        }
+      });
+    }
+    if (btnCopyLink) {
+      btnCopyLink.addEventListener('click', function () {
+        var url = challengeUrl(data.p1.name, data.p1.score, data.seed);
+        copyText(url).then(function (ok) {
+          showToast(ok ? '도전장 링크를 복사했어요! 카톡에 붙여넣어 보내세요 💌' : '복사가 안 되면 링크를 길게 눌러 복사해 주세요.');
+        });
+      });
+    }
+    if (btnSavePng) btnSavePng.addEventListener('click', function () { saveResultCard(data); });
+    if (btnRematch) {
+      btnRematch.addEventListener('click', function () {
+        if (data.mode === '2p') {
+          startMatch({ mode: '2p', seed: data.seed, p1: data.p1.name, p2: data.p2.name });
+        } else if (data.challenger) {
+          startSoloGame({ seed: data.challenger.seed, p1: data.p1.name, challenger: data.challenger });
+        } else {
+          startSoloGame({ seed: data.seed, p1: data.p1.name });
+        }
+      });
+    }
+    if (btnLobby) {
+      btnLobby.addEventListener('click', function () {
+        state = 'lobby';
+        showScreen('lobby');
+        if (data.mode !== '2p') {
+          soloNameInput.value = data.p1.name === '도전자' ? '' : data.p1.name;
+        }
+      });
+    }
+  }
+
+  /* ── 공유 · 복사 ────────────────────────────────────────────────────── */
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () { return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+  function legacyCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function shareOrCopy(text, url) {
+    if (navigator.share) {
+      navigator.share({ title: '1초 컷! 친구 대전 & 도전장 배틀', text: text, url: url }).catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        copyText(text + '\n' + url).then(function (ok) { showToast(ok ? '링크를 복사했어요! 친구에게 보내 보세요.' : '공유를 열지 못했어요. 링크를 직접 복사해 주세요.'); });
+      });
+    } else {
+      copyText(text + '\n' + url).then(function (ok) {
+        showToast(ok ? '도전장 문구와 링크를 복사했어요! 친구에게 보내 보세요 💌' : '복사가 안 됐어요. 링크를 길게 눌러 복사해 주세요.');
+      });
+    }
+  }
+
+  /* ── 결과 카드 PNG (1080×1350) ─────────────────────────────────────── */
+  function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+    var chars = String(text).split('');
+    var line = '', lines = [];
+    for (var i = 0; i < chars.length; i++) {
+      var test = line + chars[i];
+      if (ctx.measureText(test).width > maxWidth && line) {
+        lines.push(line); line = chars[i];
+        if (maxLines && lines.length >= maxLines) break;
+      } else line = test;
+    }
+    if (line && (!maxLines || lines.length < maxLines)) lines.push(line);
+    for (var j = 0; j < lines.length; j++) ctx.fillText(lines[j], x, y + j * lineHeight);
+    return lines.length * lineHeight;
+  }
+  function drawResultCanvas(data) {
+    var c = resultCanvas, ctx = c.getContext('2d');
+    var W = 1080, H = 1350;
+    c.width = W; c.height = H;
+    var g = ctx.createLinearGradient(0, 0, W * 0.3, H);
+    g.addColorStop(0, '#0b1024'); g.addColorStop(0.55, '#101a3c'); g.addColorStop(1, '#1b1236');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    var rg = ctx.createRadialGradient(W * 0.5, 0, 20, W * 0.5, 0, H * 0.7);
+    rg.addColorStop(0, 'rgba(255,216,77,.19)'); rg.addColorStop(1, 'rgba(255,216,77,0)');
+    ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(255,216,77,.85)'; ctx.lineWidth = 4; ctx.strokeRect(34, 34, W - 68, H - 68);
+    ctx.strokeStyle = 'rgba(255,216,77,.28)'; ctx.lineWidth = 1.5; ctx.strokeRect(48, 48, W - 96, H - 96);
+
+    ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#ffd84d';
+    ctx.font = '800 22px "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+    ctx.fillText('DUEL RESULT · SEED ' + data.seed, W / 2, 104);
+    ctx.fillStyle = '#f5f7ff';
+    ctx.font = '900 64px "Black Han Sans","Pretendard","Apple SD Gothic Neo",sans-serif';
+    var title = data.mode === '2p'
+      ? (data.p1.score === data.p2.score ? '무승부!' : (data.p1.score > data.p2.score ? data.p1.name + ' 승리!' : data.p2.name + ' 승리!'))
+      : (data.challenger
+        ? (data.p1.score > data.challenger.score ? '도전 성공!' : (data.p1.score === data.challenger.score ? '무승부!' : '아쉬운 패배…'))
+        : '도전장 완성!');
+    if (title.length > 12) ctx.font = '900 50px "Black Han Sans","Pretendard","Apple SD Gothic Neo",sans-serif';
+    ctx.fillText(title, W / 2, 190);
+
+    ctx.fillStyle = '#bfc7e8';
+    ctx.font = '700 26px "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+    var sub = data.mode === '2p'
+      ? '같은 폰 2P 대결 · 5라운드 승부'
+      : (data.challenger ? data.challenger.name + '님의 도전장 ' + fmt(data.challenger.score) + '점에 도전!' : '친구에게 보내면 같은 판으로 1:1 승부!');
+    ctx.fillText(sub, W / 2, 238);
+
+    // 점수 비교 박스
+    if (data.mode === '2p') {
+      drawScoreBox(ctx, 86, 292, 420, 168, data.p1.name, data.p1.score, data.p1.score >= data.p2.score, '#35e0ff');
+      drawScoreBox(ctx, 574, 292, 420, 168, data.p2.name, data.p2.score, data.p2.score >= data.p1.score, '#ff4d9d');
+      ctx.fillStyle = '#a9b2d6'; ctx.font = '900 34px "Black Han Sans","Pretendard",sans-serif';
+      ctx.fillText('VS', W / 2, 392);
+    } else if (data.challenger) {
+      drawScoreBox(ctx, 86, 292, 420, 168, data.p1.name + ' (나)', data.p1.score, data.p1.score >= data.challenger.score, '#35e0ff');
+      drawScoreBox(ctx, 574, 292, 420, 168, data.challenger.name + ' (도전장)', data.challenger.score, data.challenger.score > data.p1.score, '#ffd84d');
+      ctx.fillStyle = '#a9b2d6'; ctx.font = '900 34px "Black Han Sans","Pretendard",sans-serif';
+      ctx.fillText('VS', W / 2, 392);
+    } else {
+      drawScoreBox(ctx, 190, 292, 700, 178, data.p1.name + '의 도전장 점수', data.p1.score, true, '#ffd84d');
+    }
+
+    // 라운드별 점수
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#ffd84d'; ctx.font = '800 20px "Pretendard","Apple SD Gothic Neo",sans-serif';
+    ctx.fillText('ROUND BY ROUND', 86, 536);
+    for (var i = 0; i < 5; i++) {
+      var y = 566 + i * 54;
+      ctx.fillStyle = 'rgba(255,255,255,.06)';
+      roundRect(ctx, 86, y, 908, 44, 12); ctx.fill();
+      ctx.fillStyle = '#a9b2d6'; ctx.font = '700 20px "Pretendard","Apple SD Gothic Neo",sans-serif';
+      ctx.fillText('R' + (i + 1) + ' ' + ROUND_LABEL[data.rounds[i]], 108, y + 29);
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#f5f7ff'; ctx.font = '800 21px "Pretendard","Apple SD Gothic Neo",sans-serif';
+      var boxW = data.mode === '2p' ? 280 : 480;
+      ctx.fillText((data.mode === '2p' ? data.p1.name : '나') + '  +' + fmt(data.p1.roundScores[i]), 86 + boxW, y + 29);
+      if (data.mode === '2p') {
+        ctx.fillText(data.p2.name + '  +' + fmt(data.p2.roundScores[i]), 974, y + 29);
+      } else {
+        ctx.fillStyle = '#ffd84d';
+        ctx.fillText(data.challenger ? data.challenger.name + ' 도전장 ' + fmt(data.challenger.score) + '점' : '총점 ' + fmt(data.p1.score) + '점', 974, y + 29);
+      }
+      ctx.textAlign = 'left';
+    }
+
+    // 도전장 링크/안내
+    ctx.textAlign = 'center';
+    ctx.fillStyle = 'rgba(255,216,77,.14)';
+    roundRect(ctx, 86, 880, 908, 150, 20); ctx.fill();
+    ctx.strokeStyle = 'rgba(255,216,77,.55)'; ctx.lineWidth = 2; ctx.stroke();
+    ctx.fillStyle = '#ffe9ad'; ctx.font = '800 26px "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+    if (data.mode === '2p') {
+      ctx.fillText('같은 폰을 위·아래로 나눠 마주 보고 즐기는 5라운드 대결!', W / 2, 942);
+      ctx.fillStyle = '#bfc7e8'; ctx.font = '700 22px "Pretendard","Apple SD Gothic Neo",sans-serif';
+      ctx.fillText('반응속도 · 스피드 탭 · 숫자 퀴즈 — 오루 아케이드', W / 2, 984);
+    } else {
+      ctx.fillText(data.p1.name + '님이 ' + fmt(data.p1.score) + '점으로 도전장을 보냈습니다!', W / 2, 944);
+      ctx.fillStyle = '#bfc7e8'; ctx.font = '700 22px "Pretendard","Apple SD Gothic Neo",sans-serif';
+      ctx.fillText('같은 판으로 깰 수 있나요? 링크를 열어 1:1 승부!', W / 2, 986);
+    }
+
+    // 푸터
+    ctx.fillStyle = '#ffd84d'; ctx.font = '900 27px "Black Han Sans","Pretendard",sans-serif';
+    ctx.fillText('오루 아케이드 · 1초 컷! 친구 대전 & 도전장 배틀', W / 2, 1172);
+    ctx.fillStyle = '#8e98be'; ctx.font = '700 19px "Pretendard","Apple SD Gothic Neo",sans-serif';
+    ctx.fillText('sjo924237-cpu.github.io/daily-play-arcade', W / 2, 1220);
+    ctx.fillStyle = '#737da8'; ctx.font = '600 16px "Pretendard","Apple SD Gothic Neo",sans-serif';
+    ctx.fillText('기록은 기기에만 저장 · 도전장 점수는 링크에 담겨 전달됩니다', W / 2, 1260);
+  }
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+  function drawScoreBox(ctx, x, y, w, h, name, score, highlight, accent) {
+    ctx.save();
+    ctx.fillStyle = highlight ? 'rgba(255,216,77,.14)' : 'rgba(255,255,255,.055)';
+    roundRect(ctx, x, y, w, h, 22); ctx.fill();
+    ctx.strokeStyle = highlight ? 'rgba(255,216,77,.8)' : 'rgba(255,255,255,.2)';
+    ctx.lineWidth = highlight ? 3 : 2; ctx.stroke();
+    ctx.fillStyle = accent; ctx.fillRect(x + 28, y + 10, w - 56, 4);
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#b8c0e2'; ctx.font = '800 24px "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+    ctx.fillText(String(name).slice(0, 16), x + w / 2, y + 64);
+    ctx.fillStyle = highlight ? '#ffd84d' : '#f5f7ff';
+    ctx.font = '900 64px "Black Han Sans","Pretendard","Apple SD Gothic Neo",sans-serif';
+    ctx.fillText(fmt(score) + '점', x + w / 2, y + 132);
+    ctx.restore();
+  }
+  function saveResultCard(data) {
+    drawResultCanvas(data);
+    try {
+      resultCanvas.toBlob(function (blob) {
+        if (!blob) { showToast('이미지 저장을 준비하지 못했어요.'); return; }
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'duel-result-' + data.seed + '.png';
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+        showToast('결과 카드(1080×1350 PNG)를 저장했어요! 🖼');
+      }, 'image/png');
+    } catch (e) { showToast('이미지 저장을 지원하지 않는 브라우저예요.'); }
+  }
+
+  /* ── 친구 공유 리워드 (공통 모듈) ─────────────────────────────────── */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'duel-battle',
+      gameTitle: '1초 컷! 친구 대전 & 도전장 배틀',
+      benefit: '보너스 200점',
+      shareText: '1초 컷! 친구 대전 & 도전장 배틀 — 같은 폰 2P 또는 도전장으로 1:1 승부! 같이 해볼래?',
+      onGrant: function () {
+        if (state === 'playing' || state === 'roundEnd') {
+          var pts = 200;
+          players[0].bonus += pts; players[0].score += pts;
+          if (mode === '2p') { players[1].bonus += pts; players[1].score += pts; }
+          updateHud();
+          showToast('🎁 공유 보상! 200점 보너스가 즉시 지급됐어요!', 2200);
+          sfx('good');
+          return '보너스 200점이 즉시 지급됐어요!';
+        }
+        // 도전장 화면이라면 같은 도전장에 보너스를 안고 바로 도전
+        if (initialChallenge && state === 'lobby') {
+          startSoloGame({ seed: initialChallenge.seed, p1: soloNameInput.value || '도전자', challenger: initialChallenge, bonus: 200 });
+          showToast('🎁 공유 보상! 200점 보너스를 갖고 도전을 시작했어요!', 2200);
+          return '보너스 200점을 갖고 도전을 시작했어요!';
+        }
+        // 로비·결과 화면에서는 보너스를 안고 새 도전을 바로 시작
+        startSoloGame({ seed: currentSeed || randomSeed(), p1: soloNameInput.value || '도전자', bonus: 200 });
+        showToast('🎁 공유 보상! 200점 보너스를 갖고 새 도전을 시작했어요!', 2200);
+        return '보너스 200점을 갖고 새 도전을 시작했어요!';
+      }
+    });
+  }
+
+  /* ── 초기화 ─────────────────────────────────────────────────────────── */
+  $('btnStart2P').addEventListener('click', function () { unlockAudio(); start2P(); });
+  $('btnStartSolo').addEventListener('click', function () {
+    unlockAudio();
+    var seed = randomSeed();
+    startSoloGame({ seed: seed, p1: soloNameInput.value || '도전자' });
+  });
+  if (btnAcceptChallenge) {
+    btnAcceptChallenge.addEventListener('click', function () {
+      if (!initialChallenge) return;
+      unlockAudio();
+      startSoloGame({ seed: initialChallenge.seed, p1: soloNameInput.value || '도전자', challenger: initialChallenge });
+    });
+  }
+
+  var initialChallenge = parseChallengeParams();
+  if (initialChallenge) {
+    challengeBanner.hidden = false;
+    challengeTitle.textContent = initialChallenge.name + '님이 ' + fmt(initialChallenge.score) + '점으로 도전장을 보냈습니다!';
+    challengeDesc.textContent = '같은 판으로 깰 수 있나요? 5라운드에 도전해 보세요!';
+    btnAcceptChallenge.textContent = '⚡ 도전 받기';
+  }
+
+  // 테스트·진단용 읽기 전용 스냅샷
+  window.__duelDebug = {
+    snapshot: function () {
+      return {
+        state: state, mode: mode, seed: currentSeed, roundIndex: roundIndex,
+        p1: { name: players[0].name, score: players[0].score, bonus: players[0].bonus, roundScores: players[0].roundScores.slice() },
+        p2: { name: players[1].name, score: players[1].score, bonus: players[1].bonus, roundScores: players[1].roundScores.slice() },
+        rounds: rounds.map(function (r) { return { type: r.type, delay: r.delay, quiz: r.quiz } }),
+        challenger: challenger, activeType: activeRound ? activeRound.type : null
+      };
+    }
+  };
+})();
+</script>
+</body>
+</html>
