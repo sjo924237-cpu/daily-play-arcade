@@ -1,6 +1,6 @@
 # 🕹️ 오루 아케이드 — 배포 & 수익화 가이드
 
-무료 미니게임 **6종** + 미니툴 **3종**을 한곳에 모은 **모바일 웹 아케이드 + PWA(홈 화면에 추가)** 완성본입니다.
+무료 미니게임 **7종** + 미니툴 **3종**을 한곳에 모은 **모바일 웹 아케이드 + PWA(홈 화면에 추가)** 완성본입니다.
 이 폴더(`arcade_portal/`)를 통째로 GitHub Pages / Netlify / Cloudflare Pages에 올리면 즉시 동작합니다.
 
 - 권장 공개 주소: `https://sjo924237-cpu.github.io/daily-play-arcade/`
@@ -11,7 +11,7 @@
 
 ```
 arcade_portal/
-├── index.html                      ← 아케이드 포털 (게임 6종 + 미니툴 3종 + 광고·제휴 슬롯 + 설치 버튼 + 소개/FAQ)
+├── index.html                      ← 아케이드 포털 (게임 7종 + 미니툴 3종 + 광고·제휴 슬롯 + 방문자 카운터 + 설치 버튼 + 소개/FAQ)
 ├── config.js                       ← ★ 운영 설정(AdSense ca-pub, 배너 슬롯 ID, 쿠팡 파트너스 링크, 제휴 채널, 연락처)
 ├── manifest.webmanifest            ← PWA 앱 정보 (이름·아이콘·테마색·바로가기)
 ├── sw.js                           ← Service Worker (오프라인 캐시 → 한 번 방문 후 비행기 모드에서도 실행)
@@ -27,7 +27,8 @@ arcade_portal/
 │   ├── coin-merge-puzzle.html      ← 03 「2048 텅장 탈출」 (두뇌 퍼즐)
 │   ├── building-clicker.html       ← 04 「알바생에서 건물주까지!」 (방치형 클리커)
 │   ├── mystery-escape.html         ← 05 「심야 폐교 304호: 3분의 밀실 탈출」 (미스터리 방탈출)
-│   └── neon-defender.html          ← 06 「네온 스타 디펜더」 (네온 우주 슈팅·보스전)
+│   ├── neon-defender.html          ← 06 「네온 스타 디펜더」 (네온 우주 슈팅·보스전)
+│   └── jelly-merge.html            ← 07 「네온 젤리 머지」 (수박게임류 물리 합치기 퍼즐 · 콤보 · 다음 젤리 미리보기)
 └── tools/
     ├── assets/tools.css            ← 미니툴 공용 스타일 (포털과 같은 네온 톤)
     ├── assets/tools.js             ← 미니툴 공용 스크립트 (제휴 카드·쿠팡 슬롯·AdSense·공유·토스트)
@@ -80,6 +81,9 @@ python3 -m http.server 8080
 | `coupang.link` | `"https://link.coupang.com/a/XXXXXXXX"` | 본인 쿠팡 파트너스 링크 (승인 후 여기만 교체) |
 | `coupang.image` / `title` / `subtitle` / `cta` | | 파트너스 배너 이미지 URL·문구 |
 | `promo.postype` / `promo.zeta` / `promo.blog` | | 포털·미니툴 결과 화면·하단에 노출되는 제휴 채널 카드 (제목·설명·링크·색상) |
+| `counter.enabled` | `true` | 포털 방문자 카운터 표시 여부 (무료 Abacus API — API 키 불필요) |
+| `counter.endpoint` / `counter.namespace` / `counter.key` | `https://abacus.jasoncameron.dev` / `sjo924237-cpu.github.io` / `daily-play-arcade` | 누적 방문 카운터 키. 오늘 방문은 `key-YYYYMMDD` 로 자동 집계됩니다. 실패 시 숫자를 지어내지 않고 `–` 로 표시됩니다. |
+| `analytics.ga4MeasurementId` | `"G-XXXXXXXXXX"` | (선택) GA4 측정 ID를 넣으면 포털에 GA4 스크립트가 로드됩니다. 비우면 외부 요청 0건 |
 
 ### 현재 연결된 채널 (`promo`)
 - **포스타입**: <https://www.postype.com/@salary-3min-cut> — 「월급날 3분 컷」 자취·알바·연애 공감 개그툰
@@ -99,7 +103,8 @@ python3 -m http.server 8080
 ---
 
 ## 5. 배포 후 확인 체크리스트
-- [ ] 휴대폰에서 주소 열기 → 게임 카드 6개 + 미니툴 카드 3개가 보이고 모두 열리는지
+- [ ] 휴대폰에서 주소 열기 → 게임 카드 7개 + 미니툴 카드 3개가 보이고 모두 열리는지
+- [ ] 포털 히어로 배지와 푸터의 방문자 카운터(오늘 · 누적)에 실제 숫자가 표시되는지
 - [ ] 미니툴 3종: 계산기 계산·럭키 카드 뽑기(이미지 저장)·밸런스 게임 투표·벌칙 룰렛 돌리기
 - [ ] 결과 화면과 하단에 포스타입·제타·블로그스팟 카드와 쿠팡 슬롯이 보이는지
 - [ ] Chrome 메뉴 **⋮ → 앱 설치 / 홈 화면에 추가** 후 아이콘으로 실행되는지

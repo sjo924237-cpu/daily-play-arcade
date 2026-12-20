@@ -31,6 +31,19 @@ window.ARCADE_CONFIG = {
     cta: "구경하기"
   },
 
+  /* 방문자 카운터 (Abacus · 무료 · API 키 불필요 · HTTPS/CORS 실측 검증 완료) -- */
+  counter: {
+    enabled: true,
+    endpoint: "https://abacus.jasoncameron.dev", // 2026-12-20 실측: /hit/{ns}/{key} → 200 {"value":N}, Access-Control-Allow-Origin: *
+    namespace: "sjo924237-cpu.github.io",       // 우리 사이트 도메인 네임스페이스 (타 사이트와 겹치지 않음)
+    key: "daily-play-arcade"                     // 누적 방문 키 (오늘 방문은 key-YYYYMMDD 키로 자동 집계)
+  },
+
+  /* Google Analytics 4 (선택) — 측정 ID를 넣으면 GA4 실시간 통계도 함께 수집 -- */
+  analytics: {
+    ga4MeasurementId: ""   // 예: "G-XXXXXXXXXX" (비워 두면 GA4 스크립트를 불러오지 않음)
+  },
+
   /* 오루의 다른 채널 유입 카드 (포털·미니툴 결과 화면·하단에 노출) -------- */
   promo: {
     postype: {
