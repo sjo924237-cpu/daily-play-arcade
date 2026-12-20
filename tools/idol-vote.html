@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>가상 아이돌·스타 16강 이상형 월드컵 &amp; 최애 투표 | 오루 아케이드</title>
+<meta name="description" content="100% 가상의 아이돌·배우 16인과 즐기는 16강 이상형 월드컵! 16강→8강→4강→결승 토너먼트로 내 최애를 고르고, 최애 투표·가상 랭킹 차트, 우승 결과 카드 PNG 저장·공유까지 무료로.">
+<meta name="keywords" content="이상형 월드컵, 아이돌 월드컵, 최애 투표, 가상 아이돌, 스타 월드컵, 16강 토너먼트, 최애 자랑, 랭킹 차트, 무료 웹게임">
+<meta property="og:type" content="website">
+<meta property="og:title" content="가상 아이돌·스타 16강 이상형 월드컵 &amp; 최애 투표">
+<meta property="og:description" content="100% 가상의 스타 16인과 즐기는 16강 이상형 월드컵 &amp; 최애 투표! 우승 결과 카드 PNG 저장·공유.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/idol-vote.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="가상 아이돌·스타 16강 이상형 월드컵 &amp; 최애 투표">
+<meta name="twitter:description" content="가상의 스타 16인과 16강 이상형 월드컵! 최애 투표·랭킹 차트·결과 카드 공유까지.">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/idol-vote.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<style>
+  /* ── 이상형 월드컵 & 최애 투표 ─────────────────────────────────────── */
+  .panel, #cupWinner{scroll-margin-top:74px}
+  .share-banner{
+    margin:0 0 16px; padding:14px 16px; border-radius:20px;
+    border:1.5px solid rgba(255,77,157,.6);
+    background:linear-gradient(135deg, rgba(255,77,157,.18), rgba(179,136,255,.12));
+    display:flex; align-items:center; gap:12px; flex-wrap:wrap;
+    box-shadow:0 16px 40px -26px rgba(255,77,157,.7);
+  }
+  .share-banner .sb-av{flex:none; width:62px; height:62px; border-radius:18px; overflow:hidden; border:1.5px solid rgba(255,255,255,.25)}
+  .share-banner .sb-copy{flex:1 1 200px; min-width:0}
+  .share-banner .sb-kicker{margin:0 0 3px; font:800 10px/1 var(--font-mono); letter-spacing:.14em; color:var(--pink)}
+  .share-banner strong{display:block; font-family:var(--font-black); font-weight:900; font-size:clamp(17px,2.8vw,21px); line-height:1.3; letter-spacing:-.02em; word-break:keep-all}
+  .share-banner p{margin:3px 0 0; color:var(--ink-dim); font-size:12.5px; line-height:1.5}
+  .share-banner .btn{flex:none}
+
+  .roster-grid{display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; margin:14px 0 4px}
+  @media (min-width:620px){ .roster-grid{grid-template-columns:repeat(8, 1fr); gap:10px} }
+  .roster-chip{display:flex; flex-direction:column; align-items:center; gap:5px; padding:8px 4px 9px; border-radius:16px; border:1px solid var(--line); background:rgba(255,255,255,.035); min-width:0}
+  .roster-chip .rc-av{width:100%; max-width:74px; aspect-ratio:1/1; border-radius:14px; overflow:hidden}
+  .roster-chip b{font-size:11.5px; font-weight:900; white-space:nowrap; letter-spacing:-.02em}
+  .roster-chip span{font-size:9.5px; font-weight:700; color:var(--ink-faint); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%}
+
+  .cup-start{margin-top:4px; padding:16px 14px; border-radius:20px; border:1px dashed rgba(255,255,255,.16); background:rgba(4,7,18,.32)}
+  .cup-start p{margin:0 0 12px; color:var(--ink-dim); font-size:13.5px; line-height:1.65; word-break:keep-all}
+  .cup-start p b{color:var(--ink)}
+
+  .cup-top{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px; flex-wrap:wrap}
+  .round-pill{display:inline-flex; align-items:center; gap:6px; padding:7px 11px; border-radius:999px; background:linear-gradient(135deg, var(--pink), var(--violet)); color:#fff; font:900 12px/1 var(--font-body); letter-spacing:-.01em; box-shadow:0 8px 20px -10px rgba(255,77,157,.8)}
+  .match-count{font:800 12px/1 var(--font-mono); color:var(--ink-dim)}
+  .cup-progress{height:9px; border-radius:999px; background:rgba(255,255,255,.08); overflow:hidden; margin-bottom:16px}
+  .cup-progress i{display:block; height:100%; width:0; border-radius:999px; background:linear-gradient(90deg, var(--cyan), var(--pink), var(--yellow)); transition:width .35s cubic-bezier(.2,.8,.2,1)}
+
+  .duel{position:relative; display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:stretch}
+  @media (min-width:620px){ .duel{gap:18px} }
+  .pick-card{
+    position:relative; display:flex; flex-direction:column; text-align:left; width:100%; padding:0; overflow:hidden;
+    border-radius:22px; border:2px solid rgba(255,255,255,.14); background:linear-gradient(170deg, var(--p1, #1b2558), var(--p2, #0d1431));
+    color:var(--ink); cursor:pointer; box-shadow:0 20px 46px -30px rgba(0,0,0,.95);
+    transition:transform .14s ease, border-color .14s ease, box-shadow .14s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .pick-card:hover{transform:translateY(-3px); border-color:rgba(255,255,255,.4); box-shadow:0 24px 50px -26px rgba(0,0,0,.95)}
+  .pick-card:active{transform:scale(.985)}
+  .pick-card:focus-visible{outline:3px solid var(--yellow); outline-offset:3px}
+  .pick-card.is-picked{border-color:var(--yellow); box-shadow:0 0 0 3px rgba(255,216,77,.3), 0 24px 50px -24px rgba(255,216,77,.45); transform:translateY(-2px)}
+  .pick-card.is-dim{opacity:.45; transform:scale(.97)}
+  .pick-card .pc-art{position:relative; aspect-ratio:1/1; background:linear-gradient(160deg, var(--c1), var(--c2)); overflow:hidden}
+  .pick-card .pc-art svg{width:100%; height:100%}
+  .rc-av svg, .winner-av svg, .vr-av svg, .mp-av svg, .sb-av svg{width:100%; height:100%; display:block}
+  .pick-card .pc-crown{position:absolute; left:9px; top:9px; padding:5px 8px; border-radius:999px; background:rgba(6,10,24,.72); backdrop-filter:blur(4px); font:800 9.5px/1 var(--font-mono); letter-spacing:.08em; color:var(--yellow); border:1px solid rgba(255,216,77,.4)}
+  .pick-card .pc-body{padding:11px 11px 13px; display:flex; flex-direction:column; gap:5px; flex:1}
+  .pick-card .pc-role{font:800 10px/1.2 var(--font-mono); letter-spacing:.06em; color:var(--yellow); opacity:.95}
+  .pick-card .pc-name{font-family:var(--font-black); font-weight:900; font-size:clamp(19px, 4.6vw, 27px); line-height:1.12; letter-spacing:-.03em}
+  .pick-card .pc-tag{font-size:11px; font-weight:800; color:rgba(255,255,255,.75)}
+  .pick-card .pc-quote{margin:1px 0 4px; font-size:11.5px; line-height:1.45; color:rgba(255,255,255,.86); font-weight:700; word-break:keep-all; min-height:2.6em}
+  .pick-card .pc-stats{display:flex; flex-direction:column; gap:3px; margin-top:auto}
+  .stat-row{display:grid; grid-template-columns:44px 1fr 22px; align-items:center; gap:5px; font-size:9.5px; font-weight:800; color:rgba(255,255,255,.78)}
+  .stat-row .s-bar{height:5px; border-radius:999px; background:rgba(0,0,0,.35); overflow:hidden}
+  .stat-row .s-bar i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg, #fff, var(--yellow))}
+  .stat-row b{text-align:right; font-family:var(--font-mono); font-size:9.5px; color:#fff}
+  .pick-card .pc-pick{margin-top:8px; display:flex; align-items:center; justify-content:center; min-height:36px; border-radius:11px; background:rgba(255,255,255,.14); font-weight:900; font-size:12.5px; letter-spacing:-.01em}
+  .pick-card.is-picked .pc-pick{background:var(--yellow); color:#1a1300}
+  .vs-dot{
+    position:absolute; left:50%; top:36%; transform:translate(-50%,-50%); z-index:3; width:40px; height:40px; border-radius:50%;
+    display:grid; place-items:center; background:#0b1233; border:2px solid var(--yellow); color:var(--yellow);
+    font-family:var(--font-black); font-weight:900; font-size:13px; box-shadow:0 8px 20px rgba(0,0,0,.55); pointer-events:none;
+  }
+  @media (min-width:620px){ .vs-dot{width:54px; height:54px; font-size:17px; top:38%} }
+
+  /* ── 우승 결과 ─────────────────────────────────────────────────────── */
+  .winner-card{
+    position:relative; overflow:hidden; border-radius:26px; padding:22px 16px 20px;
+    border:1.5px solid rgba(255,216,77,.55); background:linear-gradient(170deg,#1c2160,#101538 55%,#1e1145);
+    text-align:center; box-shadow:0 30px 70px -40px rgba(255,216,77,.55);
+  }
+  .winner-card::before{content:""; position:absolute; inset:0; pointer-events:none; background:radial-gradient(70% 45% at 50% 0%, rgba(255,216,77,.22), transparent 70%)}
+  .winner-kicker{position:relative; margin:0 0 6px; font:800 10.5px/1 var(--font-mono); letter-spacing:.2em; color:var(--yellow)}
+  .winner-trophy{position:relative; font-size:38px; line-height:1; margin-bottom:6px; filter:drop-shadow(0 6px 14px rgba(255,216,77,.45))}
+  .winner-av{position:relative; width:min(210px, 58vw); aspect-ratio:1/1; margin:0 auto 12px; border-radius:30px; overflow:hidden; border:3px solid rgba(255,216,77,.8); box-shadow:0 20px 44px -18px rgba(0,0,0,.85)}
+  .winner-name{position:relative; margin:0; font-family:var(--font-black); font-weight:900; font-size:clamp(34px, 8vw, 50px); line-height:1.05; letter-spacing:-.04em}
+  .winner-role{position:relative; margin:6px 0 0; font-weight:900; font-size:14px; color:var(--yellow); letter-spacing:-.01em}
+  .winner-tag{position:relative; display:inline-flex; margin-top:8px; padding:5px 10px; border-radius:999px; background:rgba(255,255,255,.1); border:1px solid var(--line); font-size:11.5px; font-weight:800; color:var(--ink-dim)}
+  .winner-quote{position:relative; margin:12px auto 0; max-width:420px; font-size:15px; font-weight:800; line-height:1.6; color:#fff; word-break:keep-all}
+  .winner-quote::before{content:"“"}
+  .winner-quote::after{content:"”"}
+  .winner-intro{position:relative; margin:6px auto 0; max-width:440px; color:var(--ink-dim); font-size:12.8px; line-height:1.6; word-break:keep-all}
+  .winner-stats{position:relative; display:grid; grid-template-columns:1fr 1fr; gap:7px 14px; margin:16px auto 0; max-width:440px; text-align:left}
+  .winner-stats .stat-row{grid-template-columns:52px 1fr 26px; font-size:10.5px; color:rgba(255,255,255,.85)}
+  .winner-stats .stat-row b{font-size:10.5px}
+  .top4{position:relative; margin:16px auto 0; max-width:440px; display:grid; grid-template-columns:repeat(4, 1fr); gap:6px}
+  .top4 li{list-style:none; padding:8px 4px 9px; border-radius:13px; border:1px solid var(--line); background:rgba(4,7,18,.4); min-width:0}
+  .top4 .t4-rank{display:block; font:800 9.5px/1 var(--font-mono); color:var(--ink-faint)}
+  .top4 .t4-name{display:block; margin-top:4px; font-weight:900; font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .top4 li.is-first{border-color:rgba(255,216,77,.65); background:rgba(255,216,77,.1)}
+  .top4 li.is-first .t4-rank{color:var(--yellow)}
+  .winner-actions{position:relative; display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-top:16px; max-width:440px; margin-left:auto; margin-right:auto}
+  .winner-actions .btn{width:100%}
+  .winner-actions .span2{grid-column:1 / -1}
+  @media (min-width:620px){ .winner-actions{grid-template-columns:1fr 1fr 1fr} .winner-actions .span2{grid-column:auto} }
+
+  /* ── 최애 투표 ─────────────────────────────────────────────────────── */
+  .demo-note{
+    display:flex; gap:10px; align-items:flex-start; padding:12px 13px; border-radius:14px;
+    border:1px solid rgba(255,216,77,.4); background:rgba(255,216,77,.08); margin-bottom:14px;
+  }
+  .demo-note .dn-ico{flex:none; font-size:18px; line-height:1.2}
+  .demo-note p{margin:0; font-size:12.4px; line-height:1.6; color:var(--ink-dim); word-break:keep-all}
+  .demo-note p b{color:var(--yellow)}
+  .vote-bar-row{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:12px}
+  .vote-ticket{display:inline-flex; align-items:center; gap:8px; padding:9px 13px; border-radius:999px; border:1.5px solid rgba(255,77,157,.55); background:rgba(255,77,157,.12); font-weight:900; font-size:13px; color:#ffd0e2}
+  .vote-ticket b{font-family:var(--font-mono); color:var(--yellow); font-size:15px}
+  .my-pick-line{display:flex; align-items:center; gap:10px; padding:11px 13px; border-radius:15px; border:1.5px solid rgba(255,216,77,.45); background:linear-gradient(135deg, rgba(255,216,77,.1), rgba(255,77,157,.07)); margin-bottom:14px}
+  .my-pick-line .mp-av{flex:none; width:48px; height:48px; border-radius:13px; overflow:hidden}
+  .my-pick-line .mp-copy{flex:1; min-width:0}
+  .my-pick-line .mp-copy small{display:block; font:800 9.5px/1 var(--font-mono); letter-spacing:.12em; color:var(--yellow)}
+  .my-pick-line .mp-copy strong{display:block; margin-top:3px; font-family:var(--font-black); font-weight:900; font-size:19px; line-height:1.15; letter-spacing:-.02em}
+  .my-pick-line .mp-copy span{display:block; margin-top:1px; font-size:11.5px; color:var(--ink-dim); font-weight:700}
+  .my-pick-line .btn-mini{flex:none}
+
+  .vote-list{display:flex; flex-direction:column; gap:8px; margin-top:4px}
+  .vote-row{
+    display:grid; grid-template-columns:30px 46px 1fr auto; align-items:center; gap:9px;
+    padding:9px 10px; border-radius:16px; border:1px solid var(--line); background:rgba(255,255,255,.035);
+    transition:border-color .15s, background .15s;
+  }
+  .vote-row.is-top3{border-color:rgba(255,216,77,.4); background:linear-gradient(90deg, rgba(255,216,77,.08), rgba(255,255,255,.03))}
+  .vote-row.is-mine{border-color:rgba(255,77,157,.55); background:linear-gradient(90deg, rgba(255,77,157,.1), rgba(255,255,255,.03))}
+  .vote-row .vr-rank{font:900 14px/1 var(--font-mono); color:var(--ink-faint); text-align:center}
+  .vote-row.is-top3 .vr-rank{color:var(--yellow); font-size:16px}
+  .vote-row .vr-av{width:46px; height:46px; border-radius:13px; overflow:hidden; border:1px solid rgba(255,255,255,.14)}
+  .vote-row .vr-main{min-width:0}
+  .vote-row .vr-head{display:flex; align-items:baseline; gap:6px; flex-wrap:wrap}
+  .vote-row .vr-name{font-weight:900; font-size:14.5px; letter-spacing:-.02em}
+  .vote-row .vr-role{font-size:10.5px; font-weight:800; color:var(--ink-faint); white-space:nowrap}
+  .vote-row .vr-badge{padding:2px 6px; border-radius:6px; background:var(--pink); color:#fff; font-size:9px; font-weight:900; letter-spacing:.02em}
+  .vote-row .vr-bar{height:8px; border-radius:999px; background:rgba(255,255,255,.08); overflow:hidden; margin-top:5px}
+  .vote-row .vr-bar i{display:block; height:100%; width:0; border-radius:999px; background:linear-gradient(90deg, var(--c1, #35e0ff), var(--c2, #ff4d9d)); transition:width .6s cubic-bezier(.2,.8,.2,1)}
+  .vote-row .vr-count{font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:var(--ink-dim); margin-top:3px; display:flex; gap:6px; flex-wrap:wrap}
+  .vote-row .vr-count em{font-style:normal; color:var(--pink)}
+  .vote-row .vr-btn{
+    flex:none; min-width:74px; min-height:44px; padding:0 10px; border-radius:12px; border:1.5px solid rgba(255,77,157,.6);
+    background:rgba(255,77,157,.14); color:#ffd0e2; font:900 12px/1.1 var(--font-body); cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+  }
+  .vote-row .vr-btn:hover{background:rgba(255,77,157,.26)}
+  .vote-row .vr-btn:disabled{opacity:.45; cursor:default}
+  .vote-row .vr-btn small{font-size:9px; opacity:.8; font-weight:800}
+  .vote-foot{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+
+  .info-panel .seo-cols{display:grid; grid-template-columns:1fr; gap:6px; margin:8px 0 0}
+  @media (min-width:620px){ .info-panel .seo-cols{grid-template-columns:1fr 1fr} }
+  .seo-item{padding:9px 11px; border-radius:11px; background:rgba(255,255,255,.035); border:1px solid var(--line); font-size:12.8px; line-height:1.55; color:var(--ink-dim); font-weight:600}
+  .seo-item b{color:var(--ink)}
+  .pix-confetti{position:absolute; inset:0; pointer-events:none; overflow:hidden; z-index:4}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "이상형 월드컵의 스타들은 실제 연예인인가요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "아니요. 16명 전원이 이 서비스를 위해 만든 100% 가상의 오리지널 캐릭터입니다. 실존 연예인의 이름·사진·초상권을 사용하지 않았으며, 실제 인물과 우연히 이름이 비슷하더라도 무관합니다."}},
+    {"@type": "Question", "name": "이상형 월드컵은 어떻게 진행되나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "16강(8경기) → 8강(4경기) → 4강(2경기) → 결승(1경기) 순서로 두 캐릭터 중 더 마음에 드는 쪽을 눌러 고르면 됩니다. 최종 우승 캐릭터의 결과 카드를 1080×1350 PNG 이미지로 저장하거나 링크로 공유할 수 있어요."}},
+    {"@type": "Question", "name": "최애 투표 랭킹은 실제 실시간 투표인가요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "아니요. 최애 투표 탭의 랭킹은 캐릭터별로 미리 정해 둔 가상의 기본 팬 지수에 내가 이 기기에서 누른 표를 더한 '가상 데모 랭킹'입니다. 서버 집계나 실제 실시간 투표가 아니며, 내 표는 브라우저에만 저장됩니다."}},
+    {"@type": "Question", "name": "공유한 링크를 받으면 무엇이 보이나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "월드컵 우승 결과 링크(?winner=)를 열면 친구가 뽑은 1위 캐릭터가 배너로 표시되고, 최애 투표 링크(?pick=)를 열면 친구의 최애 캐릭터가 표시됩니다. 링크에는 캐릭터 ID만 담기며 개인정보는 포함되지 않습니다."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#tabCup">월드컵으로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="../index.html">← 오루 아케이드</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">FAN TOOL · IDOL VOTE</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">FICTIONAL IDOL AWARDS · 2026</p>
+    <h1>가상 아이돌·스타<br><span class="hl">16강 이상형 월드컵 &amp; 최애 투표</span></h1>
+    <p class="lead">100% 가상의 오리지널 스타 16인과 펼치는 이상형 월드컵! <strong>16강 → 8강 → 4강 → 결승</strong> 토너먼트로 내 최애를 고르고, 최애 투표·랭킹 차트에서도 응원해 보세요. 실존 연예인의 이름·사진은 전혀 사용하지 않았어요.</p>
+    <ul class="chips">
+      <li>💘 16강 토너먼트</li>
+      <li>🗳️ 최애 투표 · 랭킹 차트</li>
+      <li>🖼 결과 카드 PNG 저장</li>
+      <li>🚫 실존 연예인 0명 · 100% 가상</li>
+    </ul>
+  </section>
+
+  <!-- 공유 링크로 들어온 경우 배너 -->
+  <div class="share-banner" id="shareBanner" hidden>
+    <div class="sb-av" id="sbAvatar" aria-hidden="true"></div>
+    <div class="sb-copy">
+      <p class="sb-kicker" id="sbKicker">FRIEND'S PICK</p>
+      <strong id="sbTitle">친구의 최애가 도착했어요!</strong>
+      <p id="sbDesc"></p>
+    </div>
+    <button class="btn btn-primary" id="sbAction" type="button" style="width:auto; padding:0 16px; min-height:46px; font-size:13.5px">나도 해보기</button>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="모드 선택">
+    <button class="tab-btn" role="tab" id="tabCup" aria-selected="true" aria-controls="panelCup" type="button">💘 이상형 월드컵</button>
+    <button class="tab-btn" role="tab" id="tabVote" aria-selected="false" aria-controls="panelVote" type="button">🗳️ 최애 투표</button>
+  </div>
+
+  <!-- ══════════════ 패널 A · 16강 이상형 월드컵 ══════════════ -->
+  <section class="panel" id="panelCup" role="tabpanel" aria-labelledby="tabCup">
+    <div class="panel-head">
+      <h2 id="cupTitle">16강 이상형 월드컵</h2>
+      <span class="panel-tag" id="cupTag">16 STARS</span>
+    </div>
+
+    <!-- 시작 화면 -->
+    <div id="cupIntro">
+      <p class="lead" style="font-size:13.6px; margin-bottom:4px">총 15경기! 두 스타 중 <strong>더 끌리는 쪽</strong>을 계속 눌러 최종 1위를 가려 주세요. 결과는 <strong>1080×1350 결과 카드</strong>로 저장하거나 친구에게 공유할 수 있어요.</p>
+      <div class="roster-grid" id="rosterGrid" aria-label="출전 스타 16인"></div>
+      <div class="cup-start">
+        <p><b>🏆 오늘의 이상형 월드컵</b> — 대진표는 시작할 때마다 무작위로 섞여요. 마음에 드는 스타가 1위가 될 때까지! 결과는 몇 초면 끝나요.</p>
+        <button class="btn btn-primary" id="btnCupStart" type="button">💘 이상형 월드컵 시작하기</button>
+      </div>
+    </div>
+
+    <!-- 경기 진행 -->
+    <div id="cupMatch" hidden>
+      <div class="cup-top">
+        <span class="round-pill" id="cupRoundLabel">16강</span>
+        <span class="match-count" id="cupMatchLabel">경기 1 / 8</span>
+      </div>
+      <div class="cup-progress" aria-hidden="true"><i id="cupProgressBar"></i></div>
+      <div class="duel" id="duelArea">
+        <button class="pick-card" id="pickA" type="button" aria-label="A 선택">
+          <div class="pc-art" id="pickAArt"></div>
+          <div class="pc-body" id="pickABody"></div>
+        </button>
+        <span class="vs-dot" aria-hidden="true">VS</span>
+        <button class="pick-card" id="pickB" type="button" aria-label="B 선택">
+          <div class="pc-art" id="pickBArt"></div>
+          <div class="pc-body" id="pickBBody"></div>
+        </button>
+      </div>
+      <p class="hint" style="text-align:center; margin-top:12px">둘 중 더 마음에 드는 스타를 탭하세요! · 진행 <span id="cupProgressText">0 / 15</span></p>
+    </div>
+
+    <!-- 우승 결과 -->
+    <div id="cupWinner" hidden>
+      <div class="winner-card">
+        <p class="winner-kicker">🏆 YOUR ULTIMATE BIAS</p>
+        <div class="winner-trophy" aria-hidden="true">👑</div>
+        <div class="winner-av" id="winnerAvatar" aria-hidden="true"></div>
+        <h3 class="winner-name" id="winnerName">—</h3>
+        <p class="winner-role" id="winnerRole">—</p>
+        <span class="winner-tag" id="winnerTag">—</span>
+        <p class="winner-quote" id="winnerQuote"></p>
+        <p class="winner-intro" id="winnerIntro"></p>
+        <div class="winner-stats" id="winnerStats"></div>
+        <ol class="top4" id="top4List"></ol>
+        <div class="winner-actions">
+          <button class="btn btn-primary span2" id="btnSaveWinnerCard" type="button">🖼 결과 카드 저장 (PNG)</button>
+          <button class="btn btn-soft" id="btnShareWinnerLink" type="button">🔗 우승 결과 링크 복사</button>
+          <button class="btn btn-ghost" id="btnCupRestart" type="button">🔁 다시 도전</button>
+        </div>
+        <div class="share-row" id="winnerShareRow" style="justify-content:center"></div>
+        <p class="hint" style="margin-top:8px">공유 링크를 받은 친구는 내가 뽑은 1위 스타를 볼 수 있어요.</p>
+      </div>
+      <canvas id="cupCanvas" width="1080" height="1350" hidden></canvas>
+    </div>
+
+    <div class="promo-block" data-promo-block data-promo-title="월드컵 끝! 이어서 즐길 거리" style="margin-top:16px"></div>
+  </section>
+
+  <!-- ══════════════ 패널 B · 최애 투표 & 가상 랭킹 ══════════════ -->
+  <section class="panel" id="panelVote" role="tabpanel" aria-labelledby="tabVote" hidden>
+    <div class="panel-head">
+      <h2>최애 투표 &amp; 가상 랭킹 차트</h2>
+      <span class="panel-tag">FAN VOTE</span>
+    </div>
+
+    <div class="demo-note" role="note">
+      <span class="dn-ico" aria-hidden="true">📢</span>
+      <p><b>솔직 고지:</b> 이 랭킹은 실제 서버 집계·실시간 투표가 아닌 <b>가상 데모 차트</b>예요. 캐릭터별로 미리 정해 둔 ‘가상 팬 지수’에 <b>내가 이 기기에서 누른 표</b>를 더해 순위를 보여 줍니다. 내 표는 이 브라우저에만 저장되고 하루 3표까지 누를 수 있어요.</p>
+    </div>
+
+    <div class="vote-bar-row">
+      <span class="vote-ticket">🎟️ 오늘 남은 투표권 <b id="myVotesLeft">3</b> / 3표</span>
+      <button class="btn btn-ghost" id="btnResetVotes" type="button" style="min-height:42px; padding:0 12px; font-size:12px">내 표 초기화</button>
+    </div>
+
+    <div class="my-pick-line" id="myPickLine">
+      <div class="mp-av" id="myPickAv" aria-hidden="true"></div>
+      <div class="mp-copy">
+        <small>MY FAVORITE</small>
+        <strong id="myPickName">아직 최애가 없어요</strong>
+        <span id="myPickDesc">아래에서 마음에 드는 스타에게 첫 표를 던져 보세요!</span>
+      </div>
+      <button class="btn-mini" id="btnSharePick" type="button">📲 자랑하기</button>
+    </div>
+
+    <div class="vote-list" id="voteList" aria-label="최애 투표 랭킹"></div>
+
+    <div class="vote-foot">
+      <button class="btn btn-primary" id="btnSavePickCard" type="button" style="flex:1 1 220px">🖼 내 최애 자랑 카드 저장 (PNG)</button>
+      <button class="btn btn-soft" id="btnSharePickLink" type="button" style="flex:1 1 160px">🔗 최애 자랑 링크 복사</button>
+    </div>
+    <div class="share-row" id="voteShareRow" style="justify-content:center"></div>
+    <canvas id="pickCanvas" width="1080" height="1350" hidden></canvas>
+  </section>
+
+  <!-- ── 채널 유입 · 쿠팡 슬롯 (하단) ──────────────────────────────────── -->
+  <section class="promo-block" data-promo-block data-promo-title="오루의 다른 채널도 놀러 오세요" aria-label="제휴 추천 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · SEO ─────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">가상 스타 16강 이상형 월드컵 활용법</h2>
+    <p><strong>이상형 월드컵</strong>은 16명의 후보를 한 명씩 맞붙여 최종 1위를 뽑는 토너먼트 투표예요. 이 페이지의 16명은 <strong>전원 가상의 오리지널 캐릭터</strong>로, 실존 연예인의 이름·사진·초상권을 사용하지 않았습니다. 부담 없이 취향대로 골라 보세요!</p>
+    <h3>이런 순간에 추천해요</h3>
+    <div class="seo-cols">
+      <div class="seo-item">💘 <b>최애 찾기</b> — 16강 토너먼트로 숨은 최애 스타를 발견!</div>
+      <div class="seo-item">📲 <b>친구와 취향 공유</b> — 우승 결과 링크와 PNG 카드를 친구에게 공유</div>
+      <div class="seo-item">🗳️ <b>가상 랭킹 구경</b> — 최애 투표 탭에서 내 표로 가상 차트에 참여</div>
+      <div class="seo-item">🖼 <b>자랑 카드 만들기</b> — 1080×1350 고화질 결과 카드로 저장</div>
+    </div>
+    <h3>진행 방법</h3>
+    <ul>
+      <li><strong>이상형 월드컵:</strong> 시작하면 16강 대진이 무작위로 배정돼요. 두 카드 중 더 마음에 드는 쪽을 누르면 8강 → 4강 → 결승으로 넘어가고, 마지막 우승 스타의 결과 카드가 만들어집니다.</li>
+      <li><strong>최애 투표:</strong> 랭킹 목록에서 응원할 스타의 ‘💗 투표’ 버튼을 누르면 내 표(하루 3표)가 차트에 반영돼요. ‘자랑하기’를 누르면 내 최애의 자랑 카드를 저장·공유할 수 있습니다.</li>
+    </ul>
+    <h3>함께 즐기면 좋은 콘텐츠</h3>
+    <p><a href="./random-picker.html">🎰 초간편 랜덤 추첨기 · 제비뽑기</a>로 모임 당첨자를 정하고, <a href="../games/idol-producer.html">🎤 9호 게임 · 30일 아이돌 데뷔 프로듀싱</a>에서 연습생 데뷔 스토리도 만들어 보세요!</p>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>이 스타들은 실제 연예인인가요?</summary>
+        <p>아니요. 16명 전원이 이 서비스를 위해 만든 <strong>100% 가상의 오리지널 캐릭터</strong>입니다. 실존 연예인의 이름·사진·초상권을 사용하지 않았으며, 실제 인물과 이름이 우연히 비슷하더라도 전혀 무관합니다. 모든 일러스트도 페이지 안에서 직접 그린 SVG 일러스트예요.</p>
+      </details>
+      <details>
+        <summary>이상형 월드컵은 어떻게 진행되나요?</summary>
+        <p>16강(8경기) → 8강(4경기) → 4강(2경기) → 결승(1경기), 총 15경기입니다. 두 카드 중 더 끌리는 쪽을 누르기만 하면 되고, 대진은 시작할 때마다 무작위로 섞여요. 우승 스타는 <strong>1080×1350 PNG 결과 카드</strong>로 저장하거나 링크로 공유할 수 있어요.</p>
+      </details>
+      <details>
+        <summary>최애 투표 랭킹은 실제 투표인가요?</summary>
+        <p>아니요. 최애 투표 탭의 차트는 캐릭터별로 미리 정해 둔 <strong>가상의 기본 팬 지수</strong>에 내가 이 기기에서 누른 표를 더한 <strong>가상 데모 랭킹</strong>입니다. 실제 서버 집계·실시간 투표가 아니며, 내 표는 브라우저(localStorage)에만 저장됩니다.</p>
+      </details>
+      <details>
+        <summary>공유한 링크를 받으면 무엇이 보이나요?</summary>
+        <p>월드컵 우승 결과 링크(<code>?winner=</code>)를 열면 친구가 뽑은 1위 스타가 상단 배너에 표시되고, 최애 투표 링크(<code>?pick=</code>)를 열면 친구의 최애 스타가 표시돼요. 링크에는 캐릭터 ID만 담기며 개인정보는 전송되지 않습니다.</p>
+      </details>
+      <details>
+        <summary>데이터가 서버로 전송되나요?</summary>
+        <p>아니요. 월드컵 진행 상황과 최애 투표는 모두 내 브라우저 안에서만 계산·저장됩니다. 결과 카드 이미지도 기기에서 직접 만들어 저장돼요.</p>
+      </details>
+    </div>
+    <p class="disclaimer">※ 본 페이지의 모든 등장인물·설정·순위는 오락을 위한 <strong>가상의 오리지널 콘텐츠</strong>입니다. 실존 연예인·기획사·방송사와 무관하며, 실제 인물의 초상권·상표권을 침해할 의도가 없습니다.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>9 GAMES · 6 TOOLS · FREE PLAY · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="../index.html#games">게임 9종</a>
+      <a href="../index.html#tools">미니툴 6종</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">모든 등장인물은 가상의 오리지널 캐릭터입니다. 투표·진행 데이터는 기기 안에서만 처리됩니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$, $$ = A.$$, esc = A.esc;
+
+  /* ════════════════════════════════════════════════════════════════════
+     0) 가상 스타 16인 데이터 (100% 오리지널 가상 캐릭터)
+     ════════════════════════════════════════════════════════════════════ */
+  var STARS = [
+    { id: 'jaeha', name: '윤재하', role: '톱배우', tag: '냉미남', quote: '…딱 한 번만 웃어줄게.',
+      intro: '한 번 웃으면 드라마 시청률이 2배 뛴다는 냉미남 톱배우.',
+      stats: { visual: 97, skill: 96, charm: 94, variety: 42 }, base: 12840,
+      c1: '#2438a8', c2: '#7fd0ff', skin: '#f6d3bd', hair: 'comma', hairColor: '#1c2140', eye: '#2a3f8f', acc: 'earring', outfit: '#15204f' },
+    { id: 'ian', name: '강이안', role: '천재 보컬', tag: '7옥타브 고음', quote: '이 음역대, 인간이 맞냐고?',
+      intro: '7옥타브를 자유자재로 넘나드는 천재 보컬. 고음 한 번에 심장이 울린다.',
+      stats: { visual: 88, skill: 99, charm: 90, variety: 55 }, base: 11230,
+      c1: '#a35a00', c2: '#ffe27a', skin: '#f7d6c0', hair: 'wolf', hairColor: '#2b1f16', eye: '#7a4a12', acc: 'headphones', outfit: '#2a1a4f' },
+    { id: 'yura', name: '서유라', role: '청순 여배우', tag: '눈물 연기 장인', quote: '오늘도 눈물 한 방울, 완벽하게.',
+      intro: '눈물 한 방울로 전 국민의 심장을 적시는 청순 미녀 배우.',
+      stats: { visual: 96, skill: 91, charm: 95, variety: 50 }, base: 10510,
+      c1: '#c1337a', c2: '#ffc2e0', skin: '#fbe0cf', hair: 'long', hairColor: '#2b1a2e', eye: '#8a2a5a', acc: 'flower', outfit: '#5a1a46' },
+    { id: 'dohyun', name: '차도현', role: '카리스마 리더', tag: '무대 지배자', quote: '무대는 내가 지휘한다.',
+      intro: '0.1초 만에 무대 공기를 장악하는 카리스마 리더.',
+      stats: { visual: 93, skill: 92, charm: 97, variety: 60 }, base: 9820,
+      c1: '#a81b36', c2: '#ff9470', skin: '#f3cdb4', hair: 'slick', hairColor: '#14121f', eye: '#5a1616', acc: 'none', outfit: '#1a1230' },
+    { id: 'hamin', name: '하민', role: '만능 막내', tag: '올라운더', quote: '형들, 이번 무대도 제가 이끌게요!',
+      intro: '보컬·댄스·예능 다 되는 완벽한 올라운더 막내.',
+      stats: { visual: 90, skill: 94, charm: 91, variety: 83 }, base: 9150,
+      c1: '#258600', c2: '#b6ff7a', skin: '#f8dcc4', hair: 'shortF', hairColor: '#231a12', eye: '#2b6a1a', acc: 'star', outfit: '#103a2a' },
+    { id: 'sion', name: '백시온', role: '퍼포먼스 천재', tag: '댄스 머신', quote: '박자만 들리면 몸이 먼저 움직여.',
+      intro: '몸을 음악으로 바꾸는 댄스 머신. 직캠 하나로 역주행을 만든다.',
+      stats: { visual: 89, skill: 97, charm: 90, variety: 52 }, base: 8740,
+      c1: '#0a6c88', c2: '#7df9ff', skin: '#f2c9ac', hair: 'comma', hairColor: '#191a2e', eye: '#0e5a6e', acc: 'earring', outfit: '#0f2740' },
+    { id: 'hayoon', name: '도하윤', role: '걸크러시 래퍼', tag: '무대 삼킴', quote: '내 verse 들어보고 깜짝 놀랄 준비해.',
+      intro: '랩 한 마디로 무대를 삼키는 걸크러시 래퍼.',
+      stats: { visual: 91, skill: 95, charm: 96, variety: 58 }, base: 8310,
+      c1: '#b34100', c2: '#ffd07a', skin: '#f0c3a4', hair: 'pony', hairColor: '#251214', eye: '#7a2e0e', acc: 'earring', outfit: '#3a1a10' },
+    { id: 'serin', name: '오세린', role: '시크 보컬 퀸', tag: '무표정 여신', quote: '이번 곡, 0.1초도 흔들리지 않을게.',
+      intro: '차갑게 부르는데 이상하게 가슴이 뜨거워지는 시크 보컬.',
+      stats: { visual: 94, skill: 96, charm: 92, variety: 47 }, base: 7980,
+      c1: '#4d2bb0', c2: '#e0ccff', skin: '#f6d8c6', hair: 'hime', hairColor: '#1c1733', eye: '#4a2a9a', acc: 'none', outfit: '#2a1a5a' },
+    { id: 'jiho', name: '문지호', role: '싱어송라이터', tag: '새벽 감성', quote: '오늘 밤도 당신 이야기로 한 곡 쓸게요.',
+      intro: '새벽 2시 감성, 기타 한 대로 당신의 이야기를 노래로 쓰는 싱어송라이터.',
+      stats: { visual: 86, skill: 90, charm: 93, variety: 49 }, base: 7420,
+      c1: '#146a4f', c2: '#9ff0cc', skin: '#f3d2b8', hair: 'wolf', hairColor: '#2e2018', eye: '#1e5a44', acc: 'star', outfit: '#123a32' },
+    { id: 'arin', name: '송아린', role: '츤데레 막내', tag: '걱정쟁이 막내', quote: '…감기 걸리지 마세요. 그거 아니면 몰라요.',
+      intro: '싫은 척하다가 결국 팬 걱정부터 하는 츤데레 막내.',
+      stats: { visual: 93, skill: 84, charm: 97, variety: 88 }, base: 8110,
+      c1: '#c23a7c', c2: '#ffd0ea', skin: '#fce3d3', hair: 'buns', hairColor: '#3a1f2e', eye: '#8a2a5a', acc: 'flower', outfit: '#4a1a3a' },
+    { id: 'hanbyul', name: '지한별', role: '글로벌 비주얼 센터', tag: '월드클래스 얼굴', quote: 'Hello, 별이 웃으면 세계가 환해져요.',
+      intro: '외국 팬들까지 줄 세우는 글로벌 비주얼 센터.',
+      stats: { visual: 99, skill: 86, charm: 92, variety: 61 }, base: 9500,
+      c1: '#a17c12', c2: '#fff3a8', skin: '#f9dcc0', hair: 'long', hairColor: '#3a2a16', eye: '#7a5a12', acc: 'crown', outfit: '#3a2a10' },
+    { id: 'haram', name: '류하람', role: '다정한 리더', tag: '팀 챙김 1위', quote: '우리 팀은 언제나 함께니까.',
+      intro: '멤버 한 명도 빠짐없이 챙기는 다정한 리더.',
+      stats: { visual: 90, skill: 88, charm: 95, variety: 70 }, base: 7650,
+      c1: '#0b7a5d', c2: '#9bffd9', skin: '#f1caa9', hair: 'comma', hairColor: '#2b1d14', eye: '#145a44', acc: 'none', outfit: '#0f3a30' },
+    { id: 'sera', name: '권세라', role: '4차원 예능돌', tag: '방송 폭주기관차', quote: '다음 방송에서도 폭주한다, 각오해!',
+      intro: '방송에서 입 조심 못 해서 더 사랑받는 4차원 예능돌.',
+      stats: { visual: 85, skill: 74, charm: 93, variety: 99 }, base: 6890,
+      c1: '#c2401c', c2: '#ffc27a', skin: '#f7d4b8', hair: 'bob', hairColor: '#301a14', eye: '#7a2a14', acc: 'glasses', outfit: '#4a2010' },
+    { id: 'sihyun', name: '노시현', role: '무표정 춤천재', tag: '표정 1도 안 변함', quote: '…(무표정) 이번 안무, 내가 다 짰어.',
+      intro: '표정은 1도 안 변하는데 춤은 완벽한 무표정 춤천재.',
+      stats: { visual: 92, skill: 98, charm: 86, variety: 38 }, base: 7120,
+      c1: '#3440b0', c2: '#b8c4ff', skin: '#fbe1cf', hair: 'bob', hairColor: '#16162b', eye: '#2a348a', acc: 'none', outfit: '#151a3a' },
+    { id: 'haneul', name: '진하늘', role: '에너지 요정', tag: '웃음 제조기', quote: '오늘도 행복 가득 충전 완료! 🍀',
+      intro: '무대에 서기만 하면 사람들을 웃게 만드는 밝은 에너지 요정.',
+      stats: { visual: 88, skill: 83, charm: 97, variety: 94 }, base: 7330,
+      c1: '#0e8a9c', c2: '#9ff7ff', skin: '#fce0cb', hair: 'pony', hairColor: '#3a2a1e', eye: '#0e6a7a', acc: 'star', outfit: '#0e3a44' },
+    { id: 'haseong', name: '유하성', role: '로맨틱 주연', tag: '주말극 시청률 1위', quote: '당신이 주인공이면, 이 장면은 다르게 찍힐 거예요.',
+      intro: '눈빛 한 번에 주말 드라마 시청률 1위를 차지하는 로맨틱 주연 배우.',
+      stats: { visual: 95, skill: 89, charm: 96, variety: 48 }, base: 8890,
+      c1: '#7a5c22', c2: '#f3dba6', skin: '#f5d2b6', hair: 'slick', hairColor: '#241a16', eye: '#5a3e16', acc: 'none', outfit: '#2a2018' }
+  ];
+  var STAR_BY_ID = {};
+  STARS.forEach(function (s) { STAR_BY_ID[s.id] = s; });
+
+  var STAT_LABELS = [
+    { key: 'visual', label: '비주얼', icon: '✨' },
+    { key: 'skill', label: '실력', icon: '🎯' },
+    { key: 'charm', label: '매력', icon: '💖' },
+    { key: 'variety', label: '예능', icon: '😂' }
+  ];
+
+  /* ════════════════════════════════════════════════════════════════════
+     1) SVG 아바타 일러스트 생성기 (외부 이미지 0 · 100% 코드 드로잉)
+     ════════════════════════════════════════════════════════════════════ */
+  function hairBack(t, c) {
+    var h = c.hairColor;
+    if (t === 'long') return '<path d="M29 52c0-22 13-35 31-35s31 13 31 35v38c0 7-5 11-11 11H40c-6 0-11-4-11-11z" fill="' + h + '"/>';
+    if (t === 'wavy') return '<path d="M29 52c0-22 13-35 31-35s31 13 31 35v32c0 9-9 16-17 16-7 0-8-7-14-7s-7 7-14 7c-8 0-17-7-17-16z" fill="' + h + '"/>';
+    if (t === 'hime') return '<path d="M31 50c0-21 13-33 29-33s29 12 29 33v36l-8 2V54H39v34l-8-2z" fill="' + h + '"/>';
+    if (t === 'bob' || t === 'shortF') return '<path d="M31 52c0-21 13-33 29-33s29 12 29 33v16c0 10-8 16-13 16H44c-5 0-13-6-13-16z" fill="' + h + '"/>';
+    if (t === 'pony') return '<path d="M84 36c14 2 23 16 21 34-2 15-11 28-22 32-1-11 4-21 2-32-2-12-6-22-1-34z" fill="' + h + '"/>';
+    return '';
+  }
+  function hairFront(t, c) {
+    var h = c.hairColor;
+    var shine = '<path d="M44 39c5-6 11-9 18-9" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2.6" stroke-linecap="round"/>';
+    if (t === 'comma') {
+      return '<path d="M34 55c0-20 12-32 27-32 15 0 26 12 26 30-3-8-8-13-15-15-4 6-11 9-19 9-7 0-13 2-19 8z" fill="' + h + '"/>' +
+        '<path d="M61 32c11 1 19 8 21 19-4-8-11-13-20-13-6 0-10 3-15 6 3-7 8-12 14-12z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'slick') {
+      return '<path d="M34 54c1-19 12-30 27-30 15 0 26 11 26 30-6-10-14-15-27-16-8 0-13 4-19 8-3 2-5 5-7 8z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'wolf') {
+      return '<path d="M33 51c2-19 13-29 28-29 15 0 26 12 26 30-4-8-9-13-16-15-4 5-9 8-15 9-4 6-9 9-15 10l-6 14c-3-7-4-13-2-19z" fill="' + h + '"/>' +
+        '<path d="M36 56c-4 9-4 17-2 25l7-2c-3-8-2-15 1-21zM84 56c4 9 4 17 2 25l-7-2c3-8 2-15-1-21z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'bob' || t === 'shortF') {
+      var len = t === 'bob' ? 28 : 20;
+      return '<path d="M33 52c0-20 12-31 27-31s27 11 27 31v10c-4-2-6-6-6-12 0-6-1-10-3-14-5 5-11 7-18 7s-13-2-18-7c-2 4-3 8-3 14 0 6-2 10-6 12z" fill="' + h + '"/>' +
+        '<path d="M33 52c-1 ' + (len - 4) + ' 0 ' + len + ' 3 ' + (len + 2) + 'l7-2c-3-8-4-17-4-26zM87 52c1 ' + (len - 4) + ' 0 ' + len + ' -3 ' + (len + 2) + 'l-7-2c3-8 4-17 4-26z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'long') {
+      return '<path d="M33 52c1-18 13-30 27-30s26 12 27 30c-3-5-6-9-10-12-5 5-11 8-17 8s-12-3-17-8c-4 3-7 7-10 12z" fill="' + h + '"/>' +
+        '<path d="M33 50c-2 12-2 25 0 38l8-1c-2-12-2-25 0-37zM87 50c2 12 2 25 0 38l-8-1c2-12 2-25 0-37z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'wavy') {
+      return '<path d="M34 52c1-18 12-30 26-30s25 12 26 30c-3-6-7-10-11-13-5 6-10 9-16 9-5 0-11-3-15-9-4 3-8 7-10 13z" fill="' + h + '"/>' +
+        '<path d="M33 50c-3 10-3 20-1 30 2 6 6 10 11 11-5-8-5-17-4-25-2-6-1-11 2-16zM87 50c3 10 3 20 1 30-2 6-6 10-11 11 5-8 5-17 4-25 2-6 1-11-2-16z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'pony') {
+      return '<path d="M34 52c1-18 12-30 26-30s25 12 26 30c-3-6-7-10-11-13-4 5-10 8-16 8-5 0-10-2-14-6-3 4-8 7-11 11z" fill="' + h + '"/>' +
+        '<circle cx="85" cy="33" r="6.5" fill="' + h + '"/><circle cx="85" cy="33" r="2.4" fill="' + c.c2 + '"/>' + shine;
+    }
+    if (t === 'buns') {
+      return '<circle cx="35" cy="30" r="10" fill="' + h + '"/><circle cx="85" cy="30" r="10" fill="' + h + '"/>' +
+        '<path d="M36 54c1-18 11-28 24-28s23 10 24 28c-3-5-7-9-11-12-4 4-8 6-13 6s-9-2-13-6c-4 3-8 7-11 12z" fill="' + h + '"/>' +
+        '<circle cx="32" cy="28" r="2.6" fill="' + c.c2 + '"/><circle cx="88" cy="28" r="2.6" fill="' + c.c2 + '"/>' + shine;
+    }
+    if (t === 'hime') {
+      return '<path d="M34 53c1-19 13-31 26-31s25 12 26 31v1H34z" fill="' + h + '"/>' +
+        '<path d="M35 52c0 4 0 8-1 11h22v-3H40V52zM85 52c0 4 0 8 1 11H64v-3h16V52z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'shortF') {
+      return '<path d="M33 52c0-20 12-31 27-31s27 11 27 31v6c-4-2-6-6-6-12 0-6-1-10-3-14-5 5-11 7-18 7s-13-2-18-7c-2 4-3 8-3 14 0 6-2 10-6 12z" fill="' + h + '"/>' + shine;
+    }
+    return shine;
+  }
+  function accSVG(acc, c) {
+    var out = '';
+    if (acc === 'earring') out += '<path d="M88 66l1.6 3.4 3.4 1.6-3.4 1.6-1.6 3.4-1.6-3.4-3.4-1.6 3.4-1.6z" fill="#ffd84d" stroke="#8a6200" stroke-width=".8"/>';
+    if (acc === 'star') out += '<path d="M98 20l2.6 6.2 6.2 2.6-6.2 2.6L98 37.6l-2.6-6.2L89.2 28.8l6.2-2.6z" fill="' + c.c2 + '" stroke="#fff" stroke-width="1" stroke-opacity=".6"/><path d="M19 24l1.6 3.8 3.8 1.6-3.8 1.6L19 34.8l-1.6-3.8-3.8-1.6 3.8-1.6z" fill="#fff" opacity=".75"/>';
+    if (acc === 'flower') out += '<g transform="translate(34 40)"><circle r="5" fill="#fff"/><circle cx="5" cy="0" r="4.6" fill="' + c.c2 + '"/><circle cx="-5" cy="0" r="4.6" fill="' + c.c2 + '"/><circle cx="0" cy="5" r="4.6" fill="' + c.c2 + '"/><circle cx="0" cy="-5" r="4.6" fill="' + c.c2 + '"/><circle r="2.6" fill="#ffd84d"/></g>';
+    if (acc === 'crown') out += '<path d="M42 26l4-14 7 8 7-12 7 12 7-8 4 14z" fill="#ffd84d" stroke="#8a6200" stroke-width="2" stroke-linejoin="round"/><circle cx="53" cy="20" r="2" fill="#ff4d9d"/><circle cx="60" cy="16" r="2" fill="#35e0ff"/><circle cx="67" cy="20" r="2" fill="#8dff5c"/>';
+    if (acc === 'headphones') out += '<path d="M28 54c0-21 14-34 32-34s32 13 32 34" fill="none" stroke="#f4f6ff" stroke-width="4.2" stroke-linecap="round" opacity=".9"/><rect x="21" y="50" width="12" height="20" rx="6" fill="' + c.c2 + '" stroke="#f4f6ff" stroke-width="1.5"/><rect x="87" y="50" width="12" height="20" rx="6" fill="' + c.c2 + '" stroke="#f4f6ff" stroke-width="1.5"/>';
+    if (acc === 'glasses') out += '<circle cx="50" cy="60" r="8.2" fill="rgba(255,255,255,.12)" stroke="#14162b" stroke-width="2"/><circle cx="70" cy="60" r="8.2" fill="rgba(255,255,255,.12)" stroke="#14162b" stroke-width="2"/><path d="M58.2 60h3.6" stroke="#14162b" stroke-width="2"/>';
+    if (acc === 'cap') out += '<path d="M31 42c0-15 13-26 29-26s29 11 29 26v3H31z" fill="' + c.c2 + '" stroke="#fff" stroke-width="1.5"/><path d="M84 45h19c2 0 3 2 2 5H84z" fill="' + c.c2 + '" stroke="#fff" stroke-width="1.5"/><circle cx="60" cy="30" r="4" fill="#fff" opacity=".8"/>';
+    return out;
+  }
+  function avatarSVG(c) {
+    var id = 'av-' + c.id;
+    var svg = '<svg viewBox="0 0 120 120" role="img" aria-label="' + esc(c.name) + ' 가상 캐릭터 일러스트" xmlns="http://www.w3.org/2000/svg">' +
+      '<defs>' +
+        '<linearGradient id="bg-' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + c.c1 + '"/><stop offset="1" stop-color="' + c.c2 + '"/></linearGradient>' +
+        '<radialGradient id="sp-' + id + '" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>' +
+      '</defs>' +
+      '<rect width="120" height="120" fill="url(#bg-' + id + ')"/>' +
+      '<circle cx="60" cy="46" r="46" fill="url(#sp-' + id + ')"/>' +
+      '<circle cx="16" cy="20" r="2.6" fill="#fff" opacity=".7"/><circle cx="104" cy="90" r="3" fill="#fff" opacity=".55"/><path d="M100 16l2 4.6 4.6 2-4.6 2-2 4.6-2-4.6-4.6-2 4.6-2z" fill="#fff" opacity=".8"/>' +
+      hairBack(c.hair, c) +
+      '<path d="M12 120c3-21 21-32 48-32s45 11 48 32z" fill="' + c.outfit + '"/>' +
+      '<path d="M49 92l11 13 11-13" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>' +
+      '<path d="M40 100h40" stroke="' + c.c2 + '" stroke-width="2.2" stroke-opacity=".55" stroke-linecap="round"/>' +
+      '<rect x="51" y="76" width="18" height="18" rx="7" fill="' + c.skin + '"/>' +
+      '<ellipse cx="34" cy="59" rx="4" ry="6" fill="' + c.skin + '"/><ellipse cx="86" cy="59" rx="4" ry="6" fill="' + c.skin + '"/>' +
+      '<ellipse cx="60" cy="58" rx="24" ry="27" fill="' + c.skin + '"/>' +
+      '<path d="M37 72c4 9 12 14 23 14s19-5 23-14c-4 8-12 12-23 12s-19-4-23-12z" fill="#000" opacity=".07"/>' +
+      hairFront(c.hair, c) +
+      '<path d="M43 54.5c3-2 8-2 11 .3" fill="none" stroke="' + c.hairColor + '" stroke-width="2.2" stroke-linecap="round"/>' +
+      '<path d="M66 54.8c3-2.3 8-2.3 11-.3" fill="none" stroke="' + c.hairColor + '" stroke-width="2.2" stroke-linecap="round"/>' +
+      '<ellipse cx="50" cy="61" rx="5.4" ry="5" fill="#fff"/><ellipse cx="70" cy="61" rx="5.4" ry="5" fill="#fff"/>' +
+      '<circle cx="50.6" cy="61.4" r="3.3" fill="' + c.eye + '"/><circle cx="70.6" cy="61.4" r="3.3" fill="' + c.eye + '"/>' +
+      '<circle cx="51.8" cy="60.2" r="1.15" fill="#fff"/><circle cx="71.8" cy="60.2" r="1.15" fill="#fff"/>' +
+      '<path d="M44.5 55.2c3.5-1.2 7.5-1 11 .7M64.5 55.9c3.5-1.7 7.5-1.9 11-.7" fill="none" stroke="#1a1a2e" stroke-width="1.9" stroke-linecap="round"/>' +
+      '<path d="M59 66.5c1.2 1.4 2.6 1.4 3.6 0" fill="none" stroke="#c98a74" stroke-width="1.5" stroke-linecap="round"/>' +
+      '<ellipse cx="42.5" cy="69" rx="5" ry="2.5" fill="#ff7aa2" opacity=".3"/><ellipse cx="77.5" cy="69" rx="5" ry="2.5" fill="#ff7aa2" opacity=".3"/>' +
+      '<path d="M54.5 75q5.5 5 11 0" fill="none" stroke="#a2404b" stroke-width="2.2" stroke-linecap="round"/>' +
+      accSVG(c.acc, c) +
+    '</svg>';
+    return svg;
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     2) 공용 유틸
+     ════════════════════════════════════════════════════════════════════ */
+  function statRowsHTML(s, cls) {
+    return STAT_LABELS.map(function (st) {
+      var v = s.stats[st.key];
+      return '<div class="stat-row"><span>' + st.icon + ' ' + st.label + '</span><span class="s-bar"><i style="width:' + v + '%"></i></span><b>' + v + '</b></div>';
+    }).join('');
+  }
+  function cardBodyHTML(s) {
+    return '<span class="pc-role">' + esc(s.role) + '</span>' +
+      '<span class="pc-name">' + esc(s.name) + '</span>' +
+      '<span class="pc-tag">#' + esc(s.tag) + '</span>' +
+      '<span class="pc-quote">“' + esc(s.quote) + '”</span>' +
+      '<span class="pc-stats">' + statRowsHTML(s) + '</span>' +
+      '<span class="pc-pick">이 스타에게 한 표 💘</span>';
+  }
+  function todayKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     3) 탭 전환
+     ════════════════════════════════════════════════════════════════════ */
+  function selectTab(which) {
+    var isCup = which === 'cup';
+    $('#tabCup').setAttribute('aria-selected', isCup ? 'true' : 'false');
+    $('#tabVote').setAttribute('aria-selected', isCup ? 'false' : 'true');
+    $('#panelCup').hidden = !isCup;
+    $('#panelVote').hidden = isCup;
+  }
+  $('#tabCup').addEventListener('click', function () { selectTab('cup'); });
+  $('#tabVote').addEventListener('click', function () { selectTab('vote'); });
+
+  /* ════════════════════════════════════════════════════════════════════
+     4) 이상형 월드컵 (16강 → 8강 → 4강 → 결승)
+     ════════════════════════════════════════════════════════════════════ */
+  var ROUND_NAMES = ['16강', '8강', '4강', '결승'];
+  var ROUND_TAGS = ['ROUND OF 16', 'QUARTERFINAL', 'SEMIFINAL', 'FINAL'];
+  var cup = null; // { roundIdx, matchIdx, alive, roundWinners, current, picked, semiLosers, finalLoser, top4 }
+
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = A.randInt(i + 1);
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function renderRoster() {
+    $('#rosterGrid').innerHTML = STARS.map(function (s) {
+      return '<div class="roster-chip" title="' + esc(s.role + ' · ' + s.tag) + '">' +
+        '<div class="rc-av">' + avatarSVG(s) + '</div>' +
+        '<b>' + esc(s.name) + '</b><span>' + esc(s.role) + '</span></div>';
+    }).join('');
+  }
+
+  function startCup() {
+    var seeded = shuffle(STARS.map(function (s) { return s.id; }));
+    cup = { roundIdx: 0, matchIdx: 0, alive: seeded, roundWinners: [], current: null, top4: [], semiLosers: [], finalLoser: null, totalMatches: 15, doneMatches: 0, picked: [], locked: false };
+    lastWinner = null;
+    $('#cupIntro').hidden = true;
+    $('#cupWinner').hidden = true;
+    $('#cupMatch').hidden = false;
+    $('#cupTag').textContent = ROUND_TAGS[0];
+    nextMatch();
+  }
+
+  function nextMatch() {
+    if (!cup) return;
+    var a = STAR_BY_ID[cup.alive[cup.matchIdx * 2]];
+    var b = STAR_BY_ID[cup.alive[cup.matchIdx * 2 + 1]];
+    cup.current = [a.id, b.id];
+    renderMatch();
+  }
+
+  function renderMatch() {
+    var a = STAR_BY_ID[cup.current[0]], b = STAR_BY_ID[cup.current[1]];
+    var roundName = ROUND_NAMES[cup.roundIdx];
+    var matchesInRound = cup.alive.length / 2;
+    $('#cupRoundLabel').textContent = (cup.roundIdx === 3 ? '🏆 ' : '') + roundName;
+    $('#cupMatchLabel').textContent = roundName + ' · 경기 ' + (cup.matchIdx + 1) + ' / ' + matchesInRound;
+    $('#cupTag').textContent = ROUND_TAGS[cup.roundIdx];
+    var pct = Math.round((cup.doneMatches / cup.totalMatches) * 100);
+    $('#cupProgressBar').style.width = pct + '%';
+    $('#cupProgressText').textContent = cup.doneMatches + ' / ' + cup.totalMatches + ' 경기';
+
+    [['#pickA', '#pickAArt', '#pickABody', a], ['#pickB', '#pickBArt', '#pickBBody', b]].forEach(function (t) {
+      var btn = $(t[0]);
+      btn.classList.remove('is-picked', 'is-dim');
+      btn.style.setProperty('--c1', t[3].c1);
+      btn.style.setProperty('--c2', t[3].c2);
+      btn.style.setProperty('--p1', t[3].c1 + '55');
+      btn.style.setProperty('--p2', '#0d1431');
+      $(t[1]).innerHTML = avatarSVG(t[3]);
+      $(t[2]).innerHTML = cardBodyHTML(t[3]);
+      btn.setAttribute('aria-label', t[3].name + ' (' + t[3].role + ') 선택');
+    });
+  }
+
+  function pickStar(which) {
+    if (!cup || !cup.current || cup.locked || !$('#cupWinner').hidden) return;
+    cup.locked = true;
+    var idx = which === 'a' ? 0 : 1;
+    var winnerId = cup.current[idx];
+    var loserId = cup.current[1 - idx];
+    var winBtn = which === 'a' ? $('#pickA') : $('#pickB');
+    var loseBtn = which === 'a' ? $('#pickB') : $('#pickA');
+    winBtn.classList.add('is-picked');
+    loseBtn.classList.add('is-dim');
+    winBtn.querySelector('.pc-pick').textContent = '💘 선택 완료!';
+    cup.picked.push(winnerId);
+    cup.roundWinners.push(winnerId);
+    cup.doneMatches++;
+    if (cup.roundIdx === 3) cup.finalLoser = loserId;
+    if (cup.roundIdx === 2) cup.semiLosers.push(loserId);
+
+    setTimeout(function () {
+      cup.locked = false;
+      cup.matchIdx++;
+      if (cup.matchIdx * 2 >= cup.alive.length) {
+        // 라운드 종료 → 승자들로 다음 라운드 구성
+        var nextAlive = cup.roundWinners.slice();
+        cup.roundWinners = [];
+        if (cup.roundIdx === 3) { finishCup(nextAlive[0]); return; }
+        cup.roundIdx++;
+        cup.matchIdx = 0;
+        cup.alive = nextAlive;
+      }
+      nextMatch();
+    }, 320);
+  }
+  $('#pickA').addEventListener('click', function () { pickStar('a'); });
+  $('#pickB').addEventListener('click', function () { pickStar('b'); });
+
+  function finishCup(winnerId) {
+    winnerId = winnerId || cup.picked[cup.picked.length - 1];
+    var champ = STAR_BY_ID[winnerId];
+    // TOP 4 = 우승 → 준우승 → 4강 탈락 2인
+    var top4ids = [winnerId];
+    if (cup.finalLoser) top4ids.push(cup.finalLoser);
+    cup.semiLosers.forEach(function (id) { if (top4ids.indexOf(id) < 0 && top4ids.length < 4) top4ids.push(id); });
+    for (var i = cup.picked.length - 1; i >= 0 && top4ids.length < 4; i--) {
+      if (top4ids.indexOf(cup.picked[i]) < 0) top4ids.push(cup.picked[i]);
+    }
+    cup.top4 = top4ids.slice(0, 4);
+
+    $('#cupMatch').hidden = true;
+    $('#cupWinner').hidden = false;
+    $('#cupTag').textContent = 'YOUR WINNER';
+
+    $('#winnerAvatar').innerHTML = avatarSVG(champ);
+    $('#winnerName').textContent = champ.name;
+    $('#winnerRole').textContent = champ.role + ' · ' + champ.tag;
+    $('#winnerTag').textContent = '100% 가상 오리지널 캐릭터';
+    $('#winnerQuote').textContent = champ.quote;
+    $('#winnerIntro').textContent = champ.intro;
+    $('#winnerStats').innerHTML = statRowsHTML(champ);
+    var rankLabels = ['👑 1위', '🥈 2위', '🥉 4강', '4강'];
+    $('#top4List').innerHTML = cup.top4.map(function (id, i) {
+      var s = STAR_BY_ID[id];
+      return '<li class="' + (i === 0 ? 'is-first' : '') + '"><span class="t4-rank">' + rankLabels[i] + '</span><span class="t4-name">' + esc(s.name) + '</span></li>';
+    }).join('');
+
+    var url = location.origin + location.pathname + '?winner=' + encodeURIComponent(champ.id);
+    var shareText = '🏆 나의 가상 스타 이상형 월드컵 우승자는 ' + champ.name + ' (' + champ.role + ')! 너의 1위는 누구야?';
+    A.buildShareRow($('#winnerShareRow'), { text: shareText, url: url });
+    A.burst($('#cupWinner'), 16);
+    lastWinner = champ;
+    try { $('#cupWinner').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+  }
+
+  var lastWinner = null;
+
+  /* ════════════════════════════════════════════════════════════════════
+     5) 결과 카드 PNG (1080×1350) — 월드컵 우승 카드 & 최애 자랑 카드
+     ════════════════════════════════════════════════════════════════════ */
+  function loadSVGImage(svgStr) {
+    return new Promise(function (resolve, reject) {
+      var img = new Image();
+      img.onload = function () { resolve(img); };
+      img.onerror = reject;
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgStr);
+    });
+  }
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+  function wrapText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+    var words = String(text).split('');
+    var line = '', lines = [];
+    for (var i = 0; i < words.length; i++) {
+      var test = line + words[i];
+      if (ctx.measureText(test).width > maxWidth && line) {
+        lines.push(line); line = words[i];
+        if (maxLines && lines.length >= maxLines) break;
+      } else { line = test; }
+    }
+    if (line && (!maxLines || lines.length < maxLines)) lines.push(line);
+    lines.forEach(function (ln, idx) { ctx.fillText(ln, x, y + idx * lineHeight); });
+    return lines.length;
+  }
+  function drawConfetti(ctx, W, H, n) {
+    var cols = ['#ffd84d', '#ff4d9d', '#35e0ff', '#b388ff', '#8dff5c', '#ffffff'];
+    for (var i = 0; i < n; i++) {
+      ctx.save();
+      ctx.globalAlpha = 0.25 + Math.random() * 0.55;
+      ctx.fillStyle = cols[i % cols.length];
+      ctx.translate(Math.random() * W, Math.random() * H);
+      ctx.rotate(Math.random() * Math.PI);
+      if (i % 3 === 0) { ctx.beginPath(); ctx.arc(0, 0, 4 + Math.random() * 5, 0, Math.PI * 2); ctx.fill(); }
+      else ctx.fillRect(-7, -3, 14 + Math.random() * 8, 6 + Math.random() * 3);
+      ctx.restore();
+    }
+  }
+  function drawStatsCanvas(ctx, s, x, y, w) {
+    var rows = STAT_LABELS;
+    rows.forEach(function (st, i) {
+      var yy = y + i * 56;
+      ctx.font = '800 28px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif';
+      ctx.fillStyle = 'rgba(255,255,255,.82)';
+      ctx.textAlign = 'left';
+      ctx.fillText(st.icon + ' ' + st.label, x, yy + 30);
+      var bx = x + 180, bw = w - 250;
+      ctx.fillStyle = 'rgba(255,255,255,.14)';
+      roundRect(ctx, bx, yy + 8, bw, 22, 11); ctx.fill();
+      var grad = ctx.createLinearGradient(bx, 0, bx + bw, 0);
+      grad.addColorStop(0, '#ffffff'); grad.addColorStop(1, '#ffd84d');
+      ctx.fillStyle = grad;
+      roundRect(ctx, bx, yy + 8, Math.max(22, bw * (s.stats[st.key] / 100)), 22, 11); ctx.fill();
+      ctx.fillStyle = '#ffffff'; ctx.textAlign = 'right';
+      ctx.font = '900 28px "JetBrains Mono","D2Doding",monospace';
+      ctx.fillText(String(s.stats[st.key]), x + w, yy + 30);
+    });
+  }
+  async function makeResultCard(kind, star, extra) {
+    var W = 1080, H = 1350;
+    var canvas = document.createElement('canvas');
+    canvas.width = W; canvas.height = H;
+    var ctx = canvas.getContext('2d');
+    // 배경
+    var bg = ctx.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, '#0a0f26'); bg.addColorStop(0.55, '#141a45'); bg.addColorStop(1, '#2a1048');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    // 스포트라이트
+    var spot = ctx.createRadialGradient(W / 2, 360, 40, W / 2, 360, 760);
+    spot.addColorStop(0, star.c2 + '66'); spot.addColorStop(0.5, star.c1 + '33'); spot.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = spot; ctx.fillRect(0, 0, W, H);
+    drawConfetti(ctx, W, H, 70);
+
+    // 상단 프레임
+    ctx.strokeStyle = 'rgba(255,216,77,.65)'; ctx.lineWidth = 4;
+    roundRect(ctx, 34, 34, W - 68, H - 68, 48); ctx.stroke();
+    ctx.strokeStyle = 'rgba(255,255,255,.12)'; ctx.lineWidth = 2;
+    roundRect(ctx, 50, 50, W - 100, H - 100, 38); ctx.stroke();
+
+    // 상단 라벨
+    ctx.textAlign = 'center';
+    ctx.font = '800 30px "JetBrains Mono","D2Coding",monospace';
+    ctx.fillStyle = '#ffd84d';
+    ctx.fillText(kind === 'cup' ? '★ FICTIONAL IDOL WORLD CUP · WINNER ★' : '★ MY ULTIMATE BIAS ★', W / 2, 128);
+    ctx.font = '900 64px "Black Han Sans","Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText(kind === 'cup' ? '나의 이상형 월드컵 1위' : '내 최애는 바로 이 스타!', W / 2, 212);
+
+    // 아바타
+    var img = await loadSVGImage(avatarSVG(star));
+    var avSize = 440, avX = (W - avSize) / 2, avY = 252;
+    ctx.save();
+    roundRect(ctx, avX - 12, avY - 12, avSize + 24, avSize + 24, 56);
+    ctx.fillStyle = 'rgba(255,255,255,.08)'; ctx.fill();
+    ctx.strokeStyle = 'rgba(255,216,77,.9)'; ctx.lineWidth = 8; ctx.stroke();
+    ctx.restore();
+    ctx.save();
+    roundRect(ctx, avX, avY, avSize, avSize, 44); ctx.clip();
+    ctx.drawImage(img, avX, avY, avSize, avSize);
+    ctx.restore();
+    // 왕관
+    ctx.font = '84px sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText('👑', W / 2, avY + 2);
+
+    // 이름
+    ctx.font = '900 118px "Black Han Sans","Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif';
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText(star.name, W / 2, 836);
+    ctx.font = '900 38px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+    ctx.fillStyle = '#ffd84d';
+    ctx.fillText(star.role + ' · #' + star.tag, W / 2, 896);
+
+    // 한 줄 소개/명대사
+    ctx.font = '800 36px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+    ctx.fillStyle = 'rgba(255,255,255,.9)';
+    wrapText(ctx, '“' + star.quote + '”', W / 2, 966, W - 200, 50, 2);
+
+    // 스탯 박스
+    ctx.save();
+    roundRect(ctx, 120, 1040, W - 240, 196, 30);
+    ctx.fillStyle = 'rgba(255,255,255,.06)'; ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,.14)'; ctx.lineWidth = 2; ctx.stroke();
+    ctx.restore();
+    // 2x2 스탯 그리드 (카드용 컴팩트)
+    var keys = STAT_LABELS;
+    keys.forEach(function (st, i) {
+      var col = i % 2, row = Math.floor(i / 2);
+      var x = 150 + col * 410, y = 1054 + row * 86;
+      ctx.font = '800 26px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+      ctx.fillStyle = 'rgba(255,255,255,.82)'; ctx.textAlign = 'left';
+      ctx.fillText(st.icon + ' ' + st.label, x, y + 26);
+      ctx.textAlign = 'right'; ctx.fillStyle = '#ffd84d';
+      ctx.fillText(String(star.stats[st.key]), x + 350, y + 26);
+      ctx.fillStyle = 'rgba(255,255,255,.16)';
+      roundRect(ctx, x, y + 38, 350, 16, 8); ctx.fill();
+      var g = ctx.createLinearGradient(x, 0, x + 350, 0);
+      g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#ffd84d');
+      ctx.fillStyle = g;
+      roundRect(ctx, x, y + 38, Math.max(16, 350 * star.stats[st.key] / 100), 16, 8); ctx.fill();
+    });
+
+    // 하단 문구
+    ctx.textAlign = 'center';
+    ctx.fillStyle = 'rgba(255,255,255,.86)';
+    ctx.font = '800 30px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+    if (kind === 'cup' && extra && extra.top4) {
+      ctx.fillText('나의 TOP 4: ' + extra.top4.map(function (id) { return STAR_BY_ID[id].name; }).join(' · '), W / 2, 1258);
+    } else if (kind === 'vote' && extra) {
+      ctx.fillText('내가 누른 표 ' + extra.myVotes + '표 · 가상 팬 지수 ' + extra.total.toLocaleString('ko-KR'), W / 2, 1258);
+    }
+    ctx.font = '800 24px "JetBrains Mono","D2Coding",monospace';
+    ctx.fillStyle = 'rgba(255,255,255,.55)';
+    ctx.fillText('오루 아케이드 · sjo924237-cpu.github.io/daily-play-arcade', W / 2, 1294);
+    return canvas;
+  }
+  function downloadCanvas(canvas, filename) {
+    return new Promise(function (resolve) {
+      try {
+        canvas.toBlob(function (blob) {
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url; a.download = filename;
+          document.body.appendChild(a); a.click(); document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+          resolve(true);
+        }, 'image/png');
+      } catch (e) { resolve(false); }
+    });
+  }
+  async function saveCupCard() {
+    if (!lastWinner) return;
+    var btn = $('#btnSaveWinnerCard');
+    btn.disabled = true; btn.textContent = '🎨 카드 만드는 중…';
+    try {
+      var canvas = await makeResultCard('cup', lastWinner, { top4: cup ? cup.top4 : null });
+      await downloadCanvas(canvas, 'idol-worldcup-winner-' + lastWinner.id + '.png');
+      A.toast('🖼 결과 카드(1080×1350 PNG)를 저장했어요!');
+    } catch (e) { A.toast('이미지 저장을 지원하지 않는 브라우저예요.'); }
+    btn.disabled = false; btn.textContent = '🖼 결과 카드 저장 (PNG)';
+  }
+  $('#btnSaveWinnerCard').addEventListener('click', saveCupCard);
+  $('#btnCupRestart').addEventListener('click', function () {
+    $('#cupWinner').hidden = true;
+    startCup();
+    try { $('#panelCup').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+  });
+
+  /* ════════════════════════════════════════════════════════════════════
+     6) 최애 투표 & 가상 랭킹 차트 (localStorage 저장 · 가상 데모 고지)
+     ════════════════════════════════════════════════════════════════════ */
+  var VOTE_KEY = 'oroo_idol_vote_v1';
+  var voteState = loadVotes();
+  function defaultVoteState() { return { date: todayKey(), todayUsed: 0, votes: {}, total: 0 }; }
+  function loadVotes() {
+    var st = A.storeGet(VOTE_KEY, null);
+    if (!st || typeof st !== 'object') st = defaultVoteState();
+    if (st.date !== todayKey()) { st.date = todayKey(); st.todayUsed = 0; }
+    if (!st.votes || typeof st.votes !== 'object') st.votes = {};
+    if (typeof st.todayUsed !== 'number') st.todayUsed = 0;
+    return st;
+  }
+  function saveVotes() { A.storeSet(VOTE_KEY, voteState); }
+  var DAILY_VOTES = 3;
+
+  function starTotal(s) { return (s.base || 0) + (voteState.votes[s.id] || 0) + (s._extra || 0); }
+  function myTopPick() {
+    var best = null, bestV = 0;
+    STARS.forEach(function (s) { var v = voteState.votes[s.id] || 0; if (v > bestV) { bestV = v; best = s; } });
+    return best;
+  }
+
+  function renderVote() {
+    var remaining = Math.max(0, DAILY_VOTES - (voteState.todayUsed || 0));
+    $('#myVotesLeft').textContent = remaining;
+
+    var ranked = STARS.slice().sort(function (a, b) { return starTotal(b) - starTotal(a); });
+    var maxTotal = starTotal(ranked[0]);
+
+    var myPick = myTopPick();
+    if (myPick) {
+      $('#myPickName').textContent = myPick.name;
+      $('#myPickDesc').textContent = myPick.role + ' · 내가 누른 표 ' + (voteState.votes[myPick.id] || 0) + '표 · 가상 팬 지수 ' + starTotal(myPick).toLocaleString('ko-KR');
+      $('#myPickAv').innerHTML = avatarSVG(myPick);
+      $('#myPickAv').style.display = '';
+      $('#btnSharePick').disabled = false;
+    } else {
+      $('#myPickName').textContent = '아직 최애가 없어요';
+      $('#myPickDesc').textContent = '아래에서 마음에 드는 스타에게 첫 표를 던져 보세요!';
+      $('#myPickAv').innerHTML = '';
+      $('#myPickAv').style.display = 'none';
+      $('#btnSharePick').disabled = true;
+    }
+
+    $('#voteList').innerHTML = ranked.map(function (s, i) {
+      var rank = i + 1;
+      var mine = voteState.votes[s.id] || 0;
+      var total = starTotal(s);
+      var pct = Math.max(3, Math.round(total / maxTotal * 100));
+      var medal = rank === 1 ? '🥇' : rank === 2 ? '🥈' : rank === 3 ? '🥉' : String(rank);
+      var isMine = mine > 0;
+      var canVote = remaining > 0;
+      return '<div class="vote-row' + (rank <= 3 ? ' is-top3' : '') + (isMine ? ' is-mine' : '') + '" style="--c1:' + s.c1 + ';--c2:' + s.c2 + '" data-star="' + s.id + '">' +
+        '<span class="vr-rank" aria-label="' + rank + '위">' + medal + '</span>' +
+        '<div class="vr-av">' + avatarSVG(s) + '</div>' +
+        '<div class="vr-main">' +
+          '<div class="vr-head"><span class="vr-name">' + esc(s.name) + '</span><span class="vr-role">' + esc(s.role) + '</span>' + (isMine ? '<span class="vr-badge">MY PICK</span>' : '') + '</div>' +
+          '<div class="vr-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></div>' +
+          '<div class="vr-count"><span>가상 팬지수 ' + total.toLocaleString('ko-KR') + '</span>' + (mine ? '<em>+ 내 표 ' + mine + '</em>' : '') + '</div>' +
+        '</div>' +
+        '<button class="vr-btn" type="button" data-vote="' + s.id + '"' + (canVote ? '' : ' disabled') + '>' +
+          '<span>💗 투표</span><small>' + (canVote ? '−1표' : '오늘 소진') + '</small></button>' +
+      '</div>';
+    }).join('');
+
+    $$('#voteList [data-vote]').forEach(function (btn) {
+      btn.addEventListener('click', function () { castVote(btn.getAttribute('data-vote')); });
+    });
+  }
+
+  function castVote(id) {
+    var remaining = Math.max(0, DAILY_VOTES - (voteState.todayUsed || 0));
+    if (remaining <= 0) { A.toast('오늘의 3표를 모두 사용했어요! 내일 다시 투표할 수 있어요 🎟️'); return; }
+    var s = STAR_BY_ID[id];
+    if (!s) return;
+    voteState.votes[id] = (voteState.votes[id] || 0) + 1;
+    voteState.todayUsed = (voteState.todayUsed || 0) + 1;
+    voteState.total = (voteState.total || 0) + 1;
+    saveVotes();
+    renderVote();
+    A.toast('💗 ' + s.name + '에게 한 표! (오늘 ' + (DAILY_VOTES - voteState.todayUsed) + '표 남음)');
+  }
+
+  $('#btnResetVotes').addEventListener('click', function () {
+    if (!window.confirm('이 기기에 저장된 내 최애 투표를 모두 초기화할까요?')) return;
+    voteState = defaultVoteState();
+    saveVotes();
+    renderVote();
+    A.toast('내 투표를 초기화했어요.');
+  });
+
+  function buildPickPayload() {
+    var myPick = myTopPick();
+    if (!myPick) { A.toast('먼저 투표할 최애를 골라 주세요!'); return null; }
+    var url = location.origin + location.pathname + '?pick=' + encodeURIComponent(myPick.id);
+    var text = '💘 내 최애는 ' + myPick.name + ' (' + myPick.role + ')! 너의 최애는 누구야? 가상 스타 최애 투표에서 맞붙어 보자!';
+    return { star: myPick, url: url, text: text };
+  }
+  $('#btnSharePick').addEventListener('click', function () {
+    var p = buildPickPayload();
+    if (!p) return;
+    if (navigator.share) {
+      navigator.share({ title: '내 최애는 ' + p.star.name + '!', text: p.text, url: p.url }).catch(function () {});
+      A.toast('최애 자랑을 공유했어요! 💘');
+      return;
+    }
+    A.copyText(p.text + '\n' + p.url).then(function (ok) {
+      A.toast(ok ? '최애 자랑 문구와 링크를 복사했어요! 📋' : '복사가 안 되면 주소창 링크를 복사해 주세요');
+    });
+  });
+  $('#btnSharePickLink').addEventListener('click', function () {
+    var p = buildPickPayload();
+    if (!p) return;
+    A.copyText(p.url).then(function (ok) {
+      A.toast(ok ? '최애 자랑 링크를 복사했어요! 🔗' : '복사가 안 되면 주소창 링크를 복사해 주세요');
+    });
+  });
+  function renderPickShareRow() {
+    var p = buildPickPayload();
+    if (!p) return;
+    A.buildShareRow($('#voteShareRow'), { text: p.text, url: p.url });
+  }
+  $('#btnSharePick').addEventListener('click', function () { setTimeout(renderPickShareRow, 0); });
+
+  async function savePickCard() {
+    var p = buildPickPayload();
+    if (!p) return;
+    var myVotes = voteState.votes[p.star.id] || 0;
+    var btn = $('#btnSavePickCard');
+    btn.disabled = true; btn.textContent = '🎨 카드 만드는 중…';
+    try {
+      var canvas = await makeResultCard('vote', p.star, { myVotes: myVotes, total: starTotal(p.star) });
+      await downloadCanvas(canvas, 'idol-bias-' + p.star.id + '.png');
+      A.toast('🖼 최애 자랑 카드(1080×1350 PNG)를 저장했어요!');
+    } catch (e) { A.toast('이미지 저장을 지원하지 않는 브라우저예요.'); }
+    btn.disabled = false; btn.textContent = '🖼 내 최애 자랑 카드 저장 (PNG)';
+  }
+  $('#btnSavePickCard').addEventListener('click', savePickCard);
+
+  /* ════════════════════════════════════════════════════════════════════
+     7) 공유 링크 배너 (?winner= / ?pick=)
+     ════════════════════════════════════════════════════════════════════ */
+  function setupShareBanner() {
+    var q = new URLSearchParams(location.search);
+    var winId = q.get('winner'), pickId = q.get('pick');
+    var star = winId ? STAR_BY_ID[winId] : (pickId ? STAR_BY_ID[pickId] : null);
+    if (!star) return;
+    var isWin = !!winId;
+    var banner = $('#shareBanner');
+    banner.hidden = false;
+    $('#sbAvatar').innerHTML = avatarSVG(star);
+    $('#sbKicker').textContent = isWin ? 'FRIEND\'S WORLD CUP WINNER' : 'FRIEND\'S ULTIMATE BIAS';
+    $('#sbTitle').textContent = isWin
+      ? '친구의 이상형 월드컵 1위는 ' + star.name + '!'
+      : '친구의 최애는 바로 ' + star.name + '!';
+    $('#sbDesc').textContent = star.role + ' · ' + star.tag + ' — “' + star.quote + '”';
+    $('#sbAction').textContent = isWin ? '💘 내 월드컵 시작하기' : '💗 나도 투표하기';
+    $('#sbAction').addEventListener('click', function () {
+      selectTab(isWin ? 'cup' : 'vote');
+      try { $(isWin ? '#panelCup' : '#panelVote').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+      if (isWin) { startCup(); }
+    });
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     8) 초기화 & 디버그 훅
+     ════════════════════════════════════════════════════════════════════ */
+  $('#btnCupStart').addEventListener('click', function () {
+    $('#cupIntro').hidden = true;
+    startCup();
+    try { $('#panelCup').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+  });
+
+  renderRoster();
+  renderVote();
+  setupShareBanner();
+
+  window.__idolVoteDebug = {
+    snapshot: function () {
+      return {
+        tab: $('#tabCup').getAttribute('aria-selected') === 'true' ? 'cup' : 'vote',
+        cup: cup ? { roundIdx: cup.roundIdx, matchIdx: cup.matchIdx, current: cup.current, top4: cup.top4, done: cup.doneMatches, winner: lastWinner ? lastWinner.id : null, stage: $('#cupWinner').hidden ? ($('#cupMatch').hidden ? 'intro' : 'match') : 'winner' } : null,
+        votes: JSON.parse(JSON.stringify(voteState)),
+        stars: STARS.length,
+        myPick: myTopPick() ? myTopPick().id : null,
+        rankingTop3: STARS.slice().sort(function (a, b) { return starTotal(b) - starTotal(a); }).slice(0, 3).map(function (s) { return { id: s.id, total: starTotal(s) }; })
+      };
+    },
+    pickStar: function (which) { pickStar(which); },
+    revealAll: function () { /* 테스트용: 강제 우승 처리 */ if (cup) { finishCup(cup.alive[0]); } },
+    star: function (id) { return STAR_BY_ID[id] || null; },
+    avatarSVG: avatarSVG
+  };
+})();
+</script>
+</body>
+</html>

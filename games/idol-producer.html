@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>30일 아이돌 데뷔 프로듀싱 | 9호 게임 · 오루 아케이드</title>
+<meta name="description" content="연습생 3명 중 한 명을 골라 30일(10턴) 동안 보컬·댄스·예능·멘탈을 키워 데뷔시키는 연예계 육성 시뮬레이션! 스캔들·악플·방송 섭외 랜덤 이벤트, 엔딩 도감(망돌·예능캐·국민아이돌·글로벌 슈퍼스타) 수집, 공유 보상까지 무료 웹게임.">
+<meta name="keywords" content="아이돌 키우기 게임, 연예인 육성 게임, 데뷔 시뮬레이션, 프로듀싱 게임, 아이돌 게임, 선택형 게임, 무료 웹게임, HTML5 게임, 엔딩 수집">
+<meta property="og:type" content="website">
+<meta property="og:title" content="30일 아이돌 데뷔 프로듀싱 — 9호 게임">
+<meta property="og:description" content="연습생 3명 중 1명을 골라 30일 만에 데뷔 스타로! 랜덤 이벤트와 엔딩 도감 5종.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/games/idol-producer.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="30일 아이돌 데뷔 프로듀싱 — 9호 게임">
+<meta name="twitter:description" content="연습생을 골라 30일 만에 데뷔 스타로! 랜덤 이벤트·엔딩 도감 5종 수집.">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/games/idol-producer.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#060a18; --panel:#0f1733; --panel2:#151f44; --line:rgba(255,255,255,.11); --line2:rgba(255,255,255,.2);
+  --ink:#f5f7ff; --dim:#a9b2d6; --faint:#737da8;
+  --cyan:#35e0ff; --pink:#ff4d9d; --gold:#ffd84d; --lime:#8dff5c; --violet:#b388ff; --red:#ff5b72;
+  --font-black:"Black Han Sans","Jua","Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif;
+  --font-body:"Pretendard","Pretendard Variable","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono","D2Coding","Noto Sans Mono CJK KR",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--font-body); line-height:1.55; letter-spacing:-.005em;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden; padding-top:env(safe-area-inset-top);
+  background-image:
+    radial-gradient(60vw 38vh at 90% -5%, rgba(255,77,157,.24), transparent 70%),
+    radial-gradient(55vw 40vh at 5% 8%, rgba(53,224,255,.18), transparent 70%),
+    radial-gradient(70vw 45vh at 50% 110%, rgba(179,136,255,.2), transparent 70%);
+}
+a{color:inherit}
+button{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px;border-radius:8px}
+.topbar{
+  position:fixed;left:0;right:0;top:0;z-index:80;height:calc(54px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding-left:10px;padding-right:10px;
+  background:rgba(6,10,24,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+}
+.back{display:inline-flex;align-items:center;gap:5px;min-height:42px;padding:0 12px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.05);text-decoration:none;font-weight:800;font-size:13px;white-space:nowrap}
+.back:hover{background:rgba(255,255,255,.12)}
+.top-title{flex:1 1 auto;min-width:0;text-align:center;font-family:var(--font-black);font-weight:900;font-size:15px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fab-spacer{flex:none;width:44px;height:1px}
+.top-right{display:flex;align-items:center;gap:6px}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.05);font-size:17px;display:grid;place-items:center}
+.icon-btn:hover{background:rgba(255,255,255,.12)}
+.app{min-height:100dvh;padding-top:calc(54px + env(safe-area-inset-top))}
+.screen{width:min(1080px,100% - 28px);margin:0 auto;padding:22px 0 calc(34px + env(safe-area-inset-bottom))}
+.kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 10px;font:800 11px/1 var(--font-mono);letter-spacing:.15em;color:var(--pink)}
+.kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.lobby h1{margin:0 0 10px;font-family:var(--font-black);font-weight:900;font-size:clamp(36px,7.4vw,60px);line-height:1.02;letter-spacing:-.04em}
+.lobby h1 span{display:block;font-size:clamp(24px,4.8vw,38px);color:var(--gold);letter-spacing:-.03em;margin-top:6px}
+.lead{margin:0;max-width:640px;color:var(--dim);font-size:clamp(14px,1.7vw,16px);line-height:1.7;word-break:keep-all}
+.lead b{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 18px;border-radius:14px;border:0;font-weight:900;font-size:15px;letter-spacing:-.01em;transition:transform .1s,filter .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn:hover:filter brightness(1.07){filter:brightness(1.07)}
+.btn:disabled{opacity:.5;cursor:default;filter:none}
+.btn-gold{background:var(--gold);color:#1b1400;box-shadow:inset 0 -3px 0 rgba(0,0,0,.22)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:inset 0 -3px 0 rgba(0,0,0,.22)}
+.btn-soft{background:rgba(255,255,255,.08);border:1.5px solid var(--line2);color:var(--ink)}
+.btn-ghost{background:none;border:1.5px solid var(--line2);color:var(--dim);min-height:46px;font-size:14px}
+.btn-ghost:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.btn-sm{min-height:44px;padding:0 14px;font-size:13.5px;border-radius:12px}
+
+/* ── 로비 ─────────────────────────────────────────────────────────────── */
+.trainee-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:20px}
+@media (min-width:780px){.trainee-grid{grid-template-columns:repeat(3,1fr)}}
+.trainee-card{
+  position:relative; display:flex; gap:12px; align-items:stretch; text-align:left; width:100%; padding:12px; overflow:hidden;
+  border-radius:22px; border:2px solid var(--line); background:linear-gradient(165deg,var(--panel2),var(--panel));
+  transition:transform .12s ease,border-color .15s ease,box-shadow .15s ease;
+}
+.trainee-card:hover{transform:translateY(-2px);border-color:var(--line2)}
+.trainee-card.is-selected{border-color:var(--gold);box-shadow:0 0 0 3px rgba(255,216,77,.22),0 22px 44px -30px rgba(255,216,77,.55);background:linear-gradient(165deg,#1f2a5c,#141b42)}
+.trainee-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--c1),var(--c2))}
+.trainee-card .tc-art{flex:none;width:108px;height:108px;border-radius:18px;overflow:hidden;border:2px solid rgba(255,255,255,.16);align-self:center}
+.trainee-card .tc-art svg{width:100%;height:100%;display:block}
+.trainee-card .tc-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.trainee-card .tc-tag{font:800 9.5px/1 var(--font-mono);letter-spacing:.1em;color:var(--gold)}
+.trainee-card .tc-name{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;font-family:var(--font-black);font-weight:900;font-size:22px;line-height:1.15;letter-spacing:-.02em}
+.trainee-card .tc-name small{font:800 11px/1 var(--font-body);color:var(--dim);letter-spacing:-.01em}
+.trainee-card .tc-quote{margin:2px 0 6px;font-size:11.5px;line-height:1.45;color:var(--dim);font-weight:700;word-break:keep-all}
+.trainee-card .tc-stats{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-top:auto}
+.mini-stat{display:grid;grid-template-columns:34px 1fr 18px;align-items:center;gap:4px;font-size:9.5px;font-weight:800;color:var(--dim)}
+.mini-stat .ms-bar{height:5px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden}
+.mini-stat .ms-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--c2),var(--gold))}
+.mini-stat b{text-align:right;font-family:var(--font-mono);color:var(--ink);font-size:9.5px}
+.trainee-card .tc-check{position:absolute;right:10px;top:10px;width:26px;height:26px;border-radius:50%;border:2px solid var(--line2);display:grid;place-items:center;font-size:13px;color:transparent;background:rgba(4,7,18,.4)}
+.trainee-card.is-selected .tc-check{border-color:var(--gold);background:var(--gold);color:#1a1300}
+
+.lobby-start{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px}
+.lobby-start .btn{flex:1 1 240px;min-height:56px;font-size:17px}
+.lobby-start .hint-txt{margin:0;color:var(--dim);font-size:12.5px;font-weight:700;flex:1 1 180px}
+
+.book-panel{margin-top:18px;padding:15px 14px;border-radius:20px;border:1.5px solid var(--line);background:linear-gradient(170deg,#131c44,#0d1431)}
+.book-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.book-head h2{margin:0;font-family:var(--font-black);font-weight:900;font-size:19px;letter-spacing:-.02em}
+.book-head span{font:800 11px/1 var(--font-mono);color:var(--gold);letter-spacing:.06em}
+.ending-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.ending-mini{padding:9px 4px;border-radius:13px;border:1px solid var(--line);background:rgba(4,7,18,.4);text-align:center;min-width:0}
+.ending-mini.is-unlocked{border-color:rgba(255,216,77,.55);background:rgba(255,216,77,.08)}
+.ending-mini .em-ico{font-size:23px;line-height:1.15}
+.ending-mini b{display:block;margin-top:4px;font-size:10.5px;font-weight:900;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ending-mini span{display:block;margin-top:2px;font:800 8.5px/1 var(--font-mono);color:var(--faint)}
+.ending-mini.is-unlocked span{color:var(--gold)}
+
+.rules{margin:18px 0 0;padding:14px 16px 14px 32px;border-radius:18px;border:1px solid var(--line);background:rgba(4,7,18,.35);color:var(--dim);font-size:12.8px;line-height:1.65}
+.rules li{margin-bottom:4px}
+.rules b{color:var(--ink)}
+.seed-note{margin:14px 2px 0;color:var(--faint);font-size:11.5px;line-height:1.6;word-break:keep-all}
+
+/* ── 게임 HUD ─────────────────────────────────────────────────────────── */
+.hud-card{position:relative;padding:14px;border-radius:22px;border:1.5px solid var(--line);background:linear-gradient(170deg,#182150,#0e1534);box-shadow:0 24px 50px -34px rgba(0,0,0,.9)}
+.hud-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hud-id{display:flex;align-items:center;gap:10px;min-width:0}
+.hud-av{width:54px;height:54px;border-radius:15px;overflow:hidden;border:2px solid rgba(255,255,255,.18);flex:none}
+.hud-av svg{width:100%;height:100%;display:block}
+.hud-id b{display:block;font-family:var(--font-black);font-weight:900;font-size:21px;line-height:1.1;letter-spacing:-.02em}
+.hud-id small{display:block;margin-top:2px;font-size:11px;font-weight:800;color:var(--dim)}
+.hud-pills{display:flex;gap:6px;flex-wrap:wrap}
+.pill{padding:7px 10px;border-radius:999px;border:1px solid var(--line2);background:rgba(4,7,18,.45);font:800 11px/1 var(--font-mono);letter-spacing:.02em;color:var(--ink);white-space:nowrap}
+.pill-day{border-color:rgba(255,216,77,.55);color:var(--gold);background:rgba(255,216,77,.1)}
+.day-progress{height:8px;margin:11px 0 12px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.day-progress i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .4s cubic-bezier(.2,.8,.2,1)}
+
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+@media (min-width:780px){.stat-grid{grid-template-columns:repeat(4,1fr)}}
+.big-stat{padding:9px 10px;border-radius:14px;border:1px solid var(--line);background:rgba(4,7,18,.38)}
+.big-stat .bs-top{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11.5px;font-weight:900;color:var(--dim)}
+.big-stat .bs-top b{font-family:var(--font-mono);font-size:15px;color:var(--ink)}
+.big-stat .bs-bar{height:8px;margin-top:6px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden}
+.big-stat .bs-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--sc1,#35e0ff),var(--sc2,#ffd84d));transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.big-stat .bs-up{font:800 9px/1 var(--font-mono);color:var(--lime);margin-left:4px}
+.big-stat.gain-flash{animation:gainFlash .7s ease}
+@keyframes gainFlash{0%{border-color:var(--lime);box-shadow:0 0 0 3px rgba(141,255,92,.25)}100%{border-color:var(--line);box-shadow:none}}
+
+.res-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.res-chip{display:inline-flex;align-items:center;gap:5px;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:rgba(4,7,18,.4);font-size:11.5px;font-weight:800;color:var(--dim);white-space:nowrap}
+.res-chip b{font-family:var(--font-mono);font-size:13px;color:var(--ink)}
+.res-chip.is-shield{border-color:rgba(141,255,92,.55);background:rgba(141,255,92,.1);color:var(--lime)}
+.res-chip.is-shield b{color:var(--lime)}
+.res-chip.is-low b{color:var(--red)}
+
+.turn-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:18px 2px 10px}
+.turn-head h2{margin:0;font-family:var(--font-black);font-weight:900;font-size:clamp(20px,3.2vw,25px);letter-spacing:-.025em}
+.turn-head span{font-size:12px;font-weight:700;color:var(--dim)}
+
+.action-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (min-width:780px){.action-grid{grid-template-columns:repeat(3,1fr)}}
+.action-card{
+  position:relative; display:flex; flex-direction:column; gap:5px; align-items:flex-start; text-align:left; padding:13px 12px 12px;
+  border-radius:18px; border:1.5px solid var(--line); background:linear-gradient(165deg,var(--panel2),var(--panel));
+  transition:transform .12s ease,border-color .15s ease,box-shadow .15s ease; overflow:hidden;
+}
+.action-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--accent,#35e0ff)}
+.action-card:hover:not(:disabled){transform:translateY(-3px);border-color:rgba(255,216,77,.6);box-shadow:0 20px 36px -26px rgba(0,0,0,.9)}
+.action-card:active:not(:disabled){transform:scale(.985)}
+.action-card:disabled{opacity:.6;cursor:default}
+.action-card .ac-top{display:flex;align-items:center;justify-content:space-between;width:100%;gap:6px}
+.action-card .ac-ico{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:color-mix(in srgb,var(--accent,#35e0ff) 18%,#0b1233);border:1px solid color-mix(in srgb,var(--accent,#35e0ff) 45%,transparent)}
+.action-card .ac-stam{font:800 10.5px/1 var(--font-mono);padding:5px 7px;border-radius:8px;border:1px solid var(--line);background:rgba(4,7,18,.4);color:var(--dim);white-space:nowrap}
+.action-card .ac-stam.is-plus{color:var(--lime);border-color:rgba(141,255,92,.4)}
+.action-card .ac-stam.is-warn{color:var(--red);border-color:rgba(255,91,114,.45);background:rgba(255,91,114,.08)}
+.action-card h3{margin:2px 0 0;font-family:var(--font-black);font-weight:900;font-size:19px;line-height:1.2;letter-spacing:-.02em}
+.action-card p{margin:0;font-size:11.5px;line-height:1.45;color:var(--dim);font-weight:700;word-break:keep-all}
+.action-card .ac-gain{margin-top:3px;display:flex;flex-wrap:wrap;gap:4px}
+.gain-tag{padding:4px 7px;border-radius:7px;background:rgba(255,255,255,.07);border:1px solid var(--line);font-size:10.5px;font-weight:800;color:var(--ink);white-space:nowrap}
+.gain-tag.is-plus{color:var(--lime);border-color:rgba(141,255,92,.35);background:rgba(141,255,92,.08)}
+.gain-tag.is-minus{color:#ffb3bd;border-color:rgba(255,91,114,.35);background:rgba(255,91,114,.08)}
+
+.action-toast{
+  position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:78;
+  max-width:calc(100% - 32px);padding:12px 18px;border-radius:18px;border:1.5px solid rgba(255,216,77,.6);
+  background:linear-gradient(135deg,#1d2858,#221548);color:var(--ink);font-weight:900;font-size:13.5px;
+  box-shadow:0 18px 40px rgba(0,0,0,.6);text-align:center;animation:toastUp .22s ease;
+}
+@keyframes toastUp{from{transform:translate(-50%,14px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+
+/* ── 이벤트 모달 ──────────────────────────────────────────────────────── */
+.modal{position:fixed;inset:0;z-index:85;display:flex;align-items:flex-end;justify-content:center;padding:0}
+@media (min-width:640px){.modal{align-items:center;padding:20px}}
+.modal-backdrop{position:absolute;inset:0;background:rgba(3,5,15,.8);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.modal-card{
+  position:relative; width:min(520px,100%); max-height:92vh; overflow:auto; padding:22px 18px calc(18px + env(safe-area-inset-bottom));
+  border-radius:26px 26px 0 0; border:1.5px solid var(--line2); border-bottom:0;
+  background:linear-gradient(180deg,#1b2658,#101738); box-shadow:0 -24px 70px rgba(0,0,0,.65); animation:sheetUp .24s ease; text-align:center;
+}
+@keyframes sheetUp{from{transform:translateY(26px);opacity:.4}to{transform:none;opacity:1}}
+@media (min-width:640px){.modal-card{border-radius:26px;border-bottom:1.5px solid var(--line2);padding-bottom:22px;max-height:88vh}}
+.event-icon{font-size:52px;line-height:1.1;margin-bottom:4px}
+.event-kicker{margin:0 0 6px;font:800 10.5px/1 var(--font-mono);letter-spacing:.18em;color:var(--gold)}
+.event-title{margin:0 0 8px;font-family:var(--font-black);font-weight:900;font-size:clamp(23px,5.6vw,29px);line-height:1.2;letter-spacing:-.025em;word-break:keep-all}
+.event-desc{margin:0 0 14px;color:var(--dim);font-size:13.5px;line-height:1.65;word-break:keep-all}
+.event-choices{display:flex;flex-direction:column;gap:8px;text-align:left}
+.choice-btn{
+  display:flex;flex-direction:column;gap:3px;width:100%;min-height:56px;padding:11px 13px;border-radius:15px;
+  border:1.5px solid var(--line2);background:rgba(4,7,18,.45);color:var(--ink);transition:transform .1s,border-color .15s,background .15s;
+}
+.choice-btn:hover{border-color:rgba(255,216,77,.6);background:rgba(255,216,77,.08);transform:translateY(-1px)}
+.choice-btn:active{transform:scale(.99)}
+.choice-btn strong{font-size:14px;font-weight:900;letter-spacing:-.01em}
+.choice-btn small{font-size:11px;font-weight:700;color:var(--dim);line-height:1.4}
+.choice-btn.is-shield{border-color:rgba(141,255,92,.55);background:rgba(141,255,92,.1)}
+.choice-btn.is-shield strong{color:var(--lime)}
+.event-outcome{padding-top:4px}
+.event-outcome p{margin:0 0 10px;font-size:14px;line-height:1.65;font-weight:700;color:var(--ink);word-break:keep-all}
+.delta-chips{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-bottom:14px}
+.delta-chip{padding:5px 8px;border-radius:8px;font:800 11px/1.2 var(--font-body);border:1px solid var(--line);background:rgba(255,255,255,.06);white-space:nowrap}
+.delta-chip.is-plus{color:var(--lime);border-color:rgba(141,255,92,.4);background:rgba(141,255,92,.09)}
+.delta-chip.is-minus{color:#ffb3bd;border-color:rgba(255,91,114,.4);background:rgba(255,91,114,.09)}
+.event-outcome .btn{width:100%}
+
+/* ── 결과 화면 ────────────────────────────────────────────────────────── */
+.result{padding-top:18px}
+.ending-card{
+  position:relative; overflow:hidden; padding:20px 16px; border-radius:26px;
+  border:1.5px solid rgba(255,216,77,.5); background:linear-gradient(170deg,#1c2264,#101538 55%,#1d1148);
+  box-shadow:0 30px 70px -40px rgba(255,216,77,.5); text-align:center;
+}
+.ending-card::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(70% 45% at 50% 0%,rgba(255,216,77,.22),transparent 70%)}
+.ending-top{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.ending-tag{padding:5px 9px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid var(--line);font:800 10px/1 var(--font-mono);letter-spacing:.12em;color:var(--gold)}
+.ending-new{padding:5px 9px;border-radius:999px;background:var(--pink);color:#fff;font:900 10px/1 var(--font-body);letter-spacing:.02em}
+.ending-grade{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a1300;font-family:var(--font-black);font-weight:900;font-size:18px}
+.ending-emoji{position:relative;font-size:64px;line-height:1.05;margin:4px 0 2px;filter:drop-shadow(0 8px 18px rgba(255,216,77,.35))}
+.ending-name{position:relative;margin:0;font-family:var(--font-black);font-weight:900;font-size:clamp(34px,8vw,52px);line-height:1.05;letter-spacing:-.04em}
+.ending-sub{position:relative;margin:6px 0 0;font-weight:900;font-size:14px;color:var(--gold)}
+.ending-desc{position:relative;margin:10px auto 0;max-width:460px;color:var(--dim);font-size:13.5px;line-height:1.65;word-break:keep-all}
+.ending-who{position:relative;display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:7px 13px 7px 8px;border-radius:999px;border:1px solid var(--line);background:rgba(4,7,18,.42)}
+.ending-who .ew-av{width:38px;height:38px;border-radius:50%;overflow:hidden;border:1.5px solid rgba(255,255,255,.2)}
+.ending-who .ew-av svg{width:100%;height:100%;display:block}
+.ending-who b{font-weight:900;font-size:13.5px}
+.ending-who span{font-size:11.5px;color:var(--dim);font-weight:700}
+.ending-stats{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:16px auto 0;max-width:470px;text-align:left}
+@media (min-width:640px){.ending-stats{grid-template-columns:repeat(4,1fr)}}
+.ending-stats .es-item{padding:9px 10px;border-radius:13px;border:1px solid var(--line);background:rgba(4,7,18,.4);text-align:center}
+.ending-stats .es-item span{display:block;font-size:10.5px;font-weight:800;color:var(--dim)}
+.ending-stats .es-item b{display:block;margin-top:2px;font-family:var(--font-mono);font-size:19px;color:var(--ink)}
+.ending-res{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:12px}
+.ending-res .er{padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05);font-size:11.5px;font-weight:800;color:var(--dim)}
+.ending-res .er b{color:var(--gold);font-family:var(--font-mono);font-size:13px}
+
+.result-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:9px;margin-top:14px}
+.ending-book{margin-top:16px;padding:15px 13px;border-radius:20px;border:1.5px solid var(--line);background:linear-gradient(170deg,#131c44,#0d1431)}
+.ending-book h3{margin:0 0 4px;font-family:var(--font-black);font-weight:900;font-size:18px;letter-spacing:-.02em}
+.ending-book p{margin:0 0 10px;color:var(--dim);font-size:12px;line-height:1.55}
+.ending-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (min-width:760px){.ending-list{grid-template-columns:repeat(5,1fr)}}
+.ending-item{padding:11px 9px;border-radius:15px;border:1px solid var(--line);background:rgba(4,7,18,.38);text-align:center}
+.ending-item.is-unlocked{border-color:rgba(255,216,77,.55);background:rgba(255,216,77,.08)}
+.ending-item.is-current{border-color:var(--pink);box-shadow:0 0 0 2px rgba(255,77,157,.25)}
+.ending-item .ei-ico{font-size:28px;line-height:1.1}
+.ending-item.is-locked .ei-ico{filter:grayscale(1);opacity:.45}
+.ending-item b{display:block;margin-top:5px;font-weight:900;font-size:12.5px;letter-spacing:-.02em}
+.ending-item span{display:block;margin-top:3px;font:800 9.5px/1.35 var(--font-body);color:var(--faint);word-break:keep-all}
+.ending-item.is-unlocked span{color:var(--gold)}
+.milestone{margin-top:12px;padding:12px 13px;border-radius:15px;border:1px dashed rgba(255,216,77,.45);background:rgba(255,216,77,.06);font-size:12.3px;line-height:1.6;color:var(--dim);font-weight:600;word-break:keep-all}
+.milestone b{color:var(--gold)}
+.share-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:0 14px;border-radius:13px;border:1.5px solid var(--line2);background:rgba(255,255,255,.08);color:var(--ink);font:800 13px/1 var(--font-body);text-decoration:none;flex:1 1 130px}
+.share-btn:hover{background:rgba(255,255,255,.16)}
+.share-btn--x{background:#0f1419;border-color:rgba(255,255,255,.25)}
+.share-btn--fb{background:#1877f2;border-color:#1877f2}
+.share-btn--copy{background:rgba(53,224,255,.12);border-color:rgba(53,224,255,.45);color:#bff3ff}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:99;max-width:calc(100% - 32px);padding:11px 17px;border-radius:999px;background:#f4f6ff;color:#0b1030;font-weight:800;font-size:13px;box-shadow:0 16px 36px rgba(0,0,0,.5);text-align:center}
+.confetti-host{position:relative;overflow:hidden}
+.confetti-bit{position:absolute;top:-8%;z-index:5;pointer-events:none;animation:confettiFall 1.5s ease-in forwards}
+@keyframes confettiFall{0%{transform:translateY(0) rotate(0deg);opacity:0}15%{opacity:1}100%{transform:translateY(320px) rotate(220deg);opacity:0}}
+/* ── 추천 채널 · 광고 슬롯 ─────────────────────────────────────────────── */
+.promo-wrap{margin-top:18px;padding:15px 14px 14px;border-radius:20px;border:1.5px solid var(--line);background:linear-gradient(170deg,#131c44,#0d1431)}
+.promo-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 10px}
+.promo-head strong{font-family:var(--font-black);font-weight:900;font-size:16px;letter-spacing:-.01em}
+.promo-head span{font:800 10px/1 var(--font-mono);letter-spacing:.12em;color:var(--faint)}
+.promo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:9px}
+.promo-card{display:flex;flex-direction:column;gap:4px;padding:13px 12px;border-radius:16px;border:1.5px solid color-mix(in srgb,var(--accent,#ff4d9d) 45%,transparent);background:color-mix(in srgb,var(--accent,#ff4d9d) 10%,#0c1330);text-decoration:none;transition:transform .15s,filter .15s}
+.promo-card:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.promo-badge{align-self:flex-start;display:inline-flex;padding:4px 7px;border-radius:6px;background:color-mix(in srgb,var(--accent,#ff4d9d) 26%,#0b1233);color:var(--accent,#ff4d9d);font:800 9.5px/1 var(--font-mono);letter-spacing:.12em}
+.promo-card strong{font-family:var(--font-black);font-weight:900;font-size:16px;line-height:1.3;letter-spacing:-.01em}
+.promo-card small{font-size:11.5px;line-height:1.45;color:var(--dim);font-weight:600}
+.promo-card em{font-style:normal;font-size:12px;font-weight:900;color:var(--accent,#ff4d9d);margin-top:2px}
+.coupang-box{margin-top:10px;display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:14px;border:1px dashed var(--line2);background:rgba(255,255,255,.035);text-decoration:none}
+.coupang-box.is-live{border-style:solid;border-color:rgba(255,107,0,.55);background:rgba(255,107,0,.1)}
+.coupang-chip{flex:none;padding:5px 7px;border-radius:6px;background:rgba(255,107,0,.85);color:#fff;font:800 9.5px/1 var(--font-mono);letter-spacing:.08em}
+.coupang-box strong{display:block;font-size:12.5px;font-weight:800}
+.coupang-box small{display:block;font-size:11px;color:var(--faint);line-height:1.45}
+.disclosure{margin:8px 2px 0;color:var(--faint);font-size:10.5px;line-height:1.5}
+.ad-slot{margin-top:14px}
+.ad-box{min-height:62px;display:flex;align-items:center;justify-content:center;gap:9px;padding:12px 14px;border-radius:16px;border:1px dashed var(--line2);background:rgba(255,255,255,.03);text-align:center}
+.ad-box.is-live{display:block;padding:0;border:0;background:none}
+.ad-chip{flex:none;padding:5px 7px;border-radius:6px;background:rgba(255,255,255,.1);color:var(--dim);font:800 9.5px/1 var(--font-mono);letter-spacing:.1em}
+.ad-note{font-size:11.5px;color:var(--faint);line-height:1.5}
+.ad-note code{font-family:var(--font-mono);font-size:10.5px;background:rgba(255,255,255,.09);padding:1px 4px;border-radius:4px;color:#cfd6f5}
+@media (min-width:760px){.screen{padding-top:32px}.top-title{font-size:17px}}
+@media (max-width:390px){.action-grid{gap:8px}.ending-grid{gap:5px}.ending-mini b{font-size:9.5px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="back" href="../index.html" aria-label="오루 아케이드로 돌아가기">← 아케이드</a>
+  <span class="top-title">9호 · 아이돌 프로듀싱</span>
+  <div class="top-right">
+    <span class="fab-spacer" aria-hidden="true"></span>
+    <button class="icon-btn" id="muteBtn" type="button" aria-label="소리 끄기" aria-pressed="false">🔊</button>
+  </div>
+</header>
+
+<main class="app" id="app">
+  <!-- ══════════════ 로비 ══════════════ -->
+  <section class="screen lobby" id="lobby">
+    <p class="kicker">GAME 09 · IDOL PRODUCER</p>
+    <h1>30일 아이돌<span>데뷔 프로듀싱</span></h1>
+    <p class="lead">연습생 <b>3명 중 1명</b>을 골라, 30일(10턴) 동안 <b>보컬·댄스·예능·멘탈</b>을 키워 데뷔 무대에 세우세요! 스캔들·악플·방송 섭외 랜덤 이벤트 속에서 당신의 선택이 아이돌의 운명을 바꿉니다.</p>
+
+    <div class="trainee-grid" id="traineeGrid" role="group" aria-label="연습생 선택"></div>
+
+    <div class="lobby-start">
+      <button class="btn btn-gold" id="btnStart" type="button">🎬 프로듀싱 시작하기</button>
+      <p class="hint-txt" id="startHint">먼저 프로듀싱할 연습생을 선택하세요!</p>
+    </div>
+
+    <div class="book-panel">
+      <div class="book-head">
+        <h2>🏆 엔딩 도감</h2>
+        <span id="bookCountLobby">0 / 5</span>
+      </div>
+      <div class="ending-grid" id="endingGridLobby"></div>
+    </div>
+
+    <ul class="rules">
+      <li><b>① 30일 = 10턴!</b> 한 턴에 3일씩 흘러가고, 매 턴 훈련 스케줄 1개를 고릅니다.</li>
+      <li><b>② 4대 스탯</b> 보컬 🎤 · 댄스 💃 · 예능 🎭 · 멘탈 🧠 을 골고루 키우세요. 스태미나가 부족하면 효율이 반토막!</li>
+      <li><b>③ 랜덤 이벤트</b> 스캔들·악플·방송 섭외·CF 제의 등이 찾아옵니다. 선택에 따라 스탯과 팬심이 달라져요.</li>
+      <li><b>④ 데뷔 엔딩 5종</b> 글로벌 슈퍼스타 🌍 · 국민아이돌 🏆 · 무대천재 퍼포머 💃 · 예능캐 🎭 · 망돌 🫠</li>
+      <li><b>⑤ 친구 공유 보상</b> 오른쪽 🎁 버튼으로 공유하면 <b>스캔들 방어권 1회 + 올스탯 +15</b>가 즉시 지급!</li>
+    </ul>
+    <p class="seed-note">모든 기록(엔딩 도감)은 이 기기에만 저장되며 서버로 전송되지 않아요. 등장 연습생은 100% 가상의 오리지널 캐릭터입니다.</p>
+    <div data-promo-host></div>
+  </section>
+
+  <!-- ══════════════ 게임 ══════════════ -->
+  <section class="screen game" id="game" hidden>
+    <div class="hud-card">
+      <div class="hud-top">
+        <div class="hud-id">
+          <div class="hud-av" id="hudAv" aria-hidden="true"></div>
+          <div><b id="hudName">연습생</b><small id="hudRole">포지션</small></div>
+        </div>
+        <div class="hud-pills">
+          <span class="pill pill-day" id="dayLabel">DAY 1 / 30</span>
+          <span class="pill" id="turnLabel">TURN 1 / 10</span>
+        </div>
+      </div>
+      <div class="day-progress" aria-hidden="true"><i id="dayBar"></i></div>
+      <div class="stat-grid" id="statGrid"></div>
+      <div class="res-row">
+        <span class="res-chip" id="chipStamina">⚡ 스태미나 <b>70</b></span>
+        <span class="res-chip" id="chipFans">👥 팬 <b>20</b></span>
+        <span class="res-chip" id="chipRep">💖 평판 <b>40</b></span>
+        <span class="res-chip" id="chipGlobal">🌍 글로벌 <b>10</b></span>
+        <span class="res-chip is-shield" id="chipShield" hidden>🛡 스캔들 방어권 <b>1</b></span>
+      </div>
+    </div>
+
+    <div class="turn-head">
+      <h2 id="turnTitle">오늘의 스케줄을 골라 주세요</h2>
+      <span id="turnHint">10턴 뒤 데뷔 무대가 기다립니다!</span>
+    </div>
+    <div class="action-grid" id="actionGrid"></div>
+    <p class="seed-note">💡 스태미나가 부족한 훈련은 효율 50% + 멘탈 −3! 중간중간 멘탈 케어·휴식으로 컨디션을 챙기세요. (매 턴 야간 회복 +6)</p>
+  </section>
+
+  <!-- ══════════════ 결과 ══════════════ -->
+  <section class="screen result" id="result" hidden>
+    <div class="ending-card confetti-host" id="endingCard"></div>
+    <div class="result-actions" id="resultActions"></div>
+    <div class="share-row" id="resultShareRow"></div>
+    <div class="ending-book">
+      <h3>🏆 엔딩 도감 <span id="bookCountResult" style="font:800 12px/1 var(--font-mono); color:var(--gold)">0 / 5</span></h3>
+      <p>다른 선택과 훈련으로 다른 엔딩을 모아 보세요! 도감은 이 기기에 저장됩니다.</p>
+      <div class="ending-list" id="endingList"></div>
+    </div>
+    <div class="milestone" id="milestone"></div>
+    <div data-promo-host></div>
+    <div class="ad-slot" aria-label="하단 광고 영역">
+      <div class="ad-box" data-ad-box="bottom">
+        <span class="ad-chip">AD</span>
+        <span class="ad-note"><code>config.js</code>의 <code>adsense.bottomSlot</code>에 광고 단위 ID를 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+    <canvas id="resultCanvas" width="1080" height="1350" hidden></canvas>
+  </section>
+</main>
+
+<!-- 랜덤 이벤트 모달 -->
+<div class="modal" id="eventModal" hidden>
+  <div class="modal-backdrop"></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="eventTitle">
+    <div class="event-icon" id="eventIcon" aria-hidden="true">📺</div>
+    <p class="event-kicker" id="eventKicker">RANDOM EVENT</p>
+    <h2 class="event-title" id="eventTitle">이벤트</h2>
+    <p class="event-desc" id="eventDesc"></p>
+    <div class="event-choices" id="eventChoices"></div>
+    <div class="event-outcome" id="eventOutcome" hidden>
+      <p id="outcomeText"></p>
+      <div class="delta-chips" id="outcomeDeltas"></div>
+      <button class="btn btn-gold" id="btnOutcomeContinue" type="button">계속하기 →</button>
+    </div>
+  </div>
+</div>
+
+<div class="action-toast" id="actionToast" role="status" aria-live="polite" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<style>
+/* 상단바 오른쪽에 공유 보상 버튼을 작은 아이콘으로 통합 (다른 게임과 동일) */
+#osr-fab{top:calc(6px + env(safe-area-inset-top)) !important;right:54px !important;transform:none !important;width:42px !important;height:42px;min-height:0 !important;padding:0 !important;border-radius:50% !important;border:1.5px solid rgba(255,216,77,.65) !important;gap:0 !important;font-size:0 !important;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+#osr-fab .osr-fab-ico{font-size:19px !important}
+#osr-fab .osr-fab-txt{display:none !important}
+#osr-fab:active{transform:scale(.96) !important}
+@media (max-width:380px){#osr-fab{right:50px !important;width:38px !important;height:38px;top:calc(8px + env(safe-area-inset-top)) !important}}
+</style>
+
+<script src="../config.js"></script>
+<script src="./share-reward.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (id) { return document.getElementById(id); };
+  var lobby = $('lobby'), game = $('game'), resultScreen = $('result');
+  var eventModal = $('eventModal');
+  var actionToast = $('actionToast'), actionToastTimer = 0;
+  var toastEl = $('toast'), toastTimer = 0;
+
+  /* ════════════════════════════════════════════════════════════════════
+     0) 공용 유틸·효과음
+     ════════════════════════════════════════════════════════════════════ */
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function clamp(n, lo, hi) { return Math.max(lo, Math.min(hi, n)); }
+  function randomInt(n) {
+    n = Math.floor(n);
+    if (n <= 1) return 0;
+    var limit = Math.floor(4294967296 / n) * n;
+    try {
+      var a = new Uint32Array(1);
+      var c = window.crypto || window.msCrypto;
+      var guard = 0;
+      do { c.getRandomValues(a); guard++; } while (a[0] >= limit && guard < 100);
+      return a[0] % n;
+    } catch (e) { return Math.floor(Math.random() * n); }
+  }
+  function randRange(min, max) { return min + randomInt(max - min + 1); }
+  function showToast(msg, ms) {
+    toastEl.textContent = msg; toastEl.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.hidden = true; }, ms || 2800);
+  }
+  function showActionToast(html, ms) {
+    actionToast.innerHTML = html; actionToast.hidden = false;
+    clearTimeout(actionToastTimer);
+    actionToastTimer = setTimeout(function () { actionToast.hidden = true; }, ms || 1500);
+  }
+
+  var muted = false, actx = null;
+  function audioCtx() {
+    if (muted) return null;
+    try {
+      var C = window.AudioContext || window.webkitAudioContext;
+      if (!C) return null;
+      if (!actx) actx = new C();
+      if (actx.state === 'suspended') actx.resume().catch(function () {});
+      return actx;
+    } catch (e) { return null; }
+  }
+  function beep(freq, dur, type, delay, gain) {
+    var c = audioCtx(); if (!c) return;
+    try {
+      var t0 = c.currentTime + (delay || 0);
+      var o = c.createOscillator(), g = c.createGain();
+      o.type = type || 'sine';
+      o.frequency.setValueAtTime(freq || 440, t0);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(gain == null ? 0.06 : gain, t0 + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + (dur || 0.1));
+      o.connect(g); g.connect(c.destination);
+      o.start(t0); o.stop(t0 + (dur || 0.1) + 0.03);
+    } catch (e) {}
+  }
+  function sfx(kind) {
+    if (kind === 'pick') { beep(660, 0.08, 'triangle', 0, 0.06); beep(880, 0.1, 'triangle', 0.07, 0.05); }
+    else if (kind === 'event') { beep(392, 0.12, 'square', 0, 0.045); beep(523, 0.14, 'square', 0.11, 0.05); }
+    else if (kind === 'good') { beep(523, 0.1, 'triangle', 0, 0.06); beep(784, 0.16, 'triangle', 0.09, 0.06); }
+    else if (kind === 'bad') { beep(200, 0.18, 'sawtooth', 0, 0.05); }
+    else if (kind === 'win') { [523, 659, 784, 1046].forEach(function (f, i) { beep(f, 0.2, 'triangle', i * 0.1, 0.07); }); }
+  }
+  $('muteBtn').addEventListener('click', function () {
+    muted = !muted;
+    this.textContent = muted ? '🔇' : '🔊';
+    this.setAttribute('aria-label', muted ? '소리 켜기' : '소리 끄기');
+    this.setAttribute('aria-pressed', muted ? 'true' : 'false');
+  });
+
+  /* ════════════════════════════════════════════════════════════════════
+     1) 가상 연습생 3인 + SVG 아바타 (idol-vote와 같은 가상 세계관)
+     ════════════════════════════════════════════════════════════════════ */
+  var TRAINEES = {
+    ian: {
+      id: 'ian', name: '강이안', age: '20세', role: '메인보컬 지망', tag: 'TRAINEE A · VOCAL',
+      quote: '“고음은 자신 있어요! 근데 카메라 앞에만 서면… 말문이 막혀요.”',
+      stats: { vocal: 42, dance: 22, variety: 16, mental: 30 },
+      c1: '#a35a00', c2: '#ffe27a', skin: '#f7d6c0', hair: 'wolf', hairColor: '#2b1f16', eye: '#7a4a12', acc: 'headphones', outfit: '#2a1a4f'
+    },
+    sion: {
+      id: 'sion', name: '백시온', age: '19세', role: '퍼포먼스 지망', tag: 'TRAINEE B · DANCE',
+      quote: '“박자만 들리면 몸이 먼저 움직여요. 무대가 제일 편해요.”',
+      stats: { vocal: 22, dance: 42, variety: 18, mental: 28 },
+      c1: '#0a6c88', c2: '#7df9ff', skin: '#f2c9ac', hair: 'comma', hairColor: '#191a2e', eye: '#0e5a6e', acc: 'earring', outfit: '#0f2740'
+    },
+    arin: {
+      id: 'arin', name: '송아린', age: '18세', role: '예능·친화력 지망', tag: 'TRAINEE C · VARIETY',
+      quote: '“…팬분들만 있으면 어디든 갈 수 있어요! 말은 제가 할게요.”',
+      stats: { vocal: 26, dance: 26, variety: 40, mental: 32 },
+      c1: '#c23a7c', c2: '#ffd0ea', skin: '#fce3d3', hair: 'buns', hairColor: '#3a1f2e', eye: '#8a2a5a', acc: 'flower', outfit: '#4a1a3a'
+    }
+  };
+  var TRAINEE_ORDER = ['ian', 'sion', 'arin'];
+
+  function hairBack(t, c) {
+    var h = c.hairColor;
+    if (t === 'long') return '<path d="M29 52c0-22 13-35 31-35s31 13 31 35v38c0 7-5 11-11 11H40c-6 0-11-4-11-11z" fill="' + h + '"/>';
+    if (t === 'wavy') return '<path d="M29 52c0-22 13-35 31-35s31 13 31 35v32c0 9-9 16-17 16-7 0-8-7-14-7s-7 7-14 7c-8 0-17-7-17-16z" fill="' + h + '"/>';
+    if (t === 'hime') return '<path d="M31 50c0-21 13-33 29-33s29 12 29 33v36l-8 2V54H39v34l-8-2z" fill="' + h + '"/>';
+    if (t === 'bob' || t === 'shortF') return '<path d="M31 52c0-21 13-33 29-33s29 12 29 33v16c0 10-8 16-13 16H44c-5 0-13-6-13-16z" fill="' + h + '"/>';
+    if (t === 'pony') return '<path d="M84 36c14 2 23 16 21 34-2 15-11 28-22 32-1-11 4-21 2-32-2-12-6-22-1-34z" fill="' + h + '"/>';
+    return '';
+  }
+  function hairFront(t, c) {
+    var h = c.hairColor;
+    var shine = '<path d="M44 39c5-6 11-9 18-9" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2.6" stroke-linecap="round"/>';
+    if (t === 'comma') {
+      return '<path d="M34 55c0-20 12-32 27-32 15 0 26 12 26 30-3-8-8-13-15-15-4 6-11 9-19 9-7 0-13 2-19 8z" fill="' + h + '"/>' +
+        '<path d="M61 32c11 1 19 8 21 19-4-8-11-13-20-13-6 0-10 3-15 6 3-7 8-12 14-12z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'wolf') {
+      return '<path d="M33 51c2-19 13-29 28-29 15 0 26 12 26 30-4-8-9-13-16-15-4 5-9 8-15 9-4 6-9 9-15 10l-6 14c-3-7-4-13-2-19z" fill="' + h + '"/>' +
+        '<path d="M36 56c-4 9-4 17-2 25l7-2c-3-8-2-15 1-21zM84 56c4 9 4 17 2 25l-7-2c3-8 2-15-1-21z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'bob' || t === 'shortF') {
+      var len = t === 'bob' ? 28 : 20;
+      return '<path d="M33 52c0-20 12-31 27-31s27 11 27 31v10c-4-2-6-6-6-12 0-6-1-10-3-14-5 5-11 7-18 7s-13-2-18-7c-2 4-3 8-3 14 0 6-2 10-6 12z" fill="' + h + '"/>' +
+        '<path d="M33 52c-1 ' + (len - 4) + ' 0 ' + len + ' 3 ' + (len + 2) + 'l7-2c-3-8-4-17-4-26zM87 52c1 ' + (len - 4) + ' 0 ' + len + ' -3 ' + (len + 2) + 'l-7-2c3-8 4-17 4-26z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'long') {
+      return '<path d="M33 52c1-18 13-30 27-30s26 12 27 30c-3-5-6-9-10-12-5 5-11 8-17 8s-12-3-17-8c-4 3-7 7-10 12z" fill="' + h + '"/>' +
+        '<path d="M33 50c-2 12-2 25 0 38l8-1c-2-12-2-25 0-37zM87 50c2 12 2 25 0 38l-8-1c2-12 2-25 0-37z" fill="' + h + '"/>' + shine;
+    }
+    if (t === 'pony') {
+      return '<path d="M34 52c1-18 12-30 26-30s25 12 26 30c-3-6-7-10-11-13-4 5-10 8-16 8-5 0-10-2-14-6-3 4-8 7-11 11z" fill="' + h + '"/>' +
+        '<circle cx="85" cy="33" r="6.5" fill="' + h + '"/><circle cx="85" cy="33" r="2.4" fill="' + c.c2 + '"/>' + shine;
+    }
+    if (t === 'buns') {
+      return '<circle cx="35" cy="30" r="10" fill="' + h + '"/><circle cx="85" cy="30" r="10" fill="' + h + '"/>' +
+        '<path d="M36 54c1-18 11-28 24-28s23 10 24 28c-3-5-7-9-11-12-4 4-8 6-13 6s-9-2-13-6c-4 3-8 7-11 12z" fill="' + h + '"/>' +
+        '<circle cx="32" cy="28" r="2.6" fill="' + c.c2 + '"/><circle cx="88" cy="28" r="2.6" fill="' + c.c2 + '"/>' + shine;
+    }
+    return shine;
+  }
+  function accSVG(acc, c) {
+    var out = '';
+    if (acc === 'earring') out += '<path d="M88 66l1.6 3.4 3.4 1.6-3.4 1.6-1.6 3.4-1.6-3.4-3.4-1.6 3.4-1.6z" fill="#ffd84d" stroke="#8a6200" stroke-width=".8"/>';
+    if (acc === 'star') out += '<path d="M98 20l2.6 6.2 6.2 2.6-6.2 2.6L98 37.6l-2.6-6.2L89.2 28.8l6.2-2.6z" fill="' + c.c2 + '" stroke="#fff" stroke-width="1" stroke-opacity=".6"/>';
+    if (acc === 'flower') out += '<g transform="translate(34 40)"><circle r="5" fill="#fff"/><circle cx="5" cy="0" r="4.6" fill="' + c.c2 + '"/><circle cx="-5" cy="0" r="4.6" fill="' + c.c2 + '"/><circle cx="0" cy="5" r="4.6" fill="' + c.c2 + '"/><circle cx="0" cy="-5" r="4.6" fill="' + c.c2 + '"/><circle r="2.6" fill="#ffd84d"/></g>';
+    if (acc === 'headphones') out += '<path d="M28 54c0-21 14-34 32-34s32 13 32 34" fill="none" stroke="#f4f6ff" stroke-width="4.2" stroke-linecap="round" opacity=".9"/><rect x="21" y="50" width="12" height="20" rx="6" fill="' + c.c2 + '" stroke="#f4f6ff" stroke-width="1.5"/><rect x="87" y="50" width="12" height="20" rx="6" fill="' + c.c2 + '" stroke="#f4f6ff" stroke-width="1.5"/>';
+    return out;
+  }
+  function avatarSVG(c) {
+    var id = 'av-' + c.id;
+    return '<svg viewBox="0 0 120 120" role="img" aria-label="' + esc(c.name) + ' 연습생 일러스트" xmlns="http://www.w3.org/2000/svg">' +
+      '<defs>' +
+        '<linearGradient id="bg-' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + c.c1 + '"/><stop offset="1" stop-color="' + c.c2 + '"/></linearGradient>' +
+        '<radialGradient id="sp-' + id + '" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>' +
+      '</defs>' +
+      '<rect width="120" height="120" fill="url(#bg-' + id + ')"/>' +
+      '<circle cx="60" cy="46" r="46" fill="url(#sp-' + id + ')"/>' +
+      '<circle cx="16" cy="20" r="2.6" fill="#fff" opacity=".7"/><circle cx="104" cy="90" r="3" fill="#fff" opacity=".55"/><path d="M100 16l2 4.6 4.6 2-4.6 2-2 4.6-2-4.6-4.6-2 4.6-2z" fill="#fff" opacity=".8"/>' +
+      hairBack(c.hair, c) +
+      '<path d="M12 120c3-21 21-32 48-32s45 11 48 32z" fill="' + c.outfit + '"/>' +
+      '<path d="M49 92l11 13 11-13" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>' +
+      '<path d="M40 100h40" stroke="' + c.c2 + '" stroke-width="2.2" stroke-opacity=".55" stroke-linecap="round"/>' +
+      '<rect x="51" y="76" width="18" height="18" rx="7" fill="' + c.skin + '"/>' +
+      '<ellipse cx="34" cy="59" rx="4" ry="6" fill="' + c.skin + '"/><ellipse cx="86" cy="59" rx="4" ry="6" fill="' + c.skin + '"/>' +
+      '<ellipse cx="60" cy="58" rx="24" ry="27" fill="' + c.skin + '"/>' +
+      '<path d="M37 72c4 9 12 14 23 14s19-5 23-14c-4 8-12 12-23 12s-19-4-23-12z" fill="#000" opacity=".07"/>' +
+      hairFront(c.hair, c) +
+      '<path d="M43 54.5c3-2 8-2 11 .3" fill="none" stroke="' + c.hairColor + '" stroke-width="2.2" stroke-linecap="round"/>' +
+      '<path d="M66 54.8c3-2.3 8-2.3 11-.3" fill="none" stroke="' + c.hairColor + '" stroke-width="2.2" stroke-linecap="round"/>' +
+      '<ellipse cx="50" cy="61" rx="5.4" ry="5" fill="#fff"/><ellipse cx="70" cy="61" rx="5.4" ry="5" fill="#fff"/>' +
+      '<circle cx="50.6" cy="61.4" r="3.3" fill="' + c.eye + '"/><circle cx="70.6" cy="61.4" r="3.3" fill="' + c.eye + '"/>' +
+      '<circle cx="51.8" cy="60.2" r="1.15" fill="#fff"/><circle cx="71.8" cy="60.2" r="1.15" fill="#fff"/>' +
+      '<path d="M44.5 55.2c3.5-1.2 7.5-1 11 .7M64.5 55.9c3.5-1.7 7.5-1.9 11-.7" fill="none" stroke="#1a1a2e" stroke-width="1.9" stroke-linecap="round"/>' +
+      '<path d="M59 66.5c1.2 1.4 2.6 1.4 3.6 0" fill="none" stroke="#c98a74" stroke-width="1.5" stroke-linecap="round"/>' +
+      '<ellipse cx="42.5" cy="69" rx="5" ry="2.5" fill="#ff7aa2" opacity=".3"/><ellipse cx="77.5" cy="69" rx="5" ry="2.5" fill="#ff7aa2" opacity=".3"/>' +
+      '<path d="M54.5 75q5.5 5 11 0" fill="none" stroke="#a2404b" stroke-width="2.2" stroke-linecap="round"/>' +
+      accSVG(c.acc, c) +
+    '</svg>';
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     2) 엔딩 정의 · 도감 저장
+     ════════════════════════════════════════════════════════════════════ */
+  var ENDINGS = [
+    { id: 'global', icon: '🌍', name: '글로벌 슈퍼스타', grade: 'S', sub: '월드투어 · 빌보드 1위',
+      desc: '전 세계가 당신의 아이돌을 노래해요! 데뷔하자마자 월드투어 전석 매진, 해외 차트 1위를 휩쓸었어요.',
+      hint: '글로벌 65+ · 팬 165+ · 평판 55+ · 4스탯 합 220+' },
+    { id: 'national', icon: '🏆', name: '국민아이돌', grade: 'A', sub: '대한민국 1순위 · CF 퀸',
+      desc: '대한민국 모든 거실에 당신의 무대가 흐릅니다. 예능·광고 섭외 0순위, 국민 아이돌 탄생!',
+      hint: '4스탯 합 245+ · 평판 58+ · 팬 115+' },
+    { id: 'performer', icon: '💃', name: '무대천재 퍼포머', grade: 'A', sub: '직캠 역주행 · 무대 지배',
+      desc: '직캠 하나로 역주행을 일으키는 무대 천재! 무대에 서기만 하면 공기가 바뀝니다.',
+      hint: '보컬+댄스 125+ · 평판 40+' },
+    { id: 'variety', icon: '🎭', name: '예능캐', grade: 'B', sub: '예능국 대표 아들·딸',
+      desc: '무대보다 예능에서 더 빛나는 4차원 매력! 방송만 나가면 실시간 검색어에 오릅니다.',
+      hint: '예능 70+ · 4스탯 합 205+' },
+    { id: 'fail', icon: '🫠', name: '망돌', grade: 'D', sub: '팬카페 회원 12명',
+      desc: '데뷔는 했지만… 팬카페 회원 12명. 그래도 포기하지 마세요, 다음 생엔 꼭 스타가 될 거예요!',
+      hint: '4스탯 합 200 미만 또는 평판 30 미만' }
+  ];
+  var ENDING_BY_ID = {}; ENDINGS.forEach(function (e) { ENDING_BY_ID[e.id] = e; });
+  var COLLECTION_KEY = 'oroo_idol_producer_endings_v1';
+
+  function loadUnlocked() {
+    try {
+      var raw = localStorage.getItem(COLLECTION_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(arr)) arr = [];
+      return arr.filter(function (id) { return !!ENDING_BY_ID[id]; });
+    } catch (e) { return []; }
+  }
+  function saveUnlocked(arr) {
+    try { localStorage.setItem(COLLECTION_KEY, JSON.stringify(arr)); } catch (e) {}
+  }
+
+  function evaluateEnding(st) {
+    var ss = (st && st.stats) ? st.stats : st;
+    var total = ss.vocal + ss.dance + ss.variety + ss.mental;
+    if (total < 200 || st.rep < 30) return 'fail';
+    if (total >= 220 && st.global >= 65 && st.fans >= 165 && st.rep >= 55) return 'global';
+    if (total >= 245 && st.rep >= 58 && st.fans >= 115) return 'national';
+    if (ss.variety >= 70 && total >= 205) return 'variety';
+    if (ss.vocal + ss.dance >= 125 && st.rep >= 40) return 'performer';
+    return 'fail';
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     3) 게임 상태 · 스케줄 · 이벤트 데이터
+     ════════════════════════════════════════════════════════════════════ */
+  var STAT_META = [
+    { key: 'vocal', label: '보컬', icon: '🎤', c1: '#ffd84d', c2: '#ff9f43' },
+    { key: 'dance', label: '댄스', icon: '💃', c1: '#ff4d9d', c2: '#ff8fc7' },
+    { key: 'variety', label: '예능', icon: '🎭', c1: '#b388ff', c2: '#6ee7ff' },
+    { key: 'mental', label: '멘탈', icon: '🧠', c1: '#8dff5c', c2: '#35e0ff' }
+  ];
+  var STAT_LABEL = { vocal: '🎤 보컬', dance: '💃 댄스', variety: '🎭 예능', mental: '🧠 멘탈', stamina: '⚡ 스태미나', fans: '👥 팬', rep: '💖 평판', global: '🌍 글로벌', shield: '🛡 방어권' };
+
+  var ACTIONS = [
+    { id: 'vocal', icon: '🎤', name: '보컬 트레이닝', desc: '고음·발성 집중 레슨', stamina: -15, stat: 'vocal', gain: [11, 15], bonus: { rep: 1 }, accent: '#ffd84d' },
+    { id: 'dance', icon: '💃', name: '댄스 연습', desc: '칼군무 완성까지 반복 연습', stamina: -15, stat: 'dance', gain: [11, 15], accent: '#ff4d9d' },
+    { id: 'variety', icon: '🎭', name: '예능 특강', desc: '순발력·입담·리액션 레슨', stamina: -12, stat: 'variety', gain: [11, 15], bonus: { rep: 2 }, accent: '#b388ff' },
+    { id: 'care', icon: '🧠', name: '멘탈 케어', desc: '마음 충전 + 스태미나 회복', stamina: 18, stat: 'mental', gain: [10, 14], accent: '#8dff5c' },
+    { id: 'global', icon: '🌐', name: '글로벌 숏폼', desc: '해외 팬심 공략 숏폼 업로드', stamina: -12, global: [10, 15], fans: [12, 20], accent: '#35e0ff' },
+    { id: 'rest', icon: '😴', name: '푹 쉬기', desc: '스태미나 +35 · 멘탈 소폭 회복', stamina: 35, stat: 'mental', gain: [4, 7], accent: '#a9b2d6' }
+  ];
+
+  var EVENTS = [
+    { id: 'broadcast', icon: '📺', title: '인기 예능 섭외가 왔다!', desc: '데뷔 전 특집으로 인기 예능에 출연할 기회가 생겼어요. 어떻게 할까요?',
+      choices: [
+        { label: '출연한다! 예능감을 보여주자', sub: '🎭 예능 +12 · 💖 평판 +5 · 👥 팬 +20 · ⚡ −15', apply: { variety: 12, rep: 5, fans: 20, stamina: -15 }, result: '예능감을 뽐내며 실시간 검색어에 올랐어요! “이 신인 뭐야?” 댓글이 쏟아졌습니다.' },
+        { label: '연습에 집중한다', sub: '🎤 보컬 +6 · 💃 댄스 +6', apply: { vocal: 6, dance: 6 }, result: '무대 완성도를 높이는 데 집중했어요. 실력이 한 뼘 자랐어요!' }
+      ] },
+    { id: 'scandal', icon: '🔥', title: '열애설 루머가 터졌다!', desc: '익명 커뮤니티에 열애설이 올라왔어요. 데뷔를 앞둔 지금, 어떻게 대응할까요?',
+      choices: [
+        { label: '소속사 공식 입장문 발표', sub: '💖 평판 +4 · 🧠 멘탈 −5 · 👥 팬 −5', apply: { rep: 4, mental: -5, fans: -5 }, result: '침착하게 해명했어요. 평판은 지켰지만 마음은 조금 지쳤습니다.' },
+        { label: '무시하고 연습에 집중', sub: '💖 평판 −8 · 🧠 멘탈 −6 · 🎤 보컬 +4 · 💃 댄스 +4', apply: { rep: -8, mental: -6, vocal: 4, dance: 4 }, result: '루머가 커졌지만, 실력으로 증명하겠다는 각오로 연습실을 불태웠어요.' },
+        { label: '🛡 스캔들 방어권 사용!', sub: '공유 보상 방어권 소모 · 💖 평판 +3 · 👥 팬 +10', shield: true, apply: { rep: 3, fans: 10 }, result: '방어권으로 스캔들을 깔끔하게 막아냈어요! 오히려 팬들이 결속됐습니다.' }
+      ] },
+    { id: 'malicious', icon: '😡', title: '악플러가 등장했다', desc: '연습 영상 댓글창에 악플이 쏟아지고 있어요.',
+      choices: [
+        { label: '정면 돌파! 댓글 공개 반박', sub: '🧠 멘탈 +6 · 💖 평판 +3 · 👥 팬 +5', apply: { mental: 6, rep: 3, fans: 5 }, result: '당당한 태도에 오히려 팬들이 늘었어요. “이 정도 멘탈이면 데뷔해도 되겠다!”' },
+        { label: '핸드폰 끄고 연습만 한다', sub: '🧠 멘탈 −4 · 🎤 보컬 +5 · 💃 댄스 +5', apply: { mental: -4, vocal: 5, dance: 5 }, result: '속상했지만 연습실에서 한층 더 단단해졌습니다.' },
+        { label: '팬들에게 솔직하게 고백', sub: '👥 팬 +15 · 💖 평판 +2 · 🧠 멘탈 −2', apply: { fans: 15, rep: 2, mental: -2 }, result: '솔직한 글에 팬들이 “우리가 지켜줄게요”라고 답했어요.' }
+      ] },
+    { id: 'fancam', icon: '🎥', title: '직캠이 알고리즘을 탔다!', desc: '연습실 직캠이 SNS에서 빠르게 퍼지고 있어요. 지금이 기회!',
+      choices: [
+        { label: '댄스 챌린지 영상 올리기', sub: '💃 댄스 +8 · 👥 팬 +22', apply: { dance: 8, fans: 22 }, result: '댄스 챌린지가 유행하며 팬이 급증했어요!' },
+        { label: '보컬 라이브 영상 올리기', sub: '🎤 보컬 +8 · 👥 팬 +18 · 💖 평판 +3', apply: { vocal: 8, fans: 18, rep: 3 }, result: '라이브 실력에 “이게 신인이라고?” 감탄 댓글이 쏟아졌어요.' }
+      ] },
+    { id: 'ceo', icon: '🏢', title: '대표님의 특별 과외', desc: '대표가 가장 약한 부분을 보완하는 밀착 과외를 제안했어요.',
+      choices: [
+        { label: '과외 받는다 (가장 약한 스탯 +14)', sub: '가장 낮은 스탯 +14 · 💖 평판 +2 · ⚡ −15', apply: { weakest: 14, rep: 2, stamina: -15 }, result: '약점을 집중 보완했어요. 부족한 부분이 쑥 올라갔습니다!' },
+        { label: '정중히 거절하고 휴식', sub: '⚡ +15 · 🧠 멘탈 +4', apply: { stamina: 15, mental: 4 }, result: '충분한 휴식으로 컨디션을 회복했어요.' }
+      ] },
+    { id: 'fansign', icon: '💌', title: '깜짝 팬사인회', desc: '소규모 팬사인회가 열렸어요. 팬들과 짧지만 소중한 시간!',
+      choices: [
+        { label: '성심껏 팬 서비스하기', sub: '👥 팬 +25 · 💖 평판 +4 · ⚡ −12', apply: { fans: 25, rep: 4, stamina: -12 }, result: '눈맞춤·사인·하트까지! 팬들이 감동해서 후기를 쏟아냈어요.' },
+        { label: '짧게 마치고 체력 관리', sub: '⚡ +12 · 👥 팬 +5', apply: { stamina: 12, fans: 5 }, result: '아쉽지만 다음을 위한 체력 관리에 집중했어요.' }
+      ] },
+    { id: 'conflict', icon: '💢', title: '합숙소에서 의견 충돌', desc: '같은 팀 연습생과 합숙소 청소·연습 시간 때문에 갈등이 생겼어요.',
+      choices: [
+        { label: '차분하게 대화로 푼다', sub: '🧠 멘탈 +6 · 💖 평판 +3', apply: { mental: 6, rep: 3 }, result: '솔직하게 대화하고 서로를 이해했어요. 팀워크가 더 좋아졌습니다!' },
+        { label: '그냥 무시하고 연습한다', sub: '🧠 멘탈 −5 · 💃 댄스 +5', apply: { mental: -5, dance: 5 }, result: '묘한 기류가 남았지만, 연습량은 확실히 늘었어요.' }
+      ] },
+    { id: 'throat', icon: '🤧', title: '목이 칼칼하고 몸이 무겁다', desc: '데뷔가 다가오는데 감기 기운이 수상해요.',
+      choices: [
+        { label: '병원 가서 푹 쉬기', sub: '⚡ +20 · 🧠 멘탈 +3 · 🎤 보컬 −2', apply: { stamina: 20, mental: 3, vocal: -2 }, result: '일찍 쉬어서 컨디션을 지켰어요. 큰일 날 뻔했네요!' },
+        { label: '약 먹고 강행한다', sub: '🎤 보컬 +5 · 🧠 멘탈 −4 · ⚡ −8', apply: { vocal: 5, mental: -4, stamina: -8 }, result: '연습은 했지만 몸이 더 무거워졌어요… 무리는 금물!' }
+      ] },
+    { id: 'cf', icon: '💼', title: 'CF 모델 제의가 들어왔다', desc: '생활용품 브랜드에서 광고 모델 제의가 왔어요.',
+      choices: [
+        { label: '수락한다!', sub: '💖 평판 +6 · 👥 팬 +12 · 🎭 예능 +3', apply: { rep: 6, fans: 12, variety: 3 }, result: '광고가 방영되며 얼굴이 알려지기 시작했어요.' },
+        { label: '거절하고 연습에 집중', sub: '🎤 보컬 +5 · 💃 댄스 +5', apply: { vocal: 5, dance: 5 }, result: '지금은 실력에 집중할 때! 묵묵히 기본기를 다졌어요.' }
+      ] },
+    { id: 'senior', icon: '🌟', title: '선배 아이돌의 조언', desc: '방송국에서 만난 선배 아이돌이 따뜻한 조언을 건넸어요.',
+      choices: [
+        { label: '조언을 경청한다', sub: '🧠 멘탈 +8 · 💖 평판 +2', apply: { mental: 8, rep: 2 }, result: '“무대는 즐기는 사람이 이긴다”는 말이 가슴에 남았어요.' },
+        { label: '댄스 팁을 부탁한다', sub: '💃 댄스 +8 · 👥 팬 +4', apply: { dance: 8, fans: 4 }, result: '선배의 포인트를 하나 배워 안무가 한층 선명해졌어요.' }
+      ] },
+    { id: 'international', icon: '🌍', title: '해외 팬덤이 반응한다!', desc: '해외 팬 계정에 직캠이 공유되며 댓글이 터졌어요.',
+      choices: [
+        { label: '글로벌 숏폼 채널 개설', sub: '🌍 글로벌 +16 · 👥 팬 +12 · ⚡ −8', apply: { global: 16, fans: 12, stamina: -8 }, result: '해외 팬들과 직접 소통을 시작했어요! 글로벌 지수가 쑥 올랐습니다.' },
+        { label: '국내 활동에 집중', sub: '💖 평판 +3 · 🎤 보컬 +4', apply: { rep: 3, vocal: 4 }, result: '국내 무대를 단단히 다졌어요.' }
+      ] },
+    { id: 'rival', icon: '⚔️', title: '라이벌 신인 등장', desc: '동시기 데뷔하는 라이벌 그룹이 화제의 중심에 섰어요.',
+      choices: [
+        { label: '무대 영상으로 맞불!', sub: '💃 댄스 +7 · 👥 팬 +10 · ⚡ −8', apply: { dance: 7, fans: 10, stamina: -8 }, result: '결정적 직캠이 공개되며 “라이벌 구도”로 화제가 됐어요.' },
+        { label: '묵묵히 실력을 갈고닦는다', sub: '🎤 보컬 +5 · 💃 댄스 +5 · 🧠 멘탈 +3', apply: { vocal: 5, dance: 5, mental: 3 }, result: '흔들리지 않고 연습에 몰입했어요.' }
+      ] },
+    { id: 'sponsor', icon: '💎', title: '명품 브랜드 러브콜', desc: '명품 브랜드가 화보 촬영을 제안했어요.',
+      choices: [
+        { label: '화보 촬영 수락', sub: '💖 평판 +5 · 👥 팬 +10 · 🌍 글로벌 +4', apply: { rep: 5, fans: 10, global: 4 }, result: '고급스러운 화보가 공개되며 이미지가 한층 올라갔어요.' },
+        { label: '패스하고 컨디션 관리', sub: '⚡ +10 · 🧠 멘탈 +3', apply: { stamina: 10, mental: 3 }, result: '쉬어가며 컨디션을 정비했어요.' }
+      ] }
+  ];
+
+  var state = null;
+  var busy = false;
+  var selectedTrainee = null;
+  var pendingShareBonus = false;
+  var lastEnding = null;
+  var lastUnlockedNew = false;
+
+  /* ════════════════════════════════════════════════════════════════════
+     4) 로비 렌더
+     ════════════════════════════════════════════════════════════════════ */
+  function miniStatsHTML(t) {
+    return STAT_META.map(function (m) {
+      var v = t.stats[m.key];
+      return '<div class="mini-stat"><span>' + m.icon + ' ' + m.label + '</span><span class="ms-bar"><i style="width:' + v + '%"></i></span><b>' + v + '</b></div>';
+    }).join('');
+  }
+  function renderLobby() {
+    var grid = $('traineeGrid');
+    grid.innerHTML = TRAINEE_ORDER.map(function (id) {
+      var t = TRAINEES[id];
+      var sel = selectedTrainee === id;
+      return '<button class="trainee-card' + (sel ? ' is-selected' : '') + '" type="button" data-trainee="' + id + '" aria-pressed="' + (sel ? 'true' : 'false') + '" style="--c1:' + t.c1 + ';--c2:' + t.c2 + '">' +
+        '<span class="tc-check" aria-hidden="true">✓</span>' +
+        '<span class="tc-art">' + avatarSVG(t) + '</span>' +
+        '<span class="tc-body">' +
+          '<span class="tc-tag">' + esc(t.tag) + '</span>' +
+          '<span class="tc-name">' + esc(t.name) + ' <small>' + esc(t.age) + ' · ' + esc(t.role) + '</small></span>' +
+          '<span class="tc-quote">' + esc(t.quote) + '</span>' +
+          '<span class="tc-stats">' + miniStatsHTML(t) + '</span>' +
+        '</span>' +
+      '</button>';
+    }).join('');
+    grid.querySelectorAll('[data-trainee]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        selectedTrainee = btn.getAttribute('data-trainee');
+        renderLobby();
+        $('startHint').textContent = TRAINEES[selectedTrainee].name + ' 연습생 프로듀싱 준비 완료! ‘프로듀싱 시작하기’를 누르세요.';
+      });
+    });
+    var unlocked = loadUnlocked();
+    $('bookCountLobby').textContent = unlocked.length + ' / ' + ENDINGS.length;
+    $('endingGridLobby').innerHTML = ENDINGS.map(function (e) {
+      var ok = unlocked.indexOf(e.id) >= 0;
+      return '<div class="ending-mini' + (ok ? ' is-unlocked' : '') + '"><div class="em-ico">' + (ok ? e.icon : '🔒') + '</div><b>' + (ok ? esc(e.name) : '???') + '</b><span>' + (ok ? 'GRADE ' + e.grade : 'LOCKED') + '</span></div>';
+    }).join('');
+    $('btnStart').disabled = !selectedTrainee;
+  }
+  // 초기 선택: 첫 연습생 강이안
+  selectedTrainee = 'ian';
+
+  /* ════════════════════════════════════════════════════════════════════
+     5) 게임 시작 · HUD · 스케줄 카드
+     ════════════════════════════════════════════════════════════════════ */
+  function startRun() {
+    if (!selectedTrainee) { showToast('먼저 연습생을 선택해 주세요!'); return; }
+    var t = TRAINEES[selectedTrainee];
+    state = {
+      phase: 'playing', trainee: t.id, turn: 1, day: 1,
+      stats: { vocal: t.stats.vocal, dance: t.stats.dance, variety: t.stats.variety, mental: t.stats.mental },
+      stamina: 70, fans: 30, rep: 45, global: 12, shield: 0,
+      usedEvents: [], log: [], lastGain: null, shareBonusUsed: false
+    };
+    if (pendingShareBonus) {
+      STAT_META.forEach(function (m) { state.stats[m.key] = clamp(state.stats[m.key] + 15, 0, 100); });
+      state.shield += 1;
+      pendingShareBonus = false;
+      state.shareBonusUsed = true;
+      showToast('🎁 공유 보상 적용! 스캔들 방어권 1회 + 올스탯 +15로 시작해요!', 3200);
+    }
+    lastEnding = null; busy = false;
+    if (window.OruShareReward) window.OruShareReward.resetForNewRun();
+    lobby.hidden = true; resultScreen.hidden = true; game.hidden = false;
+    $('hudAv').innerHTML = avatarSVG(t);
+    $('hudName').textContent = t.name;
+    $('hudRole').textContent = t.age + ' · ' + t.role;
+    renderHUD();
+    renderActions();
+    try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) {}
+    showActionToast('🎬 <b>DAY 1</b> 프로듀싱 시작! 첫 스케줄을 골라 주세요', 2000);
+  }
+
+  function dayStart() { return Math.min(30, (state.turn - 1) * 3 + 1); }
+
+  function renderHUD(gainKeys) {
+    if (!state) return;
+    $('dayLabel').textContent = 'DAY ' + dayStart() + ' / 30';
+    $('turnLabel').textContent = 'TURN ' + state.turn + ' / 10';
+    $('dayBar').style.width = Math.round(((state.turn - 1) / 10) * 100) + '%';
+    $('statGrid').innerHTML = STAT_META.map(function (m) {
+      var v = state.stats[m.key];
+      var up = state.lastGain && state.lastGain[m.key] ? '<span class="bs-up">+' + state.lastGain[m.key] + '</span>' : '';
+      var flash = gainKeys && gainKeys.indexOf(m.key) >= 0 ? ' gain-flash' : '';
+      return '<div class="big-stat' + flash + '" style="--sc1:' + m.c1 + ';--sc2:' + m.c2 + '">' +
+        '<div class="bs-top"><span>' + m.icon + ' ' + m.label + '</span><span><b>' + v + '</b>' + up + '</span></div>' +
+        '<div class="bs-bar"><i style="width:' + v + '%"></i></div></div>';
+    }).join('');
+    $('chipStamina').innerHTML = '⚡ 스태미나 <b>' + state.stamina + '</b>';
+    $('chipStamina').classList.toggle('is-low', state.stamina < 20);
+    $('chipFans').innerHTML = '👥 팬 <b>' + state.fans + '</b>';
+    $('chipRep').innerHTML = '💖 평판 <b>' + state.rep + '</b>';
+    $('chipRep').classList.toggle('is-low', state.rep < 35);
+    $('chipGlobal').innerHTML = '🌍 글로벌 <b>' + state.global + '</b>';
+    var sh = $('chipShield');
+    sh.hidden = !(state.shield > 0);
+    if (state.shield > 0) sh.innerHTML = '🛡 스캔들 방어권 <b>' + state.shield + '</b>';
+    $('turnTitle').textContent = state.turn === 10 ? '마지막 스케줄! 데뷔 무대가 코앞이에요' : '오늘의 스케줄을 골라 주세요';
+    var hints = ['10턴 뒤 데뷔 무대가 기다립니다!', '랜덤 이벤트가 찾아올 수 있어요. 선택이 중요!', '스태미나가 낮으면 훈련 효율이 떨어져요.', '글로벌 지수는 해외 숏폼·이벤트로 올려요!'];
+    $('turnHint').textContent = hints[(state.turn - 1) % hints.length];
+  }
+
+  function renderActions() {
+    if (!state) return;
+    $('actionGrid').innerHTML = ACTIONS.map(function (a) {
+      var need = a.stamina < 0 ? -a.stamina : 0;
+      var tired = a.stamina < 0 && state.stamina < need;
+      var stamLabel = a.stamina > 0 ? '⚡ +' + a.stamina : (tired ? '⚡ 부족!' : '⚡ −' + need);
+      var gains = '';
+      if (a.stat) gains += '<span class="gain-tag is-plus">' + STAT_LABEL[a.stat].split(' ')[0] + ' +' + a.gain[0] + '~' + a.gain[1] + '</span>';
+      if (a.global) gains += '<span class="gain-tag is-plus">🌍 +' + a.global[0] + '~' + a.global[1] + '</span>';
+      if (a.fans) gains += '<span class="gain-tag is-plus">👥 +' + a.fans[0] + '~' + a.fans[1] + '</span>';
+      if (a.bonus) Object.keys(a.bonus).forEach(function (k) { gains += '<span class="gain-tag is-plus">' + STAT_LABEL[k] + ' +' + a.bonus[k] + '</span>'; });
+      if (tired) gains += '<span class="gain-tag is-minus">효율 50% · 🧠 −3</span>';
+      return '<button class="action-card" type="button" data-action="' + a.id + '" style="--accent:' + a.accent + '">' +
+        '<span class="ac-top"><span class="ac-ico" aria-hidden="true">' + a.icon + '</span><span class="ac-stam' + (a.stamina > 0 ? ' is-plus' : (tired ? ' is-warn' : '')) + '">' + stamLabel + '</span></span>' +
+        '<h3>' + a.name + '</h3><p>' + a.desc + '</p><span class="ac-gain">' + gains + '</span>' +
+      '</button>';
+    }).join('');
+    $('actionGrid').querySelectorAll('[data-action]').forEach(function (btn) {
+      btn.addEventListener('click', function () { chooseAction(btn.getAttribute('data-action')); });
+    });
+  }
+
+  /* ── 델타 적용 ───────────────────────────────────────────────────── */
+  function weakestStat() {
+    var best = 'vocal', bv = 999;
+    STAT_META.forEach(function (m) { if (state.stats[m.key] < bv) { bv = state.stats[m.key]; best = m.key; } });
+    return best;
+  }
+  function resolveDeltas(apply) {
+    var d = {};
+    Object.keys(apply || {}).forEach(function (k) { d[k] = apply[k]; });
+    if (d.weakest) {
+      var w = weakestStat();
+      d[w] = (d[w] || 0) + d.weakest;
+      delete d.weakest;
+    }
+    return d;
+  }
+  function applyDeltas(d) {
+    Object.keys(d).forEach(function (k) {
+      var v = d[k] || 0;
+      if (!v) return;
+      if (state.stats.hasOwnProperty(k)) state.stats[k] = clamp(state.stats[k] + v, 0, 100);
+      else if (k === 'stamina') state.stamina = clamp(state.stamina + v, 0, 100);
+      else if (k === 'fans') state.fans = Math.max(0, state.fans + v);
+      else if (k === 'rep') state.rep = clamp(state.rep + v, 0, 100);
+      else if (k === 'global') state.global = clamp(state.global + v, 0, 100);
+    });
+  }
+  function deltaChipsHTML(d) {
+    return Object.keys(d).filter(function (k) { return d[k]; }).map(function (k) {
+      var v = d[k];
+      return '<span class="delta-chip ' + (v > 0 ? 'is-plus' : 'is-minus') + '">' + (STAT_LABEL[k] || k) + ' ' + (v > 0 ? '+' : '') + v + '</span>';
+    }).join('');
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     6) 턴 진행 · 스케줄 선택
+     ════════════════════════════════════════════════════════════════════ */
+  function chooseAction(id) {
+    if (busy || !state || state.phase !== 'playing') return;
+    var act = ACTIONS.filter(function (a) { return a.id === id; })[0];
+    if (!act) return;
+    busy = true;
+    $('actionGrid').querySelectorAll('button').forEach(function (b) { b.disabled = true; });
+
+    var need = act.stamina < 0 ? -act.stamina : 0;
+    var tired = act.stamina < 0 && state.stamina < need;
+    var d = {};
+    if (act.stat) {
+      var g = randRange(act.gain[0], act.gain[1]);
+      if (tired) g = Math.max(1, Math.round(g * 0.5));
+      d[act.stat] = g;
+    }
+    if (act.global) d.global = randRange(act.global[0], act.global[1]);
+    if (act.fans) d.fans = randRange(act.fans[0], act.fans[1]);
+    if (act.bonus) Object.keys(act.bonus).forEach(function (k) { d[k] = (d[k] || 0) + act.bonus[k]; });
+    d.stamina = act.stamina;
+    if (tired) d.mental = (d.mental || 0) - 3;
+    d.stamina += 6; // 야간 회복
+    d.stamina = Math.min(d.stamina, 100);
+
+    applyDeltas(d);
+    state.lastGain = d;
+    state.log.push({ turn: state.turn, kind: 'action', id: id, d: d });
+    var chipHtml = deltaChipsHTML(d).replace(/⚡ 스태미나 \+41/g, '⚡ 스태미나 +' + d.stamina);
+    showActionToast((tired ? '😵 무리했어요! ' : '') + act.icon + ' <b>' + act.name + '</b> 완료! ' + deltaChipsHTML(d), 1800);
+    renderHUD([act.stat]);
+    sfx(tired ? 'bad' : 'pick');
+
+    setTimeout(function () {
+      if (state.turn >= 10) { finishRun(); return; }
+      var ev = rollEvent();
+      if (ev) showEvent(ev);
+      else advanceTurn();
+    }, 1000);
+  }
+
+  function rollEvent() {
+    if (state.turn === 1) {
+      var first = EVENTS.filter(function (e) { return e.id === 'broadcast'; })[0];
+      state.usedEvents.push(first.id);
+      return first;
+    }
+    if (randomInt(100) >= 72) return null;
+    var pool = EVENTS.filter(function (e) {
+      if (state.usedEvents.indexOf(e.id) >= 0) return false;
+      if (e.id === 'scandal' && state.turn === 2 && state.shield === 0) return true;
+      return true;
+    });
+    if (!pool.length) { state.usedEvents = []; pool = EVENTS.slice(); }
+    var ev = pool[randomInt(pool.length)];
+    state.usedEvents.push(ev.id);
+    return ev;
+  }
+
+  function advanceTurn() {
+    state.turn++;
+    state.day = dayStart();
+    state.lastGain = null;
+    busy = false;
+    renderHUD();
+    renderActions();
+    showActionToast('📅 <b>DAY ' + dayStart() + '</b> 시작! (' + state.turn + ' / 10턴)', 1300);
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {}
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     7) 랜덤 이벤트 모달
+     ════════════════════════════════════════════════════════════════════ */
+  var currentEvent = null;
+  function showEvent(ev) {
+    currentEvent = ev;
+    busy = true;
+    $('eventIcon').textContent = ev.icon;
+    $('eventKicker').textContent = 'RANDOM EVENT · DAY ' + dayStart();
+    $('eventTitle').textContent = ev.title;
+    $('eventDesc').textContent = ev.desc;
+    $('eventOutcome').hidden = true;
+    var choicesEl = $('eventChoices');
+    choicesEl.hidden = false;
+    var html = '';
+    ev.choices.forEach(function (c, idx) {
+      if (c.shield && state.shield <= 0) return;
+      html += '<button class="choice-btn' + (c.shield ? ' is-shield' : '') + '" type="button" data-choice="' + idx + '">' +
+        '<strong>' + esc(c.label) + '</strong><small>' + esc(c.sub || '') + '</small></button>';
+    });
+    choicesEl.innerHTML = html;
+    choicesEl.querySelectorAll('[data-choice]').forEach(function (btn) {
+      btn.addEventListener('click', function () { chooseEvent(parseInt(btn.getAttribute('data-choice'), 10)); });
+    });
+    eventModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    sfx('event');
+  }
+
+  function chooseEvent(idx) {
+    if (!currentEvent) return;
+    var c = currentEvent.choices[idx];
+    if (!c) return;
+    if (c.shield) {
+      if (state.shield <= 0) { showToast('스캔들 방어권이 없어요!'); return; }
+      state.shield -= 1;
+    }
+    var d = resolveDeltas(c.apply);
+    applyDeltas(d);
+    state.lastGain = d;
+    state.log.push({ turn: state.turn, kind: 'event', id: currentEvent.id, choice: idx, d: d });
+    $('eventChoices').hidden = true;
+    $('eventOutcome').hidden = false;
+    $('outcomeText').textContent = c.result;
+    $('outcomeDeltas').innerHTML = deltaChipsHTML(d) + (c.shield ? '<span class="delta-chip is-plus">🛡 방어권 사용</span>' : '');
+    renderHUD();
+    sfx((d.rep || 0) < 0 || (d.mental || 0) < 0 ? 'bad' : 'good');
+  }
+
+  $('btnOutcomeContinue').addEventListener('click', function () {
+    eventModal.hidden = true;
+    document.body.style.overflow = '';
+    currentEvent = null;
+    advanceTurn();
+  });
+
+  /* ════════════════════════════════════════════════════════════════════
+     8) 결과 · 엔딩 도감
+     ════════════════════════════════════════════════════════════════════ */
+  function finishRun() {
+    busy = false;
+    state.phase = 'result';
+    state.day = 30;
+    var endingId = evaluateEnding(state);
+    var ending = ENDING_BY_ID[endingId];
+    lastEnding = ending;
+    var unlocked = loadUnlocked();
+    lastUnlockedNew = unlocked.indexOf(endingId) < 0;
+    if (lastUnlockedNew) { unlocked.push(endingId); saveUnlocked(unlocked); }
+
+    var t = TRAINEES[state.trainee];
+    var collected = loadUnlocked();
+
+    $('endingCard').innerHTML =
+      '<div class="ending-top">' +
+        '<span class="ending-tag">ENDING · DAY 30</span>' +
+        (lastUnlockedNew ? '<span class="ending-new">🎉 NEW! 처음 해금</span>' : '<span class="ending-tag">도감 ' + collected.length + ' / ' + ENDINGS.length + '</span>') +
+        '<span class="ending-grade" aria-label="등급 ' + ending.grade + '">' + ending.grade + '</span>' +
+      '</div>' +
+      '<div class="ending-emoji" aria-hidden="true">' + ending.icon + '</div>' +
+      '<h2 class="ending-name">' + esc(ending.name) + '</h2>' +
+      '<p class="ending-sub">' + esc(ending.sub) + '</p>' +
+      '<p class="ending-desc">' + esc(ending.desc) + '</p>' +
+      '<div class="ending-who"><span class="ew-av" aria-hidden="true">' + avatarSVG(t) + '</span><b>' + esc(t.name) + '</b><span>' + esc(t.role) + ' · 프로듀서: 당신</span></div>' +
+      '<div class="ending-stats">' +
+        STAT_META.map(function (m) { return '<div class="es-item"><span>' + m.icon + ' ' + m.label + '</span><b>' + state.stats[m.key] + '</b></div>'; }).join('') +
+      '</div>' +
+      '<div class="ending-res">' +
+        '<span class="er">👥 팬 <b>' + state.fans + '</b></span>' +
+        '<span class="er">💖 평판 <b>' + state.rep + '</b></span>' +
+        '<span class="er">🌍 글로벌 <b>' + state.global + '</b></span>' +
+        '<span class="er">⚡ 스태미나 <b>' + state.stamina + '</b></span>' +
+      '</div>';
+
+    $('resultActions').innerHTML =
+      '<button class="btn btn-gold" id="btnRetry" type="button">🔁 다시 프로듀싱</button>' +
+      '<button class="btn btn-soft" id="btnSaveResultImg" type="button">🖼 결과 카드 저장 (PNG)</button>' +
+      '<button class="btn btn-ghost" id="btnShareAgain" type="button">🔗 결과 링크 복사</button>';
+
+    var unlockedNow = loadUnlocked();
+    $('bookCountResult').textContent = unlockedNow.length + ' / ' + ENDINGS.length;
+    $('endingList').innerHTML = ENDINGS.map(function (e) {
+      var ok = unlockedNow.indexOf(e.id) >= 0;
+      return '<div class="ending-item' + (ok ? ' is-unlocked' : ' is-locked') + (e.id === endingId ? ' is-current' : '') + '">' +
+        '<div class="ei-ico">' + (ok ? e.icon : '🔒') + '</div>' +
+        '<b>' + (ok ? esc(e.name) : '???') + '</b>' +
+        '<span>' + (ok ? 'GRADE ' + e.grade + (e.id === endingId ? ' · 이번 엔딩' : '') : esc(e.hint)) + '</span></div>';
+    }).join('');
+
+    // 다음 목표 안내
+    var msg = '';
+    if (ending.id === 'fail') msg = '💡 다음 도전: <b>스태미나를 아끼며</b> 보컬·댄스·예능을 골고루 올리고, 랜덤 이벤트에서 평판을 지켜 보세요. 4스탯 합 200 이상이면 망돌을 벗어날 수 있어요!';
+    else if (ending.id === 'variety' || ending.id === 'performer') msg = '💡 다음 목표: <b>국민아이돌</b>(4스탯 합 245+·평판 58+·팬 115+) 또는 <b>글로벌 슈퍼스타</b>(글로벌 65+·팬 165+·평판 55+·4스탯 합 220+)에 도전해 보세요!';
+    else if (ending.id === 'national') msg = '💡 다음 목표: <b>글로벌 슈퍼스타</b>! ‘글로벌 숏폼’과 해외 이벤트로 글로벌 지수 65 이상을 만들고 팬 165명을 넘겨 보세요.';
+    else msg = '🌟 전설 달성! 5가지 엔딩을 모두 모아 <b>엔딩 도감 완성</b>에 도전해 보세요!';
+    $('milestone').innerHTML = msg;
+
+    var url = location.origin + location.pathname;
+    var shareText = '🎤 30일 아이돌 데뷔 프로듀싱 결과 — ' + TRAINEES[state.trainee].name + ' → ' + ending.icon + ' ' + ending.name + ' (등급 ' + ending.grade + ')! 너도 프로듀싱해 봐!';
+    $('resultShareRow').innerHTML = '';
+    buildShareRow($('resultShareRow'), shareText, url);
+
+    lobby.hidden = true; game.hidden = true; resultScreen.hidden = false;
+    sfx('win');
+    try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) {}
+    var host = $('endingCard');
+    for (var i = 0; i < 16; i++) {
+      var s = document.createElement('span');
+      s.className = 'confetti-bit';
+      s.textContent = ['🎉', '✨', '💛', '🎊', '⭐', '💖'][i % 6];
+      s.setAttribute('aria-hidden', 'true');
+      s.style.left = (6 + randomInt(88)) + '%';
+      s.style.animationDelay = (randomInt(240)) + 'ms';
+      s.style.fontSize = (14 + randomInt(14)) + 'px';
+      host.appendChild(s);
+      (function (el) { setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 1800); })(s);
+    }
+
+    $('btnRetry').addEventListener('click', function () {
+      resultScreen.hidden = true;
+      lobby.hidden = false;
+      state = null; busy = false; lastEnding = null;
+      renderLobby();
+      if (window.OruShareReward) window.OruShareReward.resetForNewRun();
+      try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) {}
+    });
+    $('btnSaveResultImg').addEventListener('click', saveResultImage);
+    $('btnShareAgain').addEventListener('click', function () {
+      copyText(shareText + '\n' + url).then(function (ok) { showToast(ok ? '결과 링크를 복사했어요! 🔗' : '복사가 안 되면 주소창 링크를 복사해 주세요'); });
+    });
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     9) 결과 카드 PNG (1080×1350) · 공유 유틸
+     ════════════════════════════════════════════════════════════════════ */
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () { return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+  function legacyCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy'); document.body.removeChild(ta); return ok;
+    } catch (e) { return false; }
+  }
+  function buildShareRow(container, text, url) {
+    var html = '';
+    if (navigator.share) html += '<button class="share-btn" type="button" data-share="native">📲 공유하기</button>';
+    html += '<a class="share-btn share-btn--x" href="https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url) + '" target="_blank" rel="noopener noreferrer">𝕏 공유</a>';
+    html += '<a class="share-btn share-btn--fb" href="https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url) + '" target="_blank" rel="noopener noreferrer">f 페이스북</a>';
+    html += '<button class="share-btn share-btn--copy" type="button" data-share="copy">🔗 링크 복사</button>';
+    container.innerHTML = html;
+    var nb = container.querySelector('[data-share="native"]');
+    if (nb) nb.addEventListener('click', function () { navigator.share({ title: document.title, text: text, url: url }).catch(function () {}); });
+    var cb = container.querySelector('[data-share="copy"]');
+    if (cb) cb.addEventListener('click', function () { copyText(text + '\n' + url).then(function (ok) { showToast(ok ? '공유 문구와 링크를 복사했어요! 📋' : '복사가 안 되면 주소창 링크를 복사해 주세요'); }); });
+  }
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath(); ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function loadSVGImage(svgStr) {
+    return new Promise(function (resolve, reject) {
+      var img = new Image();
+      img.onload = function () { resolve(img); };
+      img.onerror = reject;
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgStr);
+    });
+  }
+  function drawConfetti(ctx, W, H, n) {
+    var cols = ['#ffd84d', '#ff4d9d', '#35e0ff', '#b388ff', '#8dff5c', '#ffffff'];
+    for (var i = 0; i < n; i++) {
+      ctx.save(); ctx.globalAlpha = 0.25 + Math.random() * 0.55; ctx.fillStyle = cols[i % cols.length];
+      ctx.translate(Math.random() * W, Math.random() * H); ctx.rotate(Math.random() * Math.PI);
+      if (i % 3 === 0) { ctx.beginPath(); ctx.arc(0, 0, 4 + Math.random() * 5, 0, Math.PI * 2); ctx.fill(); }
+      else ctx.fillRect(-7, -3, 14 + Math.random() * 8, 6 + Math.random() * 3);
+      ctx.restore();
+    }
+  }
+  async function saveResultImage() {
+    if (!state || !lastEnding) return;
+    var btn = $('btnSaveResultImg');
+    btn.disabled = true; btn.textContent = '🎨 카드 만드는 중…';
+    try {
+      var W = 1080, H = 1350;
+      var cv = $('resultCanvas');
+      cv.width = W; cv.height = H;
+      var ctx = cv.getContext('2d');
+      var t = TRAINEES[state.trainee];
+      var ending = lastEnding;
+      var bg = ctx.createLinearGradient(0, 0, W, H);
+      bg.addColorStop(0, '#0a0f26'); bg.addColorStop(0.55, '#141a45'); bg.addColorStop(1, '#2a1048');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+      var spot = ctx.createRadialGradient(W / 2, 330, 40, W / 2, 330, 760);
+      spot.addColorStop(0, 'rgba(255,216,77,.35)'); spot.addColorStop(0.6, 'rgba(255,77,157,.14)'); spot.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = spot; ctx.fillRect(0, 0, W, H);
+      drawConfetti(ctx, W, H, 70);
+      ctx.strokeStyle = 'rgba(255,216,77,.65)'; ctx.lineWidth = 4;
+      roundRect(ctx, 34, 34, W - 68, H - 68, 48); ctx.stroke();
+
+      ctx.textAlign = 'center';
+      ctx.font = '800 30px "JetBrains Mono","D2Coding",monospace'; ctx.fillStyle = '#ffd84d';
+      ctx.fillText('★ IDOL DEBUT PRODUCING · DAY 30 ★', W / 2, 122);
+      ctx.font = '900 72px "Black Han Sans","Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText('데뷔 최종 결과', W / 2, 212);
+
+      // 아바타 + 엔딩 이모지
+      var img = await loadSVGImage(avatarSVG(t));
+      var avSize = 300, avX = (W - avSize) / 2, avY = 250;
+      ctx.save();
+      roundRect(ctx, avX - 10, avY - 10, avSize + 20, avSize + 20, 44);
+      ctx.fillStyle = 'rgba(255,255,255,.08)'; ctx.fill();
+      ctx.strokeStyle = 'rgba(255,216,77,.9)'; ctx.lineWidth = 7; ctx.stroke();
+      ctx.restore();
+      ctx.save(); roundRect(ctx, avX, avY, avSize, avSize, 36); ctx.clip(); ctx.drawImage(img, avX, avY, avSize, avSize); ctx.restore();
+      ctx.font = '84px sans-serif'; ctx.fillText(ending.icon, W / 2, avY + 12);
+
+      ctx.font = '900 104px "Black Han Sans","Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif';
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(ending.name, W / 2, 730);
+      ctx.font = '900 36px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+      ctx.fillStyle = '#ffd84d';
+      ctx.fillText(ending.sub + '  ·  GRADE ' + ending.grade, W / 2, 790);
+      // 설명 2줄
+      ctx.font = '700 30px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+      ctx.fillStyle = 'rgba(255,255,255,.85)';
+      wrapLines(ctx, ending.desc, W - 190, 840, 44, 2);
+      // 스탯 박스
+      ctx.save();
+      roundRect(ctx, 110, 950, W - 220, 190, 28);
+      ctx.fillStyle = 'rgba(255,255,255,.06)'; ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,.14)'; ctx.lineWidth = 2; ctx.stroke();
+      ctx.restore();
+      STAT_META.forEach(function (m, i) {
+        var col = i % 2, row = Math.floor(i / 2);
+        var x = 146 + col * 410, y = 966 + row * 82;
+        ctx.font = '800 26px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+        ctx.fillStyle = 'rgba(255,255,255,.82)'; ctx.textAlign = 'left';
+        ctx.fillText(m.icon + ' ' + m.label, x, y + 26);
+        ctx.textAlign = 'right'; ctx.fillStyle = '#ffd84d';
+        ctx.fillText(String(state.stats[m.key]), x + 350, y + 26);
+        ctx.fillStyle = 'rgba(255,255,255,.16)'; roundRect(ctx, x, y + 36, 350, 15, 8); ctx.fill();
+        var g = ctx.createLinearGradient(x, 0, x + 350, 0); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#ffd84d');
+        ctx.fillStyle = g; roundRect(ctx, x, y + 36, Math.max(15, 350 * state.stats[m.key] / 100), 15, 8); ctx.fill();
+      });
+      ctx.textAlign = 'center';
+      ctx.font = '900 32px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(t.name + ' · 👥 팬 ' + state.fans + ' · 💖 평판 ' + state.rep + ' · 🌍 글로벌 ' + state.global, W / 2, 1200);
+      ctx.font = '800 26px "Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif';
+      ctx.fillStyle = 'rgba(255,255,255,.72)';
+      ctx.fillText('엔딩 도감 ' + loadUnlocked().length + ' / ' + ENDINGS.length + '  ·  너도 프로듀싱해 봐!', W / 2, 1252);
+      ctx.font = '800 22px "JetBrains Mono","D2Coding",monospace';
+      ctx.fillStyle = 'rgba(255,255,255,.5)';
+      ctx.fillText('오루 아케이드 · sjo924237-cpu.github.io/daily-play-arcade', W / 2, 1310);
+
+      await new Promise(function (resolve) {
+        cv.toBlob(function (blob) {
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url; a.download = 'idol-debut-' + ending.id + '.png';
+          document.body.appendChild(a); a.click(); document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+          resolve();
+        }, 'image/png');
+      });
+      showToast('🖼 결과 카드(1080×1350 PNG)를 저장했어요!');
+    } catch (e) { showToast('이미지 저장을 지원하지 않는 브라우저예요.'); }
+    btn.disabled = false; btn.textContent = '🖼 결과 카드 저장 (PNG)';
+  }
+  function wrapLines(ctx, text, maxWidth, startY, lineHeight, maxLines) {
+    var chars = String(text).split(''); var line = '', lines = [];
+    for (var i = 0; i < chars.length; i++) {
+      var test = line + chars[i];
+      if (ctx.measureText(test).width > maxWidth && line) { lines.push(line); line = chars[i]; if (maxLines && lines.length >= maxLines) break; }
+      else line = test;
+    }
+    if (line && (!maxLines || lines.length < maxLines)) lines.push(line);
+    lines.forEach(function (ln, idx) { ctx.fillText(ln, 540, startY + idx * lineHeight); });
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     9-2) 추천 채널(포스타입·제타·블로그) · 쿠팡 파트너스 · AdSense 슬롯
+     ════════════════════════════════════════════════════════════════════ */
+  function renderPromoHosts() {
+    var raw = window.ARCADE_CONFIG || {};
+    var promo = raw.promo || {};
+    var defaults = [
+      { key: 'postype', badge: 'POSTYPE', accent: '#ff4d9d', kicker: '포스타입 웹툰', title: '월급날 3분 컷', desc: '자취 1년 차 이소정의 통장 르포 — 자취·알바·연애 공감 개그툰. 1화 무료 공개', cta: '웹툰 보러가기', url: 'https://www.postype.com/@salary-3min-cut' },
+      { key: 'zeta', badge: 'ZETA', accent: '#b388ff', kicker: '제타 로맨스 캐릭터', title: '무서운 팀장님이 사실 내 남자친구다', desc: '3년째 몰래 사귀는 남자가, 오늘 우리 팀장으로 부임했다. 윤재하 이야기 이어보기', cta: '제타에서 보기', url: 'https://zeta-ai.io/ko/plots/e4a1e354-e254-4be3-9008-5c26e99fa592/profile' },
+      { key: 'blog', badge: 'BLOGSPOT', accent: '#8dff5c', kicker: '생활꿀팁 노트', title: '생활꿀팁 · 리뷰 · 레시피 · 살림', desc: '생활꿀팁, 리뷰, 레시피, 살림 정보를 매일 정리하는 블로그', cta: '꿀팁 보러가기', url: 'https://daily-life-tips-note.blogspot.com/' }
+    ];
+    var cards = defaults.map(function (d) {
+      var p = Object.assign({}, d, promo[d.key] || {});
+      return '<a class="promo-card" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" style="--accent:' + esc(p.accent) + '">' +
+        '<span class="promo-badge">' + esc(p.badge) + '</span>' +
+        '<strong>' + esc(p.title) + '</strong>' +
+        '<small>' + esc(p.desc) + '</small>' +
+        '<em>' + esc(p.cta) + ' →</em></a>';
+    }).join('');
+    var c = raw.coupang || {};
+    var link = String(c.link || '').trim();
+    var coupangHtml;
+    if (/^https?:\/\//i.test(link)) {
+      coupangHtml = '<a class="coupang-box is-live" href="' + esc(link) + '" target="_blank" rel="noopener sponsored">' +
+        '<span class="coupang-chip">COUPANG</span>' +
+        '<span><strong>' + esc(c.title || '오늘의 추천 특가') + '</strong><small>' + esc(c.subtitle || '쿠팡 파트너스 추천 상품 모아보기') + '</small></span></a>' +
+        '<p class="disclosure">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>';
+    } else {
+      coupangHtml = '<div class="coupang-box"><span class="coupang-chip">COUPANG</span>' +
+        '<span><strong>쿠팡 파트너스 추천 배너 자리</strong><small><code>config.js</code>의 <code>coupang.link</code>에 본인 파트너스 링크를 넣으면 여기에 추천 배너가 표시돼요</small></span></div>' +
+        '<p class="disclosure">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>';
+    }
+    var html = '<section class="promo-wrap" aria-label="이어서 보면 좋은 것">' +
+      '<div class="promo-head"><strong>이어서 보면 좋은 것</strong><span>MORE FROM ORU</span></div>' +
+      '<div class="promo-grid">' + cards + '</div>' + coupangHtml + '</section>';
+    document.querySelectorAll('[data-promo-host]').forEach(function (el) { el.innerHTML = html; });
+  }
+  function initAdSenseSlot() {
+    var a = (window.ARCADE_CONFIG || {}).adsense || {};
+    var client = String(a.client || '').trim();
+    if (!/^ca-pub-\d{16}$/.test(client)) return;
+    var slotId = String(a.bottomSlot || '').trim();
+    window.adsbygoogle = window.adsbygoogle || [];
+    var script = document.createElement('script');
+    script.async = true; script.crossOrigin = 'anonymous';
+    script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(client);
+    document.head.appendChild(script);
+    if (!/^\d{6,}$/.test(slotId)) return;
+    document.querySelectorAll('[data-ad-box]').forEach(function (box) {
+      box.classList.add('is-live'); box.innerHTML = '';
+      var ins = document.createElement('ins');
+      ins.className = 'adsbygoogle'; ins.style.display = 'block';
+      ins.setAttribute('data-ad-client', client);
+      ins.setAttribute('data-ad-slot', slotId);
+      ins.setAttribute('data-ad-format', 'auto');
+      ins.setAttribute('data-full-width-responsive', 'true');
+      box.appendChild(ins);
+      try { window.adsbygoogle.push({}); } catch (e) {}
+    });
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     10) 친구 공유 보상 (share-reward.js) — 스캔들 방어권 1회 + 올스탯 +15
+     ════════════════════════════════════════════════════════════════════ */
+  if (window.OruShareReward) {
+    window.OruShareReward.configure({
+      gameId: 'idol-producer',
+      gameTitle: '30일 아이돌 데뷔 프로듀싱',
+      benefit: '스캔들 방어권 1회 + 올스탯 +15',
+      shareText: '🎤 30일 아이돌 데뷔 프로듀싱 — 연습생을 골라 30일 만에 데뷔 스타로! 너도 도전해 봐!',
+      onGrant: function () {
+        if (state && state.phase === 'playing') {
+          STAT_META.forEach(function (m) { state.stats[m.key] = clamp(state.stats[m.key] + 15, 0, 100); });
+          state.shield += 1;
+          state.lastGain = { vocal: 15, dance: 15, variety: 15, mental: 15 };
+          state.log.push({ turn: state.turn, kind: 'share', shield: 1 });
+          renderHUD(STAT_META.map(function (m) { return m.key; }));
+          showToast('🎁 공유 보상! 스캔들 방어권 1회 + 올스탯 +15가 즉시 지급됐어요!', 2600);
+          sfx('good');
+          return '스캔들 방어권 1회 + 올스탯 +15가 즉시 지급됐어요!';
+        }
+        pendingShareBonus = true;
+        showToast('🎁 공유 보상 저장! 다음 프로듀싱 시작 시 스캔들 방어권 1회 + 올스탯 +15가 적용돼요!', 2800);
+        return '다음 프로듀싱 시작 시 스캔들 방어권 1회 + 올스탯 +15가 적용돼요!';
+      }
+    });
+  }
+
+  /* ════════════════════════════════════════════════════════════════════
+     11) 초기화 & 디버그 훅
+     ════════════════════════════════════════════════════════════════════ */
+  $('btnStart').addEventListener('click', startRun);
+
+  renderPromoHosts();
+  initAdSenseSlot();
+  renderLobby();
+
+  window.__idolProducerDebug = {
+    snapshot: function () {
+      return {
+        screen: !lobby.hidden ? 'lobby' : !game.hidden ? 'game' : 'result',
+        selected: selectedTrainee,
+        busy: busy,
+        pendingShareBonus: pendingShareBonus,
+        state: state ? JSON.parse(JSON.stringify(state)) : null,
+        ending: lastEnding ? lastEnding.id : null,
+        unlocked: loadUnlocked(),
+        modalOpen: !eventModal.hidden
+      };
+    },
+    evaluateEnding: evaluateEnding,
+    endingIds: ENDINGS.map(function (e) { return e.id; }),
+    events: EVENTS.map(function (e) { return e.id; }),
+    allEndings: ENDINGS
+  };
+})();
+</script>
+</body>
+</html>

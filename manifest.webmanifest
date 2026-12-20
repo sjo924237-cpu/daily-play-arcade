@@ -1,109 +1,252 @@
 {
   "id": "./",
-  "name": "오루 아케이드 — 게임 8종 + 미니툴 4종",
+  "name": "오루 아케이드 — 게임 9종 + 미니툴 6종",
   "short_name": "오루 아케이드",
-  "description": "무료 미니게임 8종(생존 타이쿤·떡상 타이밍·2048 텅장 탈출·건물주 클리커·심야 폐교 304호·네온 스타 디펜더·네온 젤리 머지·친구 대전 도전장 배틀)과 미니툴 4종(2027 고급 사주 살롱·2026 연말정산 계산기·2027 재물운 럭키 카드·밸런스 게임·벌칙 룰렛). 설치 없이 바로.",
+  "description": "무료 미니게임 9종(생존 타이쿤·떡상 타이밍·2048 텅장 탈출·건물주 클리커·심야 폐교 304호·네온 스타 디펜더·네온 젤리 머지·친구 대전 도전장 배틀·30일 아이돌 데뷔 프로듀싱)과 미니툴 6종(가상 아이돌·스타 16강 이상형 월드컵 & 최애 투표·초간편 랜덤 추첨기·제비뽑기·2027 고급 사주 살롱·2026 연말정산 계산기·2027 재물운 럭키 카드·밸런스 게임·벌칙 룰렛)을 설치 없이 바로.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "any",
   "background_color": "#070b1a",
   "theme_color": "#070b1a",
-  "categories": ["games", "entertainment", "utilities"],
+  "categories": [
+    "games",
+    "entertainment",
+    "utilities"
+  ],
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
-    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
-    { "src": "icons/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
+    {
+      "name": "초간편 랜덤 추첨기 · 제비뽑기",
+      "short_name": "랜덤 추첨기",
+      "description": "슬롯 애니메이션 추첨·중복 제외·사다리타기",
+      "url": "./tools/random-picker.html",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "가상 스타 16강 이상형 월드컵 & 최애 투표",
+      "short_name": "이상형 월드컵",
+      "description": "가상의 스타 16인과 16강 토너먼트 & 최애 투표",
+      "url": "./tools/idol-vote.html",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "30일 아이돌 데뷔 프로듀싱",
+      "short_name": "아이돌 프로듀싱",
+      "description": "연습생을 골라 30일 만에 데뷔 스타로! 엔딩 도감 5종",
+      "url": "./games/idol-producer.html",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
     {
       "name": "2027 정미년 고급 사주 살롱",
       "short_name": "고급 사주 살롱",
       "description": "사주팔자·오행 균형·2027 월별 재물운·타로 3장",
       "url": "./tools/saju-salon.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "1초 컷! 친구 대전 & 도전장 배틀",
       "short_name": "친구 대전",
       "description": "같은 폰 2P 대결과 카톡 도전장 1:1 배틀",
       "url": "./games/duel-battle.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "2026 연말정산 월세 세액공제 계산기",
       "short_name": "연말정산 계산기",
       "description": "연봉·월세만 넣으면 예상 세액공제·환급액 10초 계산",
       "url": "./tools/tax-calculator.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "2027 새해 재물운 · 럭키 카드",
       "short_name": "재물운 카드",
       "description": "띠별 2027 재물운과 오늘의 럭키 카드 뽑기",
       "url": "./tools/lucky-card.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "밸런스 게임 · 벌칙 룰렛",
       "short_name": "파티 게임",
       "description": "연말 모임·커플 밸런스 게임과 랜덤 벌칙 룰렛",
       "url": "./tools/party-games.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "네온 스타 디펜더",
       "short_name": "네온 디펜더",
       "description": "소행성과 보스 드론을 격추하는 네온 우주 슈팅",
       "url": "./games/neon-defender.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "네온 젤리 머지",
       "short_name": "젤리 머지",
       "description": "같은 젤리끼리 합쳐 네온 스타 젤리까지! 물리 합치기 퍼즐",
       "url": "./games/jelly-merge.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "1,240원 생존 타이쿤",
       "short_name": "생존 타이쿤",
       "description": "자동이체 폭탄을 피해 월급을 지켜라!",
       "url": "./games/survivor-tycoon.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "1초 컷! 떡상 타이밍",
       "short_name": "떡상 타이밍",
       "description": "황금존에서 원터치 익절!",
       "url": "./games/timing-rocket.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "2048 텅장 탈출",
       "short_name": "텅장 탈출",
       "description": "화폐를 합쳐 골드바까지!",
       "url": "./games/coin-merge-puzzle.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "알바생에서 건물주까지!",
       "short_name": "건물주 클리커",
       "description": "두드려서 건물주 되기!",
       "url": "./games/building-clicker.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
       "name": "심야 폐교 304호",
       "short_name": "폐교 304호",
       "description": "3분의 밀실 탈출 미스터리",
       "url": "./games/mystery-escape.html",
-      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }
