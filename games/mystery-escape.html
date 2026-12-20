@@ -1,0 +1,2565 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#08100d">
+<meta name="description" content="심야 폐교 304호: 3분의 밀실 탈출 — 단서를 모으고 4자리 암호를 풀어 교실을 탈출하는 미스터리 방탈출 HTML5 웹게임">
+<title>심야 폐교 304호: 3분의 밀실 탈출</title>
+<style>
+/* ============================================================================
+   A look of its own — 심야 폐교 304호: 3분의 밀실 탈출
+   이 페이지가 될 수 있었던 것 셋 (재료도 색도 서로 다른 것):
+     1) 비 내리는 밤의 폐교 교실 — 칠판의 짙은 초록, 나무 책상의 갈색,
+        창밖의 푸른 달빛과 분필 가루. 방학 전 야자 끝 무렵의 교실 3학년 4반.
+     2) 오래된 철제 사물함 복도 — 회녹색 철판과 번호표, 형광등 복도
+     3) 1980년대 학교 방송실 — 베이지 장비와 앰프, 릴 테이프
+   고른 것: 1) 비 내리는 밤의 폐교 교실. 게임의 무대가 곧 교실 벽 하나라서,
+     화면 전체가 "교실의 정면 벽" 구도의 그림이 되고, 모든 물건(창문·벽시계·
+     칠판·액자·사물함·교탁·금고·출입문·학생 책상)이 그 안에 제자리를 갖는다.
+   바탕색: 밤의 벽면 짙은 초록(#0e1b17) 위 칠판 초록(#17352b), 나무 갈색(#3a2a1c),
+     달빛 푸른빛(#a9c8e6), 자외선 손전등의 보랏빛(#b58cff), 시간 표시 LED 호박색.
+   배치: 화면 가운데는 교실 정면 벽 그림(400×560 좌표계) 하나, 그 위에 투명한
+     탭 영역. 상단은 벽시계 LED 타이머·힌트·단서·음소거 HUD, 하단은 칠판 분필
+     받침처럼 생긴 나무 가방(인벤토리), 맨 아래 320×50 배너 자리.
+     물건을 탭하면 같은 그림체의 확대 창(조사 화면)이 열린다.
+   글꼴: Hahmlet(제목) · Gaegu(분필 글씨) · Nanum Pen Script(쪽지) ·
+         DSEG7 Classic(타이머 LED) · JetBrains Mono(금고 키패드) · Pretendard(본문)
+         — 모두 미니앱 내장 폰트
+   ========================================================================== */
+
+:root{
+  --bg:#050b09;
+  --wall:#0e1b17;
+  --panel:#111f1a;
+  --panel2:#0c1613;
+  --ink:#eef3ea;
+  --muted:#9bb0a3;
+  --dim:#7f968a;
+  --chalk:#ece9d9;
+  --moon:#a9c8e6;
+  --UV:#b58cff;
+  --gold:#e9c46a;
+  --gold-d:#c99a3f;
+  --danger:#ff5f4f;
+  --mint:#7fd4b0;
+  --display:"Hahmlet","Pretendard","Apple SD Gothic Neo","Malgun Gothic",serif;
+  --body:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --chalkf:"Gaegu","Nanum Pen Script","Pretendard",cursive;
+  --hand:"Nanum Pen Script","Gaegu","Pretendard",cursive;
+  --mono:"JetBrains Mono","Pretendard",monospace;
+  --seg:"DSEG7 Classic","JetBrains Mono","Pretendard",monospace;
+  --adfoot-h:calc(59px + env(safe-area-inset-bottom, 0px));
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+[hidden]{display:none !important;}
+html,body{margin:0; height:100%;}
+html{background:#040908;}
+body{
+  margin:0; min-height:100%;
+  background:radial-gradient(70% 60% at 50% 30%, #10231e 0%, #040908 72%) #040908;
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:14px; line-height:1.45;
+  -webkit-user-select:none; user-select:none;
+  overflow-x:hidden;
+  touch-action:manipulation;
+}
+button{font-family:inherit; color:inherit; touch-action:manipulation;}
+button:focus-visible{outline:2px solid var(--gold); outline-offset:2px;}
+
+.shell{display:flex; align-items:center; justify-content:center; height:100%;}
+
+/* ------------------------------ 앱 프레임 (모바일) ------------------------------ */
+#app{
+  position:relative;
+  width:100%; height:100vh; height:100dvh;
+  display:flex; flex-direction:column;
+  background:#0a1411;
+  overflow:hidden;
+}
+
+/* ------------------------------ HUD ------------------------------ */
+.hud{
+  flex:0 0 auto; z-index:30;
+  display:flex; align-items:center; gap:6px;
+  padding:calc(env(safe-area-inset-top, 0px) + 8px) 10px 6px;
+  background:linear-gradient(180deg, rgba(5,11,9,.98) 0%, rgba(6,13,11,.86) 70%, rgba(6,13,11,0) 100%);
+}
+.timer-box{display:flex; flex-direction:column; gap:3px; margin-right:auto; min-width:0;}
+.timer-digits{
+  font-family:var(--seg); font-size:clamp(21px, 6.4vw, 27px); font-weight:700;
+  line-height:1; letter-spacing:.02em; color:#ffc16a;
+  text-shadow:0 0 12px rgba(255,160,70,.35);
+}
+.timer-track{display:block; width:100%; min-width:88px; max-width:118px; height:4px; border-radius:2px; background:rgba(255,255,255,.1); overflow:hidden;}
+.timer-fill{display:block; width:100%; height:100%; background:var(--mint); border-radius:2px; transition:width .3s linear, background .3s;}
+.timer-box.low {animation:timerPulse .8s ease-in-out infinite alternate;}
+.timer-box.low .timer-digits{color:var(--danger); text-shadow:0 0 14px rgba(255,80,60,.55);}
+.timer-box.low .timer-fill{background:var(--danger);}
+@keyframes timerPulse{from{transform:scale(1);} to{transform:scale(1.045);}}
+
+.hud-btn{
+  flex:0 0 auto;
+  min-height:44px; min-width:44px;
+  display:inline-flex; align-items:center; justify-content:center; gap:5px;
+  padding:0 10px; border-radius:12px;
+  background:rgba(20,36,31,.86);
+  border:1px solid rgba(169,200,230,.2);
+  color:var(--ink);
+  font-family:var(--body); font-size:12.5px; font-weight:800; letter-spacing:.01em;
+  cursor:pointer;
+  transition:transform .12s, background .2s, border-color .2s;
+}
+.hud-btn svg{width:18px; height:18px; flex:0 0 auto;}
+.hud-btn:active{transform:scale(.94); background:rgba(30,52,45,.95);}
+.hud-btn.icon-only{padding:0; width:44px;}
+.hud-btn.bump{animation:bump .3s ease-out;}
+@keyframes bump{0%{transform:scale(1);} 40%{transform:scale(1.14);} 100%{transform:scale(1);}}
+#btnHint.ad-mode{
+  border-color:rgba(233,196,106,.65);
+  background:rgba(233,196,106,.14);
+  color:#f5d88e;
+}
+#btnMute .off{display:none;}
+#btnMute.muted .on{display:none;}
+#btnMute.muted .off{display:block;}
+#btnMute.muted{color:var(--dim);}
+
+/* ------------------------------ 무대 ------------------------------ */
+#stageWrap{
+  flex:1 1 auto; min-height:0; position:relative;
+  display:flex; align-items:center; justify-content:center;
+  padding:0 8px;
+}
+#room{
+  position:relative; overflow:hidden;
+  width:100%; aspect-ratio:400 / 560;
+  border-radius:14px;
+  background:#0e1b17;
+  box-shadow:0 14px 36px rgba(0,0,0,.6), 0 0 0 1px rgba(169,200,230,.12);
+  isolation:isolate;
+}
+#room .scene{display:block; width:100%; height:100%;}
+
+/* ---- 장면 안의 그림 애니메이션 ---- */
+.lamp-glow{animation:lampFlicker 6.5s ease-in-out infinite;}
+@keyframes lampFlicker{0%,46%,53%,100%{opacity:.9;} 47%{opacity:.55;} 49%{opacity:.82;} 50%{opacity:.5;} 51%{opacity:.86;}}
+.rain{animation:rainFall 1.15s linear infinite;}
+@keyframes rainFall{
+  0%{transform:translate(0,-28px); opacity:0;}
+  12%{opacity:.55;}
+  85%{opacity:.42;}
+  100%{transform:translate(-16px,128px); opacity:0;}
+}
+.sec-hand{animation:quiver .38s ease-in-out infinite alternate; transform-origin:45px 72px; transform-box:view-box;}
+@keyframes quiver{from{transform:rotate(-2.4deg);} to{transform:rotate(2.4deg);}}
+.dust circle{opacity:0; animation:dustFloat 11s linear infinite;}
+@keyframes dustFloat{
+  0%{transform:translate(0,0); opacity:0;}
+  18%{opacity:.4;}
+  85%{opacity:.22;}
+  100%{transform:translate(20px,-70px); opacity:0;}
+}
+.cnum-s{font-family:var(--display); font-size:7px; fill:#2b2217; font-weight:700;}
+#uvMsg, #uvGlow{opacity:0; transition:opacity .9s ease;}
+#uvMsg{filter:drop-shadow(0 0 4px rgba(181,140,255,.85));}
+#room.uv-on #uvMsg{opacity:1; animation:uvFlicker 2.8s ease-in-out infinite;}
+#room.uv-on #uvGlow{opacity:1;}
+@keyframes uvFlicker{0%,100%{opacity:1;} 46%{opacity:.82;} 48%{opacity:1;} 50%{opacity:.75;} 52%{opacity:1;}}
+
+/* ---- 탭 영역(오브젝트) ---- */
+.hotspot{
+  position:absolute; min-width:44px; min-height:44px;
+  border:0; padding:0; margin:0; background:transparent;
+  border-radius:10px; cursor:pointer;
+  z-index:5;
+}
+.hotspot::after{
+  content:""; position:absolute; inset:0; border-radius:10px;
+  box-shadow:inset 0 0 0 0 rgba(233,196,106,0);
+  transition:box-shadow .2s, background .2s;
+}
+.hotspot:hover::after, .hotspot:focus-visible::after{
+  box-shadow:inset 0 0 0 2px rgba(233,196,106,.5), 0 0 18px rgba(233,196,106,.16);
+  background:rgba(233,196,106,.05);
+}
+.hotspot:active::after{
+  box-shadow:inset 0 0 0 2px rgba(233,196,106,.85);
+  background:rgba(233,196,106,.14);
+}
+.hotspot .glint{
+  position:absolute; right:7px; top:7px; width:7px; height:7px; border-radius:50%;
+  background:#f4e6ac; box-shadow:0 0 9px 3px rgba(244,230,172,.55);
+  opacity:.5; animation:glint 2.6s ease-in-out infinite; pointer-events:none;
+}
+.hotspot.cleared .glint{display:none;}
+@keyframes glint{0%,100%{opacity:.2; transform:scale(.8);} 50%{opacity:.85; transform:scale(1.15);}}
+
+/* ------------------------------ 토스트 · 힌트 패널 ------------------------------ */
+#toast{
+  position:absolute; left:50%; top:calc(env(safe-area-inset-top, 0px) + 64px);
+  transform:translate(-50%, -8px);
+  z-index:90; max-width:88%;
+  padding:9px 15px; border-radius:999px;
+  background:rgba(7,15,12,.95);
+  border:1px solid rgba(233,196,106,.42);
+  color:#f6eed9; font-size:12.5px; font-weight:700; line-height:1.35; text-align:center;
+  box-shadow:0 10px 26px rgba(0,0,0,.5);
+  opacity:0; pointer-events:none; transition:opacity .22s, transform .22s;
+}
+#toast.show{opacity:1; transform:translate(-50%, 0);}
+
+#hintPanel{
+  position:absolute; left:50%; bottom:calc(var(--adfoot-h) + 96px);
+  transform:translate(-50%, 10px);
+  z-index:66; width:min(92%, 380px);
+  display:flex; align-items:flex-start; gap:9px;
+  padding:11px 13px; border-radius:14px;
+  background:rgba(15,25,21,.97);
+  border:1px solid rgba(233,196,106,.55);
+  box-shadow:0 14px 34px rgba(0,0,0,.55);
+  color:#f7efdb; font-size:13px; font-weight:600; line-height:1.5;
+  opacity:0; pointer-events:none; transition:opacity .2s, transform .2s;
+}
+#hintPanel.show{opacity:1; transform:translate(-50%, 0); pointer-events:auto;}
+#hintPanel svg{width:20px; height:20px; flex:0 0 auto; margin-top:1px; color:var(--gold);}
+
+/* ------------------------------ 가방(인벤토리) ------------------------------ */
+#invBar{
+  flex:0 0 auto; z-index:20;
+  padding:6px 10px 7px;
+  background:linear-gradient(180deg, #2b1f13 0%, #1d140c 100%);
+  border-top:2px solid #513b24;
+  box-shadow:0 -8px 20px rgba(0,0,0,.35);
+}
+.item-msg{
+  margin:0 2px 5px; height:18px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis;
+  font-size:11.5px; font-weight:600; color:#cdbc9c; letter-spacing:.01em;
+}
+.inv-list{display:flex; align-items:center; gap:7px; min-height:58px; overflow-x:auto; padding-bottom:1px;}
+.inv-empty{
+  margin:0; font-size:12px; font-weight:600; color:#9b8666; padding:16px 2px; white-space:nowrap;
+}
+.item{
+  position:relative; flex:0 0 auto;
+  min-width:60px; height:58px; padding:2px 6px;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px;
+  border-radius:12px;
+  background:rgba(236,233,217,.08);
+  border:1px solid rgba(236,233,217,.24);
+  color:var(--ink); font-size:10px; font-weight:700; line-height:1.1;
+  cursor:pointer;
+  transition:transform .14s, background .2s, border-color .2s, box-shadow .2s;
+}
+.item svg{width:29px; height:29px;}
+.item:active{transform:scale(.94);}
+.item.selected{
+  border-color:var(--gold);
+  background:rgba(233,196,106,.2);
+  box-shadow:0 0 0 2px rgba(233,196,106,.38), 0 0 16px rgba(233,196,106,.28);
+  transform:translateY(-3px);
+}
+
+/* ------------------------------ 하단 배너 자리 ------------------------------ */
+.ad-foot{
+  flex:0 0 auto; z-index:20;
+  display:flex; justify-content:center;
+  padding:4px 10px calc(env(safe-area-inset-bottom, 0px) + 5px);
+  background:#050b09;
+}
+.ad-banner{
+  width:320px; height:50px;
+  display:flex; align-items:center; justify-content:center;
+  border:1px dashed rgba(147,168,155,.38); border-radius:6px;
+  background:rgba(255,255,255,.02);
+  color:#7f968a; font-family:var(--mono); font-size:10.5px; letter-spacing:.02em; text-align:center;
+}
+
+/* ------------------------------ 전체 화면 오버레이 ------------------------------ */
+.screen{
+  position:absolute; left:0; right:0; top:0; bottom:var(--adfoot-h);
+  z-index:70;
+  display:flex; align-items:center; justify-content:center;
+  padding:calc(env(safe-area-inset-top, 0px) + 12px) 12px 12px;
+  background:radial-gradient(85% 75% at 50% 40%, rgba(7,15,12,.82), rgba(2,5,4,.95));
+  animation:fadeIn .22s ease both;
+}
+@keyframes fadeIn{from{opacity:0;} to{opacity:1;}}
+.screen .sheet{
+  width:min(100%, 400px); max-height:100%; overflow-y:auto;
+  position:relative;
+  border-radius:22px;
+  padding:18px 16px 16px;
+  background:linear-gradient(180deg, #14241f 0%, #0c1613 100%);
+  border:1px solid rgba(233,196,106,.24);
+  box-shadow:0 24px 60px rgba(0,0,0,.65), inset 0 1px 0 rgba(236,233,217,.06);
+  color:var(--ink);
+  animation:sheetIn .26s cubic-bezier(.2, .9, .3, 1) both;
+}
+@keyframes sheetIn{from{opacity:0; transform:translateY(14px) scale(.98);} to{opacity:1; transform:none;}}
+
+/* ------------------------------ 시작 화면 ------------------------------ */
+.start-sheet{text-align:center; padding:24px 18px 18px;}
+.start-title{
+  margin:0;
+  font-family:var(--display); font-weight:700;
+  font-size:clamp(28px, 8.6vw, 38px); line-height:1.22; letter-spacing:.01em;
+  color:#f5ecd6;
+  text-shadow:0 2px 0 rgba(0,0,0,.4), 0 0 26px rgba(169,200,230,.18);
+}
+.start-sub{
+  margin:7px 0 0;
+  font-family:var(--display); font-size:clamp(15px, 4.6vw, 18px); font-weight:700;
+  color:var(--gold); letter-spacing:.04em;
+}
+.start-story{
+  margin:16px auto 14px; max-width:330px;
+  font-size:13.5px; line-height:1.75; color:#c9d8cf; text-align:left;
+  padding:12px 14px; border-radius:14px;
+  background:rgba(8,15,12,.55);
+  border:1px solid rgba(169,200,230,.14);
+}
+.start-story b{color:#f3ead4;}
+.start-meta{
+  display:flex; justify-content:center; flex-wrap:wrap; gap:6px; margin:0 0 14px;
+}
+.start-meta span{
+  padding:5px 10px; border-radius:999px;
+  background:rgba(236,233,217,.07); border:1px solid rgba(236,233,217,.16);
+  font-size:11.5px; font-weight:700; color:#d5dcd2;
+}
+.btn-primary{
+  width:100%; min-height:54px; border:0; border-radius:14px;
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  background:linear-gradient(180deg,#f0cf7e 0%, #c99a3f 100%);
+  color:#241708; font-size:17px; font-weight:900; letter-spacing:.02em;
+  box-shadow:0 10px 24px rgba(201,154,63,.3), inset 0 -3px 0 rgba(110,76,15,.3);
+  cursor:pointer; transition:transform .12s;
+}
+.btn-primary:active{transform:scale(.97);}
+.start-foot{margin:10px 2px 0; font-size:11.5px; color:var(--dim); line-height:1.5;}
+
+/* ------------------------------ 조사(확대) 화면 ------------------------------ */
+.zoom-panel{width:min(100%, 400px); max-height:100%; overflow-y:auto; position:relative;
+  border-radius:22px; padding:10px 14px 16px;
+  background:linear-gradient(180deg, #14241f 0%, #0c1613 100%);
+  border:1px solid rgba(233,196,106,.24);
+  box-shadow:0 24px 60px rgba(0,0,0,.65), inset 0 1px 0 rgba(236,233,217,.06);
+  animation:sheetIn .24s cubic-bezier(.2, .9, .3, 1) both;
+}
+.zoom-head{display:flex; align-items:center; justify-content:space-between; gap:8px; padding:2px 0 4px;}
+.zoom-head h3{margin:0; font-family:var(--display); font-weight:700; font-size:21px; color:#f5ecd6; letter-spacing:.02em;}
+.close-x{
+  width:44px; height:44px; flex:0 0 auto; border-radius:50%;
+  display:grid; place-items:center;
+  background:rgba(236,233,217,.08); border:1px solid rgba(236,233,217,.2);
+  color:#e6e2d2; cursor:pointer; transition:transform .12s, background .2s;
+}
+.close-x:active{transform:scale(.92); background:rgba(236,233,217,.18);}
+.close-x svg{width:18px; height:18px;}
+.zoom-art{
+  border-radius:14px; overflow:hidden;
+  background:#07100d; border:1px solid rgba(169,200,230,.12);
+  margin:2px 0 10px;
+}
+.zoom-svg{display:block; width:100%; height:auto;}
+.zoom-desc{margin:6px 2px 4px; font-size:14px; line-height:1.65; color:#d6e2d9;}
+.zoom-desc b{color:#f7e7b8; font-weight:800;}
+.zoom-note{margin:4px 2px 2px; font-size:12.5px; line-height:1.55; color:var(--muted);}
+.btn-zoom{
+  width:100%; min-height:48px; margin-top:10px; border:0; border-radius:13px;
+  display:flex; align-items:center; justify-content:center; gap:7px;
+  background:linear-gradient(180deg,#f0cf7e 0%, #c99a3f 100%);
+  color:#241708; font-size:15px; font-weight:900;
+  box-shadow:0 8px 18px rgba(201,154,63,.24), inset 0 -3px 0 rgba(110,76,15,.28);
+  cursor:pointer; transition:transform .12s;
+}
+.btn-zoom:active{transform:scale(.97);}
+.btn-zoom-ghost{
+  background:rgba(236,233,217,.07);
+  border:1px solid rgba(236,233,217,.22);
+  color:#e6e2d2; font-weight:800; font-size:14px;
+  box-shadow:none;
+}
+.btn-zoom-gold{
+  animation:goldPulse .9s ease-in-out infinite alternate;
+}
+@keyframes goldPulse{from{box-shadow:0 8px 18px rgba(201,154,63,.24), 0 0 0 0 rgba(233,196,106,.4);} to{box-shadow:0 8px 18px rgba(201,154,63,.34), 0 0 0 6px rgba(233,196,106,.12);}}
+
+/* 시계 확대 */
+.clock-num{font-family:var(--display); font-size:17px; fill:#2b2217; font-weight:700;}
+.sec-hand-zoom{animation:quiverZ .4s ease-in-out infinite alternate; transform-origin:100px 100px; transform-box:view-box;}
+@keyframes quiverZ{from{transform:rotate(-2.2deg);} to{transform:rotate(2.2deg);}}
+.zoom-clock{max-width:230px; margin:0 auto; display:block;}
+
+/* 칠판 확대 */
+.board-svg .uv-text-z{opacity:0;}
+.board-svg.uv-on .uv-text-z{opacity:1; animation:uvFlicker 2.8s ease-in-out infinite; filter:drop-shadow(0 0 5px rgba(181,140,255,.9));}
+.board-svg.uv-on .uv-glow-z{opacity:1; animation:uvGlowIn .9s ease both;}
+@keyframes uvGlowIn{from{opacity:0;} to{opacity:1;}}
+
+/* 액자 · 쪽지 */
+.paper-note{
+  margin:8px 2px 6px; padding:14px 16px; border-radius:4px;
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 25px, rgba(90,66,35,.18) 25px 26px),
+    linear-gradient(180deg,#efe5c8 0%, #e1d3ae 100%);
+  color:#352814;
+  font-family:var(--hand); font-size:19px; line-height:26px;
+  box-shadow:0 6px 16px rgba(0,0,0,.4), inset 0 0 22px rgba(120,90,40,.22);
+  transform:rotate(-.8deg);
+}
+.paper-note p{margin:0;}
+.paper-note .sign{margin-top:6px; text-align:right; font-size:16px; color:#6a5532;}
+
+/* 출입문 확대: 열리는 연출 */
+.door-svg .door-leaf{transition:transform 1s cubic-bezier(.3,.7,.2,1), opacity .9s; transform-origin:34px 220px; transform-box:view-box;}
+.door-svg.door-open .door-leaf{transform:scaleX(.16) skewY(3deg); opacity:.8;}
+.door-svg .door-rays{opacity:0; transition:opacity .8s .15s;}
+.door-svg.door-open .door-rays{opacity:1;}
+.door-svg .door-exit-text{opacity:0; transition:opacity .5s .45s;}
+.door-svg.door-open .door-exit-text{opacity:.85;}
+.bolt{animation:boltFlash 7.5s steps(1) infinite;}
+@keyframes boltFlash{0%,90%{opacity:0;} 91%{opacity:.7;} 92%{opacity:.08;} 93%{opacity:.55;} 94%,100%{opacity:0;}}
+#invBar.bump{animation:bump .32s ease-out;}
+
+/* 금고 확대 */
+.code-display{display:flex; justify-content:center; gap:9px; margin:8px 0 4px;}
+.digit-box{
+  width:46px; height:54px; border-radius:10px;
+  display:grid; place-items:center;
+  background:#050a08; border:1px solid rgba(233,196,106,.32);
+  font-family:var(--mono); font-size:27px; font-weight:700; color:#6d5f42;
+  transition:border-color .2s, color .2s;
+}
+.digit-box.filled{color:#ffcf7a; border-color:rgba(233,196,106,.7); text-shadow:0 0 10px rgba(255,190,90,.4);}
+.code-display.err .digit-box{border-color:rgba(255,95,79,.8); color:var(--danger);}
+.code-display.shake{animation:shakeX .34s ease;}
+@keyframes shakeX{0%,100%{transform:translateX(0);} 20%{transform:translateX(-7px);} 40%{transform:translateX(6px);} 60%{transform:translateX(-4px);} 80%{transform:translateX(3px);}}
+.safe-msg{min-height:19px; margin:5px 2px 2px; text-align:center; font-size:12.5px; font-weight:700; color:var(--muted);}
+.safe-msg.warn{color:#f0cf7e;}
+.safe-msg.err{color:#ff8474;}
+.keypad{display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; max-width:288px; margin:8px auto 2px;}
+.key{
+  height:52px; border-radius:12px; border:1px solid rgba(160,190,200,.24);
+  background:linear-gradient(180deg,#2c3a3e 0%, #1a2326 100%);
+  color:#ecf3ef; font-family:var(--mono); font-size:20px; font-weight:700;
+  cursor:pointer; transition:transform .1s, background .15s;
+}
+.key:active{transform:scale(.94); background:#3a4c52;}
+.key-del{color:#ffb27a; font-size:19px;}
+.key-ok{background:linear-gradient(180deg,#3f7257 0%, #264938 100%); border-color:rgba(127,212,176,.45); color:#ecfff5; font-family:var(--body); font-size:15px; font-weight:900;}
+.keypad.shake{animation:shakeX .34s ease;}
+
+/* ------------------------------ 단서 수첩 ------------------------------ */
+.screen .sheet.note-sheet{
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 27px, rgba(60,45,25,.14) 27px 28px),
+    linear-gradient(180deg, #efe6cf 0%, #e2d6b8 100%);
+  color:#2a2117; border-color:rgba(90,66,35,.4);
+}
+.note-head{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px;}
+.note-head h3{margin:0; font-family:var(--display); font-weight:700; font-size:22px; color:#3a2a12;}
+.note-sheet .close-x{background:rgba(60,45,25,.1); border-color:rgba(60,45,25,.28); color:#3a2c18;}
+.clue-list{list-style:none; margin:6px 0 0; padding:0;}
+.clue-list li{
+  padding:8px 2px 9px; border-bottom:1px dashed rgba(60,45,25,.3);
+  font-size:13px; line-height:1.55;
+}
+.clue-list li:last-child{border-bottom:0;}
+.clue-list li b{display:block; margin-bottom:2px; font-family:var(--display); font-size:13.5px; color:#6a4310; font-weight:700;}
+.clue-list li span{font-family:var(--body); color:#33281a;}
+.clue-list li.empty{color:#6b5d44; font-size:12.5px; border:0; padding-top:12px;}
+
+/* ------------------------------ 결과 화면: 탈출 성공 ------------------------------ */
+.win-sheet{padding-top:22px;}
+.stamp{
+  position:absolute; right:14px; top:14px;
+  width:86px; height:86px; border-radius:50%;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:0;
+  border:4px double #e0aa45; color:#e0aa45;
+  transform:rotate(-11deg);
+  background:rgba(224,170,69,.05);
+  box-shadow:inset 0 0 0 2px rgba(224,170,69,.18), 0 4px 14px rgba(0,0,0,.35);
+  animation:stampIn .5s cubic-bezier(.2, 1.6, .4, 1) both;
+  opacity:.94;
+}
+.stamp .stamp-grade{font-family:var(--display); font-size:44px; font-weight:700; line-height:1;}
+.stamp .stamp-sub{font-family:var(--body); font-size:9.5px; font-weight:800; letter-spacing:.06em; margin-top:1px;}
+.stamp.grade-a{border-color:#c6d4cf; color:#c6d4cf; background:rgba(198,212,207,.05); box-shadow:inset 0 0 0 2px rgba(198,212,207,.16), 0 4px 14px rgba(0,0,0,.35);}
+.stamp.grade-b{border-color:#c98f5a; color:#c98f5a; background:rgba(201,143,90,.05); box-shadow:inset 0 0 0 2px rgba(201,143,90,.16), 0 4px 14px rgba(0,0,0,.35);}
+@keyframes stampIn{from{opacity:0; transform:scale(2.3) rotate(-24deg);} to{opacity:.94; transform:scale(1) rotate(-11deg);}}
+.win-sheet h2{margin:0; padding-right:92px; font-family:var(--display); font-weight:700; font-size:27px; color:#f5ecd6; letter-spacing:.01em;}
+.win-sub{margin:6px 0 12px; padding-right:92px; font-size:13px; color:var(--muted); line-height:1.5;}
+.stats{
+  margin:0 0 8px; display:grid; grid-template-columns:1fr 1fr; gap:7px;
+}
+.stats div{
+  padding:8px 10px; border-radius:11px;
+  background:rgba(236,233,217,.06); border:1px solid rgba(236,233,217,.13);
+}
+.stats dt{font-size:11px; font-weight:700; color:var(--dim); margin:0;}
+.stats dd{margin:1px 0 0; font-family:var(--mono); font-size:17px; font-weight:700; color:#f3e7c8;}
+.stats div.score-box{background:rgba(233,196,106,.12); border-color:rgba(233,196,106,.38);}
+.stats div.score-box dd{color:#ffd77e;}
+.best-line{margin:4px 1px 10px; font-size:12px; color:var(--muted);}
+.btn-reward{
+  width:100%; min-height:48px; margin-top:8px; border-radius:13px;
+  display:flex; align-items:center; justify-content:center; gap:7px;
+  background:rgba(233,196,106,.12);
+  border:1px solid rgba(233,196,106,.6);
+  color:#f5d88e; font-size:13.5px; font-weight:800;
+  cursor:pointer; transition:transform .12s, background .2s;
+}
+.btn-reward:active{transform:scale(.97);}
+.btn-reward:disabled{opacity:.62; cursor:default; transform:none;}
+.btn-reward svg{width:16px; height:16px; flex:0 0 auto;}
+.win-sheet .btn-primary{margin-top:8px;}
+
+/* ------------------------------ 시간 초과 · 실패 ------------------------------ */
+.center-sheet{text-align:center;}
+.center-sheet h2{margin:4px 0 6px; font-family:var(--display); font-weight:700; font-size:27px; color:#f5ecd6;}
+.center-sheet p{margin:0 0 12px; font-size:13.5px; line-height:1.65; color:#c9d8cf;}
+.center-sheet .btn-reward{margin-bottom:4px;}
+.btn-ghost{
+  width:100%; min-height:46px; margin-top:8px; border-radius:13px;
+  background:rgba(236,233,217,.06); border:1px solid rgba(236,233,217,.2);
+  color:#d9d6c8; font-size:14px; font-weight:800; cursor:pointer; transition:transform .12s;
+}
+.btn-ghost:active{transform:scale(.97);}
+
+/* ------------------------------ 광고 목업 오버레이 ------------------------------ */
+#adOverlay.screen{bottom:0; z-index:100; background:rgba(2,5,4,.97);}
+.ad-panel{
+  width:min(100%, 360px); border-radius:22px; padding:20px 18px 16px; text-align:center;
+  background:linear-gradient(180deg,#152621 0%, #0b1512 100%);
+  border:1px solid rgba(233,196,106,.3);
+  box-shadow:0 24px 60px rgba(0,0,0,.7);
+}
+.ad-tag{margin:0 0 8px; font-family:var(--mono); font-size:10.5px; letter-spacing:.03em; color:var(--dim);}
+.ad-tag b{color:var(--gold); font-weight:700;}
+.ad-panel h3{margin:0 0 4px; font-family:var(--display); font-size:22px; color:#f5ecd6;}
+.ad-desc{margin:0 0 10px; font-size:12.5px; color:var(--muted);}
+.ad-count{
+  width:64px; height:64px; margin:0 auto 10px; border-radius:50%;
+  display:grid; place-items:center;
+  font-family:var(--mono); font-size:30px; font-weight:700; color:#ffcf7a;
+  border:2px solid rgba(233,196,106,.45); background:rgba(233,196,106,.08);
+}
+.ad-track{height:6px; border-radius:3px; background:rgba(255,255,255,.1); overflow:hidden; margin:0 0 10px;}
+.ad-fill{height:100%; width:0%; background:linear-gradient(90deg,#c99a3f,#f0cf7e); transition:width .08s linear;}
+.ad-note{margin:0 0 10px; font-size:11px; line-height:1.5; color:var(--dim);}
+
+/* ------------------------------ 넓은 화면(data-wide) ------------------------------ */
+.desk-hint{display:none;}
+#wideNotes{display:none;}
+
+@media (min-width: 560px) and (min-height: 500px){
+  body{padding:16px 16px 44px; display:flex; align-items:center; justify-content:center;}
+  .shell{height:auto;}
+  #app{
+    width:432px; height:min(900px, calc(100dvh - 64px));
+    border-radius:34px; border:1px solid rgba(169,200,230,.18);
+    box-shadow:0 30px 90px rgba(0,0,0,.7), 0 0 0 8px rgba(6,13,11,.9), 0 0 0 9px rgba(169,200,230,.12);
+  }
+  .desk-hint{
+    display:block; position:fixed; left:50%; bottom:14px; transform:translateX(-50%); margin:0;
+    font-family:var(--body); font-size:12px; font-weight:600; color:#7f968a; letter-spacing:.01em; white-space:nowrap;
+  }
+}
+@media (min-width: 940px) and (min-height: 620px){
+  body{padding:20px 24px;}
+  .shell{gap:20px;}
+  #wideNotes{
+    display:flex; flex-direction:column;
+    width:320px; max-height:min(900px, calc(100dvh - 64px));
+    padding:18px 18px 16px; border-radius:14px;
+    background:
+      repeating-linear-gradient(to bottom, transparent 0 27px, rgba(60,45,25,.16) 27px 28px),
+      linear-gradient(180deg,#efe6cf 0%, #e2d6b8 100%);
+    color:#2a2117;
+    box-shadow:0 26px 60px rgba(0,0,0,.55), inset 0 0 30px rgba(120,90,40,.18);
+    transform:rotate(-.7deg);
+    overflow-y:auto;
+  }
+  #wideNotes h2{margin:0 0 4px; font-family:var(--display); font-size:24px; font-weight:700; color:#3a2a12;}
+  #wideNotes .wide-sub{margin:0 0 10px; font-size:11.5px; color:#6b5d44;}
+  #wideNotes .clue-list{margin-top:4px; flex:0 0 auto;}
+  #wideNotes .howto{margin-top:auto; padding-top:12px; font-size:11.5px; line-height:1.6; color:#5d4f38; border-top:1px dashed rgba(60,45,25,.3);}
+  #wideNotes .howto b{color:#6a4310;}
+}
+
+/* 아주 낮은 화면(가로로 든 폰 등) */
+@media (max-height: 520px){
+  .hud{padding:calc(env(safe-area-inset-top, 0px) + 4px) 8px 4px;}
+  .item-msg{display:none;}
+  .inv-list{min-height:50px;}
+  .item{height:50px; min-width:54px;}
+  .item svg{width:24px; height:24px;}
+  .ad-banner{height:42px;}
+  :root{--adfoot-h:calc(51px + env(safe-area-inset-bottom, 0px));}
+}
+@media (max-width: 359px){
+  .hud-btn{padding:0 7px; font-size:11.5px;}
+  .start-title{font-size:26px;}
+  .stats dd{font-size:15px;}
+}
+@media (prefers-reduced-motion: reduce){
+  .rain, .sec-hand, .sec-hand-zoom, .lamp-glow, .dust circle, .hotspot .glint,
+  .timer-box.low, #uvMsg, .board-svg.uv-on .uv-text-z, .btn-zoom-gold, .stamp, .hud-btn.bump{
+    animation:none !important;
+  }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div id="app">
+
+    <!-- ================= HUD ================= -->
+    <header class="hud" id="hud">
+      <div class="timer-box" id="timerBox" aria-label="남은 제한 시간">
+        <span class="timer-digits" id="timerDigits">03:00</span>
+        <span class="timer-track"><span class="timer-fill" id="timerFill"></span></span>
+      </div>
+      <button id="btnHint" class="hud-btn" type="button" aria-label="힌트 보기">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a6.5 6.5 0 0 0-4 11.6c.7.6 1.1 1.4 1.2 2.4h5.6c.1-1 .5-1.8 1.2-2.4A6.5 6.5 0 0 0 12 2.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.6 19.2h4.8M10.4 21.5h3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span id="hintLabel">힌트 3</span>
+      </button>
+      <button id="btnNotes" class="hud-btn" type="button" aria-label="단서 수첩 열기">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.2c2.6-.8 5-.6 7 .8 2-1.4 4.4-1.6 7-.8v14.6c-2.6-.8-5-.6-7 .8-2-1.4-4.4-1.6-7-.8V4.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 5v14.6" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>단서 <b id="clueCount">0</b></span>
+      </button>
+      <button id="btnMute" class="hud-btn icon-only" type="button" aria-label="소리 끄기" aria-pressed="false">
+        <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.2v13.6l-4.8-4.3H4z" fill="currentColor"/><path d="M15.3 9.2a4 4 0 0 1 0 5.6M17.8 6.8a7.4 7.4 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L12 5.2v13.6l-4.8-4.3H4z" fill="currentColor"/><path d="M16 9.5l4.5 5M20.5 9.5l-4.5 5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <!-- ================= 교실 무대 ================= -->
+    <main id="stageWrap">
+      <div id="room" aria-label="밤의 폐교 304호 교실">
+
+        <!-- 교실 정면 벽 그림 (400 × 560 좌표계) -->
+        <svg class="scene" viewBox="0 0 400 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="gWall" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#152a24"/><stop offset=".55" stop-color="#0f1e1a"/><stop offset="1" stop-color="#0a1512"/>
+            </linearGradient>
+            <linearGradient id="gFloor" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2a1c12"/><stop offset="1" stop-color="#120c08"/>
+            </linearGradient>
+            <linearGradient id="gBoard" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#1b3f32"/><stop offset="1" stop-color="#102820"/>
+            </linearGradient>
+            <linearGradient id="gNight" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0b1b2c"/><stop offset="1" stop-color="#1c415c"/>
+            </linearGradient>
+            <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#523a24"/><stop offset="1" stop-color="#34241a"/>
+            </linearGradient>
+            <linearGradient id="gWood2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#5c4127"/><stop offset="1" stop-color="#3b2918"/>
+            </linearGradient>
+            <linearGradient id="gDoor" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#46331f"/><stop offset="1" stop-color="#2c1e12"/>
+            </linearGradient>
+            <linearGradient id="gSteel" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#43524d"/><stop offset="1" stop-color="#232d2a"/>
+            </linearGradient>
+            <linearGradient id="gSafe" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#333e43"/><stop offset="1" stop-color="#1c2428"/>
+            </linearGradient>
+            <radialGradient id="gGlow" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#cfe8d6" stop-opacity=".2"/><stop offset="1" stop-color="#cfe8d6" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="gMoon" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#f1f5ea" stop-opacity=".95"/><stop offset=".35" stop-color="#a9c8e6" stop-opacity=".3"/><stop offset="1" stop-color="#a9c8e6" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="gVig" cx=".5" cy=".45" r=".75">
+              <stop offset=".55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".55"/>
+            </radialGradient>
+            <radialGradient id="gUV" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#b58cff" stop-opacity=".5"/><stop offset="1" stop-color="#b58cff" stop-opacity="0"/>
+            </radialGradient>
+            <clipPath id="winClip"><rect x="14" y="128" width="68" height="152"/></clipPath>
+          </defs>
+
+          <!-- 벽면 -->
+          <rect x="0" y="0" width="400" height="470" fill="url(#gWall)"/>
+          <path d="M0 118 q 26 -10 50 2 t 58 -1" stroke="#1d342d" stroke-width="1" fill="none" opacity=".5"/>
+          <path d="M330 180 q 22 -8 46 2 t 24 24" stroke="#1d342d" stroke-width="1" fill="none" opacity=".45"/>
+          <path d="M0 300 l 10 -6 l 4 8 l -8 5 z" fill="#182e27" opacity=".6"/>
+
+          <!-- 천장 등 (형광등) -->
+          <g class="lamp">
+            <ellipse class="lamp-glow" cx="200" cy="28" rx="180" ry="78" fill="url(#gGlow)"/>
+            <line x1="200" y1="0" x2="200" y2="6" stroke="#08110d" stroke-width="2"/>
+            <rect x="170" y="6" width="60" height="6" rx="2" fill="#0a1310"/>
+            <rect x="175" y="8" width="50" height="3" rx="1.5" fill="#d7e8d9" opacity=".8" class="lamp-glow"/>
+          </g>
+
+          <!-- 바닥 -->
+          <rect x="0" y="470" width="400" height="90" fill="url(#gFloor)"/>
+          <rect x="0" y="466" width="400" height="5" fill="#1c130d"/>
+          <g stroke="#0c0705" stroke-width="1" opacity=".55">
+            <line x1="0" y1="493" x2="400" y2="493"/><line x1="0" y1="519" x2="400" y2="519"/><line x1="0" y1="545" x2="400" y2="545"/>
+            <line x1="70" y1="470" x2="40" y2="560"/><line x1="185" y1="470" x2="175" y2="560"/><line x1="305" y1="470" x2="325" y2="560"/>
+          </g>
+
+          <!-- 달빛 (창문에서 비스듬히) -->
+          <polygon points="14,128 82,128 190,470 60,470" fill="#a9c8e6" opacity=".035" pointer-events="none"/>
+
+          <!-- 창문 -->
+          <g id="artWindow">
+            <rect x="8" y="122" width="80" height="164" rx="3" fill="#241a11" stroke="#3d2c1c" stroke-width="2"/>
+            <rect x="14" y="128" width="68" height="152" fill="url(#gNight)"/>
+            <g clip-path="url(#winClip)">
+              <circle cx="60" cy="154" r="20" fill="url(#gMoon)"/>
+              <circle cx="60" cy="154" r="7" fill="#dfe9d8" opacity=".9"/>
+              <path d="M14 244 l13 -15 l9 9 l11 -20 l15 22 l9 -7 l11 11 v 36 h -68 z" fill="#081420" opacity=".9"/>
+              <g stroke="#a9c8e6" stroke-width="1" stroke-linecap="round">
+                <line class="rain" x1="22" y1="128" x2="19" y2="146" style="animation-delay:-.2s"/>
+                <line class="rain" x1="36" y1="126" x2="33" y2="144" style="animation-delay:-.75s"/>
+                <line class="rain" x1="54" y1="130" x2="51" y2="148" style="animation-delay:-.45s"/>
+                <line class="rain" x1="70" y1="126" x2="67" y2="144" style="animation-delay:-.95s"/>
+                <line class="rain" x1="28" y1="160" x2="25" y2="178" style="animation-delay:-.55s"/>
+                <line class="rain" x1="60" y1="166" x2="57" y2="184" style="animation-delay:-.1s"/>
+                <line class="rain" x1="42" y1="190" x2="39" y2="208" style="animation-delay:-.8s"/>
+                <line class="rain" x1="74" y1="200" x2="71" y2="218" style="animation-delay:-.35s"/>
+                <line class="rain" x1="20" y1="230" x2="17" y2="248" style="animation-delay:-.65s"/>
+                <line class="rain" x1="56" y1="236" x2="53" y2="254" style="animation-delay:-.05s"/>
+              </g>
+            </g>
+            <rect x="46" y="128" width="3" height="152" fill="#241a11"/>
+            <rect x="14" y="198" width="68" height="3" fill="#241a11"/>
+            <rect x="12" y="124" width="72" height="160" fill="none" stroke="#4b3622" stroke-width="2.5"/>
+            <rect x="4" y="284" width="88" height="8" rx="2" fill="#4b3622"/>
+          </g>
+
+          <!-- 벽시계: 7시 25분에서 멈춤 -->
+          <g id="artClock">
+            <circle cx="45" cy="72" r="32" fill="#1f1710"/>
+            <circle cx="45" cy="72" r="29" fill="#e6dfc6" stroke="#b9ad8b" stroke-width="2"/>
+            <g stroke="#3a2f22" stroke-width="1.4" stroke-linecap="round">
+              <line x1="45" y1="45" x2="45" y2="49"/><line x1="58.5" y1="48.6" x2="57.2" y2="50.8"/>
+              <line x1="68.4" y1="58.5" x2="65.3" y2="60.2"/><line x1="72" y1="72" x2="68" y2="72"/>
+              <line x1="68.4" y1="85.5" x2="65.3" y2="83.8"/><line x1="58.5" y1="95.4" x2="57.2" y2="93.2"/>
+              <line x1="45" y1="99" x2="45" y2="95"/><line x1="31.5" y1="95.4" x2="32.8" y2="93.2"/>
+              <line x1="21.6" y1="85.5" x2="24.7" y2="83.8"/><line x1="18" y1="72" x2="22" y2="72"/>
+              <line x1="21.6" y1="58.5" x2="24.7" y2="60.2"/><line x1="31.5" y1="48.6" x2="32.8" y2="50.8"/>
+            </g>
+            <text x="45" y="55.5" text-anchor="middle" class="cnum-s">12</text>
+            <text x="65.5" y="74.5" text-anchor="middle" class="cnum-s">3</text>
+            <text x="45" y="93.5" text-anchor="middle" class="cnum-s">6</text>
+            <text x="24.5" y="74.5" text-anchor="middle" class="cnum-s">9</text>
+            <!-- 시침(7시 25분 → 222.5°), 분침(25분 → 150°) -->
+            <line x1="45" y1="72" x2="36.9" y2="80.8" stroke="#231a12" stroke-width="3.4" stroke-linecap="round"/>
+            <line x1="45" y1="72" x2="55" y2="89.3" stroke="#231a12" stroke-width="2.2" stroke-linecap="round"/>
+            <g class="sec-hand"><line x1="42.5" y1="64.4" x2="54.3" y2="100.5" stroke="#b03a2e" stroke-width="1" stroke-linecap="round"/></g>
+            <circle cx="45" cy="72" r="2.3" fill="#1a120b"/>
+          </g>
+
+          <!-- 칠판 -->
+          <g id="artBoard">
+            <rect x="90" y="28" width="252" height="122" rx="3" fill="#3a2a1b"/>
+            <rect x="95" y="33" width="242" height="112" rx="2" fill="url(#gBoard)"/>
+            <ellipse cx="180" cy="122" rx="42" ry="8" fill="#dfe9d8" opacity=".05"/>
+            <ellipse cx="292" cy="62" rx="24" ry="9" fill="#dfe9d8" opacity=".04"/>
+            <g font-family="Gaegu, 'Nanum Pen Script', sans-serif" fill="#e6e4d3">
+              <text x="106" y="52" font-size="12.5" opacity=".8" transform="rotate(-2 106 52)">3학년 4반</text>
+              <text x="272" y="50" font-size="10" opacity=".7">6월 19일 (금)</text>
+              <text x="104" y="138" font-size="10" opacity=".6">야자 끝! 내일 기말고사</text>
+              <text x="288" y="138" font-size="10" opacity=".6">담임 3-4</text>
+              <path d="M254 114 q 8 -14 16 0 q -8 9 -16 0" fill="none" stroke="#e6e4d3" stroke-width="1.2" opacity=".45"/>
+            </g>
+            <!-- 자외선으로 드러나는 형광 글씨 -->
+            <ellipse id="uvGlow" cx="208" cy="90" rx="86" ry="34" fill="url(#gUV)"/>
+            <g id="uvMsg" font-family="Gaegu, 'Nanum Pen Script', sans-serif" fill="#d1b3ff" text-anchor="middle">
+              <text x="208" y="86" font-size="15" font-weight="700">시간을 거꾸로 읽어라</text>
+              <text x="208" y="105" font-size="12.5">12:34 → 4321</text>
+            </g>
+            <rect x="94" y="145" width="244" height="8" rx="2" fill="#2a1d12"/>
+            <rect x="116" y="142" width="16" height="4" rx="1.5" fill="#e9e5d4" opacity=".85"/>
+            <rect x="138" y="142" width="10" height="4" rx="1.5" fill="#e9c46a" opacity=".8"/>
+            <rect x="296" y="143" width="28" height="5" rx="2" fill="#24303a"/>
+          </g>
+
+          <!-- 액자 (살짝 기울어진 학급 사진) -->
+          <g id="artFrame" transform="rotate(-4 370 78)">
+            <rect x="346" y="42" width="48" height="70" rx="2" fill="#4a3520" stroke="#6c4f30" stroke-width="1.5"/>
+            <rect x="352" y="48" width="36" height="58" fill="#1d2a33"/>
+            <g fill="#7e8f96" opacity=".75">
+              <circle cx="360" cy="64" r="2.8"/><circle cx="370" cy="64" r="2.8"/><circle cx="380" cy="64" r="2.8"/>
+              <rect x="356" y="67" width="8" height="4" rx="1.5"/><rect x="366" y="67" width="8" height="4" rx="1.5"/><rect x="376" y="67" width="8" height="4" rx="1.5"/>
+              <circle cx="357" cy="80" r="2.8"/><circle cx="367" cy="80" r="2.8"/><circle cx="377" cy="80" r="2.8"/><circle cx="385" cy="80" r="2.4"/>
+              <rect x="353" y="83" width="8" height="4" rx="1.5"/><rect x="363" y="83" width="8" height="4" rx="1.5"/><rect x="373" y="83" width="8" height="4" rx="1.5"/><rect x="382" y="83" width="6" height="4" rx="1.5"/>
+              <rect x="356" y="94" width="28" height="3" rx="1" opacity=".55"/>
+            </g>
+            <path d="M388 48 l-7 0 l7 7 z" fill="#c9b98d"/>
+            <path d="M356 52 l14 22" stroke="#a9c8e6" stroke-width="2" opacity=".12"/>
+          </g>
+
+          <!-- 철제 사물함 -->
+          <g id="artLocker">
+            <ellipse cx="47" cy="462" rx="38" ry="5" fill="#000" opacity=".45"/>
+            <rect x="12" y="300" width="70" height="160" rx="2" fill="url(#gSteel)" stroke="#46564f" stroke-width="1.5"/>
+            <rect x="17" y="306" width="28" height="148" fill="#2c3835" stroke="#3c4c47" stroke-width="1"/>
+            <rect x="49" y="306" width="28" height="148" fill="#283330" stroke="#3c4c47" stroke-width="1"/>
+            <g stroke="#18211f" stroke-width="2" stroke-linecap="round">
+              <line x1="22" y1="316" x2="40" y2="316"/><line x1="22" y1="321" x2="40" y2="321"/><line x1="22" y1="326" x2="40" y2="326"/>
+              <line x1="54" y1="316" x2="72" y2="316"/><line x1="54" y1="321" x2="72" y2="321"/><line x1="54" y1="326" x2="72" y2="326"/>
+            </g>
+            <rect x="27" y="344" width="12" height="22" rx="1.5" fill="#b8b09a" opacity=".8"/>
+            <rect x="55" y="344" width="12" height="22" rx="1.5" fill="#b8b09a" opacity=".8"/>
+            <rect x="61" y="380" width="4" height="16" rx="2" fill="#c7c2ad"/>
+            <circle cx="24" cy="430" r="4" fill="#5a4630" opacity=".4"/>
+            <circle cx="76" cy="446" r="3" fill="#5a4630" opacity=".4"/>
+          </g>
+
+          <!-- 교탁 -->
+          <g id="artDesk">
+            <ellipse cx="199" cy="474" rx="126" ry="8" fill="#000" opacity=".5"/>
+            <polygon points="96,336 300,336 320,362 78,362" fill="url(#gWood)"/>
+            <polygon points="96,336 300,336 320,362 78,362" fill="none" stroke="#5a4028" stroke-width="1.5"/>
+            <rect x="78" y="362" width="242" height="108" fill="#2c1e13"/>
+            <rect x="78" y="362" width="242" height="4" fill="#4a3320"/>
+            <rect x="78" y="362" width="242" height="108" fill="none" stroke="#1c130c" stroke-width="1.5"/>
+            <!-- 잠긴 서랍 -->
+            <rect x="112" y="380" width="112" height="48" rx="3" fill="#3a2819" stroke="#5c432a" stroke-width="1.5"/>
+            <rect x="148" y="398" width="40" height="5" rx="2.5" fill="#8f7a52"/>
+            <circle cx="168" cy="416" r="4" fill="#0d0906" stroke="#c7a85c" stroke-width="1.2"/>
+            <!-- 오른쪽 수납장 -->
+            <rect x="240" y="380" width="64" height="76" rx="3" fill="#332216" stroke="#4c3622" stroke-width="1.2"/>
+            <circle cx="294" cy="416" r="2.5" fill="#8f7a52"/>
+            <!-- 책상 위 출석부 -->
+            <rect x="100" y="330" width="34" height="7" rx="1.5" fill="#d9d2b8" opacity=".85"/>
+            <rect x="103" y="326" width="28" height="5" rx="1" fill="#5c7a8a"/>
+          </g>
+
+          <!-- 금고 (교탁 위) -->
+          <g id="artSafe">
+            <ellipse cx="254" cy="345" rx="36" ry="4" fill="#000" opacity=".4"/>
+            <rect x="222" y="288" width="64" height="54" rx="4" fill="url(#gSafe)" stroke="#55636a" stroke-width="1.5"/>
+            <rect x="227" y="293" width="54" height="44" rx="2" fill="#20282c" stroke="#3d4a50" stroke-width="1"/>
+            <rect x="277" y="296" width="3" height="8" fill="#6c7b82"/><rect x="277" y="326" width="3" height="8" fill="#6c7b82"/>
+            <rect x="233" y="299" width="26" height="12" rx="1.5" fill="#070c0e" stroke="#39464c" stroke-width=".8"/>
+            <text id="safeMiniLcd" x="246" y="308" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="#ff6f5e" letter-spacing=".5">----</text>
+            <g fill="#6f7f86">
+              <circle cx="236" cy="316" r="1.2"/><circle cx="242" cy="316" r="1.2"/><circle cx="248" cy="316" r="1.2"/>
+              <circle cx="236" cy="321" r="1.2"/><circle cx="242" cy="321" r="1.2"/><circle cx="248" cy="321" r="1.2"/>
+              <circle cx="236" cy="326" r="1.2"/><circle cx="242" cy="326" r="1.2"/><circle cx="248" cy="326" r="1.2"/>
+              <circle cx="242" cy="331" r="1.2"/>
+            </g>
+            <text x="246" y="340" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="4.5" fill="#7d8c93" letter-spacing="1">SAFE</text>
+            <rect x="264" y="318" width="5" height="12" rx="2" fill="#8b9aa1"/>
+          </g>
+
+          <!-- 출입문 -->
+          <g id="artDoor">
+            <rect x="294" y="216" width="104" height="252" fill="#1e140d" stroke="#3d2c1c" stroke-width="2"/>
+            <rect x="302" y="224" width="88" height="30" fill="#0a1318"/>
+            <rect x="302" y="258" width="88" height="208" fill="url(#gDoor)" stroke="#54402a" stroke-width="1.5"/>
+            <rect x="316" y="270" width="60" height="52" rx="2" fill="#13222c" stroke="#5a4630" stroke-width="2"/>
+            <path d="M320 318 l52 -44" stroke="#a9c8e6" stroke-width="5" opacity=".12"/>
+            <path d="M326 320 l40 -34" stroke="#a9c8e6" stroke-width="2" opacity=".15"/>
+            <rect x="336" y="232" width="22" height="12" rx="1.5" fill="#cfc6a8"/>
+            <text x="347" y="241" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="700" fill="#2a2214">304</text>
+            <rect x="362" y="344" width="18" height="30" rx="3" fill="#1b2225" stroke="#5d6a6f" stroke-width="1"/>
+            <circle cx="371" cy="354" r="3.2" fill="#070b0c" stroke="#c7a85c" stroke-width="1"/>
+            <rect id="doorLed" x="365" y="362" width="12" height="5" rx="1" fill="#ff5a4d"/>
+            <rect x="340" y="348" width="18" height="5" rx="2.5" fill="#93a19f"/>
+          </g>
+
+          <!-- 학생 책상 (앞쪽) -->
+          <g id="artStudentDesk">
+            <ellipse cx="160" cy="553" rx="122" ry="7" fill="#000" opacity=".5"/>
+            <polygon points="72,488 244,488 266,510 50,510" fill="url(#gWood2)"/>
+            <polygon points="72,488 244,488 266,510 50,510" fill="none" stroke="#5f4529" stroke-width="1.5"/>
+            <rect x="72" y="510" width="172" height="42" fill="#2a1c12" stroke="#1a110a" stroke-width="1.5"/>
+            <rect x="196" y="484" width="34" height="17" rx="1.5" fill="#cdc4a6" opacity=".78"/>
+            <!-- 필통 -->
+            <rect x="122" y="472" width="62" height="20" rx="6" fill="#3b5a6a" stroke="#5c8194" stroke-width="1.5"/>
+            <line x1="128" y1="482" x2="178" y2="482" stroke="#cfd8d2" stroke-width="1.5" stroke-dasharray="3 2"/>
+            <rect x="132" y="466" width="4" height="10" rx="1" fill="#e9c46a" transform="rotate(-12 134 470)"/>
+            <rect x="140" y="466" width="4" height="10" rx="1" fill="#d96b5a" transform="rotate(8 142 470)"/>
+          </g>
+
+          <!-- 공중 먼지 -->
+          <g class="dust" fill="#e9e3c8">
+            <circle cx="120" cy="250" r="1" style="animation-delay:0s"/>
+            <circle cx="262" cy="196" r="1.1" style="animation-delay:-3.2s"/>
+            <circle cx="318" cy="300" r="0.9" style="animation-delay:-6s"/>
+            <circle cx="210" cy="316" r="1" style="animation-delay:-1.6s"/>
+            <circle cx="86" cy="420" r="0.9" style="animation-delay:-8.2s"/>
+          </g>
+
+          <!-- 가장자리 어둠 -->
+          <rect x="0" y="0" width="400" height="560" fill="url(#gVig)" pointer-events="none"/>
+        </svg>
+
+        <!-- 탭 영역 -->
+        <button class="hotspot" type="button" data-obj="clock" aria-label="벽시계 조사하기" style="left:2%; top:6.5%; width:18.5%; height:13%;"><i class="glint" aria-hidden="true"></i></button>
+        <button class="hotspot" type="button" data-obj="board" aria-label="칠판 조사하기" style="left:23%; top:4.6%; width:62%; height:22.5%;"><i class="glint" aria-hidden="true"></i></button>
+        <button class="hotspot" type="button" data-obj="frame" aria-label="액자 조사하기" style="left:84.5%; top:6.4%; width:15.5%; height:14.6%;"><i class="glint" aria-hidden="true"></i></button>
+        <button class="hotspot" type="button" data-obj="window" aria-label="창문 조사하기" style="left:1%; top:21%; width:21.5%; height:31.4%;"><i class="glint" aria-hidden="true"></i></button>
+        <button class="hotspot" type="button" data-obj="locker" aria-label="사물함 조사하기" style="left:2%; top:52.9%; width:19.5%; height:29.6%;"><i class="glint" aria-hidden="true"></i></button>
+        <button class="hotspot" type="button" data-obj="safe" aria-label="금고 조사하기" style="left:53.5%; top:50%; width:19.5%; height:12.1%;"><i class="glint" aria-hidden="true"></i></button>
+        <button class="hotspot" type="button" data-obj="drawer" aria-label="교탁 서랍 조사하기" style="left:27%; top:67.1%; width:30%; height:10.4%;"><i class="glint" aria-hidden="true"></i></button>
+        <button class="hotspot" type="button" data-obj="door" aria-label="출입문 조사하기" style="left:73.5%; top:39.3%; width:26%; height:45%;"><i class="glint" aria-hidden="true"></i></button>
+        <button class="hotspot" type="button" data-obj="desk" aria-label="학생 책상 조사하기" style="left:13%; top:83.6%; width:54%; height:15%;"><i class="glint" aria-hidden="true"></i></button>
+      </div>
+    </main>
+
+    <!-- ================= 가방(인벤토리) ================= -->
+    <section id="invBar" aria-label="가방">
+      <p class="item-msg" id="itemMsg">아이템을 탭해 선택 · 두 아이템을 차례로 탭하면 조합할 수 있다</p>
+      <div class="inv-list" id="invList"></div>
+    </section>
+
+    <!-- ================= 하단 배너 자리 ================= -->
+    <footer class="ad-foot" id="adFoot">
+      <div class="ad-banner" data-ad-slot="banner" aria-label="광고 배너 자리 320×50">광고 배너 자리 · 320×50 (배포 시 여기에 배너 광고)</div>
+    </footer>
+
+    <!-- ================= 토스트 · 힌트 ================= -->
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="hintPanel" role="status" aria-live="polite">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a6.5 6.5 0 0 0-4 11.6c.7.6 1.1 1.4 1.2 2.4h5.6c.1-1 .5-1.8 1.2-2.4A6.5 6.5 0 0 0 12 2.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.6 19.2h4.8M10.4 21.5h3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span id="hintText"></span>
+    </div>
+
+    <!-- ================= 시작 화면 ================= -->
+    <div id="startScreen" class="screen">
+      <div class="sheet start-sheet">
+        <h1 class="start-title">심야 폐교 304호</h1>
+        <p class="start-sub">3분의 밀실 탈출</p>
+        <p class="start-story">
+          밤 11시 40분, <b>폐교 304호 교실</b>.<br>
+          야자 보충이 끝난 줄 알았는데 뒤에서 철문이 <b>철컥</b> 잠겼다.<br>
+          밖은 폭우. 문을 열려면 <b>4자리 금고 암호</b>와 <b>출입문 열쇠</b>가 필요하다.
+          교실 안의 물건을 하나씩 조사해 <b>3분 안에</b> 탈출하라.
+        </p>
+        <div class="start-meta">
+          <span>제한 시간 3:00</span><span>힌트 3회</span><span>등급 S · A · B</span>
+        </div>
+        <button id="btnStart" class="btn-primary" type="button">탐험 시작</button>
+        <p class="start-foot">물건을 탭해 조사하고, 가방의 아이템을 조합하세요.<br>우측 상단에서 소리를 끌 수 있습니다.</p>
+      </div>
+    </div>
+
+    <!-- ================= 조사(확대) 화면 ================= -->
+    <div id="zoom" class="screen" hidden role="dialog" aria-modal="true" aria-labelledby="zoomTitle">
+      <div class="zoom-panel">
+        <div class="zoom-head">
+          <h3 id="zoomTitle">조사</h3>
+          <button id="zoomClose" class="close-x" type="button" aria-label="닫기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div id="zoomBody"></div>
+      </div>
+    </div>
+
+    <!-- ================= 단서 수첩 ================= -->
+    <div id="noteScreen" class="screen" hidden role="dialog" aria-modal="true" aria-labelledby="noteTitle">
+      <div class="sheet note-sheet">
+        <div class="note-head">
+          <h3 id="noteTitle">단서 수첩</h3>
+          <button id="noteClose" class="close-x" type="button" aria-label="닫기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <ul class="clue-list" id="noteList"></ul>
+      </div>
+    </div>
+
+    <!-- ================= 시간 초과 화면 ================= -->
+    <div id="timeoutScreen" class="screen" hidden>
+      <div class="sheet center-sheet">
+        <h2>시간 초과!</h2>
+        <p>3분이 다 되어 갔다…<br>복도의 전등이 하나둘 꺼지고, 철문은 여전히 굳게 닫혀 있다.</p>
+        <button id="btnRevive" class="btn-reward" type="button" data-ad-slot="revive">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
+          광고 보고 제한 시간 +60초 연장
+        </button>
+        <button id="btnGiveUp" class="btn-ghost" type="button">포기하고 나가기</button>
+      </div>
+    </div>
+
+    <!-- ================= 탈출 실패 화면 ================= -->
+    <div id="failScreen" class="screen" hidden>
+      <div class="sheet center-sheet">
+        <h2>탈출 실패</h2>
+        <p>교실 문은 끝내 열리지 않았다.<br>어둠 속에서 새벽 종이 울린다…</p>
+        <button id="btnFailRetry" class="btn-primary" type="button">다시 도전</button>
+      </div>
+    </div>
+
+    <!-- ================= 탈출 성공 화면 ================= -->
+    <div id="winScreen" class="screen" hidden>
+      <div class="sheet win-sheet">
+        <div class="stamp grade-s" id="gradeStamp">
+          <span class="stamp-grade" id="gradeLetter">S</span>
+          <span class="stamp-sub">탈출 등급</span>
+        </div>
+        <h2 id="winTitle">탈출 성공!</h2>
+        <p class="win-sub" id="winSub"></p>
+        <dl class="stats">
+          <div><dt>남은 시간</dt><dd id="statTime">0:00</dd></div>
+          <div><dt>사용한 힌트</dt><dd id="statHints">0회</dd></div>
+          <div><dt>오답 횟수</dt><dd id="statWrong">0회</dd></div>
+          <div class="score-box"><dt>점수</dt><dd id="statScore">0점</dd></div>
+        </dl>
+        <p class="best-line" id="bestLine">최고 기록: —</p>
+        <button id="btnDouble" class="btn-reward" type="button" data-ad-slot="double">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
+          <span id="doubleLabel">광고 보고 클리어 보너스 점수 2배</span>
+        </button>
+        <button id="btnRetry" class="btn-primary" type="button">다시 도전</button>
+      </div>
+    </div>
+
+    <!-- ================= 광고 목업 오버레이 ================= -->
+    <div id="adOverlay" class="screen" hidden>
+      <div class="ad-panel" role="dialog" aria-modal="true" aria-labelledby="adTitle">
+        <p class="ad-tag">광고 슬롯 <b id="adSlotName">revive</b> · 목업</p>
+        <h3 id="adTitle">광고 재생 중</h3>
+        <p class="ad-desc" id="adDesc">잠시 후 보상이 지급됩니다…</p>
+        <div class="ad-count" id="adCount">3</div>
+        <div class="ad-track"><div class="ad-fill" id="adProgressBar"></div></div>
+        <p class="ad-note">실제 배포 시 이 화면은 AdSense H5 게임 광고 · CrazyGames · 앱인토스 보상형 광고로 대체됩니다.</p>
+        <button id="btnAdCancel" class="btn-ghost" type="button">광고 건너뛰기 (보상 없음)</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 넓은 화면(data-wide)용 단서 수첩 -->
+  <aside id="wideNotes" aria-label="단서 수첩">
+    <h2>단서 수첩</h2>
+    <p class="wide-sub">조사한 물건과 찾은 단서가 여기에 쌓인다.</p>
+    <ul class="clue-list" id="wideClues"></ul>
+    <div class="howto">
+      <b>조작</b> · 방 안의 물건을 탭해 조사<br>
+      <b>조합</b> · 가방에서 아이템 두 개를 차례로 탭<br>
+      <b>금고</b> · 숫자 키보드(0~9, Enter, Backspace)도 가능
+    </div>
+  </aside>
+</div>
+<p class="desk-hint">PC에서도 플레이 가능 · 금고는 숫자 키보드로도 입력할 수 있어요</p>
+
+<script>
+(function () {
+  'use strict';
+
+  /* =========================================================================
+     수익화(Monetization) 확장 포인트 — 이 게임을 돈이 되는 웹게임으로
+     -------------------------------------------------------------------------
+     광고/보상 슬롯은 HTML의 data-ad-slot 속성으로 표시되어 있습니다.
+       · data-ad-slot="revive"  → ① 시간 초과 화면 #btnRevive:
+                                      "광고 보고 제한 시간 +60초 연장"
+                                  ② HUD #btnHint(힌트 소진 시 자동으로 ad-mode 전환):
+                                      "광고 보고 핵심 단서 힌트 1개 보기"
+       · data-ad-slot="double"  → 탈출 성공 화면 #btnDouble:
+                                      "광고 보고 클리어 보너스 점수 2배"
+       · data-ad-slot="banner"  → 하단 320×50 배너 자리
+     모든 보상형 호출은 아래 Monetization.showRewarded(slot, cb) 하나를 거칩니다.
+     지금은 3초 카운트다운 '목업'이며, 실제 배포 시 아래 어댑터만 교체하면 됩니다.
+
+     [연동 예시 — 택 1]
+     1) 구글 애드센스 H5 게임 광고 (AdSense → 광고 → H5 Games Ads)
+        adBreak({
+          type: 'reward', name: slot,
+          beforeReward: function (showAdFn) { showAdFn(); },
+          adViewed:    function () { resolveReward(true); },
+          adDismissed: function () { resolveReward(false); },
+          adError:     function () { resolveReward(false); }
+        });
+     2) Poki SDK / CrazyGames SDK / GameMonetize
+        await PokiSDK.rewardedBreak();                 또는
+        await CrazyGames.SDK.requestAd('rewarded');
+     3) 앱인토스(토스) / 구글 플레이 웹뷰(AdMob) 네이티브 브리지
+        window.AndroidBridge.showRewarded(slot, 'onRewardedAdResult');
+        → 앱 쪽 콜백에서 Monetization.resolveReward(result) 호출
+     4) 게임 모네타이제이션 허브: Playwire / AdinPlay / AppLixir (rewarded video)
+
+     · 전면광고(Interstitial): 아래 INTERSTITIAL_EVERY 를 2~3으로 바꾸면
+       탈출 성공 N회마다 Monetization.showInterstitial() 이 자동 호출됩니다.
+     · 배너 광고: [data-ad-slot="banner"] 요소 안에 adsbygoogle <ins> 또는 iframe을 넣고
+       목업 안내 문구를 지우세요.
+     · 리워드 보상값(제한 시간 +60초, 힌트 1개, 점수 2배)은 아래 상수로 조정합니다.
+     ========================================================================= */
+  var INTERSTITIAL_EVERY = 0;   // 0 = 꺼짐, 2~3 = 탈출 성공 N회마다 전면광고 목업
+  var MOCK_AD_MS = 3000;        // 목업 광고 길이(ms)
+  var TIME_LIMIT = 180;         // 제한 시간 3분(초)
+  var REVIVE_ADD = 60;          // revive 보상: +60초
+  var HINTS_START = 3;          // 무료 힌트 3회
+  var SAFE_CODE = '5270';       // 금고 4자리 암호 (07:25 → 거꾸로)
+  var STORAGE_BEST = 'mystery_escape_best_v1';
+  var STORAGE_MUTED = 'mystery_escape_muted_v1';
+
+  function $(id) { return document.getElementById(id); }
+
+  // ------------------------------ 데이터 ------------------------------
+  var ITEMS = {
+    flash_broken: { name: '손전등(방전)', short: '손전등', desc: '자외선 손전등인데 건전지가 없어 꺼져 있다. 건전지를 넣어야 켜질 것 같다.' },
+    battery:      { name: 'AA 건전지', short: '건전지', desc: 'AA 건전지 1개. 방전된 손전등에 넣으면 될 것 같다.' },
+    flash:        { name: '자외선 손전등', short: '자외선', desc: '보랏빛 자외선을 비춘다. 칠판의 숨은 형광 글씨가 보일지도 모른다.' },
+    drawer_key:   { name: '서랍 열쇠', short: '서랍 열쇠', desc: '금고 안에서 나온 작은 열쇠. 교탁 서랍에 맞을 것 같다.' },
+    exit_key:     { name: '출입문 열쇠', short: '출입문 열쇠', desc: '교탁 서랍에서 찾은 열쇠. 출입문을 열 수 있을 것 같다.' }
+  };
+
+  var CLUES = {
+    clock:  { label: '벽시계', text: '벽시계는 7시 25분에서 멈춰 있다. 초침만 가늘게 떨고 있다.' },
+    frame:  { label: '액자 뒤 쪽지', text: '“서랍 열쇠는 금고 안에 있다. 금고 암호는 멈춘 시계의 시각.”' },
+    uv:     { label: '칠판 형광 글씨', text: '“시간을 거꾸로 읽어라. (예: 12:34 → 4321)”' },
+    locker: { label: '사물함', text: '자외선 손전등을 발견했다. 건전지가 없어 방전 상태다.' },
+    desk:   { label: '학생 책상 필통', text: '필통에서 AA 건전지 1개를 찾았다.' },
+    safe:   { label: '금고', text: '금고를 열었다. 안에서 작은 서랍 열쇠를 얻었다.' },
+    drawer: { label: '교탁 서랍', text: '서랍 안에서 출입문 열쇠를 찾았다.' },
+    window: { label: '창문', text: '3층 창문. 폭우가 쏟아진다. 여기로는 나갈 수 없다.' }
+  };
+
+  var COMBOS = [
+    { a: 'flash_broken', b: 'battery', out: 'flash', msg: '자외선 손전등에 건전지를 끼웠다! 보랏빛이 켜진다.' }
+  ];
+
+  var ZOOM_TITLES = {
+    clock: '벽시계', board: '칠판', frame: '액자', locker: '사물함', desk: '학생 책상',
+    safe: '금고', drawer: '교탁 서랍', door: '출입문', window: '창문'
+  };
+
+  // ------------------------------ 상태 ------------------------------
+  var state = {
+    phase: 'start',          // start | playing | ad | timeout | won | failed
+    remaining: TIME_LIMIT,
+    timerId: 0,
+    lastTick: 0,
+    tickSec: -1,
+    hiddenPaused: false,
+    hints: HINTS_START,
+    hintsUsed: 0,
+    adHints: 0,
+    wrong: 0,
+    reviveUsed: false,
+    doubleUsed: false,
+    selected: null,
+    items: [],
+    clues: [],
+    uvRevealed: false,
+    frameRevealed: false,
+    clockSeen: false,
+    lockerOpened: false,
+    deskOpened: false,
+    safeOpen: false,
+    drawerOpen: false,
+    doorOpening: false,
+    escaped: false,
+    safeInput: '',
+    zoomKey: null,
+    hintPanelTimer: 0,
+    toastTimer: 0,
+    baseScore: 0,
+    winScore: 0,
+    winGrade: 'B',
+    winCount: 0
+  };
+
+  function hasItem(id) { return state.items.indexOf(id) >= 0; }
+  function hasClue(id) { return state.clues.indexOf(id) >= 0; }
+
+  // ------------------------------ 아이콘 ------------------------------
+  function itemIcon(id) {
+    if (id === 'battery') {
+      return '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="7" width="16" height="22" rx="3" fill="#d4ac52" stroke="#f3dc9a" stroke-width="1.4"/><rect x="12" y="3.5" width="8" height="4.5" rx="1.5" fill="#d8d2be"/><path d="M17.5 10l-5.5 8.5h4l-2 7.5 7-10h-4.2z" fill="#3a2a10"/></svg>';
+    }
+    if (id === 'drawer_key') {
+      return '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="12" r="5.5" fill="none" stroke="#d8c07a" stroke-width="3"/><path d="M15 16l11 11M22 23l3-3M25 26l3-3" stroke="#d8c07a" stroke-width="3" stroke-linecap="round" fill="none"/></svg>';
+    }
+    if (id === 'exit_key') {
+      return '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="10" cy="11" r="6" fill="none" stroke="#f0d27a" stroke-width="3"/><path d="M14.5 15.5L27 28M23 24l3.5-3.5M26 27l3.5-3.5" stroke="#f0d27a" stroke-width="3" stroke-linecap="round" fill="none"/><rect x="16" y="3" width="12" height="6" rx="1.5" fill="#b0473a" transform="rotate(12 22 6)"/></svg>';
+    }
+    var lens = id === 'flash' ? '#e4ccff' : '#6d5b8a';
+    var glow = id === 'flash' ? '<path d="M4 2l3 4M1 8l4 1M10 1l-2 4" stroke="#d1b3ff" stroke-width="1.6" stroke-linecap="round"/>' : '';
+    return '<svg viewBox="0 0 32 32" aria-hidden="true">' + glow +
+      '<path d="M12 5h8v5l-1 2h-6l-1-2z" fill="#c9d2cc"/>' +
+      '<rect x="10.5" y="12" width="11" height="16" rx="2.5" fill="#3d4f55" stroke="#93a39f" stroke-width="1.2"/>' +
+      '<rect x="13" y="15" width="6" height="4" rx="1" fill="' + lens + '"/>' +
+      '<rect x="12" y="26" width="8" height="3" rx="1" fill="#7d8c87"/></svg>';
+  }
+
+  // ------------------------------ 오디오 (WebAudio) ------------------------------
+  var Actx = window.AudioContext || window.webkitAudioContext;
+  var audio = { ctx: null, master: null, muted: false, rainNode: null, rainGain: null };
+
+  function loadMuted() { try { return localStorage.getItem(STORAGE_MUTED) === '1'; } catch (e) { return false; } }
+  function saveMuted(v) { try { localStorage.setItem(STORAGE_MUTED, v ? '1' : '0'); } catch (e) {} }
+
+  function ensureAudio() {
+    if (!Actx) return null;
+    if (!audio.ctx) {
+      try {
+        audio.ctx = new Actx();
+        audio.master = audio.ctx.createGain();
+        audio.master.gain.value = audio.muted ? 0 : 1;
+        audio.master.connect(audio.ctx.destination);
+      } catch (e) { audio.ctx = null; return null; }
+    }
+    if (audio.ctx.state === 'suspended') { try { audio.ctx.resume(); } catch (e) {} }
+    return audio.ctx;
+  }
+
+  function playTone(freq, dur, type, gain, when, slideTo) {
+    if (!Actx || audio.muted) return;
+    var ctx = ensureAudio(); if (!ctx) return;
+    try {
+      var t0 = ctx.currentTime + (when || 0);
+      var o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = type || 'sine';
+      o.frequency.setValueAtTime(freq, t0);
+      if (slideTo) o.frequency.exponentialRampToValueAtTime(Math.max(20, slideTo), t0 + dur);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(Math.max(0.0002, gain || 0.12), t0 + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      o.connect(g); g.connect(audio.master);
+      o.start(t0); o.stop(t0 + dur + 0.04);
+    } catch (e) {}
+  }
+
+  function playNoise(dur, vol, freq, q, when, slideFrom) {
+    if (!Actx || audio.muted) return;
+    var ctx = ensureAudio(); if (!ctx) return;
+    try {
+      var t0 = ctx.currentTime + (when || 0);
+      var len = Math.max(1, Math.floor(ctx.sampleRate * dur));
+      var buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      var data = buf.getChannelData(0);
+      for (var i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+      var src = ctx.createBufferSource(); src.buffer = buf;
+      var f = ctx.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = q || 0.8;
+      if (slideFrom) { f.frequency.setValueAtTime(slideFrom, t0); f.frequency.exponentialRampToValueAtTime(freq || 800, t0 + dur); }
+      else f.frequency.setValueAtTime(freq || 800, t0);
+      var g = ctx.createGain();
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(Math.max(0.0002, vol || 0.1), t0 + Math.min(0.03, dur * 0.3));
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      src.connect(f); f.connect(g); g.connect(audio.master);
+      src.start(t0); src.stop(t0 + dur + 0.03);
+    } catch (e) {}
+  }
+
+  function startRain() {
+    if (!Actx || audio.rainNode) return;
+    var ctx = ensureAudio(); if (!ctx) return;
+    try {
+      var len = Math.floor(ctx.sampleRate * 2);
+      var buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      var d = buf.getChannelData(0), last = 0;
+      for (var i = 0; i < len; i++) { var w = Math.random() * 2 - 1; last = (last + 0.02 * w) / 1.02; d[i] = last * 3.2; }
+      var src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+      var f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 850;
+      var g = ctx.createGain(); g.gain.value = 0.055;
+      src.connect(f); f.connect(g); g.connect(audio.master); src.start();
+      audio.rainNode = src; audio.rainGain = g;
+    } catch (e) {}
+  }
+  function stopRain() {
+    if (audio.rainNode) {
+      try { audio.rainNode.stop(); } catch (e) {}
+      try { audio.rainNode.disconnect(); } catch (e) {}
+      audio.rainNode = null; audio.rainGain = null;
+    }
+  }
+
+  function sfx(name) {
+    if (!Actx || audio.muted) return;
+    switch (name) {
+      case 'tap':       playTone(520, 0.05, 'triangle', 0.05); break;
+      case 'click':     playTone(700, 0.04, 'square', 0.03); break;
+      case 'key':       playTone(880, 0.05, 'square', 0.04); playNoise(0.03, 0.05, 2400, 1); break;
+      case 'pickup':
+        playTone(523, 0.12, 'sine', 0.1, 0); playTone(659, 0.12, 'sine', 0.1, 0.07); playTone(784, 0.2, 'sine', 0.11, 0.14);
+        break;
+      case 'clue':
+        playTone(392, 0.2, 'sine', 0.09, 0); playTone(587, 0.28, 'sine', 0.09, 0.11); playTone(1174, 0.22, 'sine', 0.035, 0.2);
+        break;
+      case 'paper':     playNoise(0.2, 0.08, 2400, 0.7); break;
+      case 'metal':
+        playNoise(0.24, 0.11, 1500, 1.4); playTone(240, 0.2, 'sawtooth', 0.05, 0.02); playTone(320, 0.12, 'square', 0.03, 0.16);
+        break;
+      case 'combine':
+        playTone(420, 0.26, 'sine', 0.09, 0, 980);
+        playTone(660, 0.16, 'sine', 0.06, 0.12); playTone(990, 0.18, 'sine', 0.06, 0.2); playTone(1320, 0.24, 'sine', 0.05, 0.28);
+        break;
+      case 'flash':     playTone(300, 0.26, 'sine', 0.055, 0, 1300); playNoise(0.2, 0.045, 4200, 0.8, 0.03); break;
+      case 'lockWrong':
+        playTone(140, 0.13, 'sawtooth', 0.11, 0); playTone(120, 0.16, 'sawtooth', 0.11, 0.16); playTone(85, 0.2, 'square', 0.05, 0.16);
+        break;
+      case 'lockClick':
+        playNoise(0.04, 0.1, 2800, 1.2); playTone(1500, 0.04, 'square', 0.05, 0.02); playTone(320, 0.08, 'triangle', 0.09, 0.07);
+        break;
+      case 'safeOpen':
+        playTone(85, 0.5, 'sine', 0.18, 0, 52); playNoise(0.36, 0.07, 520, 0.9); playTone(720, 0.05, 'square', 0.05, 0.28);
+        break;
+      case 'doorOpen':
+        playTone(170, 1.05, 'sawtooth', 0.085, 0, 68); playNoise(1.0, 0.08, 520, 2.4, 0.02, 760);
+        playTone(62, 0.28, 'sine', 0.2, 1.02); playNoise(0.14, 0.09, 300, 0.8, 1.02);
+        break;
+      case 'tick':      playTone(1080, 0.028, 'square', 0.035); break;
+      case 'heartbeat':
+        playTone(62, 0.1, 'sine', 0.2, 0); playTone(52, 0.11, 'sine', 0.16, 0.14);
+        break;
+      case 'hint':      playTone(660, 0.12, 'sine', 0.065, 0); playTone(880, 0.16, 'sine', 0.06, 0.1); break;
+      case 'win':
+        playTone(261.6, 1.2, 'sine', 0.09, 0); playTone(329.6, 1.2, 'sine', 0.08, 0.1);
+        playTone(392, 1.2, 'sine', 0.08, 0.2); playTone(523.3, 1.5, 'sine', 0.1, 0.3);
+        playTone(784, 0.5, 'sine', 0.04, 0.42); playTone(1046.5, 0.5, 'sine', 0.03, 0.52);
+        break;
+      case 'lose':
+        playTone(220, 0.5, 'sawtooth', 0.06, 0, 110); playTone(164, 0.6, 'sawtooth', 0.05, 0.32, 82); playTone(110, 0.9, 'sine', 0.09, 0.6);
+        break;
+      case 'start':
+        playTone(392, 0.18, 'sine', 0.07, 0); playTone(523, 0.18, 'sine', 0.07, 0.1); playTone(659, 0.3, 'sine', 0.08, 0.2);
+        break;
+      default: break;
+    }
+  }
+
+  function updateMuteUI() {
+    var b = $('btnMute');
+    b.classList.toggle('muted', audio.muted);
+    b.setAttribute('aria-pressed', audio.muted ? 'true' : 'false');
+    b.setAttribute('aria-label', audio.muted ? '소리 켜기' : '소리 끄기');
+    if (audio.master) audio.master.gain.value = audio.muted ? 0 : 1;
+  }
+
+  function toggleMute() {
+    audio.muted = !audio.muted;
+    saveMuted(audio.muted);
+    updateMuteUI();
+    if (!audio.muted) { ensureAudio(); sfx('click'); }
+  }
+
+  // ------------------------------ 토스트 · 힌트 패널 ------------------------------
+  function toast(msg, ms) {
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(state.toastTimer);
+    state.toastTimer = setTimeout(function () { t.classList.remove('show'); }, ms || 1900);
+  }
+
+  function showHintPanel(text) {
+    $('hintText').textContent = text;
+    $('hintPanel').classList.add('show');
+    clearTimeout(state.hintPanelTimer);
+    state.hintPanelTimer = setTimeout(hideHintPanel, 11000);
+  }
+  function hideHintPanel() {
+    var p = $('hintPanel');
+    if (p) p.classList.remove('show');
+    clearTimeout(state.hintPanelTimer);
+  }
+
+  // ------------------------------ 렌더링 ------------------------------
+  function renderInv() {
+    var box = $('invList');
+    if (!state.items.length) {
+      box.innerHTML = '<p class="inv-empty">가방이 비어 있다 — 방 안을 살펴보자</p>';
+    } else {
+      box.innerHTML = state.items.map(function (id) {
+        var it = ITEMS[id];
+        var sel = state.selected === id;
+        return '<button type="button" class="item' + (sel ? ' selected' : '') + '" data-item="' + id +
+          '" aria-pressed="' + (sel ? 'true' : 'false') + '" aria-label="' + it.name + '">' +
+          itemIcon(id) + '<span>' + it.short + '</span></button>';
+      }).join('');
+    }
+    var msg = $('itemMsg');
+    if (state.selected && ITEMS[state.selected]) msg.textContent = ITEMS[state.selected].desc;
+    else msg.textContent = '아이템을 탭해 선택 · 두 아이템을 차례로 탭하면 조합할 수 있다';
+  }
+
+  function renderNotes() {
+    var html;
+    if (!state.clues.length) {
+      html = '<li class="empty">아직 모은 단서가 없다.<br>방 안의 물건을 탭해 조사해 보자.</li>';
+    } else {
+      html = state.clues.map(function (id) {
+        var c = CLUES[id];
+        return '<li><b>' + c.label + '</b><span>' + c.text + '</span></li>';
+      }).join('');
+    }
+    $('noteList').innerHTML = html;
+    $('wideClues').innerHTML = html;
+    $('clueCount').textContent = String(state.clues.length);
+  }
+
+  function updateHud() {
+    var btn = $('btnHint'), hl = $('hintLabel');
+    if (state.hints > 0) {
+      btn.classList.remove('ad-mode');
+      btn.removeAttribute('data-ad-slot');
+      hl.textContent = '힌트 ' + state.hints;
+      btn.setAttribute('aria-label', '힌트 보기, ' + state.hints + '회 남음');
+    } else {
+      btn.classList.add('ad-mode');
+      btn.setAttribute('data-ad-slot', 'revive');
+      hl.textContent = '광고 힌트';
+      btn.setAttribute('aria-label', '광고를 보고 핵심 단서 힌트 1개 보기');
+    }
+    $('clueCount').textContent = String(state.clues.length);
+  }
+
+  function setHot(key, cleared) {
+    var el = document.querySelector('.hotspot[data-obj="' + key + '"]');
+    if (el) el.classList.toggle('cleared', !!cleared);
+  }
+  function refreshScene() {
+    setHot('clock', state.clockSeen);
+    setHot('board', state.uvRevealed);
+    setHot('frame', state.frameRevealed);
+    setHot('locker', state.lockerOpened);
+    setHot('desk', state.deskOpened);
+    setHot('safe', state.safeOpen);
+    setHot('drawer', state.drawerOpen);
+    setHot('door', state.escaped);
+    setHot('window', hasClue('window'));
+  }
+
+  function addItem(id, silent) {
+    if (hasItem(id)) return;
+    state.items.push(id);
+    renderInv();
+    if (!silent) sfx('pickup');
+    var inv = $('invBar');
+    inv.classList.remove('bump');
+    void inv.offsetWidth;
+    inv.classList.add('bump');
+  }
+  function removeItem(id) {
+    var i = state.items.indexOf(id);
+    if (i >= 0) state.items.splice(i, 1);
+    if (state.selected === id) state.selected = null;
+    renderInv();
+  }
+  function addClue(id) {
+    if (hasClue(id)) return false;
+    state.clues.push(id);
+    renderNotes();
+    var n = $('btnNotes');
+    n.classList.remove('bump'); void n.offsetWidth; n.classList.add('bump');
+    return true;
+  }
+
+  function findCombo(a, b) {
+    for (var i = 0; i < COMBOS.length; i++) {
+      var c = COMBOS[i];
+      if ((c.a === a && c.b === b) || (c.a === b && c.b === a)) return c;
+    }
+    return null;
+  }
+
+  function onItemClick(id) {
+    if (state.phase !== 'playing' || !ITEMS[id] || !hasItem(id)) return;
+    if (state.selected === id) { state.selected = null; sfx('click'); renderInv(); return; }
+    if (state.selected) {
+      var c = findCombo(state.selected, id);
+      if (c) {
+        removeItem(state.selected);
+        removeItem(id);
+        state.selected = null;
+        addItem(c.out, true);
+        sfx('combine');
+        toast(c.msg, 2600);
+        renderInv();
+        return;
+      }
+    }
+    state.selected = id;
+    sfx('click');
+    renderInv();
+  }
+
+  // ------------------------------ 타이머 ------------------------------
+  function fmtTime(sec) {
+    sec = Math.max(0, Math.floor(sec));
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function updateTimer() {
+    var rem = Math.max(0, state.remaining);
+    $('timerDigits').textContent = fmtTime(Math.ceil(rem));
+    $('timerFill').style.width = Math.max(0, Math.min(100, rem / TIME_LIMIT * 100)) + '%';
+    $('timerBox').classList.toggle('low', rem <= 30);
+  }
+
+  function startTimer() {
+    stopTimer();
+    state.lastTick = Date.now();
+    state.timerId = setInterval(onTimerTick, 200);
+  }
+  function stopTimer() {
+    if (state.timerId) { clearInterval(state.timerId); state.timerId = 0; }
+  }
+
+  function onTimerTick() {
+    if (state.phase !== 'playing') return;
+    var now = Date.now();
+    if (state.hiddenPaused) { state.lastTick = now; return; }
+    var dt = (now - state.lastTick) / 1000;
+    state.lastTick = now;
+    if (dt < 0) dt = 0;
+    if (dt > 2) dt = 2;
+    state.remaining -= dt;
+    if (state.remaining <= 0) {
+      state.remaining = 0;
+      updateTimer();
+      handleTimeout();
+      return;
+    }
+    updateTimer();
+    var sec = Math.ceil(state.remaining);
+    if (sec !== state.tickSec) {
+      state.tickSec = sec;
+      if (sec <= 30 && sec > 0) sfx(sec <= 10 ? 'heartbeat' : 'tick');
+    }
+  }
+
+  function handleTimeout() {
+    stopTimer();
+    state.remaining = 0;
+    updateTimer();
+    stopRain();
+    sfx('lose');
+    if (state.zoomKey) closeZoom(true);
+    hideHintPanel();
+    if (state.reviveUsed) { showFail(); return; }
+    state.phase = 'timeout';
+    $('timeoutScreen').hidden = false;
+  }
+
+  function showFail() {
+    state.phase = 'failed';
+    $('timeoutScreen').hidden = true;
+    $('failScreen').hidden = false;
+  }
+
+  // ------------------------------ 점수 · 기록 ------------------------------
+  function computeScore() {
+    var timeBonus = Math.max(0, Math.floor(state.remaining)) * 10;
+    var hintPenalty = state.hintsUsed * 150;
+    var wrongPenalty = state.wrong * 100;
+    return Math.max(100, 1000 + timeBonus - hintPenalty - wrongPenalty);
+  }
+  function gradeFor(s) { return s >= 2100 ? 'S' : (s >= 1400 ? 'A' : 'B'); }
+
+  function getBest() {
+    try {
+      var raw = localStorage.getItem(STORAGE_BEST);
+      if (!raw) return null;
+      var b = JSON.parse(raw);
+      if (b && typeof b.score === 'number') return b;
+    } catch (e) {}
+    return null;
+  }
+  function renderBestLine(best) {
+    var el = $('bestLine');
+    if (!el) return;
+    if (!best) { el.textContent = '최고 기록: 아직 없다 — 첫 탈출 기록을 남겨 보자'; return; }
+    el.textContent = '최고 기록: ' + best.grade + ' · ' + Number(best.score).toLocaleString('ko-KR') + '점 · 남은 시간 ' + (best.time || '-');
+  }
+  function saveBest() {
+    try {
+      var b = getBest();
+      var rec = { score: state.winScore, grade: state.winGrade, time: fmtTime(Math.ceil(state.remaining)) };
+      if (!b || rec.score > b.score) {
+        localStorage.setItem(STORAGE_BEST, JSON.stringify(rec));
+        b = rec;
+      }
+      renderBestLine(b);
+    } catch (e) {}
+  }
+
+  // ------------------------------ 조사 화면 (확대 SVG) ------------------------------
+  var ZDEFS = '<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false"><defs>' +
+    '<linearGradient id="zgBoard" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b3f32"/><stop offset="1" stop-color="#102820"/></linearGradient>' +
+    '<linearGradient id="zgNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1b2c"/><stop offset="1" stop-color="#1c415c"/></linearGradient>' +
+    '<linearGradient id="zgWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c4127"/><stop offset="1" stop-color="#3b2918"/></linearGradient>' +
+    '<linearGradient id="zgDoor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3520"/><stop offset="1" stop-color="#2c1e12"/></linearGradient>' +
+    '<linearGradient id="zgSteel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#46554f"/><stop offset="1" stop-color="#232d2a"/></linearGradient>' +
+    '<linearGradient id="zgSafe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a464b"/><stop offset="1" stop-color="#1c2428"/></linearGradient>' +
+    '<linearGradient id="zgCorr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe8f2"/><stop offset="1" stop-color="#7fa2bf"/></linearGradient>' +
+    '<radialGradient id="zgUV" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#b58cff" stop-opacity=".5"/><stop offset="1" stop-color="#b58cff" stop-opacity="0"/></radialGradient>' +
+    '<radialGradient id="zgMoon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f1f5ea" stop-opacity=".95"/><stop offset=".35" stop-color="#a9c8e6" stop-opacity=".3"/><stop offset="1" stop-color="#a9c8e6" stop-opacity="0"/></radialGradient>' +
+    '<clipPath id="winClipZ"><rect x="22" y="20" width="236" height="278"/></clipPath>' +
+    '</defs></svg>';
+
+  function clockZoomSVG() {
+    var ticks = '';
+    for (var i = 0; i < 12; i++) {
+      var a = i * 30 * Math.PI / 180;
+      var major = (i % 3 === 0);
+      var r1 = major ? 68 : 74, r2 = 84;
+      ticks += '<line x1="' + (100 + Math.sin(a) * r1).toFixed(1) + '" y1="' + (100 - Math.cos(a) * r1).toFixed(1) +
+        '" x2="' + (100 + Math.sin(a) * r2).toFixed(1) + '" y2="' + (100 - Math.cos(a) * r2).toFixed(1) +
+        '" stroke="' + (major ? '#2b2217' : '#6d6250') + '" stroke-width="' + (major ? 3 : 1.6) + '" stroke-linecap="round"/>';
+    }
+    var ha = (7 + 25 / 60) * 30 * Math.PI / 180;
+    var ma = 25 * 6 * Math.PI / 180;
+    var sa = 162 * Math.PI / 180;
+    var hx = 100 + Math.sin(ha) * 40, hy = 100 - Math.cos(ha) * 40;
+    var mx = 100 + Math.sin(ma) * 66, my = 100 - Math.cos(ma) * 66;
+    var sx = 100 + Math.sin(sa) * 72, sy = 100 - Math.cos(sa) * 72;
+    var tx = 100 - Math.sin(sa) * 16, ty = 100 + Math.cos(sa) * 16;
+    return '<svg viewBox="0 0 200 200" class="zoom-svg zoom-clock" aria-hidden="true">' +
+      '<circle cx="100" cy="100" r="94" fill="#1f1710"/>' +
+      '<circle cx="100" cy="100" r="86" fill="#e8e1c8" stroke="#b9ad8b" stroke-width="4"/>' +
+      '<circle cx="100" cy="100" r="78" fill="none" stroke="#0a0e0c" stroke-opacity=".1" stroke-width="8"/>' +
+      ticks +
+      '<text x="100" y="49" text-anchor="middle" class="clock-num">12</text>' +
+      '<text x="155" y="107" text-anchor="middle" class="clock-num">3</text>' +
+      '<text x="100" y="165" text-anchor="middle" class="clock-num">6</text>' +
+      '<text x="45" y="107" text-anchor="middle" class="clock-num">9</text>' +
+      '<line x1="100" y1="100" x2="' + hx.toFixed(1) + '" y2="' + hy.toFixed(1) + '" stroke="#231a12" stroke-width="7" stroke-linecap="round"/>' +
+      '<line x1="100" y1="100" x2="' + mx.toFixed(1) + '" y2="' + my.toFixed(1) + '" stroke="#231a12" stroke-width="4" stroke-linecap="round"/>' +
+      '<g class="sec-hand-zoom"><line x1="' + tx.toFixed(1) + '" y1="' + ty.toFixed(1) + '" x2="' + sx.toFixed(1) + '" y2="' + sy.toFixed(1) + '" stroke="#b03a2e" stroke-width="1.8" stroke-linecap="round"/></g>' +
+      '<circle cx="100" cy="100" r="5" fill="#1a120b"/>' +
+      '</svg>';
+  }
+
+  function zoomClockHtml() {
+    return '<div class="zoom-art">' + clockZoomSVG() + '</div>' +
+      '<p class="zoom-desc">벽시계는 <b>7시 25분</b>에서 멈춰 있다. 초침만 가느다랗게 떨리고 있다.</p>' +
+      '<p class="zoom-note">멈춘 시침과 분침이 가리키는 시각을 기억해 두자.</p>' +
+      '<button class="btn-zoom" type="button" data-act="close-zoom">돌아보기</button>';
+  }
+
+  function zoomBoardHtml() {
+    var on = state.uvRevealed;
+    var art = '<div class="zoom-art"><svg viewBox="0 0 320 200" class="zoom-svg board-svg' + (on ? ' uv-on' : '') + '" aria-hidden="true">' +
+      '<rect x="4" y="4" width="312" height="192" rx="6" fill="#3a2a1b"/>' +
+      '<rect x="14" y="14" width="292" height="164" rx="3" fill="url(#zgBoard)"/>' +
+      '<ellipse cx="160" cy="150" rx="90" ry="12" fill="#dfe9d8" opacity=".05"/>' +
+      '<g font-family="Gaegu, sans-serif" fill="#e6e4d3">' +
+        '<text x="28" y="42" font-size="16" opacity=".8" transform="rotate(-2 28 42)">3학년 4반</text>' +
+        '<text x="228" y="40" font-size="13" opacity=".7">6월 19일 (금)</text>' +
+        '<text x="26" y="166" font-size="12" opacity=".6">야자 끝! 내일 기말고사</text>' +
+        '<text x="240" y="166" font-size="12" opacity=".6">담임 3-4</text>' +
+        '<path d="M226 144 q 10 -18 20 0 q -10 10 -20 0" fill="none" stroke="#e6e4d3" stroke-width="1.4" opacity=".45"/>' +
+      '</g>' +
+      (on ?
+        '<ellipse class="uv-glow-z" cx="160" cy="96" rx="126" ry="52" fill="url(#zgUV)"/>' +
+        '<g class="uv-text-z" font-family="Gaegu, sans-serif" fill="#d6b8ff" text-anchor="middle">' +
+          '<text x="160" y="88" font-size="26" font-weight="700">시간을 거꾸로 읽어라</text>' +
+          '<text x="160" y="122" font-size="20">12:34 → 4321</text>' +
+        '</g>' : '') +
+      '<rect x="14" y="176" width="292" height="10" rx="3" fill="#2a1d12"/>' +
+      '<rect x="40" y="172" width="20" height="5" rx="2" fill="#e9e5d4" opacity=".85"/>' +
+      '<rect x="66" y="172" width="12" height="5" rx="2" fill="#e9c46a" opacity=".8"/>' +
+      '<rect x="256" y="173" width="34" height="6" rx="2" fill="#24303a"/>' +
+      '</svg></div>';
+    var html = art;
+    if (on) {
+      html += '<p class="zoom-desc">보랏빛 형광 글씨가 떠올랐다.<br><b>“시간을 거꾸로 읽어라. (예: 12:34 → 4321)”</b></p>' +
+        '<p class="zoom-note">단서 수첩에 기록해 두었다.</p>';
+    } else if (hasItem('flash')) {
+      html += '<p class="zoom-desc">칠판 어딘가에 희미한 자국이 보인다. 자외선 손전등을 비춰 볼까?</p>' +
+        '<button class="btn-zoom" type="button" data-act="uv-flash">자외선 손전등 비추기</button>';
+    } else if (hasItem('flash_broken')) {
+      html += '<p class="zoom-desc">손전등은 있지만 방전됐다. 건전지를 넣어야 칠판의 숨은 글씨가 보일 것 같다.</p>';
+    } else {
+      html += '<p class="zoom-desc">분필 자국 사이에 희미한 얼룩이 있다. 일반 빛으로는 보이지 않는다. 자외선 같은 특별한 빛이 필요할 것 같다.</p>';
+    }
+    html += '<button class="btn-zoom btn-zoom-ghost" type="button" data-act="close-zoom">돌아보기</button>';
+    return html;
+  }
+
+  function framePhotoSVG() {
+    return '<svg viewBox="0 0 260 220" class="zoom-svg" aria-hidden="true">' +
+      '<g transform="rotate(-3 130 110)">' +
+        '<rect x="34" y="14" width="192" height="190" rx="4" fill="#4a3520" stroke="#6c4f30" stroke-width="4"/>' +
+        '<rect x="50" y="30" width="160" height="158" fill="#1d2a33"/>' +
+        '<g fill="#7e8f96" opacity=".8">' +
+          '<circle cx="78" cy="70" r="9"/><circle cx="108" cy="70" r="9"/><circle cx="138" cy="70" r="9"/><circle cx="168" cy="70" r="9"/><circle cx="192" cy="70" r="8"/>' +
+          '<rect x="64" y="81" width="28" height="15" rx="6"/><rect x="94" y="81" width="28" height="15" rx="6"/><rect x="124" y="81" width="28" height="15" rx="6"/><rect x="154" y="81" width="28" height="15" rx="6"/><rect x="180" y="81" width="23" height="15" rx="6"/>' +
+          '<circle cx="66" cy="120" r="9"/><circle cx="96" cy="120" r="9"/><circle cx="126" cy="120" r="9"/><circle cx="156" cy="120" r="9"/><circle cx="186" cy="120" r="9"/>' +
+          '<rect x="52" y="131" width="28" height="15" rx="6"/><rect x="82" y="131" width="28" height="15" rx="6"/><rect x="112" y="131" width="28" height="15" rx="6"/><rect x="142" y="131" width="28" height="15" rx="6"/><rect x="172" y="131" width="28" height="15" rx="6"/>' +
+          '<rect x="80" y="164" width="100" height="8" rx="3" opacity=".55"/>' +
+        '</g>' +
+        '<path d="M210 30 l-14 0 l14 14 z" fill="#c9b98d"/>' +
+        '<path d="M58 36 l60 82" stroke="#a9c8e6" stroke-width="5" opacity=".1"/>' +
+      '</g>' +
+      '</svg>';
+  }
+
+  function frameBackSVG() {
+    return '<svg viewBox="0 0 260 220" class="zoom-svg" aria-hidden="true">' +
+      '<g transform="rotate(-3 130 110)">' +
+        '<rect x="34" y="14" width="192" height="190" rx="4" fill="#4a3520" stroke="#6c4f30" stroke-width="4"/>' +
+        '<rect x="46" y="26" width="168" height="166" fill="#b9a985"/>' +
+        '<rect x="46" y="26" width="168" height="166" fill="none" stroke="#8f7f5c" stroke-width="2"/>' +
+        '<g stroke="#9a8a66" stroke-width="1" opacity=".7">' +
+          '<line x1="46" y1="66" x2="214" y2="66"/><line x1="46" y1="106" x2="214" y2="106"/><line x1="46" y1="146" x2="214" y2="146"/>' +
+        '</g>' +
+        '<rect x="86" y="58" width="88" height="86" rx="3" fill="#d9cba6" opacity=".55" stroke="#8f7f5c" stroke-dasharray="4 3"/>' +
+        '<rect x="70" y="18" width="34" height="14" rx="2" fill="#d8cfa8" opacity=".8" transform="rotate(-8 87 25)"/>' +
+        '<rect x="156" y="18" width="34" height="14" rx="2" fill="#d8cfa8" opacity=".8" transform="rotate(6 173 25)"/>' +
+      '</g>' +
+      '</svg>';
+  }
+
+  function zoomFrameHtml() {
+    var html;
+    if (!state.frameRevealed) {
+      html = '<div class="zoom-art">' + framePhotoSVG() + '</div>' +
+        '<p class="zoom-desc">벽에 살짝 기울어진 액자. 오래된 학급 단체사진이 끼워져 있다.</p>' +
+        '<button class="btn-zoom" type="button" data-act="frame-lift">액자 들춰보기</button>';
+    } else {
+      html = '<div class="zoom-art">' + frameBackSVG() + '</div>' +
+        '<div class="paper-note"><p>서랍 열쇠는 금고 안에 있다.</p><p>금고 암호는 멈춘 시계의 시각.</p><p class="sign">— 304호 담임</p></div>' +
+        '<p class="zoom-note">쪽지 내용은 단서 수첩에 기록해 두었다.</p>';
+    }
+    html += '<button class="btn-zoom btn-zoom-ghost" type="button" data-act="close-zoom">돌아보기</button>';
+    return html;
+  }
+
+  function lockerSVG(open) {
+    if (!open) {
+      return '<svg viewBox="0 0 280 300" class="zoom-svg" aria-hidden="true">' +
+        '<rect x="34" y="10" width="212" height="276" rx="5" fill="url(#zgSteel)" stroke="#4e5e58" stroke-width="3"/>' +
+        '<rect x="46" y="24" width="92" height="248" fill="#2c3835" stroke="#3f4f4a" stroke-width="2"/>' +
+        '<rect x="142" y="24" width="92" height="248" fill="#283330" stroke="#3f4f4a" stroke-width="2"/>' +
+        '<g stroke="#18211f" stroke-width="4" stroke-linecap="round">' +
+          '<line x1="58" y1="44" x2="100" y2="44"/><line x1="58" y1="54" x2="100" y2="54"/><line x1="58" y1="64" x2="100" y2="64"/>' +
+          '<line x1="154" y1="44" x2="196" y2="44"/><line x1="154" y1="54" x2="196" y2="54"/><line x1="154" y1="64" x2="196" y2="64"/>' +
+        '</g>' +
+        '<rect x="66" y="92" width="40" height="26" rx="3" fill="#b8b09a" opacity=".85"/>' +
+        '<text x="86" y="110" text-anchor="middle" font-family="\'JetBrains Mono\', monospace" font-size="14" font-weight="700" fill="#3a3324">3-4</text>' +
+        '<rect x="162" y="92" width="40" height="26" rx="3" fill="#b8b09a" opacity=".85"/>' +
+        '<text x="182" y="110" text-anchor="middle" font-family="\'JetBrains Mono\', monospace" font-size="14" font-weight="700" fill="#3a3324">3-5</text>' +
+        '<rect x="126" y="150" width="9" height="40" rx="4" fill="#c7c2ad"/>' +
+        '<rect x="146" y="150" width="9" height="40" rx="4" fill="#c7c2ad"/>' +
+        '<circle cx="60" cy="250" r="10" fill="#5a4630" opacity=".35"/>' +
+        '<circle cx="216" cy="230" r="7" fill="#5a4630" opacity=".35"/>' +
+        '</svg>';
+    }
+    return '<svg viewBox="0 0 280 300" class="zoom-svg" aria-hidden="true">' +
+      '<rect x="34" y="10" width="212" height="276" rx="5" fill="url(#zgSteel)" stroke="#4e5e58" stroke-width="3"/>' +
+      '<rect x="46" y="24" width="92" height="248" fill="#070c0b" stroke="#3f4f4a" stroke-width="2"/>' +
+      '<rect x="142" y="24" width="92" height="248" fill="#283330" stroke="#3f4f4a" stroke-width="2"/>' +
+      '<polygon points="46,24 138,24 138,272 46,272" fill="none"/>' +
+      '<polygon points="46,24 14,48 14,296 46,272" fill="#3a4843" stroke="#4e5e58" stroke-width="2"/>' +
+      '<line x1="52" y1="268" x2="134" y2="48" stroke="#1e2825" stroke-width="3" opacity=".5"/>' +
+      '<rect x="58" y="210" width="70" height="8" rx="2" fill="#202a28"/>' +
+      '<ellipse cx="94" cy="150" rx="34" ry="46" fill="url(#zgUV)" opacity=".25"/>' +
+      '<text x="94" y="240" text-anchor="middle" font-family="\'Gaegu\', sans-serif" font-size="14" fill="#93a39f">텅 비었다</text>' +
+      '<g stroke="#18211f" stroke-width="4" stroke-linecap="round">' +
+        '<line x1="154" y1="44" x2="196" y2="44"/><line x1="154" y1="54" x2="196" y2="54"/><line x1="154" y1="64" x2="196" y2="64"/>' +
+      '</g>' +
+      '<rect x="162" y="92" width="40" height="26" rx="3" fill="#b8b09a" opacity=".85"/>' +
+      '<text x="182" y="110" text-anchor="middle" font-family="\'JetBrains Mono\', monospace" font-size="14" font-weight="700" fill="#3a3324">3-5</text>' +
+      '</svg>';
+  }
+
+  function zoomLockerHtml() {
+    var html = '<div class="zoom-art">' + lockerSVG(state.lockerOpened) + '</div>';
+    if (!state.lockerOpened) {
+      html += '<p class="zoom-desc">녹슨 철제 사물함이다. <b>3-4</b> 번호표가 붙어 있고, 문이 살짝 들떠 있다.</p>' +
+        '<button class="btn-zoom" type="button" data-act="locker-open">사물함 문 열기</button>';
+    } else {
+      html += '<p class="zoom-desc">사물함 안에서 <b>자외선 손전등</b>을 찾았다. 건전지가 없어 켜지지 않는다.</p>' +
+        '<p class="zoom-note">건전지를 어디서 구할 수 있을까?</p>';
+    }
+    html += '<button class="btn-zoom btn-zoom-ghost" type="button" data-act="close-zoom">돌아보기</button>';
+    return html;
+  }
+
+  function deskSVG(open) {
+    if (!open) {
+      return '<svg viewBox="0 0 300 200" class="zoom-svg" aria-hidden="true">' +
+        '<rect x="0" y="0" width="300" height="200" fill="#1a120c"/>' +
+        '<polygon points="14,60 286,60 300,200 0,200" fill="url(#zgWood)"/>' +
+        '<polygon points="14,60 286,60 300,200 0,200" fill="none" stroke="#5f4529" stroke-width="2"/>' +
+        '<rect x="88" y="84" width="128" height="46" rx="12" fill="#3b5a6a" stroke="#6d95a8" stroke-width="2.5"/>' +
+        '<line x1="100" y1="107" x2="204" y2="107" stroke="#cfd8d2" stroke-width="2.5" stroke-dasharray="6 4"/>' +
+        '<rect x="108" y="66" width="8" height="24" rx="2" fill="#e9c46a" transform="rotate(-14 112 78)"/>' +
+        '<rect x="124" y="64" width="8" height="26" rx="2" fill="#d96b5a" transform="rotate(8 128 76)"/>' +
+        '<rect x="140" y="66" width="8" height="24" rx="2" fill="#7fd4b0" transform="rotate(-4 144 78)"/>' +
+        '<rect x="196" y="146" width="66" height="34" rx="2" fill="#cdc4a6" opacity=".75" transform="rotate(-4 229 163)"/>' +
+        '<line x1="206" y1="156" x2="250" y2="152" stroke="#6b5d44" stroke-width="1.4" opacity=".6"/>' +
+        '<line x1="208" y1="166" x2="246" y2="163" stroke="#6b5d44" stroke-width="1.4" opacity=".6"/>' +
+        '</svg>';
+    }
+    return '<svg viewBox="0 0 300 200" class="zoom-svg" aria-hidden="true">' +
+      '<rect x="0" y="0" width="300" height="200" fill="#1a120c"/>' +
+      '<polygon points="14,60 286,60 300,200 0,200" fill="url(#zgWood)"/>' +
+      '<polygon points="14,60 286,60 300,200 0,200" fill="none" stroke="#5f4529" stroke-width="2"/>' +
+      '<rect x="88" y="104" width="128" height="36" rx="12" fill="#22343d" stroke="#5c8194" stroke-width="2.5"/>' +
+      '<polygon points="88,104 216,104 206,76 98,76" fill="#2f4a58" stroke="#6d95a8" stroke-width="2.5"/>' +
+      '<rect x="108" y="66" width="8" height="24" rx="2" fill="#e9c46a" transform="rotate(-14 112 78)"/>' +
+      '<rect x="124" y="64" width="8" height="26" rx="2" fill="#d96b5a" transform="rotate(8 128 76)"/>' +
+      '<path d="M150 126 l-10 -14 h6 l4 8 l4 -8 h6 z" fill="#d4ac52" opacity=".0"/>' +
+      '<text x="152" y="128" text-anchor="middle" font-family="\'Gaegu\', sans-serif" font-size="13" fill="#a9b8b3">비었다</text>' +
+      '<rect x="196" y="146" width="66" height="34" rx="2" fill="#cdc4a6" opacity=".75" transform="rotate(-4 229 163)"/>' +
+      '<line x1="206" y1="156" x2="250" y2="152" stroke="#6b5d44" stroke-width="1.4" opacity=".6"/>' +
+      '<line x1="208" y1="166" x2="246" y2="163" stroke="#6b5d44" stroke-width="1.4" opacity=".6"/>' +
+      '</svg>';
+  }
+
+  function zoomDeskHtml() {
+    var html = '<div class="zoom-art">' + deskSVG(state.deskOpened) + '</div>';
+    if (!state.deskOpened) {
+      html += '<p class="zoom-desc">학생 책상 위에 낡은 필통이 놓여 있다. 지퍼가 살짝 열려 있다.</p>' +
+        '<button class="btn-zoom" type="button" data-act="desk-open">필통 열기</button>';
+    } else {
+      html += '<p class="zoom-desc">필통에서 <b>AA 건전지</b>를 챙겼다. 방전된 손전등에 넣으면 될 것 같다.</p>' +
+        '<p class="zoom-note">가방에서 손전등과 건전지를 차례로 탭해 조합할 수 있다.</p>';
+    }
+    html += '<button class="btn-zoom btn-zoom-ghost" type="button" data-act="close-zoom">돌아보기</button>';
+    return html;
+  }
+
+  function safeSVG(open) {
+    if (!open) {
+      return '<svg viewBox="0 0 300 200" class="zoom-svg" aria-hidden="true">' +
+        '<ellipse cx="150" cy="194" rx="120" ry="7" fill="#000" opacity=".4"/>' +
+        '<rect x="28" y="10" width="244" height="178" rx="12" fill="url(#zgSafe)" stroke="#5d6c73" stroke-width="3"/>' +
+        '<rect x="44" y="26" width="212" height="146" rx="8" fill="#1c2428" stroke="#3e4b51" stroke-width="2"/>' +
+        '<rect x="236" y="42" width="10" height="30" rx="3" fill="#74838a"/>' +
+        '<rect x="236" y="126" width="10" height="30" rx="3" fill="#74838a"/>' +
+        '<rect x="64" y="50" width="84" height="98" rx="6" fill="#0e1518" stroke="#334046" stroke-width="1.5"/>' +
+        '<circle cx="106" cy="68" r="3.5" fill="#ff5a4d"/>' +
+        '<rect x="76" y="80" width="60" height="22" rx="3" fill="#05090b" stroke="#2c383d" stroke-width="1.5"/>' +
+        '<text x="106" y="95" text-anchor="middle" font-family="\'JetBrains Mono\', monospace" font-size="11" fill="#ff6f5e" letter-spacing="2">- - - -</text>' +
+        '<g fill="#6f7f86">' +
+          '<circle cx="80" cy="114" r="2.6"/><circle cx="94" cy="114" r="2.6"/><circle cx="108" cy="114" r="2.6"/><circle cx="122" cy="114" r="2.6"/><circle cx="134" cy="114" r="2.6"/>' +
+          '<circle cx="80" cy="126" r="2.6"/><circle cx="94" cy="126" r="2.6"/><circle cx="108" cy="126" r="2.6"/><circle cx="122" cy="126" r="2.6"/><circle cx="134" cy="126" r="2.6"/>' +
+          '<circle cx="80" cy="138" r="2.6"/><circle cx="94" cy="138" r="2.6"/><circle cx="108" cy="138" r="2.6"/><circle cx="122" cy="138" r="2.6"/><circle cx="134" cy="138" r="2.6"/>' +
+        '</g>' +
+        '<rect x="176" y="72" width="14" height="70" rx="6" fill="#8a989f"/>' +
+        '<circle cx="183" cy="64" r="11" fill="#232d31" stroke="#8a989f" stroke-width="2.5"/>' +
+        '<text x="106" y="163" text-anchor="middle" font-family="\'JetBrains Mono\', monospace" font-size="9" fill="#7d8c93" letter-spacing="3">SAFE 304</text>' +
+        '</svg>';
+    }
+    return '<svg viewBox="0 0 300 200" class="zoom-svg" aria-hidden="true">' +
+      '<ellipse cx="150" cy="194" rx="120" ry="7" fill="#000" opacity=".4"/>' +
+      '<rect x="28" y="10" width="244" height="178" rx="12" fill="url(#zgSafe)" stroke="#5d6c73" stroke-width="3"/>' +
+      '<rect x="44" y="26" width="188" height="146" rx="8" fill="#070c0d" stroke="#3e4b51" stroke-width="2"/>' +
+      '<rect x="60" y="42" width="156" height="114" rx="5" fill="#0c1416" stroke="#26333a"/>' +
+      '<ellipse cx="120" cy="92" rx="60" ry="40" fill="url(#zgUV)" opacity=".3"/>' +
+      '<g transform="rotate(-24 120 100)">' +
+        '<circle cx="104" cy="96" r="13" fill="none" stroke="#f0d27a" stroke-width="6"/>' +
+        '<path d="M114 105l40 30M140 124l8-9M150 133l8-9" stroke="#f0d27a" stroke-width="6" stroke-linecap="round" fill="none"/>' +
+      '</g>' +
+      '<polygon points="232,26 292,50 292,186 232,172" fill="#2a3438" stroke="#5d6c73" stroke-width="3"/>' +
+      '<text x="136" y="160" text-anchor="middle" font-family="\'JetBrains Mono\', monospace" font-size="10" fill="#6fe3a8" letter-spacing="2">OPEN</text>' +
+      '</svg>';
+  }
+
+  function zoomSafeHtml() {
+    var html;
+    if (!state.safeOpen) {
+      var boxes = '';
+      for (var i = 0; i < 4; i++) {
+        var ch = state.safeInput.charAt(i);
+        boxes += '<span class="digit-box' + (ch ? ' filled' : '') + '">' + (ch || '·') + '</span>';
+      }
+      html = '<div class="zoom-art">' + safeSVG(false) + '</div>' +
+        '<div class="code-display" id="codeDisplay" aria-label="입력한 암호">' + boxes + '</div>' +
+        '<p class="safe-msg" id="safeMsg">네 자리 암호를 입력하라.</p>' +
+        '<div class="keypad" role="group" aria-label="금고 숫자 키패드">' +
+          '<button class="key" type="button" data-act="key" data-key="1">1</button>' +
+          '<button class="key" type="button" data-act="key" data-key="2">2</button>' +
+          '<button class="key" type="button" data-act="key" data-key="3">3</button>' +
+          '<button class="key" type="button" data-act="key" data-key="4">4</button>' +
+          '<button class="key" type="button" data-act="key" data-key="5">5</button>' +
+          '<button class="key" type="button" data-act="key" data-key="6">6</button>' +
+          '<button class="key" type="button" data-act="key" data-key="7">7</button>' +
+          '<button class="key" type="button" data-act="key" data-key="8">8</button>' +
+          '<button class="key" type="button" data-act="key" data-key="9">9</button>' +
+          '<button class="key key-del" type="button" data-act="key" data-key="del" aria-label="지우기">⌫</button>' +
+          '<button class="key" type="button" data-act="key" data-key="0">0</button>' +
+          '<button class="key key-ok" type="button" data-act="key" data-key="ok" aria-label="열기">열기</button>' +
+        '</div>' +
+        '<button class="btn-zoom btn-zoom-ghost" type="button" data-act="close-zoom">돌아보기</button>';
+    } else {
+      html = '<div class="zoom-art">' + safeSVG(true) + '</div>' +
+        '<p class="zoom-desc">철컥— 금고가 열렸다. 안에 있던 <b>서랍 열쇠</b>를 챙겼다.</p>' +
+        '<p class="zoom-note">교탁 서랍은 이 작은 열쇠로 열 수 있을 것 같다.</p>' +
+        '<button class="btn-zoom" type="button" data-act="close-zoom">돌아보기</button>';
+    }
+    return html;
+  }
+
+  function deskFrontSVG(open) {
+    var drawer = open
+      ? '<rect x="96" y="118" width="150" height="58" rx="4" fill="#1a120c" stroke="#5c432a" stroke-width="2.5"/>' +
+        '<rect x="104" y="126" width="134" height="42" rx="2" fill="#0c0906"/>' +
+        '<ellipse cx="171" cy="147" rx="34" ry="16" fill="url(#zgUV)" opacity=".22"/>' +
+        '<text x="171" y="153" text-anchor="middle" font-family="\'Gaegu\', sans-serif" font-size="14" fill="#93a39f">비었다</text>' +
+        '<rect x="92" y="102" width="158" height="16" rx="3" fill="#3a2819" stroke="#5c432a" stroke-width="2"/>' +
+        '<rect x="150" y="106" width="42" height="6" rx="3" fill="#8f7a52"/>'
+      : '<rect x="96" y="102" width="158" height="66" rx="4" fill="#3a2819" stroke="#5c432a" stroke-width="2.5"/>' +
+        '<rect x="132" y="116" width="86" height="7" rx="3.5" fill="#8f7a52"/>' +
+        '<circle cx="175" cy="138" r="6.5" fill="#0d0906" stroke="#c7a85c" stroke-width="2"/>' +
+        '<rect x="173" y="138" width="4" height="9" rx="1" fill="#0d0906"/>';
+    return '<svg viewBox="0 0 340 240" class="zoom-svg" aria-hidden="true">' +
+      '<rect x="0" y="0" width="340" height="240" fill="#1a120c"/>' +
+      '<polygon points="30,20 310,20 326,86 14,86" fill="url(#zgWood)"/>' +
+      '<polygon points="30,20 310,20 326,86 14,86" fill="none" stroke="#5f4529" stroke-width="2.5"/>' +
+      '<rect x="14" y="86" width="312" height="146" fill="#2c1e13" stroke="#1c130c" stroke-width="2"/>' +
+      '<rect x="14" y="86" width="312" height="6" fill="#4a3320"/>' +
+      drawer +
+      '<rect x="264" y="102" width="50" height="96" rx="4" fill="#332216" stroke="#4c3622" stroke-width="2"/>' +
+      '<circle cx="306" cy="150" r="3.5" fill="#8f7a52"/>' +
+      '<rect x="44" y="8" width="56" height="12" rx="2" fill="#d9d2b8" opacity=".8"/>' +
+      '<rect x="50" y="2" width="44" height="9" rx="2" fill="#5c7a8a"/>' +
+      '</svg>';
+  }
+
+  function zoomDrawerHtml() {
+    var html = '<div class="zoom-art">' + deskFrontSVG(state.drawerOpen) + '</div>';
+    if (!state.drawerOpen) {
+      if (hasItem('drawer_key')) {
+        html += '<p class="zoom-desc">교탁 서랍은 단단히 잠겨 있다. 손에 쥔 <b>작은 열쇠</b>가 맞을 것 같다.</p>' +
+          '<button class="btn-zoom" type="button" data-act="drawer-open">서랍 열쇠로 열기</button>';
+      } else {
+        html += '<p class="zoom-desc">교탁 서랍은 단단히 잠겨 있다. 작은 열쇠 구멍이 보인다.</p>' +
+          '<p class="zoom-note">열쇠가 어딘가에 있을 텐데…</p>';
+      }
+    } else {
+      html += '<p class="zoom-desc">서랍을 열었다! 안쪽에서 <b>출입문 열쇠</b>를 찾았다.</p>' +
+        '<p class="zoom-note">이제 출입문을 열 수 있다.</p>';
+    }
+    html += '<button class="btn-zoom btn-zoom-ghost" type="button" data-act="close-zoom">돌아보기</button>';
+    return html;
+  }
+
+  function doorZoomSVG(open) {
+    return '<svg viewBox="0 0 280 400" class="zoom-svg door-svg' + (open ? ' door-open' : '') + '" aria-hidden="true">' +
+      '<rect x="0" y="0" width="280" height="400" fill="#15100b"/>' +
+      '<rect x="16" y="6" width="248" height="388" fill="#1e140d" stroke="#3d2c1c" stroke-width="3"/>' +
+      '<rect x="34" y="18" width="212" height="36" fill="#0a1318"/>' +
+      '<rect x="34" y="62" width="212" height="322" fill="url(#zgCorr)"/>' +
+      '<g class="door-rays" opacity="0">' +
+        '<polygon points="34,62 160,62 246,384 34,384" fill="#e6f0f8" opacity=".35"/>' +
+      '</g>' +
+      '<text class="door-exit-text" x="120" y="250" text-anchor="middle" font-family="Gaegu, sans-serif" font-size="30" font-weight="700" fill="#22303c" opacity="0">복도로!</text>' +
+      '<g class="door-leaf">' +
+        '<rect x="34" y="62" width="212" height="322" fill="url(#zgDoor)" stroke="#54402a" stroke-width="2.5"/>' +
+        '<rect x="64" y="86" width="152" height="104" rx="3" fill="#13222c" stroke="#5a4630" stroke-width="3"/>' +
+        '<path d="M70 184 l140 -94" stroke="#a9c8e6" stroke-width="8" opacity=".12"/>' +
+        '<path d="M84 188 l108 -78" stroke="#a9c8e6" stroke-width="3" opacity=".15"/>' +
+        '<rect x="118" y="24" width="44" height="20" rx="2" fill="#cfc6a8"/>' +
+        '<text x="140" y="39" text-anchor="middle" font-family="\'JetBrains Mono\', monospace" font-size="13" font-weight="700" fill="#2a2214">304</text>' +
+        '<rect x="192" y="242" width="40" height="70" rx="5" fill="#1b2225" stroke="#5d6a6f" stroke-width="2"/>' +
+        '<circle cx="212" cy="264" r="7" fill="#070b0c" stroke="#c7a85c" stroke-width="2"/>' +
+        '<rect x="200" y="280" width="24" height="9" rx="2" fill="#ff5a4d" class="door-led-big"/>' +
+        '<rect x="140" y="252" width="46" height="10" rx="5" fill="#93a19f"/>' +
+        '<rect x="46" y="352" width="188" height="22" rx="2" fill="#241811" stroke="#3d2c1c"/>' +
+      '</g>' +
+      '</svg>';
+  }
+
+  function zoomDoorHtml() {
+    var html = '<div class="zoom-art">' + doorZoomSVG(state.doorOpening) + '</div>';
+    if (state.doorOpening) {
+      html += '<p class="zoom-desc">끼이익— 무거운 철문이 천천히 열린다. 젖은 복도로 달려 나간다!</p>';
+    } else if (hasItem('exit_key')) {
+      html += '<p class="zoom-desc">철제 출입문이다. 문패에 <b>304</b>가 적혀 있다. 열쇠 구멍에 열쇠가 맞을 것 같다.</p>' +
+        '<button class="btn-zoom btn-zoom-gold" type="button" data-act="door-open">출입문 열기</button>';
+    } else {
+      html += '<p class="zoom-desc">굳게 잠긴 철문이다. 자동 잠금장치가 걸려 있어 <b>열쇠</b> 없이는 열리지 않는다.</p>' +
+        '<p class="zoom-note">교실 안 어딘가에 열쇠가 있을 텐데…</p>';
+    }
+    if (!state.doorOpening) html += '<button class="btn-zoom btn-zoom-ghost" type="button" data-act="close-zoom">돌아보기</button>';
+    return html;
+  }
+
+  function windowZoomSVG() {
+    var rain = '';
+    for (var i = 0; i < 22; i++) {
+      var rx = 26 + (i * 37) % 224;
+      var ry = 20 + (i * 53) % 240;
+      rain += '<line class="rain" x1="' + rx + '" y1="' + ry + '" x2="' + (rx - 3) + '" y2="' + (ry + 18) +
+        '" style="animation-delay:-' + ((i * 0.17) % 1).toFixed(2) + 's;animation-duration:' + (0.9 + (i % 4) * 0.12).toFixed(2) + 's"/>';
+    }
+    return '<svg viewBox="0 0 280 320" class="zoom-svg" aria-hidden="true">' +
+      '<rect x="0" y="0" width="280" height="320" fill="#120d09"/>' +
+      '<rect x="6" y="6" width="268" height="308" rx="4" fill="#241a11" stroke="#3d2c1c" stroke-width="3"/>' +
+      '<rect x="22" y="20" width="236" height="278" fill="url(#zgNight)"/>' +
+      '<g clip-path="url(#winClipZ)">' +
+        '<rect class="bolt" x="22" y="20" width="236" height="278" fill="#cfe2f5" opacity="0"/>' +
+        '<circle cx="196" cy="88" r="66" fill="url(#zgMoon)"/>' +
+        '<circle cx="196" cy="88" r="22" fill="#e6eedc" opacity=".92"/>' +
+        '<path d="M22 252 l30 -26 l22 16 l28 -32 l34 38 l24 -18 l28 24 l34 -20 l36 30 v 38 h -236 z" fill="#071320"/>' +
+        '<rect x="78" y="196" width="74" height="60" fill="#0b1a28"/>' +
+        '<rect x="86" y="208" width="14" height="14" fill="#a9c8e6" opacity=".35"/><rect x="108" y="208" width="14" height="14" fill="#a9c8e6" opacity=".2"/>' +
+        '<g stroke="#a9c8e6" stroke-width="1.4" stroke-linecap="round">' + rain + '</g>' +
+      '</g>' +
+      '<rect x="136" y="20" width="8" height="278" fill="#241a11"/>' +
+      '<rect x="22" y="156" width="236" height="8" fill="#241a11"/>' +
+      '<rect x="22" y="20" width="236" height="278" fill="none" stroke="#4b3622" stroke-width="5"/>' +
+      '<rect x="0" y="298" width="280" height="16" rx="3" fill="#4b3622"/>' +
+      '</svg>';
+  }
+
+  function zoomWindowHtml() {
+    return '<div class="zoom-art">' + windowZoomSVG() + '</div>' +
+      '<p class="zoom-desc">3층 창문이다. 밖에는 폭우가 쏟아지고, 아래는 아스팔트 운동장이다.</p>' +
+      '<p class="zoom-note">여기로는 뛰어내릴 수 없다. 문으로 나가야 한다.</p>' +
+      '<button class="btn-zoom" type="button" data-act="close-zoom">돌아보기</button>';
+  }
+
+  function buildZoom(key) {
+    switch (key) {
+      case 'clock': return zoomClockHtml();
+      case 'board': return zoomBoardHtml();
+      case 'frame': return zoomFrameHtml();
+      case 'locker': return zoomLockerHtml();
+      case 'desk': return zoomDeskHtml();
+      case 'safe': return zoomSafeHtml();
+      case 'drawer': return zoomDrawerHtml();
+      case 'door': return zoomDoorHtml();
+      case 'window': return zoomWindowHtml();
+      default: return '';
+    }
+  }
+
+  function renderZoom() {
+    if (!state.zoomKey) return;
+    $('zoomTitle').textContent = ZOOM_TITLES[state.zoomKey] || '조사';
+    $('zoomBody').innerHTML = ZDEFS + buildZoom(state.zoomKey);
+  }
+
+  function openZoom(key) {
+    if (state.phase !== 'playing') return;
+    hideHintPanel();
+    state.zoomKey = key;
+    if (key === 'clock' && !state.clockSeen) {
+      state.clockSeen = true;
+      addClue('clock');
+      sfx('clue');
+      toast('단서 수첩에 기록했다 · 벽시계', 1700);
+      refreshScene();
+    }
+    if (key === 'window' && !hasClue('window')) {
+      addClue('window');
+      sfx('clue');
+      refreshScene();
+    }
+    renderZoom();
+    $('zoom').hidden = false;
+    try { $('zoomClose').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function closeZoom(silent) {
+    var z = $('zoom');
+    if (z.hidden) return;
+    z.hidden = true;
+    $('zoomBody').innerHTML = '';
+    state.zoomKey = null;
+    if (!silent) sfx('click');
+  }
+
+  // ------------------------------ 조사 화면 액션 ------------------------------
+  function doUVFlash() {
+    if (state.uvRevealed || !hasItem('flash')) return;
+    state.uvRevealed = true;
+    sfx('flash');
+    $('room').classList.add('uv-on');
+    addClue('uv');
+    toast('칠판에 형광 글씨가 떠올랐다!', 2200);
+    renderZoom();
+    refreshScene();
+  }
+
+  function updateSafeDisplay() {
+    var boxes = document.querySelectorAll('#codeDisplay .digit-box');
+    for (var i = 0; i < boxes.length; i++) {
+      var ch = state.safeInput.charAt(i);
+      boxes[i].textContent = ch || '·';
+      boxes[i].classList.toggle('filled', !!ch);
+    }
+    var disp = $('codeDisplay');
+    if (disp) disp.classList.remove('err');
+    $('safeMiniLcd').textContent = state.safeInput.length ? (state.safeInput + '----').slice(0, 4) : '----';
+  }
+
+  function setSafeMsg(text, cls) {
+    var m = $('safeMsg');
+    if (!m) return;
+    m.textContent = text;
+    m.className = 'safe-msg' + (cls ? ' ' + cls : '');
+  }
+
+  function submitSafe() {
+    if (state.safeOpen) return;
+    if (state.safeInput.length < 4) {
+      setSafeMsg('네 자리를 모두 입력하라.', 'warn');
+      sfx('tick');
+      return;
+    }
+    if (state.safeInput === SAFE_CODE) {
+      state.safeOpen = true;
+      sfx('safeOpen');
+      addItem('drawer_key', true);
+      addClue('safe');
+      toast('철컥! 금고가 열렸다 · 서랍 열쇠 획득!', 2200);
+      $('safeMiniLcd').textContent = 'OPEN';
+      $('safeMiniLcd').setAttribute('fill', '#6fe3a8');
+      renderZoom();
+      refreshScene();
+    } else {
+      state.wrong++;
+      sfx('lockWrong');
+      setSafeMsg('삐— 암호가 맞지 않다. (오답 ' + state.wrong + '회)', 'err');
+      var disp = $('codeDisplay');
+      if (disp) { disp.classList.add('err'); disp.classList.remove('shake'); void disp.offsetWidth; disp.classList.add('shake'); }
+    }
+  }
+
+  function handleKeypad(k) {
+    if (state.safeOpen) return;
+    if (k === 'del') { state.safeInput = state.safeInput.slice(0, -1); sfx('click'); }
+    else if (k === 'ok') { submitSafe(); return; }
+    else if (/^[0-9]$/.test(k)) {
+      if (state.safeInput.length >= 4) { sfx('click'); return; }
+      state.safeInput += k;
+      sfx('key');
+    } else return;
+    updateSafeDisplay();
+  }
+
+  function doLockerOpen() {
+    if (state.lockerOpened) return;
+    state.lockerOpened = true;
+    sfx('metal');
+    addItem('flash_broken', true);
+    addClue('locker');
+    sfx('pickup');
+    toast('자외선 손전등(방전)을 얻었다!', 2200);
+    renderZoom();
+    refreshScene();
+  }
+
+  function doDeskOpen() {
+    if (state.deskOpened) return;
+    state.deskOpened = true;
+    addItem('battery', true);
+    addClue('desk');
+    sfx('pickup');
+    toast('AA 건전지를 얻었다!', 2200);
+    renderZoom();
+    refreshScene();
+  }
+
+  function doFrameLift() {
+    if (state.frameRevealed) return;
+    state.frameRevealed = true;
+    sfx('paper');
+    addClue('frame');
+    toast('액자 뒤에서 쪽지를 발견했다!', 2200);
+    renderZoom();
+    refreshScene();
+  }
+
+  function doDrawerOpen() {
+    if (state.drawerOpen || !hasItem('drawer_key')) return;
+    state.drawerOpen = true;
+    sfx('lockClick');
+    removeItem('drawer_key');
+    addItem('exit_key', true);
+    addClue('drawer');
+    sfx('pickup');
+    toast('서랍에서 출입문 열쇠를 찾았다!', 2200);
+    renderZoom();
+    refreshScene();
+  }
+
+  function doDoorOpen() {
+    if (state.doorOpening || state.escaped || !hasItem('exit_key')) return;
+    state.doorOpening = true;
+    sfx('doorOpen');
+    $('doorLed').setAttribute('fill', '#6fe3a8');
+    renderZoom();
+    refreshScene();
+    setTimeout(function () {
+      state.doorOpening = false;
+      finishWin();
+    }, 1150);
+  }
+
+  function handleZoomAction(act, key) {
+    if (act === 'close-zoom') { closeZoom(); return; }
+    if (state.phase !== 'playing' && act !== 'close-zoom') return;
+    switch (act) {
+      case 'uv-flash': doUVFlash(); break;
+      case 'frame-lift': doFrameLift(); break;
+      case 'locker-open': doLockerOpen(); break;
+      case 'desk-open': doDeskOpen(); break;
+      case 'key': handleKeypad(key); break;
+      case 'drawer-open': doDrawerOpen(); break;
+      case 'door-open': doDoorOpen(); break;
+      default: break;
+    }
+  }
+
+  // ------------------------------ 수익화(목업 광고 + 어댑터) ------------------------------
+  var Monetization = (function () {
+    var open = false, pendingCb = null, adStart = 0, adTimer = 0, resumePhase = 'playing';
+
+    function showRewarded(slot, cb) {
+      if (open) return;
+      open = true;
+      pendingCb = cb || null;
+      resumePhase = state.phase;
+      if (state.phase === 'playing') state.phase = 'ad';
+      $('adSlotName').textContent = slot || 'revive';
+      var titleEl = $('adTitle'), descEl = $('adDesc');
+      if (slot === 'double') {
+        titleEl.textContent = '광고 재생 중';
+        descEl.textContent = '클리어 보너스 점수 2배 지급 준비 중…';
+      } else if (slot === 'interstitial') {
+        titleEl.textContent = '광고 재생 중';
+        descEl.textContent = '잠시 후 계속됩니다…';
+      } else {
+        titleEl.textContent = '광고 재생 중';
+        descEl.textContent = '보상(힌트 또는 +60초) 지급 준비 중…';
+      }
+      $('adOverlay').hidden = false;
+      adStart = Date.now();
+      $('adProgressBar').style.width = '0%';
+      $('adCount').textContent = String(Math.ceil(MOCK_AD_MS / 1000));
+      clearInterval(adTimer);
+      adTimer = setInterval(tickAd, 60);
+      tickAd();
+    }
+
+    function tickAd() {
+      if (!open) return;
+      var el = Date.now() - adStart;
+      var p = Math.min(1, el / MOCK_AD_MS);
+      $('adProgressBar').style.width = (p * 100).toFixed(1) + '%';
+      $('adCount').textContent = String(Math.max(0, Math.ceil((MOCK_AD_MS - el) / 1000)));
+      if (p >= 1) finish(true);
+    }
+
+    function finish(ok) {
+      if (!open) return;
+      open = false;
+      clearInterval(adTimer);
+      $('adOverlay').hidden = true;
+      var cb = pendingCb;
+      pendingCb = null;
+      if (state.phase === 'ad') {
+        state.phase = resumePhase === 'ad' ? 'playing' : resumePhase;
+        state.lastTick = Date.now();
+      }
+      if (cb) cb(!!ok);
+    }
+
+    function resolveReward(ok) { finish(ok !== false); }
+
+    function showInterstitial(cb) {
+      showRewarded('interstitial', cb);
+    }
+
+    $('btnAdCancel').addEventListener('click', function () { finish(false); });
+
+    return { showRewarded: showRewarded, showInterstitial: showInterstitial, resolveReward: resolveReward, isOpen: function () { return open; } };
+  })();
+  window.Monetization = Monetization;
+
+  // ------------------------------ 힌트 ------------------------------
+  function getHint() {
+    if (state.safeOpen && !state.drawerOpen) {
+      return '금고에서 얻은 작은 열쇠로 교탁 서랍을 열어 보자. 교탁 앞면의 서랍을 탭하면 열 수 있어.';
+    }
+    if (state.drawerOpen && !state.escaped) {
+      return '교탁 서랍에서 찾은 출입문 열쇠로 출입문을 열 시간이야! 문을 탭해 열어.';
+    }
+    if (!state.uvRevealed || !state.frameRevealed || !state.clockSeen) {
+      if (!hasItem('flash_broken') && !hasItem('flash')) {
+        return '창가 쪽 철제 사물함을 살펴봐. 안에 뭔가 들어 있을지도 몰라.';
+      }
+      if (!hasItem('battery') && !hasItem('flash')) {
+        return '방전된 자외선 손전등이 있어. 학생 책상 위 필통에서 건전지를 찾아보자.';
+      }
+      if (hasItem('flash_broken') && hasItem('battery') && !hasItem('flash')) {
+        return '가방에서 손전등과 건전지를 차례로 탭해서 조합해 봐.';
+      }
+      if (hasItem('flash') && !state.uvRevealed) {
+        return '자외선 손전등이 켜졌어. 칠판을 열어 손전등을 비춰 봐. 숨은 형광 글씨가 나타날 거야.';
+      }
+      if (!state.frameRevealed) {
+        return '칠판 오른쪽 액자 뒤에 뭔가 붙어 있어. 액자를 들춰 봐.';
+      }
+      if (!state.clockSeen) {
+        return '벽시계가 멈춘 시각을 확인해 봐. 시침과 분침이 가리키는 곳을 자세히 봐.';
+      }
+    }
+    return '단서를 합쳐 봐: 멈춘 시각 07:25를 거꾸로 읽으면 5270! 교탁 위 금고에 네 자리를 입력하자.';
+  }
+
+  function onHintClick() {
+    if (state.phase !== 'playing') return;
+    if (state.hints > 0) {
+      state.hints--;
+      state.hintsUsed++;
+      sfx('hint');
+      showHintPanel(getHint());
+      updateHud();
+    } else {
+      Monetization.showRewarded('revive', function (ok) {
+        if (!ok) return;
+        state.adHints++;
+        sfx('hint');
+        showHintPanel(getHint());
+      });
+    }
+  }
+
+  // ------------------------------ 결과 ------------------------------
+  function renderWin() {
+    var g = state.winGrade;
+    var stamp = $('gradeStamp');
+    stamp.className = 'stamp grade-' + g.toLowerCase();
+    $('gradeLetter').textContent = g;
+    $('winTitle').textContent = '탈출 성공!';
+    $('winSub').textContent = g === 'S'
+      ? '완벽한 추리! 단서가 하나로 이어졌다.'
+      : g === 'A'
+        ? '멋진 탈출! 차분하게 단서를 꿰맞췄다.'
+        : '간신히 탈출! 문이 닫히기 직전 뛰어나왔다.';
+    $('statTime').textContent = fmtTime(Math.ceil(state.remaining));
+    $('statHints').textContent = state.hintsUsed + '회';
+    $('statWrong').textContent = state.wrong + '회';
+    $('statScore').textContent = state.winScore.toLocaleString('ko-KR') + '점' + (state.doubleUsed ? ' (×2)' : '');
+    var btn = $('btnDouble'), lbl = $('doubleLabel');
+    if (state.doubleUsed) {
+      btn.disabled = true;
+      lbl.textContent = '보너스 2배 적용 완료 ✓';
+    } else {
+      btn.disabled = false;
+      lbl.textContent = '광고 보고 클리어 보너스 점수 2배';
+    }
+    renderBestLine(getBest());
+  }
+
+  function finishWin() {
+    if (state.phase !== 'playing') return;
+    state.phase = 'won';
+    state.escaped = true;
+    stopTimer();
+    stopRain();
+    closeZoom(true);
+    hideHintPanel();
+    state.winCount++;
+    state.baseScore = computeScore();
+    state.winGrade = gradeFor(state.baseScore);
+    state.winScore = state.baseScore;
+    state.doubleUsed = false;
+    sfx('win');
+    refreshScene();
+    renderWin();
+    saveBest();
+    if (INTERSTITIAL_EVERY > 0 && state.winCount % INTERSTITIAL_EVERY === 0) {
+      Monetization.showInterstitial(function () { $('winScreen').hidden = false; });
+    } else {
+      $('winScreen').hidden = false;
+    }
+  }
+
+  function onDoubleClick() {
+    if (state.phase !== 'won' || state.doubleUsed) return;
+    Monetization.showRewarded('double', function (ok) {
+      if (!ok || state.doubleUsed) return;
+      state.doubleUsed = true;
+      state.winScore = state.baseScore * 2;
+      sfx('combine');
+      renderWin();
+      saveBest();
+    });
+  }
+
+  function onReviveClick() {
+    if (state.phase !== 'timeout') return;
+    Monetization.showRewarded('revive', function (ok) {
+      if (!ok) return;
+      state.reviveUsed = true;
+      state.remaining = REVIVE_ADD;
+      state.tickSec = -1;
+      $('timeoutScreen').hidden = true;
+      state.phase = 'playing';
+      state.lastTick = Date.now();
+      updateTimer();
+      updateHud();
+      startRain();
+      sfx('pickup');
+      toast('제한 시간 +60초! 서둘러 탈출하자!', 2300);
+      startTimer();
+    });
+  }
+
+  // ------------------------------ 새 게임 ------------------------------
+  function newRun() {
+    stopTimer();
+    state.phase = 'playing';
+    state.remaining = TIME_LIMIT;
+    state.tickSec = -1;
+    state.hints = HINTS_START;
+    state.hintsUsed = 0;
+    state.adHints = 0;
+    state.wrong = 0;
+    state.reviveUsed = false;
+    state.doubleUsed = false;
+    state.selected = null;
+    state.items = [];
+    state.clues = [];
+    state.uvRevealed = false;
+    state.frameRevealed = false;
+    state.clockSeen = false;
+    state.lockerOpened = false;
+    state.deskOpened = false;
+    state.safeOpen = false;
+    state.drawerOpen = false;
+    state.doorOpening = false;
+    state.escaped = false;
+    state.safeInput = '';
+    state.zoomKey = null;
+    state.baseScore = 0;
+    state.winScore = 0;
+    state.winGrade = 'B';
+
+    $('startScreen').hidden = true;
+    $('zoom').hidden = true;
+    $('zoomBody').innerHTML = '';
+    $('noteScreen').hidden = true;
+    $('winScreen').hidden = true;
+    $('failScreen').hidden = true;
+    $('timeoutScreen').hidden = true;
+    $('adOverlay').hidden = true;
+    $('room').classList.remove('uv-on');
+    $('safeMiniLcd').textContent = '----';
+    $('safeMiniLcd').setAttribute('fill', '#ff6f5e');
+    $('doorLed').setAttribute('fill', '#ff5a4d');
+    hideHintPanel();
+
+    refreshScene();
+    renderInv();
+    renderNotes();
+    updateHud();
+    updateTimer();
+    ensureAudio();
+    startRain();
+    startTimer();
+  }
+
+  // ------------------------------ 화면 맞춤 ------------------------------
+  function fitRoom() {
+    var wrap = $('stageWrap'), room = $('room');
+    if (!wrap || !room) return;
+    var w = wrap.clientWidth - 16;
+    var h = wrap.clientHeight - 4;
+    if (w <= 0 || h <= 0) return;
+    var rw = Math.min(w, h * 400 / 560, 480);
+    room.style.width = Math.round(rw) + 'px';
+    room.style.height = Math.round(rw * 560 / 400) + 'px';
+  }
+
+  // ------------------------------ 이벤트 바인딩 ------------------------------
+  $('btnStart').addEventListener('click', function () {
+    ensureAudio();
+    sfx('start');
+    newRun();
+  });
+  $('btnRetry').addEventListener('click', function () { sfx('click'); newRun(); });
+  $('btnFailRetry').addEventListener('click', function () { sfx('click'); newRun(); });
+  $('btnGiveUp').addEventListener('click', function () { sfx('click'); showFail(); });
+  $('btnRevive').addEventListener('click', onReviveClick);
+  $('btnDouble').addEventListener('click', onDoubleClick);
+  $('btnHint').addEventListener('click', onHintClick);
+  $('btnMute').addEventListener('click', toggleMute);
+
+  $('btnNotes').addEventListener('click', function () {
+    if (state.phase === 'ad') return;
+    sfx('click');
+    $('noteScreen').hidden = false;
+  });
+  $('noteClose').addEventListener('click', function () { sfx('click'); $('noteScreen').hidden = true; });
+  $('noteScreen').addEventListener('click', function (e) { if (e.target === $('noteScreen')) { sfx('click'); $('noteScreen').hidden = true; } });
+
+  $('zoomClose').addEventListener('click', function () { closeZoom(); });
+  $('zoom').addEventListener('click', function (e) { if (e.target === $('zoom')) closeZoom(); });
+  $('zoomBody').addEventListener('click', function (e) {
+    var t = e.target;
+    var btn = t && t.closest ? t.closest('[data-act]') : null;
+    if (!btn) return;
+    handleZoomAction(btn.getAttribute('data-act'), btn.getAttribute('data-key'));
+  });
+
+  var hotspots = document.querySelectorAll('.hotspot');
+  for (var hi = 0; hi < hotspots.length; hi++) {
+    hotspots[hi].addEventListener('click', function () {
+      if (state.phase !== 'playing') return;
+      sfx('tap');
+      openZoom(this.getAttribute('data-obj'));
+    });
+  }
+
+  $('invList').addEventListener('click', function (e) {
+    var t = e.target;
+    var btn = t && t.closest ? t.closest('[data-item]') : null;
+    if (!btn) return;
+    onItemClick(btn.getAttribute('data-item'));
+  });
+
+  $('hintPanel').addEventListener('click', hideHintPanel);
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      if (!$('zoom').hidden) closeZoom();
+      else if (!$('noteScreen').hidden) $('noteScreen').hidden = true;
+      return;
+    }
+    if (state.zoomKey === 'safe' && !state.safeOpen && state.phase === 'playing' && !$('zoom').hidden) {
+      if (/^[0-9]$/.test(e.key)) { e.preventDefault(); handleKeypad(e.key); }
+      else if (e.key === 'Backspace') { e.preventDefault(); handleKeypad('del'); }
+      else if (e.key === 'Enter') { e.preventDefault(); handleKeypad('ok'); }
+    }
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    state.hiddenPaused = !!document.hidden;
+    if (!document.hidden) state.lastTick = Date.now();
+  });
+
+  window.addEventListener('resize', fitRoom);
+  window.addEventListener('orientationchange', function () { setTimeout(fitRoom, 120); });
+  if (typeof ResizeObserver !== 'undefined') {
+    try { new ResizeObserver(fitRoom).observe($('stageWrap')); } catch (e) {}
+  }
+
+  // ------------------------------ 초기화 ------------------------------
+  function init() {
+    audio.muted = loadMuted();
+    updateMuteUI();
+    refreshScene();
+    renderInv();
+    renderNotes();
+    updateHud();
+    updateTimer();
+    fitRoom();
+    setTimeout(fitRoom, 60);
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>

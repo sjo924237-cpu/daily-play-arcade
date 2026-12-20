@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>오루 아케이드 — 게임 6종 + 미니툴 3종 (2026 연말정산 계산기 · 2027 재물운 · 밸런스게임·벌칙룰렛) 무료</title>
+<meta name="description" content="무료 미니게임 6종(1,240원 생존 타이쿤 · 1초 컷! 떡상 타이밍 · 2048 텅장 탈출 · 알바생에서 건물주까지! · 심야 폐교 304호 · 네온 스타 디펜더)과 미니툴 3종(2026 연말정산 월세 세액공제 계산기 · 2027 정미년 띠별 재물운·오늘의 럭키 카드 · 연말 모임·커플 밸런스 게임 & 랜덤 벌칙 룰렛)을 설치·회원가입 없이 바로.">
+<meta name="keywords" content="무료 웹게임, HTML5 게임, 미니게임, 아케이드, 2048, 방탈출, 타이밍 게임, 클리커, 네온 슈팅, 2026 연말정산 계산기, 월세 세액공제, 2027 재물운, 띠별 운세, 럭키 카드, 밸런스 게임, 커플 밸런스 게임, 벌칙 룰렛, 연말 모임 게임, PWA 게임">
+<meta property="og:type" content="website">
+<meta property="og:title" content="오루 아케이드 — 게임 6종 + 미니툴 3종 무료로 바로">
+<meta property="og:description" content="설치 없이 1초 만에! 게임 6종과 미니툴 3종(연말정산 계산기 · 2027 재물운 럭키 카드 · 밸런스 게임·벌칙 룰렛)을 한곳에서. 홈 화면에 추가하면 앱처럼 오프라인에서도 실행돼요.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="오루 아케이드 — 게임 6종 + 미니툴 3종 무료로 바로">
+<meta name="twitter:description" content="2026 연말정산 월세 세액공제 계산기, 2027 재물운 럭키 카드, 밸런스 게임·벌칙 룰렛 + 무료 미니게임 6종!">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="오루 아케이드">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<script src="./config.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "오루 아케이드",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/",
+  "description": "무료 미니게임 6종과 미니툴 3종(2026 연말정산 월세 세액공제 계산기, 2027 재물운 럭키 카드, 밸런스 게임·벌칙 룰렛)을 모은 웹 아케이드",
+  "inLanguage": "ko",
+  "hasPart": [
+    {"@type": "WebApplication", "name": "2026 연말정산 월세 세액공제 계산기", "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/tax-calculator.html", "applicationCategory": "FinanceApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}},
+    {"@type": "WebApplication", "name": "2027 새해 재물운 · 띠별 운세 · 오늘의 럭키 카드", "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/lucky-card.html", "applicationCategory": "EntertainmentApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}},
+    {"@type": "WebApplication", "name": "연말 모임 · 커플 밸런스 게임 & 랜덤 벌칙 룰렛", "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/party-games.html", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}},
+    {"@type": "WebApplication", "name": "네온 스타 디펜더", "url": "https://sjo924237-cpu.github.io/daily-play-arcade/games/neon-defender.html", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}
+  ]
+}
+</script>
+<style>
+/* ============================================================================
+   오루 아케이드 포털 · own-look: "자정의 네온 아케이드 캐비닛"
+   바탕 #070b1a (자정 네이비) + 네온 옐로/핑크/시안 포인트, 둥근 캐비닛 카드
+   ============================================================================ */
+:root{
+  color-scheme: dark;
+  --bg:#070b1a; --panel:#101838; --panel-2:#141d44; --art:#0b1233;
+  --line:rgba(255,255,255,.10); --line-2:rgba(255,255,255,.18);
+  --ink:#f4f6ff; --ink-dim:#a8b0d4; --ink-faint:#6f78a3;
+  --yellow:#ffd84d; --pink:#ff4d9d; --cyan:#35e0ff; --lime:#8dff5c; --violet:#b388ff; --orange:#ff9f43;
+  --font-black:"Black Han Sans","Jua","Pretendard","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif;
+  --font-body:"Pretendard","Pretendard Variable","Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono","D2Coding","Noto Sans Mono CJK KR",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+section[id],#games,#tools,#about,#promo{scroll-margin-top:74px}
+body{
+  margin:0; min-height:100vh; background:var(--bg); color:var(--ink);
+  font-family:var(--font-body); line-height:1.55; letter-spacing:-.005em;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  padding-top:env(safe-area-inset-top);
+}
+/* 배경 네온 글로우 (고정) */
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(70vw 42vh at 88% -6%, rgba(255,77,157,.22), transparent 70%),
+    radial-gradient(60vw 44vh at -12% 12%, rgba(53,224,255,.16), transparent 70%),
+    radial-gradient(80vw 50vh at 50% 112%, rgba(137,92,255,.20), transparent 70%);
+}
+img,svg{display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2.5px solid var(--yellow); outline-offset:2px; border-radius:8px}
+.wrap{width:min(1080px, 100% - 32px); margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 14px;border-radius:10px;background:var(--yellow);color:#171000;font-weight:800;text-decoration:none;transition:top .15s}
+.skip:focus{top:calc(10px + env(safe-area-inset-top))}
+
+/* ── 상단바 ─────────────────────────────────────────────────────────────── */
+.topbar{
+  position:sticky; top:0; z-index:30;
+  background:rgba(7,11,26,.82); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:62px}
+.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); min-width:0; min-height:44px}
+.brand-mark{
+  flex:none; width:40px; height:40px; border-radius:12px; display:grid; place-items:center;
+  background:linear-gradient(145deg,#1b2560,#3d1259); border:1px solid var(--line-2);
+  box-shadow:0 0 0 2px rgba(255,216,77,.10), 0 8px 18px -8px rgba(0,0,0,.7);
+}
+.brand-mark svg{width:28px;height:28px}
+.brand-name{font-family:var(--font-black); font-weight:900; font-size:18px; line-height:1.1; letter-spacing:-.01em; white-space:nowrap}
+.brand-tag{display:block; font:700 9.5px/1.3 var(--font-mono); letter-spacing:.14em; color:var(--ink-faint); margin-top:2px}
+.install-btn{
+  flex:none; display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:0 14px;
+  border-radius:999px; border:1.5px solid rgba(255,216,77,.6); background:rgba(255,216,77,.10);
+  color:var(--yellow); font:800 13px/1 var(--font-body); cursor:pointer; white-space:nowrap;
+  transition:background .15s, transform .15s;
+}
+.install-btn:hover{background:rgba(255,216,77,.2)}
+.install-btn:active{transform:scale(.97)}
+.install-btn .ico{font-size:15px; line-height:1}
+
+/* ── 히어로 ─────────────────────────────────────────────────────────────── */
+.hero{padding:30px 2px 8px}
+.hero-kicker{
+  display:inline-flex; align-items:center; gap:8px; margin:0 0 14px;
+  font:800 11.5px/1 var(--font-mono); letter-spacing:.15em; color:var(--yellow);
+}
+.hero-kicker::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--lime); box-shadow:0 0 10px var(--lime); animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35; transform:scale(.8)}}
+.hero h1{
+  margin:0 0 12px; font-family:var(--font-black); font-weight:900;
+  font-size:clamp(30px, 6.6vw, 54px); line-height:1.14; letter-spacing:-.025em; text-wrap:balance;
+}
+.hero h1 .hl{
+  color:var(--yellow); white-space:nowrap;
+  background:linear-gradient(transparent 64%, rgba(255,77,157,.42) 64%, rgba(255,77,157,.42) 94%, transparent 94%);
+}
+.hero-sub{margin:0; max-width:600px; color:var(--ink-dim); font-size:clamp(14px, 1.7vw, 16.5px); line-height:1.65}
+.hero-chips{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 0; padding:0; list-style:none}
+.hero-chips li{
+  display:inline-flex; align-items:center; gap:6px; padding:8px 12px; border-radius:999px;
+  background:rgba(255,255,255,.055); border:1px solid var(--line); font-size:12.5px; font-weight:700; color:var(--ink-dim);
+}
+
+/* ── 광고 슬롯 (AdSense 플레이스홀더 / 실광고) ──────────────────────────── */
+.ad-slot{margin:18px auto 0}
+.ad-box{
+  display:flex; align-items:center; gap:12px; min-height:78px; padding:14px 16px;
+  border:1.5px dashed var(--line-2); border-radius:16px; background:rgba(255,255,255,.025);
+  color:var(--ink-faint);
+}
+.ad-box.is-live{display:block; min-height:0; padding:0; border:0; background:none; text-align:center}
+.ad-box.is-live ins{display:block}
+.ad-chip{
+  flex:none; padding:6px 8px; border-radius:7px; background:rgba(255,255,255,.10); color:var(--ink-dim);
+  font:800 10.5px/1 var(--font-mono); letter-spacing:.1em;
+}
+.ad-chip--coupang{background:rgba(255,107,0,.85); color:#fff}
+.ad-note{display:flex; flex-direction:column; gap:3px; font-size:12.5px; line-height:1.5}
+.ad-note strong{font-size:13px; font-weight:700; color:var(--ink-dim)}
+.ad-note code{font-family:var(--font-mono); font-size:11.5px; background:rgba(255,255,255,.09); padding:1px 5px; border-radius:4px; color:#cfd6f5}
+
+/* ── 섹션 공통 ──────────────────────────────────────────────────────────── */
+.sec-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin:28px 2px 12px}
+.sec-head h2{margin:0; font-family:var(--font-black); font-weight:900; font-size:clamp(20px, 2.6vw, 24px); letter-spacing:-.02em; line-height:1.2}
+.sec-count{
+  flex:none; padding:6px 9px; border-radius:8px; border:1px solid rgba(255,216,77,.35);
+  background:rgba(255,216,77,.08); color:var(--yellow); font:800 11px/1 var(--font-mono); letter-spacing:.12em;
+}
+
+/* ── 게임 카드 그리드 ───────────────────────────────────────────────────── */
+.game-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 282px), 1fr)); gap:14px}
+.game-card{
+  --accent:#35e0ff;
+  position:relative; display:flex; flex-direction:column; min-width:0;
+  background:linear-gradient(180deg, var(--panel-2), var(--panel));
+  border:1.5px solid var(--line); border-radius:22px; overflow:hidden;
+  transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+@media (hover:hover){
+  .game-card:hover{
+    transform:translateY(-4px);
+    border-color:color-mix(in srgb, var(--accent) 55%, transparent);
+    box-shadow:0 22px 44px -20px color-mix(in srgb, var(--accent) 65%, transparent);
+  }
+  .game-card:hover .play-btn{filter:brightness(1.07)}
+  .game-card:hover .emblem{transform:translateY(-3px) scale(1.03)}
+}
+.card-art{
+  position:relative; height:158px; display:grid; place-items:center; overflow:hidden;
+  background:
+    radial-gradient(95% 125% at 50% 112%, color-mix(in srgb, var(--accent) 36%, transparent), transparent 68%),
+    linear-gradient(180deg, #0b1233, #0d1538);
+  border-bottom:1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+}
+.card-art::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.11) 1px, transparent 1.2px); background-size:14px 14px;
+  -webkit-mask-image:linear-gradient(180deg, transparent, #000 45%, #000); mask-image:linear-gradient(180deg, transparent, #000 45%, #000);
+  opacity:.55;
+}
+.genre-badge{
+  position:absolute; left:12px; top:12px; z-index:2; display:inline-flex; align-items:center; gap:6px;
+  padding:6px 9px; border-radius:8px; font:800 11.5px/1 var(--font-body); color:var(--accent);
+  background:rgba(7,11,26,.74); border:1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px);
+}
+.genre-badge::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 8px var(--accent)}
+.card-no{
+  position:absolute; right:12px; top:4px; z-index:1; font-family:var(--font-black); font-weight:900;
+  font-size:46px; line-height:1; letter-spacing:-.04em; color:rgba(255,255,255,.075); user-select:none;
+}
+.emblem{position:relative; z-index:1; width:116px; height:116px; margin-top:12px; filter:drop-shadow(0 12px 16px rgba(0,0,0,.4)); transition:transform .2s ease}
+.emblem text{font-family:var(--font-black),sans-serif}
+.card-body{display:flex; flex-direction:column; flex:1; padding:15px 16px 16px}
+.card-body h3{margin:0; font-family:var(--font-black); font-weight:900; font-size:20px; line-height:1.28; letter-spacing:-.02em}
+.card-body>p{margin:6px 0 10px; color:var(--ink-dim); font-size:13.8px; line-height:1.55}
+.card-meta{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; padding:0; list-style:none}
+.card-meta li{
+  padding:5px 8px; border-radius:7px; background:rgba(255,255,255,.055); border:1px solid var(--line);
+  color:var(--ink-dim); font-size:11.5px; font-weight:700; white-space:nowrap;
+}
+.play-btn{
+  margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:10px;
+  min-height:48px; padding:0 16px; border-radius:14px; background:var(--accent); color:#071022;
+  font:900 15px/1 var(--font-body); text-decoration:none; letter-spacing:-.01em;
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.24); transition:transform .15s ease, filter .15s ease, box-shadow .15s ease;
+}
+.play-btn .arrow{font-size:12px; transition:transform .15s ease}
+.play-btn:hover .arrow{transform:translateX(3px)}
+.play-btn:active{transform:translateY(1px); box-shadow:inset 0 1px 0 rgba(0,0,0,.24)}
+.ad-playing .play-btn{pointer-events:none; opacity:.6}
+
+/* "다음 게임 준비 중" 카드 */
+.game-card--soon{
+  align-items:center; justify-content:center; text-align:center; gap:4px; padding:28px 20px; min-height:300px;
+  background:rgba(255,255,255,.02); border:1.5px dashed var(--line-2); box-shadow:none;
+}
+.game-card--soon:hover{transform:none; border-color:var(--line-2); box-shadow:none}
+.soon-plus{
+  width:56px; height:56px; border-radius:16px; display:grid; place-items:center; margin-bottom:8px;
+  background:rgba(255,255,255,.06); border:1px solid var(--line-2); color:var(--yellow);
+  font:900 28px/1 var(--font-mono);
+}
+.game-card--soon strong{font-family:var(--font-black); font-weight:900; font-size:18px; letter-spacing:-.01em}
+.game-card--soon p{margin:0 0 14px; color:var(--ink-dim); font-size:13px; line-height:1.6; max-width:250px}
+.btn-mini{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px; padding:0 16px;
+  border-radius:12px; border:1.5px solid rgba(255,216,77,.55); background:rgba(255,216,77,.10);
+  color:var(--yellow); font:800 13.5px/1 var(--font-body); cursor:pointer;
+}
+.btn-mini:hover{background:rgba(255,216,77,.2)}
+
+/* ── 쿠팡 파트너스 추천 배너 ────────────────────────────────────────────── */
+.coupang-slot{margin:22px auto 0}
+.coupang-box{
+  display:flex; align-items:center; gap:12px; min-height:78px; padding:14px 16px;
+  border:1.5px dashed rgba(255,159,67,.5); border-radius:16px; background:rgba(255,159,67,.05); color:var(--ink-faint);
+}
+.coupang-slot.is-live .coupang-box{display:block; padding:0; border:0; background:none; min-height:0}
+.coupang-link{
+  display:flex; align-items:center; gap:14px; padding:14px 16px; border-radius:18px; text-decoration:none;
+  background:linear-gradient(120deg, #ff6b00, #ff8f2e); color:#fff; border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 18px 36px -20px rgba(255,107,0,.7); transition:transform .15s ease, filter .15s ease;
+}
+.coupang-link:hover{transform:translateY(-2px); filter:brightness(1.04)}
+.coupang-img{flex:none; width:120px; height:68px; object-fit:cover; border-radius:10px; background:rgba(255,255,255,.2)}
+.coupang-copy{display:flex; flex-direction:column; gap:2px; min-width:0; flex:1}
+.coupang-kicker{font:800 10px/1 var(--font-mono); letter-spacing:.12em; opacity:.85}
+.coupang-copy strong{font-family:var(--font-black); font-weight:900; font-size:17px; line-height:1.25}
+.coupang-sub{font-size:12.5px; opacity:.9; line-height:1.4}
+.coupang-cta{
+  flex:none; display:inline-flex; align-items:center; min-height:40px; padding:0 13px; border-radius:999px;
+  background:#fff; color:#d45300; font-weight:900; font-size:13px; white-space:nowrap;
+}
+.disclosure{margin:8px 2px 0; color:var(--ink-faint); font-size:11.5px; line-height:1.55}
+
+/* ── 오루의 다른 채널 유입 카드 (포스타입 · 제타 · 블로그스팟) ────────── */
+.promo-section{margin-top:26px}
+.promo-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:12px}
+.promo-card{
+  --accent:#35e0ff;
+  position:relative; display:flex; flex-direction:column; gap:5px; padding:15px 16px 14px; border-radius:18px;
+  background:linear-gradient(165deg, color-mix(in srgb, var(--accent) 16%, #101838), #101838 70%);
+  border:1.5px solid color-mix(in srgb, var(--accent) 45%, transparent); text-decoration:none; color:var(--ink);
+  transition:transform .15s ease, filter .15s ease;
+}
+.promo-card:hover{transform:translateY(-2px); filter:brightness(1.07)}
+.promo-badge{display:inline-flex; align-self:flex-start; align-items:center; gap:5px; padding:4px 7px; border-radius:6px; background:color-mix(in srgb, var(--accent) 26%, #0b1233); color:var(--accent); font:800 9.5px/1 var(--font-mono); letter-spacing:.12em}
+.promo-kicker{margin-top:2px; font-size:11.5px; font-weight:800; color:var(--accent)}
+.promo-card strong{font-family:var(--font-black); font-weight:900; font-size:17px; line-height:1.3; letter-spacing:-.01em}
+.promo-desc{font-size:12.4px; line-height:1.5; color:var(--ink-dim); flex:1}
+.promo-cta{margin-top:4px; font-size:12.5px; font-weight:900; color:var(--accent)}
+
+/* ── 소개 / FAQ ─────────────────────────────────────────────────────────── */
+.about-card{
+  padding:18px 18px 10px; border-radius:20px; border:1px solid var(--line);
+  background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.015));
+}
+.about-card>p{margin:0 0 12px; color:var(--ink-dim); font-size:14px; line-height:1.75}
+.about-card>p strong{color:var(--ink)}
+.faq{margin-top:4px}
+.faq details{border-top:1px solid var(--line)}
+.faq summary{
+  display:flex; align-items:center; justify-content:space-between; gap:10px; padding:14px 0;
+  cursor:pointer; list-style:none; font-weight:800; font-size:14px; color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+"; flex:none; color:var(--yellow); font-family:var(--font-mono); font-size:17px; line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0 0 14px; color:var(--ink-dim); font-size:13.5px; line-height:1.7}
+
+/* ── 푸터 ───────────────────────────────────────────────────────────────── */
+.site-footer{margin-top:34px; border-top:1px solid var(--line); background:rgba(4,7,18,.55)}
+.footer-in{padding:24px 0 calc(28px + env(safe-area-inset-bottom))}
+.footer-brand{display:flex; align-items:center; gap:10px}
+.brand-mini{flex:none; width:36px; height:36px; border-radius:10px; display:grid; place-items:center; background:linear-gradient(145deg,#1b2560,#3d1259); border:1px solid var(--line-2)}
+.brand-mini svg{width:24px;height:24px}
+.footer-brand strong{display:block; font-family:var(--font-black); font-weight:900; font-size:16px; line-height:1.2}
+.footer-brand span{display:block; font:700 9.5px/1.4 var(--font-mono); letter-spacing:.12em; color:var(--ink-faint)}
+.footer-links{display:flex; flex-wrap:wrap; align-items:center; gap:4px 6px; margin:16px 0 10px}
+.footer-links a,.link-btn{
+  display:inline-flex; align-items:center; min-height:44px; padding:0 10px; border:0; border-radius:10px;
+  background:none; color:var(--ink-dim); font-size:13px; font-weight:700; text-decoration:none; cursor:pointer;
+}
+.footer-links a:hover,.link-btn:hover{color:var(--ink); background:rgba(255,255,255,.06)}
+.footer-note{margin:4px 0 0; color:var(--ink-faint); font-size:11.5px; line-height:1.65}
+
+/* ── 설치 안내 모달 ─────────────────────────────────────────────────────── */
+body.modal-open{overflow:hidden}
+.modal{position:fixed; inset:0; z-index:60; display:flex; align-items:flex-end; justify-content:center}
+.modal-backdrop{position:absolute; inset:0; background:rgba(3,5,15,.74); backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px)}
+.modal-card{
+  position:relative; width:min(480px, 100%); max-height:88vh; overflow:auto; padding:22px 20px calc(18px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg, #182150, #111938); border:1.5px solid var(--line-2);
+  border-radius:24px 24px 0 0; box-shadow:0 -20px 60px rgba(0,0,0,.6); text-align:center;
+  animation:sheetUp .22s ease;
+}
+@keyframes sheetUp{from{transform:translateY(24px); opacity:.4} to{transform:none; opacity:1}}
+.modal-x{
+  position:absolute; right:10px; top:10px; width:44px; height:44px; border-radius:50%; border:0;
+  background:rgba(255,255,255,.08); color:var(--ink-dim); font-size:16px; cursor:pointer;
+}
+.modal-x:hover{background:rgba(255,255,255,.16); color:var(--ink)}
+.modal-icon{width:64px; height:64px; margin:2px auto 10px; border-radius:18px; display:grid; place-items:center; background:linear-gradient(145deg,#1b2560,#3d1259); border:1px solid var(--line-2)}
+.modal-icon svg{width:44px;height:44px}
+.modal-card h2{margin:0 0 6px; font-family:var(--font-black); font-weight:900; font-size:21px; letter-spacing:-.02em}
+.modal-lead{margin:0 0 14px; color:var(--ink-dim); font-size:13.5px; line-height:1.65}
+.btn-primary{
+  width:100%; min-height:50px; margin-bottom:14px; border:0; border-radius:14px; cursor:pointer;
+  background:var(--yellow); color:#1a1300; font:900 15.5px/1 var(--font-body); box-shadow:inset 0 -3px 0 rgba(0,0,0,.22);
+}
+.btn-primary:active{transform:translateY(1px)}
+.btn-ghost{
+  width:100%; min-height:46px; margin-top:12px; border:1px solid var(--line-2); border-radius:14px;
+  background:rgba(255,255,255,.04); color:var(--ink-dim); font-weight:800; font-size:14px; cursor:pointer;
+}
+.guide{border:1px solid var(--line); border-radius:12px; background:rgba(255,255,255,.03); margin-bottom:8px; text-align:left}
+.guide summary{display:flex; align-items:center; gap:8px; min-height:46px; padding:0 13px; cursor:pointer; list-style:none; font-weight:800; font-size:13.5px}
+.guide summary::-webkit-details-marker{display:none}
+.guide summary::after{content:"▾"; margin-left:auto; color:var(--ink-faint); font-size:12px}
+.guide[open] summary::after{content:"▴"}
+.guide .cur{margin-left:0; padding:3px 7px; border-radius:6px; background:rgba(141,255,92,.14); color:var(--lime); font:800 10.5px/1 var(--font-mono); font-style:normal}
+.guide ol{margin:0; padding:0 14px 12px 32px; color:var(--ink-dim); font-size:13px; line-height:1.7}
+.guide ol li{margin-bottom:3px}
+.guide ol b{color:var(--ink)}
+
+/* 토스트 */
+.toast{
+  position:fixed; left:50%; bottom:calc(22px + env(safe-area-inset-bottom)); transform:translateX(-50%); z-index:80;
+  max-width:calc(100% - 32px); padding:12px 18px; border-radius:999px; background:#f4f6ff; color:#0b1030;
+  font-weight:800; font-size:13.5px; box-shadow:0 16px 36px rgba(0,0,0,.5); animation:toastIn .2s ease;
+}
+@keyframes toastIn{from{transform:translate(-50%, 10px); opacity:0}}
+
+/* ── 태블릿 · 데스크톱 ──────────────────────────────────────────────────── */
+@media (min-width:640px){
+  .topbar-in{min-height:66px}
+  .hero{padding:44px 2px 10px}
+  .hero-chips{margin-top:18px}
+  .ad-slot{margin-top:24px}
+  .sec-head{margin-top:36px; margin-bottom:14px}
+  .game-grid{gap:16px}
+  .card-art{height:172px}
+  .emblem{width:126px;height:126px}
+  .modal{align-items:center; padding:20px}
+  .modal-card{border-radius:24px; padding-bottom:20px}
+}
+@media (min-width:980px){
+  .hero{padding:56px 2px 12px}
+  .hero-sub{font-size:17px}
+}
+@media (max-width:380px){
+  .brand-tag{display:none}
+  .install-btn{padding:0 11px; font-size:12px}
+  .card-art{height:146px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#games">게임 목록으로 건너뛰기</a>
+
+<!-- ── 상단바 ──────────────────────────────────────────────────────────── -->
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="./index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/>
+          <path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/>
+          <rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/>
+          <rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/>
+          <rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/>
+          <rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/>
+          <circle cx="27" cy="43" r="3" fill="#ff3d7f"/>
+          <circle cx="38" cy="43" r="2.6" fill="#35e0ff"/>
+        </svg>
+      </span>
+      <span>
+        <span class="brand-name" data-site-name>오루 아케이드</span>
+        <span class="brand-tag">6 GAMES · 3 TOOLS · FREE PLAY</span>
+      </span>
+    </a>
+    <button class="install-btn" id="installBtn" type="button" data-install>
+      <span class="ico" aria-hidden="true">📲</span>앱으로 설치
+    </button>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <!-- ── 히어로 ────────────────────────────────────────────────────────── -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <p class="hero-kicker">INSERT COIN · 0원</p>
+    <h1 id="heroTitle">게임 6종 + 미니툴 3종,<br><span class="hl">링크 한 번으로 바로</span></h1>
+    <p class="hero-sub">설치도 회원가입도 없이 1초 만에 시작! 2026 연말정산 계산기, 2027 재물운 럭키 카드, 밸런스 게임·벌칙 룰렛까지 — 홈 화면에 추가하면 진짜 앱처럼 열리고, 오프라인에서도 실행돼요.</p>
+    <ul class="hero-chips">
+      <li>🎮 미니게임 6종</li>
+      <li>🧾 2026 연말정산 계산기</li>
+      <li>🔮 2027 재물운 · 럭키 카드</li>
+      <li>🎉 밸런스 게임 · 벌칙 룰렛</li>
+      <li>💯 무료 · 가입 없음</li>
+    </ul>
+  </section>
+
+  <!-- ── 상단 광고 슬롯 (AdSense H5 Games Ads / 배너) ──────────────────── -->
+  <section class="ad-slot" aria-label="상단 광고 영역">
+    <div class="ad-box" data-ad-box="top">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>상단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>에 AdSense <code>ca-pub-…</code> ID를 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 게임 6종 ──────────────────────────────────────────────────────── -->
+  <section id="games" aria-labelledby="gamesTitle">
+    <div class="sec-head">
+      <h2 id="gamesTitle">지금 바로 플레이</h2>
+      <span class="sec-count">6 GAMES</span>
+    </div>
+
+    <div class="game-grid">
+
+      <!-- 01 · 1,240원 생존 타이쿤 -->
+      <article class="game-card" style="--accent:#35e0ff" data-game="survivor-tycoon">
+        <div class="card-art">
+          <span class="genre-badge">아케이드 · 순발력</span>
+          <span class="card-no" aria-hidden="true">01</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="34" cy="30" r="13" fill="#ffd84d" stroke="#8a6200" stroke-width="3.5"/>
+            <path d="M29 24l5 12 5-12M29 30h10M29 35h10" fill="none" stroke="#7a5600" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <g transform="rotate(-8 66 74)">
+              <rect x="30" y="50" width="68" height="44" rx="9" fill="#16214f" stroke="#35e0ff" stroke-width="3.2"/>
+              <rect x="30" y="60" width="68" height="8" fill="#35e0ff" opacity=".85"/>
+              <rect x="39" y="74" width="17" height="11" rx="2.6" fill="#ffd84d"/>
+              <rect x="62" y="76" width="28" height="4.2" rx="2.1" fill="#8fa2e6"/>
+              <rect x="62" y="84" width="17" height="4.2" rx="2.1" fill="#8fa2e6"/>
+            </g>
+            <path d="M94 18l14 24H80z" fill="#ff4d6d" stroke="#7a0e24" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="92" y="26" width="4" height="9" rx="1.6" fill="#fff"/>
+            <circle cx="94" cy="38.5" r="2.2" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>1,240원 생존 타이쿤</h3>
+          <p>자동이체 폭탄을 피해 월급을 지켜라! 15~30초 생존 액션</p>
+          <ul class="card-meta"><li>⏱ 15~30초</li><li>👆 좌우 드래그</li></ul>
+          <a class="play-btn" href="./games/survivor-tycoon.html" data-game-link="survivor-tycoon">바로 플레이 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+      <!-- 02 · 1초 컷! 떡상 타이밍 -->
+      <article class="game-card" style="--accent:#ffd84d" data-game="timing-rocket">
+        <div class="card-art">
+          <span class="genre-badge">타이밍 · 리듬</span>
+          <span class="card-no" aria-hidden="true">02</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="8" y="30" width="104" height="16" rx="6" fill="#ffd84d" opacity=".2"/>
+            <rect x="8" y="30" width="104" height="16" rx="6" fill="none" stroke="#ffd84d" stroke-width="2.2" stroke-dasharray="5 5"/>
+            <line x1="24" y1="76" x2="24" y2="106" stroke="#ff4d6d" stroke-width="3" stroke-linecap="round"/>
+            <rect x="17" y="84" width="14" height="16" rx="3" fill="#ff4d6d"/>
+            <line x1="46" y1="62" x2="46" y2="94" stroke="#8dff5c" stroke-width="3" stroke-linecap="round"/>
+            <rect x="39" y="70" width="14" height="18" rx="3" fill="#8dff5c"/>
+            <g transform="rotate(35 80 56)">
+              <path d="M80 22c10 8 13 22 9 36l-9 8-9-8c-4-14-1-28 9-36z" fill="#f4f6ff" stroke="#35e0ff" stroke-width="3"/>
+              <circle cx="80" cy="44" r="6" fill="#35e0ff" stroke="#0a1030" stroke-width="2.4"/>
+              <path d="M71 57l-9 12 11-3zM89 57l9 12-11-3z" fill="#ff4d9d"/>
+              <path d="M80 69c4 6 4 12 0 18-4-6-4-12 0-18z" fill="#ffd84d"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>1초 컷! 떡상 타이밍</h3>
+          <p>황금존에 들어온 순간 원터치 익절! 0.1초 타이밍 승부</p>
+          <ul class="card-meta"><li>⏱ 15~30초</li><li>👆 원터치</li></ul>
+          <a class="play-btn" href="./games/timing-rocket.html" data-game-link="timing-rocket">바로 플레이 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+      <!-- 03 · 2048 텅장 탈출 -->
+      <article class="game-card" style="--accent:#ff9f43" data-game="coin-merge-puzzle">
+        <div class="card-art">
+          <span class="genre-badge">두뇌 퍼즐</span>
+          <span class="card-no" aria-hidden="true">03</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="10" y="12" width="40" height="40" rx="9" fill="#ffb547" stroke="#7a4a12" stroke-width="3"/>
+            <text x="30" y="38" text-anchor="middle" font-size="15" font-weight="900" fill="#4a2a05">100</text>
+            <text x="60" y="39" text-anchor="middle" font-size="22" font-weight="900" fill="#f4f6ff">+</text>
+            <rect x="70" y="12" width="40" height="40" rx="9" fill="#ffb547" stroke="#7a4a12" stroke-width="3"/>
+            <text x="90" y="38" text-anchor="middle" font-size="15" font-weight="900" fill="#4a2a05">100</text>
+            <path d="M60 57v17M60 74l-6-6M60 74l6-6" fill="none" stroke="#8dff5c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M30 84l8-8h44l8 8z" fill="#ffe066" stroke="#8a6200" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="26" y="84" width="68" height="20" rx="5" fill="#ffd84d" stroke="#8a6200" stroke-width="3"/>
+            <text x="60" y="99" text-anchor="middle" font-size="13" font-weight="900" fill="#6b4a00">GOLD</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>2048 텅장 탈출</h3>
+          <p>100원부터 골드바까지! 같은 화폐를 합치는 두뇌 퍼즐</p>
+          <ul class="card-meta"><li>🧩 1~3분</li><li>👆 스와이프</li></ul>
+          <a class="play-btn" href="./games/coin-merge-puzzle.html" data-game-link="coin-merge-puzzle">바로 플레이 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+      <!-- 04 · 알바생에서 건물주까지! -->
+      <article class="game-card" style="--accent:#b388ff" data-game="building-clicker">
+        <div class="card-art">
+          <span class="genre-badge">방치형 클리커</span>
+          <span class="card-no" aria-hidden="true">04</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="10" y="58" width="28" height="48" rx="4" fill="#7b5cff" stroke="#2c1a6b" stroke-width="3"/>
+            <rect x="42" y="42" width="32" height="64" rx="4" fill="#a98bff" stroke="#2c1a6b" stroke-width="3"/>
+            <rect x="78" y="68" width="30" height="38" rx="4" fill="#7b5cff" stroke="#2c1a6b" stroke-width="3"/>
+            <g fill="#ffd84d">
+              <rect x="17" y="66" width="5" height="6" rx="1"/><rect x="26" y="66" width="5" height="6" rx="1"/>
+              <rect x="17" y="78" width="5" height="6" rx="1"/><rect x="26" y="78" width="5" height="6" rx="1"/>
+              <rect x="49" y="50" width="6" height="7" rx="1"/><rect x="59" y="50" width="6" height="7" rx="1"/>
+              <rect x="49" y="63" width="6" height="7" rx="1"/><rect x="59" y="63" width="6" height="7" rx="1"/>
+              <rect x="49" y="76" width="6" height="7" rx="1"/><rect x="63" y="76" width="6" height="7" rx="1"/>
+              <rect x="86" y="77" width="5" height="6" rx="1"/><rect x="95" y="77" width="5" height="6" rx="1"/>
+            </g>
+            <circle cx="93" cy="28" r="20" fill="#ffd84d" stroke="#8a6200" stroke-width="3.5"/>
+            <text x="93" y="37" text-anchor="middle" font-size="22" font-weight="900" fill="#6b4a00">₩</text>
+            <path d="M64 12l-7-4M70 8V2" fill="none" stroke="#ffd84d" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>알바생에서 건물주까지!</h3>
+          <p>₩ 버튼을 콩콩 두드려 알바생에서 건물주로 역전하자</p>
+          <ul class="card-meta"><li>⏱ 언제나</li><li>👆 탭 / 클릭</li></ul>
+          <a class="play-btn" href="./games/building-clicker.html" data-game-link="building-clicker">바로 플레이 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+      <!-- 05 · 심야 폐교 304호 -->
+      <article class="game-card" style="--accent:#8dff5c" data-game="mystery-escape">
+        <div class="card-art">
+          <span class="genre-badge">미스터리 · 방탈출</span>
+          <span class="card-no" aria-hidden="true">05</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="28" y="14" width="56" height="94" rx="7" fill="#123b32" stroke="#8dff5c" stroke-width="3"/>
+            <rect x="36" y="22" width="40" height="30" rx="4" fill="#08100d" stroke="#1f6a56" stroke-width="2.5"/>
+            <text x="56" y="72" text-anchor="middle" font-size="18" font-weight="900" fill="#8dff5c">304</text>
+            <circle cx="56" cy="85" r="6" fill="#08100d" stroke="#8dff5c" stroke-width="2.5"/>
+            <path d="M53.5 88h5l2 10h-9z" fill="#08100d" stroke="#8dff5c" stroke-width="2.5" stroke-linejoin="round"/>
+            <g transform="rotate(-35 95 88)">
+              <rect x="88" y="78" width="14" height="24" rx="4" fill="#ffd84d" stroke="#6b4a00" stroke-width="2.5"/>
+              <rect x="84" y="72" width="22" height="8" rx="3" fill="#f4f6ff" stroke="#6b4a00" stroke-width="2.5"/>
+            </g>
+            <path d="M98 72l8-7M104 82l9-2M101 66l3-9" fill="none" stroke="#8dff5c" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>심야 폐교 304호: 3분의 밀실 탈출</h3>
+          <p>자외선 손전등으로 단서를 찾아 3분 안에 교실을 탈출!</p>
+          <ul class="card-meta"><li>🕰 3분 제한</li><li>🔍 추리</li></ul>
+          <a class="play-btn" href="./games/mystery-escape.html" data-game-link="mystery-escape">바로 플레이 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+      <!-- 06 · 네온 스타 디펜더 -->
+      <article class="game-card" style="--accent:#ff4d9d" data-game="neon-defender">
+        <div class="card-art">
+          <span class="genre-badge">우주 슈팅 · 아케이드</span>
+          <span class="card-no" aria-hidden="true">06</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="18" cy="26" r="3" fill="#35e0ff"/><circle cx="102" cy="70" r="2.6" fill="#8dff5c"/>
+            <circle cx="24" cy="92" r="2.4" fill="#f4f6ff"/><circle cx="98" cy="24" r="2.2" fill="#ffd84d"/>
+            <circle cx="104" cy="94" r="7" fill="#ff9f43" stroke="#7a4a12" stroke-width="2.4"/>
+            <circle cx="16" cy="60" r="5" fill="#b388ff" stroke="#3d1c7a" stroke-width="2.2"/>
+            <path d="M60 12c18 15 24 36 17 58l-17 12-17-12c-7-22-1-43 17-58z" fill="#16214f" stroke="#35e0ff" stroke-width="3.4" stroke-linejoin="round"/>
+            <circle cx="60" cy="43" r="9" fill="#ff4d9d" stroke="#0a1030" stroke-width="2.6"/>
+            <path d="M45 66L30 88l19-6zM75 66l15 22-19-6z" fill="#35e0ff" stroke="#0e5e75" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M60 82c6 10 6 20 0 30-6-10-6-20 0-30z" fill="#ffd84d" stroke="#8a6200" stroke-width="2.4"/>
+            <path d="M20 42l14 6M86 102l14-10" stroke="#ff4d9d" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>네온 스타 디펜더</h3>
+          <p>우주선을 끌어 소행성을 격추! 3웨이브마다 보스 드론이 몰려온다</p>
+          <ul class="card-meta"><li>⏱ 1~4분</li><li>👆 드래그 · 자동조준</li></ul>
+          <a class="play-btn" href="./games/neon-defender.html" data-game-link="neon-defender">바로 플레이 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── 미니툴 3종 ─────────────────────────────────────────────────────── -->
+  <section id="tools" aria-labelledby="toolsTitle">
+    <div class="sec-head">
+      <h2 id="toolsTitle">오늘 바로 써먹는 미니툴</h2>
+      <span class="sec-count">3 TOOLS</span>
+    </div>
+
+    <div class="game-grid">
+
+      <!-- T1 · 2026 연말정산 월세 세액공제 계산기 -->
+      <article class="game-card" style="--accent:#ffd84d" data-tool="tax-calculator">
+        <div class="card-art">
+          <span class="genre-badge">연말정산 · 계산기</span>
+          <span class="card-no" aria-hidden="true">T1</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="24" y="16" width="54" height="88" rx="11" fill="#16214f" stroke="#ffd84d" stroke-width="3.4"/>
+            <rect x="33" y="26" width="36" height="17" rx="3" fill="#0b1233" stroke="#35e0ff" stroke-width="2.2"/>
+            <rect x="39" y="33" width="24" height="3.2" rx="1.6" fill="#35e0ff"/>
+            <g fill="#ffd84d"><rect x="33" y="52" width="10" height="10" rx="2.4"/><rect x="46" y="52" width="10" height="10" rx="2.4"/><rect x="59" y="52" width="10" height="10" rx="2.4"/><rect x="33" y="67" width="10" height="10" rx="2.4"/><rect x="46" y="67" width="10" height="10" rx="2.4"/><rect x="59" y="67" width="10" height="10" rx="2.4"/></g>
+            <rect x="33" y="82" width="22" height="11" rx="3" fill="#ff4d9d"/>
+            <rect x="59" y="82" width="10" height="11" rx="2.4" fill="#8dff5c"/>
+            <circle cx="92" cy="42" r="19" fill="#ffd84d" stroke="#8a6200" stroke-width="3.4"/>
+            <text x="92" y="50" text-anchor="middle" font-size="21" font-weight="900" fill="#6b4a00">₩</text>
+            <circle cx="95" cy="86" r="13" fill="#ffb547" stroke="#7a4a12" stroke-width="3"/>
+            <circle cx="95" cy="86" r="6" fill="none" stroke="#7a4a12" stroke-width="2.4"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>2026 연말정산 월세 세액공제 계산기</h3>
+          <p>연봉·월세만 넣으면 10초 만에 '13월의 월급' 예상 세액공제·환급액 계산</p>
+          <ul class="card-meta"><li>🧾 2026년 귀속</li><li>⏱ 1분</li></ul>
+          <a class="play-btn" href="./tools/tax-calculator.html" data-game-link="tax-calculator">계산해 보기 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+      <!-- T2 · 2027 새해 재물운 · 럭키 카드 -->
+      <article class="game-card" style="--accent:#ff4d9d" data-tool="lucky-card">
+        <div class="card-art">
+          <span class="genre-badge">2027 운세 · 럭키 카드</span>
+          <span class="card-no" aria-hidden="true">T2</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <g transform="rotate(-11 44 62)">
+              <rect x="20" y="24" width="46" height="74" rx="8" fill="#141d44" stroke="#b388ff" stroke-width="3.2"/>
+              <path d="M43 44l4 9 10 1.2-7.2 6.8 1.9 9.7L43 65.8 34.3 70.7l1.9-9.7L29 54.2l10-1.2z" fill="none" stroke="#b388ff" stroke-width="2.4" stroke-linejoin="round"/>
+            </g>
+            <g transform="rotate(7 74 60)">
+              <rect x="50" y="18" width="50" height="80" rx="9" fill="#1b2558" stroke="#ff4d9d" stroke-width="3.4"/>
+              <path d="M75 32l5.8 12 13 1.7-9.6 9.1 2.5 13L75 61.6 63.3 67.8l2.5-13-9.6-9.1 13-1.7z" fill="#ffd84d" stroke="#8a6200" stroke-width="2.4" stroke-linejoin="round"/>
+              <text x="75" y="88" text-anchor="middle" font-size="13" font-weight="900" fill="#ff4d9d">2027</text>
+            </g>
+            <circle cx="20" cy="24" r="4" fill="#35e0ff"/><circle cx="104" cy="30" r="3" fill="#8dff5c"/><circle cx="106" cy="92" r="4.2" fill="#ffd84d"/><circle cx="16" cy="100" r="2.6" fill="#f4f6ff"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>2027 새해 재물운 · 럭키 카드</h3>
+          <p>띠별 2027 재물운 카드와 매일 바뀌는 오늘의 럭키 카드 — 이미지 저장·SNS 공유</p>
+          <ul class="card-meta"><li>🔮 2027 정미년</li><li>📲 공유</li></ul>
+          <a class="play-btn" href="./tools/lucky-card.html" data-game-link="lucky-card">카드 뽑기 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+      <!-- T3 · 연말 모임 · 커플 밸런스 게임 & 벌칙 룰렛 -->
+      <article class="game-card" style="--accent:#b388ff" data-tool="party-games">
+        <div class="card-art">
+          <span class="genre-badge">모임 게임 · 룰렛</span>
+          <span class="card-no" aria-hidden="true">T3</span>
+          <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M58 58L58 18A40 40 0 0 1 92.6 38Z" fill="#ff4d9d"/>
+            <path d="M58 58L92.6 38A40 40 0 0 1 92.6 78Z" fill="#35e0ff"/>
+            <path d="M58 58L92.6 78A40 40 0 0 1 58 98Z" fill="#ffd84d"/>
+            <path d="M58 58L58 98A40 40 0 0 1 23.4 78Z" fill="#8dff5c"/>
+            <path d="M58 58L23.4 78A40 40 0 0 1 23.4 38Z" fill="#b388ff"/>
+            <path d="M58 58L23.4 38A40 40 0 0 1 58 18Z" fill="#ff9f43"/>
+            <circle cx="58" cy="58" r="40" fill="none" stroke="#0b1233" stroke-width="3.4"/>
+            <circle cx="58" cy="58" r="9" fill="#ffd84d" stroke="#6b4a00" stroke-width="2.6"/>
+            <path d="M58 6l10 19H48z" fill="#ffd84d" stroke="#6b4a00" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M101 22l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#35e0ff"/>
+            <circle cx="16" cy="96" r="4" fill="#ff4d9d"/><circle cx="102" cy="98" r="3.4" fill="#8dff5c"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h3>연말 모임 · 커플 밸런스 게임 &amp; 벌칙 룰렛</h3>
+          <p>A vs B 토크 배틀 45선 + 돌려 돌려 랜덤 벌칙 룰렛! 모임에서 바로 켜는 웹게임</p>
+          <ul class="card-meta"><li>🎉 모임 필수</li><li>🎡 룰렛</li></ul>
+          <a class="play-btn" href="./tools/party-games.html" data-game-link="party-games">바로 하기 <span class="arrow" aria-hidden="true">▶</span></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── 중간 광고 슬롯 ────────────────────────────────────────────────── -->
+  <section class="ad-slot" aria-label="중간 광고 영역">
+    <div class="ad-box" data-ad-box="mid">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>중간 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.midSlot</code>에 광고 단위 ID를 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 쿠팡 파트너스 추천 배너 슬롯 ──────────────────────────────────── -->
+  <section class="coupang-slot" id="coupangSlot" aria-label="쿠팡 파트너스 추천 배너">
+    <div class="coupang-box">
+      <span class="ad-chip ad-chip--coupang">COUPANG</span>
+      <div class="ad-note">
+        <strong>쿠팡 파트너스 추천 배너 자리</strong>
+        <span><code>config.js</code>의 <code>coupang.link</code>에 본인 파트너스 링크를 넣으면 이 자리에 추천 배너가 표시돼요</span>
+      </div>
+    </div>
+    <p class="disclosure">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+  </section>
+
+  <!-- ── 오루의 다른 채널 유입 카드 ──────────────────────────────────── -->
+  <section class="promo-section" id="promo" aria-labelledby="promoTitle">
+    <div class="sec-head">
+      <h2 id="promoTitle">오루의 다른 채널도 놀러 오세요</h2>
+      <span class="sec-count">MORE FROM ORU</span>
+    </div>
+    <div class="promo-grid" id="promoGrid"></div>
+  </section>
+
+  <!-- ── 소개 & FAQ (검색 유입 · AdSense 승인용 콘텐츠) ────────────────── -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="sec-head">
+      <h2 id="aboutTitle">오루 아케이드 소개</h2>
+    </div>
+    <div class="about-card">
+      <p>오루 아케이드는 로그인도, 설치도, 결제도 없이 브라우저에서 1초 만에 즐기는 <strong>무료 미니게임 6종과 미니툴 3종을 모은 웹 아케이드</strong>입니다. 순발력 아케이드·타이밍·2048 퍼즐·방치형 클리커·3분 밀실 탈출·네온 우주 슈팅까지 6종 게임, 그리고 <strong>2026 연말정산 월세 세액공제 계산기</strong>, <strong>2027 새해 재물운·오늘의 럭키 카드</strong>, <strong>연말 모임·커플 밸런스 게임과 랜덤 벌칙 룰렛</strong>까지 한곳에 모았어요.</p>
+      <p>모든 게임과 미니툴은 외부 서버나 다운로드 없이 기기 안에서 바로 실행되고, 최고 기록·입력값은 내 기기에만 저장됩니다. 홈 화면에 추가하면 인터넷이 불안한 곳에서도 <strong>진짜 앱처럼</strong> 열려요.</p>
+      <div class="faq">
+        <details open>
+          <summary>정말 무료인가요?</summary>
+          <p>네! 게임 6종과 미니툴 3종 모두 0원에 바로 이용할 수 있고 회원가입·앱 설치도 필요 없습니다. 사이트 운영을 위해 화면 일부에 광고가 표시될 수 있어요.</p>
+        </details>
+        <details>
+          <summary>연말정산 계산기 결과가 정확한가요?</summary>
+          <p>2026년 귀속 국세청 기준을 바탕으로 월세 세액공제와 연금계좌 세액공제의 효과를 계산하는 <strong>참고용 간단 추정기</strong>입니다. 실제 환급액은 과세표준·인적공제·소득공제 등에 따라 달라질 수 있으니, 국세청 홈택스의 ‘연말정산 미리보기’나 회사 경리팀·세무 전문가에게 꼭 확인해 주세요. 입력한 연봉·월세는 브라우저 안에서만 계산되고 전송되지 않습니다.</p>
+        </details>
+        <details>
+          <summary>재물운·럭키 카드는 진짜 운세인가요?</summary>
+          <p>재미로 즐기는 오락 콘텐츠입니다. 실제 재정 상태나 투자·도박 결과를 예측하지 않으며, 금전적 결정의 근거로 사용하면 안 됩니다. 오늘의 럭키 카드는 하루에 한 장으로 정해져 있고 매일 자정에 새 카드가 열려요.</p>
+        </details>
+        <details>
+          <summary>밸런스 게임과 벌칙 룰렛은 어떻게 쓰나요?</summary>
+          <p>밸런스 게임은 A·B 중 하나를 고르고 ‘다른 사람도 한 표!’로 여러 명이 함께 투표하면 돼요. 벌칙 룰렛은 프리셋을 고르거나 항목을 직접 입력해 돌리면 당첨 항목이 크게 표시됩니다. 모든 표와 항목은 브라우저 안에서만 처리돼요.</p>
+        </details>
+        <details>
+          <summary>오프라인에서도 플레이할 수 있나요?</summary>
+          <p>한 번 방문한 뒤에는 홈 화면에 추가(PWA)하거나 브라우저 캐시가 남아 있으면 비행기 모드에서도 게임이 열립니다. 아직 열어본 적 없는 게임은 첫 실행 때만 인터넷이 필요해요.</p>
+        </details>
+        <details>
+          <summary>기록은 어디에 저장되나요?</summary>
+          <p>각 게임의 최고 점수와 진행 상황(계산기 입력값, 룰렛 항목 포함)은 내 브라우저(기기)의 저장소(localStorage)에만 보관되며 서버로 전송되지 않습니다. 브라우저의 사이트 데이터를 지우면 함께 삭제돼요.</p>
+        </details>
+        <details>
+          <summary>다른 기기에서도 같은 게임을 할 수 있나요?</summary>
+          <p>네. 이 페이지 주소만 있으면 스마트폰·태블릿·PC 어디서든 바로 열 수 있습니다. 각 기기의 홈 화면에 따로 추가해 두면 앱처럼 편하게 즐길 수 있어요.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 하단 광고 슬롯 ────────────────────────────────────────────────── -->
+  <section class="ad-slot ad-bottom" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.bottomSlot</code>에 광고 단위 ID를 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── 푸터 ──────────────────────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div class="footer-brand">
+      <span class="brand-mini" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/>
+          <path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/>
+          <rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/>
+          <rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/>
+          <rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/>
+          <rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/>
+          <circle cx="27" cy="43" r="3" fill="#ff3d7f"/>
+          <circle cx="38" cy="43" r="2.6" fill="#35e0ff"/>
+        </svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>6 GAMES · 3 TOOLS · FREE PLAY · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="#games">게임 6종</a>
+      <a href="#tools">미니툴 3종</a>
+      <a href="#about">소개</a>
+      <a href="./privacy.html">개인정보처리방침</a>
+      <button class="link-btn" type="button" data-install>앱으로 설치</button>
+    </nav>
+    <p class="footer-note">모든 게임과 미니툴은 직접 제작한 오리지널 콘텐츠입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<!-- ── 홈 화면 추가(설치) 안내 모달 ─────────────────────────────────────── -->
+<div class="modal" id="installModal" hidden>
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="installTitle">
+    <button class="modal-x" type="button" data-close-modal aria-label="닫기">✕</button>
+    <div class="modal-icon" aria-hidden="true">
+      <svg viewBox="0 0 64 64">
+        <rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/>
+        <path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/>
+        <rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/>
+        <rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/>
+        <rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/>
+        <rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/>
+        <circle cx="27" cy="43" r="3" fill="#ff3d7f"/>
+        <circle cx="38" cy="43" r="2.6" fill="#35e0ff"/>
+      </svg>
+    </div>
+    <h2 id="installTitle">홈 화면에 추가하고 앱처럼 쓰기</h2>
+    <p class="modal-lead" id="installLead">홈 화면에 추가하면 주소창 없이 앱처럼 열리고, 오프라인에서도 실행돼요.</p>
+    <button class="btn-primary" id="installAction" type="button" hidden>지금 설치하기</button>
+    <div class="modal-guide" id="installGuide"></div>
+    <button class="btn-ghost" type="button" data-close-modal>닫기</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── 설정값 (config.js) ─────────────────────────────────────────────── */
+  var RAW = window.ARCADE_CONFIG || {};
+  var PROMO_DEFAULTS = {
+    postype: { badge: 'POSTYPE', accent: '#ff4d9d', emoji: '📚', kicker: '포스타입 웹툰', title: '월급날 3분 컷',
+      desc: '자취 1년 차 이소정의 통장 르포 — 자취·알바·연애 공감 개그툰. 1화 무료 공개', cta: '웹툰 보러가기', url: 'https://www.postype.com/@salary-3min-cut' },
+    zeta: { badge: 'ZETA', accent: '#b388ff', emoji: '💜', kicker: '제타 로맨스 캐릭터', title: '무서운 팀장님이 사실 내 남자친구다',
+      desc: '3년째 몰래 사귀는 남자가, 오늘 우리 팀장으로 부임했다. 윤재하 이야기 이어보기', cta: '제타에서 보기', url: 'https://zeta-ai.io/ko/plots/e4a1e354-e254-4be3-9008-5c26e99fa592/profile' },
+    blog: { badge: 'BLOGSPOT', accent: '#8dff5c', emoji: '📝', kicker: '생활꿀팁 노트', title: '생활꿀팁 · 리뷰 · 레시피 · 살림',
+      desc: '생활꿀팁, 리뷰, 레시피, 살림 정보를 매일 정리하는 블로그', cta: '꿀팁 보러가기', url: 'https://daily-life-tips-note.blogspot.com/' }
+  };
+  var CFG = {
+    siteName: RAW.siteName || '오루 아케이드',
+    contactEmail: RAW.contactEmail || '',
+    adsense: Object.assign({
+      client: '', frequencyHint: '60s', test: false, interstitial: true,
+      interstitialCooldownSec: 180, topSlot: '', midSlot: '', bottomSlot: ''
+    }, RAW.adsense || {}),
+    coupang: Object.assign({
+      link: '', image: '', title: '오늘의 추천 특가',
+      subtitle: '쿠팡 파트너스 추천 상품 모아보기', cta: '구경하기'
+    }, RAW.coupang || {}),
+    promo: {}
+  };
+  ['postype', 'zeta', 'blog'].forEach(function (k) {
+    CFG.promo[k] = Object.assign({}, PROMO_DEFAULTS[k], (RAW.promo && RAW.promo[k]) || {});
+  });
+  var PUB_RE = /^ca-pub-\d{16}$/;
+  var SLOT_RE = /^\d{6,}$/;
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  /* 사이트 이름 반영 */
+  if (CFG.siteName && CFG.siteName !== '오루 아케이드') {
+    $$('[data-site-name]').forEach(function (el) { el.textContent = CFG.siteName; });
+    document.title = CFG.siteName + ' — 게임 6종 + 미니툴 3종 (2026 연말정산 계산기 · 2027 재물운 · 밸런스게임·벌칙룰렛) 무료';
+  }
+
+  /* ── 토스트 ─────────────────────────────────────────────────────────── */
+  var toastTimer = 0;
+  function showToast(msg) {
+    var t = $('#toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.hidden = true; }, 3400);
+  }
+
+  /* ── 광고: Google AdSense H5 Games Ads(adBreak) + 배너 슬롯 ─────────── */
+  var ADS = { client: '', ready: false };
+
+  function setupBannerSlot(which, slotId) {
+    var box = $('[data-ad-box="' + which + '"]');
+    if (!box) return;
+    var id = String(slotId || '').trim();
+    if (!SLOT_RE.test(id)) {
+      // AdSense ID는 있으나 광고 단위 ID가 비어 있는 경우 안내 문구만 바꿔 둔다
+      var note = $('.ad-note span', box);
+      if (note) note.innerHTML = '<code>config.js</code>의 <code>adsense.' + which + 'Slot</code>에 AdSense <strong>광고 단위 ID</strong>(숫자)를 넣으면 여기에 배너 광고가 표시돼요';
+      return;
+    }
+    box.classList.add('is-live');
+    box.innerHTML = '';
+    var ins = document.createElement('ins');
+    ins.className = 'adsbygoogle';
+    ins.style.display = 'block';
+    ins.setAttribute('data-ad-client', ADS.client);
+    ins.setAttribute('data-ad-slot', id);
+    ins.setAttribute('data-ad-format', 'auto');
+    ins.setAttribute('data-full-width-responsive', 'true');
+    box.appendChild(ins);
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+  }
+
+  (function initAdSense() {
+    var a = CFG.adsense;
+    var client = String(a.client || '').trim();
+    if (!PUB_RE.test(client)) return; // ▶ 플레이스홀더 유지, 외부 스크립트 요청 없음
+
+    ADS.client = client;
+    window.adsbygoogle = window.adsbygoogle || [];
+    window.adBreak = window.adConfig = function (o) { window.adsbygoogle.push(o); };
+
+    var script = document.createElement('script');
+    script.async = true;
+    script.crossOrigin = 'anonymous';
+    script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(client);
+    if (a.frequencyHint) script.setAttribute('data-ad-frequency-hint', String(a.frequencyHint));
+    if (a.test) script.setAttribute('data-adbreak-test', 'on');
+    script.onload = function () { ADS.ready = true; };
+    script.onerror = function () { ADS.ready = false; };
+    document.head.appendChild(script);
+
+    try { window.adConfig({ preloadAdBreaks: 'on', sound: 'on' }); } catch (e) {}
+
+    setupBannerSlot('top', a.topSlot);
+    setupBannerSlot('mid', a.midSlot);
+    setupBannerSlot('bottom', a.bottomSlot);
+  })();
+
+  /* 게임 카드 클릭 → (승인·설정 시) 카탈로그→게임 전환 지점에서 전면광고 1회 → 이동 */
+  (function initGameLinkAds() {
+    var KEY = 'oroo_arcade_last_interstitial';
+    document.addEventListener('click', function (ev) {
+      var link = ev.target && ev.target.closest ? ev.target.closest('a[data-game-link]') : null;
+      if (!link) return;
+      if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      if (!ADS.client || !ADS.ready || CFG.adsense.interstitial === false) return;
+      if (typeof window.adBreak !== 'function') return;
+
+      var cooldown = Math.max(30, Number(CFG.adsense.interstitialCooldownSec) || 180) * 1000;
+      var last = 0;
+      try { last = Number(sessionStorage.getItem(KEY) || 0) || 0; } catch (e) {}
+      if (Date.now() - last < cooldown) return;
+
+      ev.preventDefault();
+      var finished = false, adStarted = false, watchdog = 0;
+      function go() {
+        if (finished) return;
+        finished = true;
+        clearTimeout(watchdog);
+        document.documentElement.classList.remove('ad-playing');
+        try { sessionStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+        window.location.href = link.href;
+      }
+      try {
+        window.adBreak({
+          type: 'next',
+          name: 'catalog_to_' + (link.getAttribute('data-game-link') || 'game'),
+          beforeAd: function () {
+            adStarted = true;
+            clearTimeout(watchdog);
+            document.documentElement.classList.add('ad-playing');
+          },
+          afterAd: function () { document.documentElement.classList.remove('ad-playing'); },
+          adBreakDone: function () { go(); }
+        });
+      } catch (e) { go(); return; }
+      // 광고 SDK가 응답하지 않을 때(광고 차단기 등) 1.2초 뒤 그냥 이동
+      watchdog = setTimeout(function () { if (!adStarted) go(); }, 1200);
+    }, false);
+  })();
+
+  /* ── 오루의 다른 채널 유입 카드 (포스타입 · 제타 · 블로그스팟) ────── */
+  (function initPromo() {
+    var grid = $('#promoGrid');
+    if (!grid) return;
+    grid.innerHTML = ['postype', 'zeta', 'blog'].map(function (k) {
+      var p = CFG.promo[k];
+      return '<a class="promo-card" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" style="--accent:' + esc(p.accent) + '" ' +
+        'aria-label="' + esc(p.title + ' — ' + p.cta + ' (새 창)') + '">' +
+        '<span class="promo-badge">' + esc(p.emoji + ' ' + p.badge) + '</span>' +
+        '<span class="promo-kicker">' + esc(p.kicker) + '</span>' +
+        '<strong>' + esc(p.title) + '</strong>' +
+        '<span class="promo-desc">' + esc(p.desc) + '</span>' +
+        '<span class="promo-cta">' + esc(p.cta) + ' →</span>' +
+      '</a>';
+    }).join('');
+  })();
+
+  /* ── 쿠팡 파트너스 추천 배너 ────────────────────────────────────────── */
+  (function initCoupang() {
+    var box = $('#coupangSlot');
+    if (!box) return;
+    var c = CFG.coupang;
+    var link = String(c.link || '').trim();
+    if (!/^https?:\/\//i.test(link)) return; // ▶ 플레이스홀더 유지
+    var media = String(c.image || '').trim();
+    var imgHtml = /^https?:\/\//i.test(media)
+      ? '<img class="coupang-img" src="' + esc(media) + '" alt="' + esc(c.title || '추천 상품') + '" loading="lazy">'
+      : '';
+    box.innerHTML =
+      '<a class="coupang-link" href="' + esc(link) + '" target="_blank" rel="noopener sponsored" aria-label="' + esc((c.title || '쿠팡 추천') + ' — 쿠팡 파트너스 링크 (새 창)') + '">' +
+        imgHtml +
+        '<span class="coupang-copy">' +
+          '<span class="coupang-kicker">COUPANG PARTNERS · 추천</span>' +
+          '<strong>' + esc(c.title || '오늘의 추천 특가') + '</strong>' +
+          '<span class="coupang-sub">' + esc(c.subtitle || '') + '</span>' +
+        '</span>' +
+        '<span class="coupang-cta">' + esc(c.cta || '구경하기') + ' →</span>' +
+      '</a>' +
+      '<p class="disclosure">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>';
+    box.classList.add('is-live');
+  })();
+
+  /* ── PWA: 홈 화면에 추가(설치) ──────────────────────────────────────── */
+  var deferredPrompt = null;
+  var installModal = $('#installModal');
+  var installAction = $('#installAction');
+  var installGuide = $('#installGuide');
+  var installLead = $('#installLead');
+  var lastFocused = null;
+
+  function isStandalone() {
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+      window.navigator.standalone === true;
+  }
+  function isIOS() {
+    return /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  }
+  function isAndroid() { return /android/i.test(navigator.userAgent); }
+
+  function guideHTML() {
+    var blocks = [
+      { id: 'android', title: '안드로이드 Chrome', steps: [
+        '오른쪽 위 <b>⋮</b> 메뉴를 누르세요',
+        '<b>앱 설치</b> 또는 <b>홈 화면에 추가</b>를 선택하세요',
+        '<b>설치</b>를 누르면 바탕화면에 아이콘이 생겨요'
+      ] },
+      { id: 'ios', title: '아이폰 · 아이패드 (Safari)', steps: [
+        '하단 <b>공유</b> 버튼(□↑)을 누르세요',
+        '<b>홈 화면에 추가</b>를 선택하세요',
+        '오른쪽 위 <b>추가</b>를 누르면 아이콘이 생겨요'
+      ] },
+      { id: 'desktop', title: 'PC (Chrome · Edge)', steps: [
+        '주소창 오른쪽의 <b>설치</b> 아이콘(모니터 모양)을 누르거나',
+        '메뉴 <b>⋮</b> → <b>저장 및 공유</b> → <b>앱으로 설치</b>를 선택하세요'
+      ] }
+    ];
+    var cur = isAndroid() ? 'android' : (isIOS() ? 'ios' : 'desktop');
+    blocks.sort(function (x, y) { return (x.id === cur ? -1 : 0) - (y.id === cur ? -1 : 0); });
+    return blocks.map(function (b) {
+      var open = b.id === cur ? ' open' : '';
+      var tag = b.id === cur ? '<em class="cur">이 기기</em>' : '';
+      return '<details class="guide"' + open + '><summary>' + b.title + tag + '</summary><ol>' +
+        b.steps.map(function (s) { return '<li>' + s + '</li>'; }).join('') +
+        '</ol></details>';
+    }).join('');
+  }
+
+  function openInstall() {
+    if (isStandalone()) { showToast('이미 앱처럼 실행 중이에요! 🎉'); return; }
+    if (!installModal) return;
+    lastFocused = document.activeElement;
+    installGuide.innerHTML = guideHTML();
+    if (deferredPrompt) {
+      installAction.hidden = false;
+      installLead.textContent = '버튼 한 번으로 홈 화면에 추가할 수 있어요. 주소창 없이 진짜 앱처럼 열리고, 오프라인에서도 실행돼요.';
+    } else {
+      installAction.hidden = true;
+      installLead.textContent = '아래 방법으로 홈 화면에 추가하면 주소창 없이 앱처럼 열리고, 오프라인에서도 실행돼요.';
+    }
+    installModal.hidden = false;
+    document.body.classList.add('modal-open');
+    try { (deferredPrompt ? installAction : $('.modal-x', installModal)).focus(); } catch (e) {}
+  }
+  function closeInstall() {
+    if (!installModal || installModal.hidden) return;
+    installModal.hidden = true;
+    document.body.classList.remove('modal-open');
+    if (lastFocused && lastFocused.focus) { try { lastFocused.focus(); } catch (e) {} }
+  }
+
+  $$('[data-install]').forEach(function (btn) {
+    btn.addEventListener('click', openInstall);
+  });
+  if (installModal) {
+    installModal.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('[data-close-modal]')) closeInstall();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && installModal && !installModal.hidden) closeInstall();
+  });
+  if (installAction) {
+    installAction.addEventListener('click', function () {
+      if (!deferredPrompt) return;
+      var ev = deferredPrompt;
+      deferredPrompt = null;
+      installAction.hidden = true;
+      try {
+        ev.prompt();
+        if (ev.userChoice && ev.userChoice.then) {
+          ev.userChoice.then(function (choice) {
+            if (choice && choice.outcome === 'accepted') closeInstall();
+          }).catch(function () {});
+        }
+      } catch (e) { closeInstall(); }
+    });
+  }
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+  });
+  window.addEventListener('appinstalled', function () {
+    deferredPrompt = null;
+    closeInstall();
+    showToast('홈 화면에 추가 완료! 이제 앱처럼 열려요 🎉');
+  });
+
+  /* 이미 앱(standalone)으로 실행 중이면 설치 버튼 숨김 */
+  function syncInstallUI() {
+    if (isStandalone()) $$('[data-install]').forEach(function (b) { b.hidden = true; });
+  }
+  syncInstallUI();
+
+  /* ── Service Worker 등록 (HTTPS · localhost에서만 동작) ─────────────── */
+  if ('serviceWorker' in navigator &&
+      (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>연말 모임 · 커플 밸런스 게임 & 랜덤 벌칙 룰렛 | 오루 아케이드</title>
+<meta name="description" content="연말 모임, 커플, 회식에서 바로 켜는 웹게임! 45가지 A vs B 밸런스 게임으로 토크 배틀하고, 참가자 이름·연말 벌칙을 넣은 랜덤 룰렛을 돌려 보세요. 설치·회원가입 없이 무료.">
+<meta name="keywords" content="밸런스 게임, 커플 밸런스 게임, 연말 모임 게임, 랜덤 룰렛, 벌칙 룰렛, 룰렛 돌리기, 술자리 게임, 아이스브레이킹, 모임 활동">
+<meta property="og:type" content="website">
+<meta property="og:title" content="연말 모임 · 커플 밸런스 게임 & 랜덤 벌칙 룰렛">
+<meta property="og:description" content="A vs B 밸런스 게임 45선 + 돌려 돌려 랜덤 벌칙 룰렛! 연말 모임에서 바로 켜는 무료 웹게임.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/party-games.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="연말 모임 · 커플 밸런스 게임 & 랜덤 벌칙 룰렛">
+<meta name="twitter:description" content="A vs B 밸런스 게임 45선 + 랜덤 벌칙 룰렛! 연말 모임 필수 웹게임.">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/party-games.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<style>
+  /* ── 밸런스 게임 ───────────────────────────────────────────────────── */
+  .q-card{padding:16px 14px; border-radius:20px; border:1.5px solid var(--line); background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015))}
+  .q-top{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px}
+  .q-num{font:800 11.5px/1 var(--font-mono); letter-spacing:.12em; color:var(--yellow)}
+  .q-cat{display:inline-flex; align-items:center; padding:5px 9px; border-radius:8px; border:1px solid var(--line); background:rgba(255,255,255,.05); color:var(--ink-dim); font-size:11.5px; font-weight:800}
+  .q-text{margin:0 0 14px; font-family:var(--font-black); font-weight:900; font-size:clamp(19px, 3.2vw, 25px); line-height:1.3; letter-spacing:-.02em; text-wrap:balance; word-break:keep-all; overflow-wrap:anywhere}
+  .q-text em{font-style:normal; color:var(--yellow)}
+  .opt-grid{display:flex; flex-direction:column; gap:8px; position:relative}
+  .opt-btn{
+    display:flex; align-items:center; gap:12px; width:100%; min-height:72px; padding:12px 14px; text-align:left;
+    border-radius:16px; border:1.5px solid var(--line-2); background:rgba(4,7,18,.45); color:var(--ink);
+    cursor:pointer; transition:transform .12s ease, border-color .15s ease, background .15s ease;
+  }
+  .opt-btn:hover{transform:translateY(-1px); border-color:rgba(255,216,77,.55)}
+  .opt-btn[data-picked="true"]{border-color:rgba(255,216,77,.85); background:rgba(255,216,77,.13); box-shadow:0 0 0 3px rgba(255,216,77,.12)}
+  .opt-btn[data-loser="true"]{opacity:.62}
+  .opt-label{
+    flex:none; width:34px; height:34px; border-radius:10px; display:grid; place-items:center;
+    font:900 15px/1 var(--font-mono); background:var(--cyan); color:#06202a;
+  }
+  .opt-btn[data-opt="b"] .opt-label{background:var(--pink); color:#2a0718}
+  .opt-text{flex:1; min-width:0; font-size:15.5px; font-weight:800; line-height:1.4; letter-spacing:-.01em}
+  .opt-count{flex:none; font:800 12px/1 var(--font-mono); color:var(--ink-faint); min-width:0}
+  .opt-btn[data-picked="true"] .opt-count{color:var(--yellow)}
+  .vs-badge{
+    position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); z-index:2;
+    padding:4px 8px; border-radius:999px; background:#0b1233; border:1.5px solid var(--line-2);
+    font:900 11px/1 var(--font-mono); letter-spacing:.08em; color:var(--yellow); pointer-events:none;
+  }
+  .vote-result{margin-top:12px; padding:12px; border-radius:14px; border:1px solid var(--line); background:rgba(4,7,18,.4)}
+  .vote-bar{display:flex; height:14px; border-radius:999px; overflow:hidden; background:rgba(255,255,255,.08)}
+  .vote-fill{height:100%; width:0; transition:width .5s cubic-bezier(.2,.8,.2,1)}
+  .vote-fill-a{background:var(--cyan)}
+  .vote-fill-b{background:var(--pink)}
+  .vote-legend{display:flex; justify-content:space-between; gap:8px; margin-top:6px; font:800 12px/1.3 var(--font-mono); color:var(--ink-dim)}
+  .vote-msg{margin:8px 0 0; font-size:13.2px; line-height:1.55; color:var(--ink-dim); font-weight:600}
+  .vote-msg b{color:var(--yellow)}
+  .vote-actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+  .vote-actions .btn{flex:1 1 150px; min-height:46px; font-size:14px; padding:0 12px}
+  .q-foot{display:flex; flex-wrap:wrap; gap:8px; justify-content:space-between; margin-top:12px}
+  .q-foot .btn{flex:1 1 130px; min-height:44px; font-size:13px; padding:0 10px}
+
+  /* ── 벌칙 룰렛 ─────────────────────────────────────────────────────── */
+  .wheel-stage{display:flex; flex-direction:column; align-items:center; gap:14px; padding:4px 0 2px}
+  .wheel-wrap{position:relative; width:min(340px, 84vw); aspect-ratio:1 / 1}
+  .wheel-wrap canvas{width:100%; height:100%; border-radius:50%; box-shadow:0 24px 50px -22px rgba(0,0,0,.85), 0 0 0 5px rgba(255,255,255,.06)}
+  .wheel-pointer{
+    position:absolute; left:50%; top:-9px; transform:translateX(-50%); z-index:3;
+    width:0; height:0; border-left:13px solid transparent; border-right:13px solid transparent;
+    border-top:24px solid var(--yellow); filter:drop-shadow(0 3px 6px rgba(0,0,0,.55));
+  }
+  .wheel-hub{
+    position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:64px; height:64px; border-radius:50%;
+    background:linear-gradient(145deg,#1b2560,#3d1259); border:3px solid rgba(255,216,77,.75);
+    display:grid; place-items:center; box-shadow:0 6px 16px rgba(0,0,0,.5); pointer-events:none;
+    color:var(--yellow); font-family:var(--font-black); font-size:13px; font-weight:900;
+  }
+  .spin-controls{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; width:100%}
+  .spin-controls .btn-primary{max-width:300px; flex:1 1 220px}
+  .spin-controls .chip-btn{flex:none}
+
+  .items-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin:18px 0 8px}
+  .items-head h3{margin:0; font-family:var(--font-black); font-weight:900; font-size:17px; letter-spacing:-.01em}
+  .items-head h3 small{font:800 11px/1 var(--font-mono); color:var(--ink-faint); margin-left:4px}
+  .item-chips{display:flex; flex-wrap:wrap; gap:7px; margin:0 0 10px; padding:0; list-style:none}
+  .item-chip{
+    display:inline-flex; align-items:center; gap:4px; min-height:40px; padding:0 4px 0 11px; border-radius:999px;
+    border:1.5px solid var(--line); background:rgba(255,255,255,.045); font-size:12.8px; font-weight:700; color:var(--ink-dim);
+  }
+  .item-chip button{
+    width:34px; height:34px; border:0; border-radius:50%; background:none; color:var(--ink-faint); cursor:pointer; font-size:13px;
+  }
+  .item-chip button:hover{background:rgba(255,84,112,.18); color:#ffb3bf}
+  textarea#itemsText{
+    width:100%; padding:12px 14px; border-radius:14px; border:1.5px solid var(--line-2); background:rgba(4,7,18,.55);
+    color:var(--ink); font:700 15px/1.6 var(--font-body); resize:vertical; min-height:160px; outline:0;
+  }
+  textarea#itemsText:focus{border-color:var(--yellow); box-shadow:0 0 0 3px rgba(255,216,77,.16)}
+  .history{margin-top:16px; padding:14px; border-radius:16px; border:1px solid var(--line); background:rgba(255,255,255,.03)}
+  .history h3{margin:0 0 8px; font-size:14px; font-weight:900}
+  .history ul{margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:6px}
+  .history li{display:flex; align-items:center; gap:8px; padding:9px 11px; border-radius:11px; background:rgba(4,7,18,.4); border:1px solid var(--line); font-size:13px; font-weight:700}
+  .history li span.turn{flex:none; font:800 11px/1 var(--font-mono); color:var(--ink-faint)}
+
+  .win-kicker{margin:0 0 4px; font:800 11px/1 var(--font-mono); letter-spacing:.14em; color:var(--yellow)}
+  .win-emoji{font-size:56px; line-height:1.1; margin:4px 0 2px}
+  .win-title{margin:0 0 4px !important; font-size:clamp(23px, 6vw, 30px) !important}
+  #winnerModal .promo-block{text-align:left; margin-top:14px}
+
+  .info-panel h3{margin:20px 0 8px; font-size:15.5px; font-weight:900; letter-spacing:-.01em}
+  .seo-cols{display:grid; grid-template-columns:1fr; gap:6px; margin:8px 0 0}
+  @media (min-width:620px){ .seo-cols{grid-template-columns:1fr 1fr} }
+  .seo-item{padding:9px 11px; border-radius:11px; background:rgba(255,255,255,.035); border:1px solid var(--line); font-size:12.8px; line-height:1.55; color:var(--ink-dim); font-weight:600}
+  .seo-item b{color:var(--ink)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "밸런스 게임은 어떻게 즐기나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "A와 B 두 선택지 중 하나를 고르면 돼요. 여러 명이 함께 있다면 '다른 사람도 한 표!'를 눌러 각자 고르게 하고, 표가 많은 쪽이 승리합니다. 질문은 커플·연말 모임·음식·일상·돈 등 45가지가 준비되어 있어요."}},
+    {"@type": "Question", "name": "랜덤 벌칙 룰렛은 어떻게 쓰나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "연말 모임 벌칙, 커플 벌칙, 술자리 게임 중 하나를 고르거나 항목을 직접 입력한 뒤 룰렛 돌리기 버튼을 누르면 됩니다. 뽑힌 항목은 목록에서 뺄 수 있고, 참가자 이름을 넣으면 추첨 룰렛으로도 쓸 수 있어요."}},
+    {"@type": "Question", "name": "룰렛 항목은 몇 개까지 넣을 수 있나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "2개 이상 20개 이하까지 넣을 수 있습니다. 항목은 룰렛 칸에 맞게 자동으로 배분되고, 항목 편집 화면에서 자유롭게 고칠 수 있어요."}},
+    {"@type": "Question", "name": "게임 데이터가 서버로 전송되나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "아니요. 밸런스 게임 표와 룰렛 항목은 모두 브라우저 메모리 안에서만 처리되며 서버로 전송되지 않습니다."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#partyTitle">게임으로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="../index.html">← 오루 아케이드</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">MINI TOOL · 파티</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">YEAR-END PARTY · 2026</p>
+    <h1>연말 모임 필수템<br><span class="hl">밸런스 게임 · 벌칙 룰렛</span></h1>
+    <p class="lead">연말 모임, 커플 데이트, 회식에서 분위기를 확 살려 줄 두 가지 게임! <strong>A vs B 밸런스 게임</strong>으로 토크 배틀하고, <strong>랜덤 벌칙 룰렛</strong>으로 오늘의 벌칙을 정해 보세요.</p>
+    <ul class="chips">
+      <li>⚖️ 밸런스 게임 45선</li>
+      <li>🎡 랜덤 벌칙·참가자 룰렛</li>
+      <li>📲 설치·가입 없이 바로</li>
+    </ul>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="게임 선택">
+    <button class="tab-btn" role="tab" id="tabBalance" aria-selected="true" aria-controls="panelBalance" type="button">⚖️ 밸런스 게임</button>
+    <button class="tab-btn" role="tab" id="tabRoulette" aria-selected="false" aria-controls="panelRoulette" type="button">🎡 벌칙 룰렛</button>
+  </div>
+
+  <!-- ── 밸런스 게임 ─────────────────────────────────────────────────── -->
+  <section class="panel" id="panelBalance" role="tabpanel" aria-labelledby="tabBalance">
+    <div class="panel-head">
+      <h2 id="partyTitle">밸런스 게임</h2>
+      <span class="panel-tag" id="qProgress">1 / 45</span>
+    </div>
+
+    <div class="chip-row" id="catRow" role="group" aria-label="질문 카테고리">
+      <button class="chip-btn" type="button" data-cat="all" aria-pressed="true">전체</button>
+      <button class="chip-btn" type="button" data-cat="couple" aria-pressed="false">💘 커플</button>
+      <button class="chip-btn" type="button" data-cat="party" aria-pressed="false">🎉 연말 모임</button>
+      <button class="chip-btn" type="button" data-cat="food" aria-pressed="false">🍗 음식</button>
+      <button class="chip-btn" type="button" data-cat="money" aria-pressed="false">💰 일상·돈</button>
+    </div>
+
+    <div class="q-card">
+      <div class="q-top">
+        <span class="q-num" id="qNum">Q. 01</span>
+        <span class="q-cat" id="qCat">커플</span>
+      </div>
+      <h3 class="q-text" id="qText">질문을 불러오는 중…</h3>
+      <div class="opt-grid">
+        <button class="opt-btn" type="button" data-opt="a" id="optA">
+          <span class="opt-label" aria-hidden="true">A</span>
+          <span class="opt-text" id="optAText"></span>
+          <span class="opt-count" id="optACount"></span>
+        </button>
+        <span class="vs-badge" aria-hidden="true">VS</span>
+        <button class="opt-btn" type="button" data-opt="b" id="optB">
+          <span class="opt-label" aria-hidden="true">B</span>
+          <span class="opt-text" id="optBText"></span>
+          <span class="opt-count" id="optBCount"></span>
+        </button>
+      </div>
+
+      <div class="vote-result" id="voteResult" hidden>
+        <div class="vote-bar" aria-hidden="true">
+          <div class="vote-fill vote-fill-a" id="voteFillA"></div>
+          <div class="vote-fill vote-fill-b" id="voteFillB"></div>
+        </div>
+        <div class="vote-legend">
+          <span id="voteLegendA">A 0표</span>
+          <span id="voteLegendB">B 0표</span>
+        </div>
+        <p class="vote-msg" id="voteMsg"></p>
+        <div class="vote-actions">
+          <button class="btn btn-soft" type="button" id="addVoteBtn">🙋 다른 사람도 한 표!</button>
+          <button class="btn btn-primary" type="button" id="nextQBtn">다음 질문 →</button>
+        </div>
+      </div>
+
+      <div class="q-foot">
+        <button class="btn btn-ghost" type="button" id="shuffleQBtn">🔀 질문 섞기</button>
+        <button class="btn btn-ghost" type="button" id="resetVotesBtn">🧹 투표 초기화</button>
+      </div>
+    </div>
+
+    <!-- 결과(공유 + 채널 유입) -->
+    <div class="result-panel confetti-host" id="balanceResult" hidden tabindex="-1"
+         style="margin-top:14px; padding:16px 14px; border-radius:20px; border:1.5px solid rgba(255,216,77,.45); background:linear-gradient(180deg,#1b2558,#111a3f); scroll-margin-top:70px">
+      <p class="rc-msg" id="balanceShareMsg" style="margin:0 0 4px; font-size:13.5px; font-weight:800; color:var(--ink)">이 질문, 친구들에게도 물어보세요 👇</p>
+      <div class="share-row" id="balanceShareRow" style="margin-top:6px"></div>
+      <div class="promo-block" data-promo-block data-promo-title="토크 배틀 끝! 이어서 즐길 거리"></div>
+    </div>
+  </section>
+
+  <!-- ── 벌칙 룰렛 ───────────────────────────────────────────────────── -->
+  <section class="panel" id="panelRoulette" role="tabpanel" aria-labelledby="tabRoulette" hidden>
+    <div class="panel-head">
+      <h2>랜덤 벌칙 룰렛</h2>
+      <span class="panel-tag">ROULETTE</span>
+    </div>
+    <p class="lead" style="margin-bottom:12px; font-size:13.5px">프리셋을 고르거나 항목을 직접 입력한 뒤 <strong>룰렛 돌리기</strong>를 누르세요. 참가자 이름을 넣으면 추첨 룰렛으로도 쓸 수 있어요!</p>
+
+    <div class="chip-row" id="presetRow" role="group" aria-label="룰렛 프리셋">
+      <button class="chip-btn" type="button" data-preset="party" aria-pressed="true">🎉 연말 모임 벌칙</button>
+      <button class="chip-btn" type="button" data-preset="couple" aria-pressed="false">💘 커플 벌칙</button>
+      <button class="chip-btn" type="button" data-preset="drinking" aria-pressed="false">🍻 술자리 게임</button>
+      <button class="chip-btn" type="button" data-preset="names" aria-pressed="false">👥 참가자 이름</button>
+    </div>
+
+    <div class="wheel-stage">
+      <div class="wheel-wrap">
+        <div class="wheel-pointer" aria-hidden="true"></div>
+        <canvas id="wheel" width="720" height="720" role="img" aria-label="랜덤 벌칙 룰렛판"></canvas>
+        <div class="wheel-hub" aria-hidden="true">GO!</div>
+      </div>
+      <div class="spin-controls">
+        <button class="btn btn-primary" type="button" id="spinBtn">🎡 룰렛 돌리기</button>
+        <button class="chip-btn" type="button" id="muteBtn" aria-pressed="true">🔊 효과음</button>
+      </div>
+    </div>
+
+    <div class="items-head">
+      <h3>룰렛 항목 <small id="itemCount">0개</small></h3>
+      <button class="btn btn-ghost" type="button" id="editToggleBtn" style="min-height:44px; padding:0 12px; font-size:12.5px">✏️ 항목 편집</button>
+    </div>
+    <ul class="item-chips" id="itemChips" aria-label="현재 룰렛 항목"></ul>
+
+    <details class="more" id="editBox">
+      <summary>✏️ 룰렛 항목 직접 입력 (한 줄에 하나씩 · 2~20개)</summary>
+      <div class="more-body">
+        <label class="sr-only" for="itemsText">룰렛 항목 입력</label>
+        <textarea id="itemsText" rows="8" maxlength="1200" placeholder="한 줄에 항목 하나씩 입력하세요&#10;예)&#10;노래 1절 부르기&#10;설거지 담당하기"></textarea>
+        <div class="btn-row" style="margin-top:10px">
+          <button class="btn btn-primary" type="button" id="applyItemsBtn" style="flex:1 1 100%; min-height:48px; font-size:14.5px">항목 적용하기</button>
+        </div>
+        <p class="hint">2개 이상 20개 이하로 입력해 주세요. 글자 수 제한은 항목당 24자 정도가 보기 좋아요.</p>
+      </div>
+    </details>
+
+    <div class="history" id="historyWrap" hidden>
+      <h3>🎯 오늘의 룰렛 기록</h3>
+      <ul id="historyList"></ul>
+    </div>
+
+    <div class="promo-block" data-promo-block data-promo-title="룰렛 끝! 이어서 즐길 거리"></div>
+  </section>
+
+  <!-- ── 채널 유입 · 쿠팡 슬롯 (하단) ──────────────────────────────────── -->
+  <section class="promo-block" data-promo-block data-promo-title="오루의 다른 채널도 놀러 오세요" aria-label="제휴 추천 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · SEO 콘텐츠 ─────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">연말 모임 · 커플 밸런스 게임 & 벌칙 룰렛 활용법</h2>
+    <p><strong>밸런스 게임</strong>은 둘 중 하나만 고를 수 있다는 ‘가벼운 제약’이 재미있는 대화를 만드는 토크 게임이에요. 커플 데이트, 연말 모임 아이스브레이킹, 회식, 단체 채팅방에서 화면만 틀면 바로 시작할 수 있습니다.</p>
+    <h3>이런 상황에서 추천해요</h3>
+    <div class="seo-cols">
+      <div class="seo-item">💘 <b>커플 데이트</b> — 서로의 취향을 알아가는 14가지 커플 질문</div>
+      <div class="seo-item">🎉 <b>연말 모임 · 송년회</b> — 분위기 띄우는 모임 질문과 벌칙 룰렛</div>
+      <div class="seo-item">🍻 <b>술자리 · 회식</b> — 술자리 게임 벌칙 프리셋으로 간단하게</div>
+      <div class="seo-item">👥 <b>추첨 · 순서 정하기</b> — 참가자 이름을 넣고 룰렛으로 공정하게</div>
+    </div>
+    <h3>진행 방법</h3>
+    <ul>
+      <li><strong>밸런스 게임:</strong> 카테고리를 고르고 A·B 중 한쪽을 누르면 돼요. 여러 명이면 ‘다른 사람도 한 표!’를 눌러 한 명씩 돌아가며 투표하고, 표가 많은 쪽이 오늘의 승자!</li>
+      <li><strong>벌칙 룰렛:</strong> 프리셋(연말 모임·커플·술자리·참가자 이름)을 고르거나 ‘항목 편집’에서 직접 입력해요. 룰렛을 돌리면 당첨 항목이 크게 표시되고, ‘뽑힌 항목은 빼기’를 켜 두면 같은 벌칙이 반복되지 않아요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>밸런스 게임은 어떻게 즐기나요?</summary>
+        <p>A와 B 두 선택지 중 하나를 고르면 돼요. 여러 명이 함께 있다면 ‘다른 사람도 한 표!’를 눌러 각자 고르게 하고, 표가 많은 쪽이 승리합니다. 질문은 커플·연말 모임·음식·일상·돈 등 <strong>45가지</strong>가 준비되어 있고 ‘질문 섞기’로 순서를 바꿀 수 있어요.</p>
+      </details>
+      <details>
+        <summary>랜덤 벌칙 룰렛은 어떻게 쓰나요?</summary>
+        <p>연말 모임 벌칙, 커플 벌칙, 술자리 게임 중 하나를 고르거나 항목을 직접 입력한 뒤 <strong>룰렛 돌리기</strong>를 누르면 됩니다. 뽑힌 항목은 목록에서 뺄 수 있고, 참가자 이름을 넣으면 추첨 룰렛으로도 쓸 수 있어요.</p>
+      </details>
+      <details>
+        <summary>룰렛 항목은 몇 개까지 넣을 수 있나요?</summary>
+        <p>2개 이상 20개 이하까지 넣을 수 있습니다. 항목 수에 맞춰 룰렛 칸과 글자 크기가 자동으로 조정돼요. 항목은 ‘항목 편집’에서 언제든 고칠 수 있고, 목록의 ✕ 버튼으로 하나씩 뺄 수도 있어요.</p>
+      </details>
+      <details>
+        <summary>게임 데이터가 서버로 전송되나요?</summary>
+        <p>아니요. 밸런스 게임 표와 룰렛 항목·기록은 모두 브라우저 메모리 안에서만 처리되며 어디에도 전송·저장되지 않습니다. 페이지를 새로고침하면 처음 상태로 돌아가요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 벌칙은 서로 기분이 상하지 않는 선에서, 가볍고 안전하게 즐겨 주세요. 음주를 강요하는 벌칙이나 신체 위험이 있는 벌칙은 피하는 것이 좋아요. 이 페이지는 재미를 위한 오락 도구입니다.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>6 GAMES · 3 TOOLS · FREE PLAY · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="../index.html#games">게임 6종</a>
+      <a href="../index.html#tools">미니툴 3종</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">게임 데이터는 기기 안에서만 처리됩니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<!-- 룰렛 당첨 모달 -->
+<div class="modal" id="winnerModal" hidden>
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="winnerTitle">
+    <button class="modal-x" type="button" data-close-modal aria-label="닫기">✕</button>
+    <p class="win-kicker">🎉 ROULETTE WINNER 🎉</p>
+    <div class="win-emoji" id="winEmoji" aria-hidden="true">🎤</div>
+    <h2 class="win-title" id="winnerTitle">노래 1절 부르기</h2>
+    <p class="modal-lead" id="winnerLead">오늘의 벌칙 당첨! 모두 함께 박수로 축하해 주세요 👏</p>
+    <div class="share-row" id="winShareRow" style="justify-content:center"></div>
+    <div class="promo-block" data-promo-block data-promo-title="벌칙 끝나면 같이 보기"></div>
+    <button class="btn btn-primary" id="winAgainBtn" type="button" style="margin-top:12px">🎡 한 번 더 돌리기</button>
+    <button class="btn btn-ghost" type="button" data-close-modal style="width:100%; margin-top:10px">닫기</button>
+  </div>
+</div>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var $$ = A.$$;
+  var esc = A.esc;
+
+  /* ── 탭 전환 ───────────────────────────────────────────────────────── */
+  var tabs = [['#tabBalance', '#panelBalance'], ['#tabRoulette', '#panelRoulette']];
+  function selectTab(idx) {
+    idx = A.clamp(idx, 0, 1);
+    tabs.forEach(function (t, i) {
+      $(t[0]).setAttribute('aria-selected', i === idx ? 'true' : 'false');
+      $(t[1]).hidden = i !== idx;
+    });
+    if (idx === 1) { drawWheel(); }
+  }
+  tabs.forEach(function (t, i) {
+    $(t[0]).addEventListener('click', function () { selectTab(i); });
+  });
+
+  /* ══════════════════════════════════════════════════════════════════
+     1) 밸런스 게임
+     ══════════════════════════════════════════════════════════════════ */
+  var QUESTIONS = [
+    /* 커플 (14) */
+    { cat: 'couple', a: '매일 아침 30분 통화하기', b: '매일 저녁 2시간 같이 게임하기' },
+    { cat: 'couple', a: '내가 더 많이 좋아하는 연애', b: '상대가 더 많이 좋아하는 연애' },
+    { cat: 'couple', a: '기념일 100% 챙기기 (이벤트 빡세게)', b: '기념일은 패스하고 여행 가기' },
+    { cat: 'couple', a: '연인에게 휴대폰 비밀번호 공개', b: '휴대폰은 절대 안 열어 보기' },
+    { cat: 'couple', a: '평생 칭찬만 해주는 연인', b: '평생 팩트 폭격하는 연인' },
+    { cat: 'couple', a: '데이트 코스 내가 전부 짜기', b: '데이트 코스 상대가 전부 짜기' },
+    { cat: 'couple', a: '내가 좋아하는 사람이 나를 좋아할 때', b: '내가 좋아하는 사람을 쟁취할 때' },
+    { cat: 'couple', a: '연인 앞에서 달달하게 애칭 부르기', b: '평생 이름만 불러주기' },
+    { cat: 'couple', a: '같은 회사에서 몰래 사내연애', b: '다른 회사에서 당당하게 공개연애' },
+    { cat: 'couple', a: '연인의 옛 애인 이야기 다 듣기', b: '옛 애인 이야기는 한 글자도 안 듣기' },
+    { cat: 'couple', a: '주말엔 집에서 같이 누워만 있기', b: '주말마다 다른 곳으로 여행 다니기' },
+    { cat: 'couple', a: '연인에게 내 지갑 다 맡기기', b: '철저한 더치페이' },
+    { cat: 'couple', a: '싸운 날 무조건 내가 먼저 사과', b: '상대가 먼저 사과할 때까지 기다리기' },
+    { cat: 'couple', a: '연인과 같은 취미 10개', b: '서로 반대 취미로 각자 놀기' },
+
+    /* 연말 모임 (12) */
+    { cat: 'party', a: '연말 모임에 산타 모자 쓰고 등장', b: '최고의 파티복 입고 등장' },
+    { cat: 'party', a: '연말 모임에서 매년 노래 1곡 부르기', b: '매년 장기자랑 대신 한턱 쏘기' },
+    { cat: 'party', a: '크리스마스는 집에서 혼자 힐링', b: '크리스마스는 사람들 시끌벅적 모임' },
+    { cat: 'party', a: '연말 선물 교환은 5천 원 이내', b: '선물 교환 금액 상한 없음' },
+    { cat: 'party', a: '새해 카운트다운을 집에서 TV로', b: '인파 한가운데서 카운트다운' },
+    { cat: 'party', a: '연말에 친구 3명과 깊은 대화', b: '친구 30명과 왁자지껄 파티' },
+    { cat: 'party', a: '모임에서 항상 분위기 메이커', b: '조용히 구석에서 먹기 담당' },
+    { cat: 'party', a: '연말 모임은 12월 둘째 주에 몰아서', b: '매주 조금씩 나눠서' },
+    { cat: 'party', a: '회사 연말 회식 무조건 참석', b: '회식 대신 조용히 칼퇴' },
+    { cat: 'party', a: '새해 목표는 10개', b: '새해 목표는 딱 1개' },
+    { cat: 'party', a: '연말 모임 메뉴는 무조건 삼겹살', b: '연말 모임 메뉴는 무조건 치킨' },
+    { cat: 'party', a: '홈파티는 내가 직접 요리', b: '홈파티는 배달 최강 메뉴로' },
+
+    /* 음식 (9) */
+    { cat: 'food', a: '치킨은 바삭한 후라이드', b: '치킨은 달콤한 양념치킨' },
+    { cat: 'food', a: '얼큰한 국물 떡볶이', b: '부드러운 로제 떡볶이' },
+    { cat: 'food', a: '피자는 치즈 크러스트', b: '피자는 오리지널 도우' },
+    { cat: 'food', a: '겨울 간식은 붕어빵', b: '겨울 간식은 호떡' },
+    { cat: 'food', a: '커피는 씁쓸한 아메리카노', b: '커피는 달달한 라떼' },
+    { cat: 'food', a: '야식 1순위는 치킨', b: '야식 1순위는 라면' },
+    { cat: 'food', a: '오늘 한 끼는 배달 음식', b: '오늘 한 끼는 직접 요리' },
+    { cat: 'food', a: '뷔페에서 초밥 먼저', b: '뷔페에서 고기 먼저' },
+    { cat: 'food', a: '편의점 신상 도시락', b: '집밥 반찬 3가지' },
+
+    /* 일상·돈 (10) */
+    { cat: 'money', a: '월급날 100만 원 즉시 저축', b: '월급날 갖고 싶던 것 지르기' },
+    { cat: 'money', a: '10억을 한 번에 받기', b: '매달 300만 원씩 평생 받기' },
+    { cat: 'money', a: '평생 통신비 0원', b: '평생 배달비·배달팁 0원' },
+    { cat: 'money', a: '아무것도 안 하고 월 200만 원 받기', b: '좋아하는 일에 몰입해 월 1,000만 원 벌기' },
+    { cat: 'money', a: '현금 1,000만 원', b: '해외여행 왕복권 3장' },
+    { cat: 'money', a: '카드값 100% 포인트 적립', b: '연 10% 적금' },
+    { cat: 'money', a: '돈은 많은데 시간이 없는 삶', b: '시간은 많은데 돈이 아쉬운 삶' },
+    { cat: 'money', a: '돈이 생기면 제일 먼저 부모님 선물', b: '돈이 생기면 제일 먼저 내가 갖고 싶던 것' },
+    { cat: 'money', a: '평생 회사 다니며 안정적으로', b: '프리랜서로 자유롭게 벌기' },
+    { cat: 'money', a: '돈 쓰는 게 행복', b: '돈 모으는 게 행복' }
+  ];
+  var CAT_LABEL = { all: '전체', couple: '💘 커플', party: '🎉 연말 모임', food: '🍗 음식', money: '💰 일상·돈' };
+  var cat = 'all';
+  var order = [];         /* 현재 카테고리의 질문 인덱스 순서 */
+  var pos = 0;
+  var votes = {};         /* qIndex -> {a, b} */
+  var awaitingMore = false;
+
+  function currentQ() { return order[pos]; }
+  function currentVotes() {
+    var qi = currentQ();
+    if (!votes[qi]) votes[qi] = { a: 0, b: 0 };
+    return votes[qi];
+  }
+  function buildOrder(shuffle) {
+    order = QUESTIONS.map(function (_, i) { return i; }).filter(function (i) {
+      return cat === 'all' || QUESTIONS[i].cat === cat;
+    });
+    if (shuffle) {
+      for (var i = order.length - 1; i > 0; i--) {
+        var j = A.randInt(i + 1);
+        var t = order[i]; order[i] = order[j]; order[j] = t;
+      }
+    }
+    pos = 0;
+  }
+  function updateProgress() {
+    $('#qProgress').textContent = (pos + 1) + ' / ' + order.length;
+  }
+  function renderQuestion() {
+    var qi = currentQ();
+    var q = QUESTIONS[qi];
+    awaitingMore = false;
+    $('#qNum').textContent = 'Q. ' + String(qi + 1).padStart(2, '0');
+    $('#qCat').textContent = CAT_LABEL[q.cat] || q.cat;
+    $('#qText').innerHTML = esc(q.a) + ' <em>VS</em> ' + esc(q.b);
+    $('#optAText').textContent = q.a;
+    $('#optBText').textContent = q.b;
+    var v = currentVotes();
+    $('#optACount').textContent = v.a ? v.a + '표' : '';
+    $('#optBCount').textContent = v.b ? v.b + '표' : '';
+    var optA = $('#optA'), optB = $('#optB');
+    optA.removeAttribute('data-picked'); optB.removeAttribute('data-picked');
+    optA.removeAttribute('data-loser'); optB.removeAttribute('data-loser');
+    $('#voteResult').hidden = true;
+    $('#balanceResult').hidden = true;
+    updateProgress();
+  }
+  function showVoteResult(picked) {
+    var qi = currentQ();
+    var q = QUESTIONS[qi];
+    var v = currentVotes();
+    var total = v.a + v.b;
+    var pa = total ? Math.round(v.a / total * 100) : 0;
+    var pb = total ? 100 - pa : 0;
+    var optA = $('#optA'), optB = $('#optB');
+    optA.setAttribute('data-picked', picked === 'a' ? 'true' : 'false');
+    optB.setAttribute('data-picked', picked === 'b' ? 'true' : 'false');
+    if (v.a !== v.b) {
+      optA.setAttribute('data-loser', v.a < v.b ? 'true' : 'false');
+      optB.setAttribute('data-loser', v.b < v.a ? 'true' : 'false');
+    }
+    $('#optACount').textContent = v.a + '표';
+    $('#optBCount').textContent = v.b + '표';
+    $('#voteFillA').style.width = pa + '%';
+    $('#voteFillB').style.width = pb + '%';
+    $('#voteLegendA').textContent = 'A · ' + v.a + '표 (' + pa + '%)';
+    $('#voteLegendB').textContent = 'B · ' + v.b + '표 (' + pb + '%)';
+    var msg;
+    if (total === 1) {
+      msg = '내 선택은 <b>' + (picked === 'a' ? 'A' : 'B') + '</b>! 친구가 있다면 <b>“다른 사람도 한 표!”</b>를 눌러 같이 투표해 보세요.';
+    } else if (v.a === v.b) {
+      msg = '표가 <b>' + v.a + ' 대 ' + v.b + '</b>로 팽팽해요! 한 명만 더 투표하면 승자가 정해져요.';
+    } else {
+      var win = v.a > v.b ? 'A' : 'B';
+      var winText = win === 'a' ? q.a : q.b;
+      msg = '<b>' + v.a + ' 대 ' + v.b + '</b> — 오늘의 승자는 <b>' + win + '</b>! “' + esc(winText) + '” 편의 승리 🎉';
+    }
+    $('#voteMsg').innerHTML = msg;
+    $('#voteResult').hidden = false;
+
+    /* 공유 영역 */
+    var shareText = '밸런스 게임: "' + q.a + '" vs "' + q.b + '" — 우리 모임은 ' + v.a + ' 대 ' + v.b + '로 ' +
+      (v.a === v.b ? '팽팽!' : (v.a > v.b ? 'A 승리!' : 'B 승리!')) + ' 너라면 어느 쪽? 👉';
+    A.buildShareRow($('#balanceShareRow'), { text: shareText, url: A.pageUrl() });
+    $('#balanceShareMsg').textContent = '이 질문, 친구들에게도 물어보세요 👇';
+    $('#balanceResult').hidden = false;
+    if (total >= 2 && v.a !== v.b) A.burst($('#balanceResult'), 8);
+  }
+
+  function castVote(opt) {
+    var v = currentVotes();
+    v[opt] += 1;
+    awaitingMore = false;
+    showVoteResult(opt);
+  }
+  $('#optA').addEventListener('click', function () { castVote('a'); });
+  $('#optB').addEventListener('click', function () { castVote('b'); });
+  $('#addVoteBtn').addEventListener('click', function () {
+    awaitingMore = true;
+    $('#voteResult').hidden = true;
+    var optA = $('#optA'), optB = $('#optB');
+    optA.removeAttribute('data-loser'); optB.removeAttribute('data-loser');
+    optA.removeAttribute('data-picked'); optB.removeAttribute('data-picked');
+    $('#optA').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    A.toast('다음 사람 차례! A 또는 B를 눌러 주세요 🙋');
+  });
+  $('#nextQBtn').addEventListener('click', function () {
+    if (pos + 1 >= order.length) { buildOrder(true); } else { pos += 1; }
+    renderQuestion();
+  });
+  $('#shuffleQBtn').addEventListener('click', function () {
+    buildOrder(true);
+    renderQuestion();
+    A.toast('질문 순서를 섞었어요 🔀');
+  });
+  $('#resetVotesBtn').addEventListener('click', function () {
+    votes = {};
+    renderQuestion();
+    A.toast('투표를 모두 초기화했어요 🧹');
+  });
+  $$('.chip-btn', $('#catRow')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      cat = btn.getAttribute('data-cat');
+      $$('.chip-btn', $('#catRow')).forEach(function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      buildOrder(false);
+      renderQuestion();
+    });
+  });
+  /* 안내: 현재 카테고리가 좁아졌을 때 진행 표시 갱신 */
+  buildOrder(false);
+  renderQuestion();
+
+  /* ══════════════════════════════════════════════════════════════════
+     2) 랜덤 벌칙 룰렛
+     ══════════════════════════════════════════════════════════════════ */
+  var PRESETS = {
+    party: ['🎤 노래 1절 부르기', '🥂 건배사 3종 세트', '🧹 설거지 담당하기', '🕺 즉석 댄스 30초', '🎁 다음 모임 총무 되기', '🗣️ 애교 3종 세트', '📸 단체 사진 촬영 담당', '🍽️ 음료 심부름 1회', '😆 웃긴 셀카 한 장 공개', '👏 오늘의 인싸 칭찬 3개', '🎭 영화 명대사 성대모사', '☕ 오늘 커피 쏘기'],
+    couple: ['🍰 오늘 디저트 사기', '🥰 1주일 동안 애교 3배', '🧽 설거지 3일 담당', '💌 상대 장점 5개 말하기', '🗓️ 다음 데이트 코스 짜기', '📷 서로 베스트 사진 찍어 주기', '🍳 주말 아침 직접 해주기', '☎️ 하루에 한 번 먼저 연락하기', '💐 꽃 한 송이 사다 주기', '🎵 러브송 한 곡 불러 주기'],
+    drinking: ['🍺 한 잔 원샷', '🔢 3의 배수 게임 한 번 더', '🎤 노래방 1곡', '🕺 즉석 댄스 30초', '🤥 첫인상 솔직하게 말하기', '👯 옆 사람 따라 하기', '🎯 오늘의 벌칙 하나 정하기', '😜 표정 관리 실패 사진 찍기'],
+    names: ['1번 참가자', '2번 참가자', '3번 참가자', '4번 참가자', '5번 참가자']
+  };
+  var COLORS = ['#ff4d9d', '#35e0ff', '#ffd84d', '#8dff5c', '#b388ff', '#ff9f43', '#ff6b81', '#4dd0e1', '#f06292', '#aed581', '#9575cd', '#ffb74d'];
+  var STOP_EMOJI = /^\s*([\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]+)\s*/u;
+
+  var items = PRESETS.party.slice();
+  var rotation = 0;          /* 현재 회전(라디안) */
+  var spinning = false;
+  var history = [];
+  var soundOn = true;
+
+  var canvas = $('#wheel');
+  var ctx = canvas.getContext('2d');
+  var SIZE = 720;            /* 내부 해상도 */
+  var CX = SIZE / 2, CY = SIZE / 2, R = SIZE / 2 - 10;
+
+  function stripEmoji(s) { return String(s).replace(STOP_EMOJI, ''); }
+  function fitText(text, maxWidth) {
+    if (ctx.measureText(text).width <= maxWidth) return text;
+    var t = text;
+    while (t.length > 1 && ctx.measureText(t + '…').width > maxWidth) t = t.slice(0, -1);
+    return t + '…';
+  }
+  function drawWheel() {
+    var n = items.length;
+    ctx.clearRect(0, 0, SIZE, SIZE);
+    /* 바깥 테두리 */
+    ctx.beginPath(); ctx.arc(CX, CY, R + 4, 0, Math.PI * 2);
+    ctx.fillStyle = '#1a2458'; ctx.fill();
+    if (n === 0) {
+      ctx.fillStyle = '#a8b0d4'; ctx.font = '900 44px "Noto Sans CJK KR", sans-serif';
+      ctx.textAlign = 'center'; ctx.fillText('항목을 추가해 주세요', CX, CY + 14);
+      return;
+    }
+    var seg = Math.PI * 2 / n;
+    for (var i = 0; i < n; i++) {
+      var start = -Math.PI / 2 + rotation + i * seg;
+      var end = start + seg;
+      ctx.beginPath();
+      ctx.moveTo(CX, CY);
+      ctx.arc(CX, CY, R, start, end);
+      ctx.closePath();
+      ctx.fillStyle = COLORS[i % COLORS.length];
+      ctx.globalAlpha = 0.94;
+      ctx.fill();
+      ctx.globalAlpha = 1;
+      ctx.strokeStyle = 'rgba(7,11,26,.75)'; ctx.lineWidth = 4; ctx.stroke();
+
+      /* 글자 (바깥 → 안쪽 방향) */
+      var mid = start + seg / 2;
+      ctx.save();
+      ctx.translate(CX, CY);
+      ctx.rotate(mid);
+      var label = items[i];
+      var fontSize = n <= 6 ? 44 : n <= 10 ? 38 : n <= 14 ? 33 : 28;
+      ctx.font = '900 ' + fontSize + 'px "Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+      var maxW = R - 84;
+      var text = fitText(label, maxW);
+      ctx.textAlign = 'right';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = 'rgba(7,11,26,.55)';
+      ctx.fillText(text, R - 26 + 3, 3);
+      ctx.fillStyle = '#0b1233';
+      ctx.fillText(text, R - 26, 0);
+      ctx.restore();
+    }
+    /* 가운데 원 */
+    ctx.beginPath(); ctx.arc(CX, CY, 66, 0, Math.PI * 2);
+    ctx.fillStyle = '#0b1233'; ctx.fill();
+  }
+
+  function renderItems() {
+    $('#itemCount').textContent = items.length + '개';
+    $('#itemChips').innerHTML = items.map(function (it, i) {
+      return '<li class="item-chip">' + esc(it) +
+        '<button type="button" data-del="' + i + '" aria-label="' + esc(it + ' 삭제') + '">✕</button></li>';
+    }).join('');
+    drawWheel();
+    if (!$('#editBox').open) $('#itemsText').value = items.join('\n');
+  }
+  $('#itemChips').addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('[data-del]') : null;
+    if (!btn || spinning) return;
+    var idx = parseInt(btn.getAttribute('data-del'), 10);
+    if (items.length <= 2) { A.toast('룰렛에는 항목이 최소 2개 필요해요'); return; }
+    items.splice(idx, 1);
+    renderItems();
+  });
+
+  $$('.chip-btn', $('#presetRow')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (spinning) return;
+      var key = btn.getAttribute('data-preset');
+      items = PRESETS[key].slice();
+      $$('.chip-btn', $('#presetRow')).forEach(function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      renderItems();
+      $('#itemsText').value = items.join('\n');
+      A.toast('프리셋을 불러왔어요: ' + btn.textContent);
+    });
+  });
+
+  $('#editToggleBtn').addEventListener('click', function () {
+    var box = $('#editBox');
+    if (!box.open) { $('#itemsText').value = items.join('\n'); box.open = true; box.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    else box.open = false;
+  });
+  $('#applyItemsBtn').addEventListener('click', function () {
+    if (spinning) return;
+    var raw = $('#itemsText').value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+    if (raw.length < 2) { A.toast('항목을 최소 2개 넣어 주세요 ✍️'); return; }
+    if (raw.length > 20) { raw = raw.slice(0, 20); A.toast('항목은 최대 20개까지 넣을 수 있어 최대 20개만 반영했어요'); }
+    items = raw.map(function (s) { return s.length > 26 ? s.slice(0, 26) + '…' : s; });
+    $$('.chip-btn', $('#presetRow')).forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    renderItems();
+    $('#itemsText').value = items.join('\n');
+    $('#editBox').open = false;
+    A.toast('항목을 적용했어요 🎡');
+  });
+
+  $('#muteBtn').addEventListener('click', function () {
+    soundOn = !soundOn;
+    this.setAttribute('aria-pressed', soundOn ? 'true' : 'false');
+    this.textContent = soundOn ? '🔊 효과음' : '🔇 효과음';
+  });
+
+  /* 짧은 틱 사운드 (Web Audio) */
+  var audioCtx = null;
+  function tick() {
+    if (!soundOn) return;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = 'triangle'; o.frequency.value = 880;
+      g.gain.setValueAtTime(0.05, audioCtx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.05);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(); o.stop(audioCtx.currentTime + 0.06);
+    } catch (e) {}
+  }
+
+  function spin() {
+    if (spinning) return;
+    if (items.length < 2) { A.toast('항목을 최소 2개 넣어 주세요'); return; }
+    spinning = true;
+    $('#spinBtn').disabled = true;
+    $('#spinBtn').style.opacity = '.6';
+    var n = items.length;
+    var seg = Math.PI * 2 / n;
+    var winner = A.randInt(n);
+    var jitter = (Math.random() - 0.5) * seg * 0.7;
+    /* 당첨 칸의 중앙이 상단 포인터(-π/2)에 오도록 회전량 계산 */
+    var base = rotation % (Math.PI * 2);
+    if (base < 0) base += Math.PI * 2;
+    var targetNorm = ((-(winner + 0.5) * seg - jitter) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
+    var delta = ((targetNorm - base) + Math.PI * 2) % (Math.PI * 2) + Math.PI * 2 * 5;
+    var startRot = rotation;
+    var duration = 4200;
+    var t0 = null;
+    var lastTickSeg = -1;
+    function frame(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min(1, (ts - t0) / duration);
+      var eased = 1 - Math.pow(1 - p, 4);
+      rotation = startRot + delta * eased;
+      drawWheel();
+      var segNow = Math.floor((rotation / seg) % n);
+      if (segNow !== lastTickSeg) { lastTickSeg = segNow; if (p < 0.97) tick(); }
+      if (p < 1) { requestAnimationFrame(frame); }
+      else {
+        rotation = (startRot + delta) % (Math.PI * 2);
+        drawWheel();
+        spinning = false;
+        $('#spinBtn').disabled = false;
+        $('#spinBtn').style.opacity = '1';
+        finishSpin(winner);
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  $('#spinBtn').addEventListener('click', spin);
+
+  function finishSpin(idx) {
+    var winner = items[idx];
+    var m = winner.match(STOP_EMOJI);
+    var emoji = m ? m[1] : '🎉';
+    $('#winEmoji').textContent = emoji;
+    $('#winnerTitle').textContent = stripEmoji(winner);
+    $('#winnerLead').textContent = '오늘의 벌칙 당첨! 모두 함께 박수로 축하해 주세요 👏';
+    var text = '룰렛 결과: ' + winner + '! 오늘의 벌칙은 바로 너 🎡 너도 한 번 돌려 봐 👉';
+    A.buildShareRow($('#winShareRow'), { text: text, url: A.pageUrl() });
+    A.openModal($('#winnerModal'));
+    history.unshift({ turn: history.length + 1, text: winner });
+    renderHistory();
+    /* 뽑힌 항목은 목록에서 빼기 (자동) — 남은 항목이 2개 이상일 때만 */
+    if (items.length > 2) {
+      items.splice(idx, 1);
+      renderItems();
+      $('#itemsText').value = items.join('\n');
+      $('#winnerLead').textContent += ' (뽑힌 항목은 룰렛에서 뺐어요 — 다시 넣으려면 항목 편집)';
+    }
+  }
+  function renderHistory() {
+    if (!history.length) { $('#historyWrap').hidden = true; return; }
+    $('#historyWrap').hidden = false;
+    $('#historyList').innerHTML = history.slice(0, 10).map(function (h) {
+      return '<li><span class="turn">' + h.turn + '회차</span>' + esc(h.text) + '</li>';
+    }).join('');
+  }
+  $('#winAgainBtn').addEventListener('click', function () {
+    A.closeModal($('#winnerModal'));
+    if (items.length < 2) { A.toast('항목이 2개 미만이에요. 프리셋을 다시 골라 주세요'); return; }
+    setTimeout(spin, 260);
+  });
+
+  renderItems();
+  renderHistory();
+  /* 폰트 로드 후 룰렛 다시 그리기 */
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { drawWheel(); });
+})();
+</script>
+</body>
+</html>

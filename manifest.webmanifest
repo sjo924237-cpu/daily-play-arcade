@@ -1,0 +1,88 @@
+{
+  "id": "./",
+  "name": "오루 아케이드 — 게임 6종 + 미니툴 3종",
+  "short_name": "오루 아케이드",
+  "description": "무료 미니게임 6종(생존 타이쿤·떡상 타이밍·2048 텅장 탈출·건물주 클리커·심야 폐교 304호·네온 스타 디펜더)과 미니툴 3종(2026 연말정산 월세 세액공제 계산기·2027 재물운 럭키 카드·밸런스 게임·벌칙 룰렛). 설치 없이 바로.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#070b1a",
+  "theme_color": "#070b1a",
+  "categories": ["games", "entertainment", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "2026 연말정산 월세 세액공제 계산기",
+      "short_name": "연말정산 계산기",
+      "description": "연봉·월세만 넣으면 예상 세액공제·환급액 10초 계산",
+      "url": "./tools/tax-calculator.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "2027 새해 재물운 · 럭키 카드",
+      "short_name": "재물운 카드",
+      "description": "띠별 2027 재물운과 오늘의 럭키 카드 뽑기",
+      "url": "./tools/lucky-card.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "밸런스 게임 · 벌칙 룰렛",
+      "short_name": "파티 게임",
+      "description": "연말 모임·커플 밸런스 게임과 랜덤 벌칙 룰렛",
+      "url": "./tools/party-games.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "네온 스타 디펜더",
+      "short_name": "네온 디펜더",
+      "description": "소행성과 보스 드론을 격추하는 네온 우주 슈팅",
+      "url": "./games/neon-defender.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "1,240원 생존 타이쿤",
+      "short_name": "생존 타이쿤",
+      "description": "자동이체 폭탄을 피해 월급을 지켜라!",
+      "url": "./games/survivor-tycoon.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "1초 컷! 떡상 타이밍",
+      "short_name": "떡상 타이밍",
+      "description": "황금존에서 원터치 익절!",
+      "url": "./games/timing-rocket.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "2048 텅장 탈출",
+      "short_name": "텅장 탈출",
+      "description": "화폐를 합쳐 골드바까지!",
+      "url": "./games/coin-merge-puzzle.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "알바생에서 건물주까지!",
+      "short_name": "건물주 클리커",
+      "description": "두드려서 건물주 되기!",
+      "url": "./games/building-clicker.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "심야 폐교 304호",
+      "short_name": "폐교 304호",
+      "description": "3분의 밀실 탈출 미스터리",
+      "url": "./games/mystery-escape.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
