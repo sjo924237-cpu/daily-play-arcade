@@ -640,9 +640,9 @@
   function fmtAmount(amount, unit) {
     var n;
     if (unit === 'g' || unit === 'ml') n = amount >= 100 ? Math.round(amount / 10) * 10 : Math.round(amount / 5) * 5;
-    else n = Math.round(amount * 10) / 10;
-    if (n === 0) n = Math.round(amount * 10) / 10;
-    var s = (n % 1 === 0) ? String(n) : n.toFixed(1).replace(/\.0$/, '');
+    else n = Math.round(amount * 100) / 100;
+    if (n === 0) n = Math.round(amount * 100) / 100;
+    var s = (n % 1 === 0) ? String(n) : n.toFixed(2).replace(/0+$/, '').replace(/\.$/, '');
     return s + ' ' + unit;
   }
   function renderGrocery() {
