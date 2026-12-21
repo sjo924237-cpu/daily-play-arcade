@@ -1,0 +1,165 @@
+/* ============================================================================
+   오루 아케이드 · 생활·수익 계산 도구 6종 공용 스타일 (tools/assets/seo-tools.css)
+   tools.css 뒤에 불러옵니다. 기존 "자정의 네온 아케이드" 톤을 그대로 이어받아
+   추천템 슬롯 · 스마트스토어/블로그/Gumroad 배너 · 허브 카드 · 표/진행률 UI를 담당합니다.
+   ========================================================================== */
+
+/* ── 공통 소형 UI ───────────────────────────────────────────────────────── */
+.seg-row{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px}
+.seg-btn{
+  flex:1 1 auto; min-height:46px; padding:0 14px; border-radius:12px; border:1.5px solid var(--line);
+  background:rgba(255,255,255,.04); color:var(--ink-dim); font:800 13.5px/1.2 var(--font-body); cursor:pointer;
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; text-align:center;
+}
+.seg-btn:hover{border-color:var(--line-2); color:var(--ink)}
+.seg-btn[aria-pressed="true"]{background:rgba(255,216,77,.14); border-color:rgba(255,216,77,.65); color:var(--yellow)}
+
+.field-row3{display:grid; grid-template-columns:repeat(3, 1fr); gap:10px}
+@media (max-width:480px){ .field-row3{grid-template-columns:1fr 1fr} }
+
+select, .select-unit{
+  width:100%; min-height:52px; padding:0 40px 0 14px; border-radius:14px; border:1.5px solid var(--line-2);
+  background:rgba(4,7,18,.55); color:var(--ink); font:800 15px/1.2 var(--font-body); cursor:pointer;
+  appearance:none; -webkit-appearance:none;
+  background-image:linear-gradient(45deg, transparent 50%, var(--ink-dim) 50%), linear-gradient(135deg, var(--ink-dim) 50%, transparent 50%);
+  background-position:calc(100% - 20px) 23px, calc(100% - 14px) 23px; background-size:6px 6px, 6px 6px; background-repeat:no-repeat;
+}
+select:focus{outline:0; border-color:var(--yellow); box-shadow:0 0 0 3px rgba(255,216,77,.16)}
+textarea.textarea{
+  width:100%; min-height:96px; padding:12px 14px; border-radius:14px; border:1.5px solid var(--line-2);
+  background:rgba(4,7,18,.55); color:var(--ink); font:600 14px/1.6 var(--font-body); resize:vertical;
+}
+textarea.textarea:focus{outline:0; border-color:var(--yellow); box-shadow:0 0 0 3px rgba(255,216,77,.16)}
+
+/* ── 진행률 바 ──────────────────────────────────────────────────────────── */
+.progress-wrap{margin:6px 0 4px}
+.progress-label{display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:7px; font-size:13px; font-weight:800; color:var(--ink-dim)}
+.progress-label b{font-family:var(--font-mono); color:var(--yellow); font-size:15px}
+.progress-track{height:14px; border-radius:999px; background:rgba(4,7,18,.6); border:1px solid var(--line); overflow:hidden}
+.progress-fill{height:100%; width:0%; border-radius:999px; background:linear-gradient(90deg, #ffd84d, #8dff5c); transition:width .3s ease}
+.progress-fill.is-mid{background:linear-gradient(90deg, #ffb547, #ffd84d)}
+.progress-fill.is-low{background:linear-gradient(90deg, #ff5470, #ff9f43)}
+
+/* ── 통계 카드 그리드 ───────────────────────────────────────────────────── */
+.stat-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:10px; margin:14px 0 4px}
+.stat-card{
+  padding:13px 14px; border-radius:15px; border:1.5px solid var(--line); background:rgba(4,7,18,.42);
+}
+.stat-card .k{display:block; font-size:11.8px; font-weight:700; color:var(--ink-faint); margin-bottom:3px}
+.stat-card .v{display:block; font-family:var(--font-mono); font-weight:900; font-size:19px; color:var(--ink); letter-spacing:-.02em; word-break:keep-all}
+.stat-card .v small{font-size:11px; font-weight:700; color:var(--ink-dim); margin-left:2px; font-family:var(--font-body)}
+.stat-card.is-good{border-color:rgba(141,255,92,.45); background:rgba(141,255,92,.06)}
+.stat-card.is-good .v{color:var(--lime)}
+.stat-card.is-warn{border-color:rgba(255,159,67,.5); background:rgba(255,159,67,.07)}
+.stat-card.is-warn .v{color:var(--orange)}
+.stat-card.is-bad{border-color:rgba(255,84,112,.55); background:rgba(255,84,112,.08)}
+.stat-card.is-bad .v{color:var(--red)}
+
+/* ── 데이터 표 ──────────────────────────────────────────────────────────── */
+.table-wrap{overflow-x:auto; margin:12px 0 4px; border:1px solid var(--line); border-radius:16px; background:rgba(4,7,18,.4); -webkit-overflow-scrolling:touch}
+.data-table{width:100%; border-collapse:collapse; font-size:13px; min-width:520px}
+.data-table th, .data-table td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:middle}
+.data-table th{font-size:11.5px; font-weight:800; color:var(--ink-faint); letter-spacing:.02em; background:rgba(255,255,255,.03); white-space:nowrap}
+.data-table tr:last-child td{border-bottom:0}
+.data-table td.num{font-family:var(--font-mono); font-weight:800; text-align:right; white-space:nowrap}
+.data-table td.name{font-weight:800; color:var(--ink)}
+.data-table .pill{display:inline-flex; align-items:center; padding:3px 7px; border-radius:6px; font:800 10.5px/1.2 var(--font-mono); background:rgba(255,255,255,.08); color:var(--ink-dim); white-space:nowrap}
+.data-table .pill.ok{background:rgba(141,255,92,.14); color:var(--lime)}
+.data-table .pill.warn{background:rgba(255,159,67,.16); color:var(--orange)}
+.data-table .pill.bad{background:rgba(255,84,112,.18); color:var(--red)}
+
+/* ── 추천템 슬롯 (스마트스토어 · 추후 쿠팡 파트너스 교체) ─────────────── */
+.reco-section{margin-top:18px}
+.reco-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:10px; margin-top:10px}
+.reco-card{
+  --accent:#8dff5c; position:relative; display:flex; flex-direction:column; gap:5px; padding:14px 14px 13px;
+  border-radius:16px; border:1.5px solid var(--line); background:rgba(255,255,255,.03);
+  text-decoration:none; color:var(--ink); transition:transform .15s ease, border-color .15s ease, background .15s ease;
+}
+.reco-card:hover{transform:translateY(-2px); border-color:color-mix(in srgb, var(--accent) 55%, transparent); background:rgba(255,255,255,.05)}
+.reco-badge{display:inline-flex; align-self:flex-start; align-items:center; gap:5px; padding:4px 7px; border-radius:6px; background:rgba(255,255,255,.08); color:var(--ink-dim); font:800 9.5px/1 var(--font-mono); letter-spacing:.1em}
+.reco-card strong{font-family:var(--font-black); font-weight:900; font-size:15.5px; line-height:1.3; letter-spacing:-.01em}
+.reco-desc{font-size:12.2px; line-height:1.5; color:var(--ink-dim); flex:1}
+.reco-cta{font-size:12.5px; font-weight:900; color:var(--accent)}
+.reco-note{margin:8px 2px 0; font-size:11.5px; line-height:1.55; color:var(--ink-faint)}
+
+/* ── 하단 채널 배너 (블로그스팟 · 스마트스토어 · Gumroad) ─────────────── */
+.shop-promo{margin:18px 0 0; padding:16px 14px 14px; border-radius:20px; border:1.5px solid var(--line); background:rgba(255,255,255,.03)}
+.shop-promo-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap:10px}
+.shop-card{
+  --accent:#8dff5c; display:flex; flex-direction:column; gap:4px; padding:14px; border-radius:16px;
+  background:linear-gradient(165deg, color-mix(in srgb, var(--accent) 16%, #101838), #101838 70%);
+  border:1.5px solid color-mix(in srgb, var(--accent) 45%, transparent); text-decoration:none; color:var(--ink);
+  transition:transform .15s ease, filter .15s ease;
+}
+.shop-card:hover{transform:translateY(-2px); filter:brightness(1.07)}
+.shop-card strong{font-family:var(--font-black); font-weight:900; font-size:16px; line-height:1.3; letter-spacing:-.01em}
+.shop-card span{font-size:12.2px; line-height:1.5; color:var(--ink-dim)}
+.shop-card .shop-cta{font-weight:900; color:var(--accent); font-size:12.5px; margin-top:3px}
+
+/* ── 상품/음식 선택 카드(체크박스) ──────────────────────────────────────── */
+.pick-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap:9px; margin:10px 0 4px}
+.pick-card{
+  display:flex; align-items:flex-start; gap:10px; padding:11px 12px; border-radius:13px;
+  border:1.5px solid var(--line); background:rgba(255,255,255,.03); cursor:pointer;
+  font-size:13px; line-height:1.45; color:var(--ink-dim); font-weight:600;
+}
+.pick-card:hover{border-color:var(--line-2)}
+.pick-card input{flex:none; width:20px; height:20px; margin:1px 0 0; accent-color:#ffd84d; cursor:pointer}
+.pick-card:has(input:checked){border-color:rgba(255,216,77,.6); background:rgba(255,216,77,.08); color:var(--ink)}
+.pick-card b{display:block; color:var(--ink); font-size:13.5px; font-weight:800}
+.pick-card small{display:block; color:var(--ink-faint); font-size:11.5px; margin-top:2px; font-weight:600}
+
+/* ── 체크리스트(자취·수면 위생) ────────────────────────────────────────── */
+.check-group{margin-top:14px}
+.check-group h3{margin:0 0 8px; font-size:14.5px; font-weight:900; color:var(--ink); display:flex; align-items:center; justify-content:space-between; gap:8px}
+.check-group h3 span{font:800 11px/1 var(--font-mono); color:var(--ink-faint)}
+.check-group .check-list{gap:7px}
+.check-group .check-row:has(input:not(:checked)){border-color:var(--line); background:rgba(255,255,255,.03)}
+.check-group .check-row:has(input:checked){border-color:rgba(141,255,92,.45); background:rgba(141,255,92,.06)}
+.check-row .check-text{flex:1; min-width:0}
+.check-row .check-tip{display:block; margin-top:2px; font-size:11.5px; font-weight:600; color:var(--ink-faint); line-height:1.5}
+.check-group.is-hidden{display:none}
+
+/* ── 인라인 태그·배지 ───────────────────────────────────────────────────── */
+.tag{display:inline-flex; align-items:center; gap:4px; padding:4px 8px; border-radius:999px; border:1px solid var(--line); background:rgba(255,255,255,.05); font-size:11.5px; font-weight:800; color:var(--ink-dim); white-space:nowrap}
+.tag.good{color:var(--lime); border-color:rgba(141,255,92,.4); background:rgba(141,255,92,.08)}
+.tag.warn{color:var(--orange); border-color:rgba(255,159,67,.45); background:rgba(255,159,67,.09)}
+.tag.bad{color:var(--red); border-color:rgba(255,84,112,.5); background:rgba(255,84,112,.1)}
+
+/* ── 코드/JSON 미리보기 ─────────────────────────────────────────────────── */
+.code-preview{
+  margin:12px 0 0; padding:14px; border-radius:16px; border:1px solid var(--line); background:#04060f;
+  color:#cfe3ff; font:600 12.3px/1.65 var(--font-mono); white-space:pre-wrap; word-break:break-word;
+  max-height:420px; overflow:auto; -webkit-overflow-scrolling:touch;
+}
+.code-preview .json-key{color:#8dff5c}
+.code-preview .json-str{color:#ffd84d}
+.code-preview .json-num{color:#35e0ff}
+.code-preview .json-bool{color:#ff9f43}
+.code-actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+
+/* ── 허브 (tools/index.html) ────────────────────────────────────────────── */
+.hub-search{margin:4px 0 14px}
+.hub-search .input-unit input{text-align:left; font-family:var(--font-body); font-weight:700; font-size:15px}
+.hub-cat{margin:18px 0 8px; font-size:12px; font-weight:800; letter-spacing:.1em; color:var(--ink-faint); font-family:var(--font-mono)}
+.hub-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap:12px}
+.hub-card{
+  --accent:#ffd84d; position:relative; display:flex; flex-direction:column; gap:6px; padding:16px 15px 14px;
+  border-radius:18px; border:1.5px solid var(--line);
+  background:linear-gradient(165deg, color-mix(in srgb, var(--accent) 13%, #101838), #101838 72%);
+  text-decoration:none; color:var(--ink); transition:transform .15s ease, filter .15s ease;
+}
+.hub-card:hover{transform:translateY(-2px); filter:brightness(1.07)}
+.hub-card .hub-emoji{font-size:26px; line-height:1}
+.hub-card .hub-kicker{font:800 10.5px/1 var(--font-mono); letter-spacing:.1em; color:var(--accent)}
+.hub-card strong{font-family:var(--font-black); font-weight:900; font-size:17px; line-height:1.3; letter-spacing:-.01em}
+.hub-card p{margin:0; font-size:12.5px; line-height:1.55; color:var(--ink-dim); flex:1}
+.hub-card .hub-cta{font-size:12.5px; font-weight:900; color:var(--accent)}
+.hub-card.is-hidden{display:none}
+.hub-empty{padding:26px 16px; text-align:center; color:var(--ink-dim); font-size:14px; border:1.5px dashed var(--line-2); border-radius:16px}
+
+@media (max-width:420px){
+  .stat-grid{grid-template-columns:1fr 1fr}
+  .data-table{font-size:12.3px}
+}

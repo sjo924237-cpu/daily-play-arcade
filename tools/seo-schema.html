@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>SEO 스키마(JSON-LD) 자동 생성기 — 블로그·쇼핑몰 구조화 데이터 무료 | 오루 아케이드</title>
+<meta name="description" content="블로그 글(BlogPosting)·FAQ·상품(Product)·HowTo·조직(Organization) 구조화 데이터를 입력만 하면 구글 권장 형식의 JSON-LD로 자동 생성해 주는 무료 SEO 도구. 복사해서 블로그·쇼핑몰 HTML에 바로 붙여 넣으세요.">
+<meta name="keywords" content="JSON-LD 생성기, SEO 스키마 생성, 구조화 데이터, schema.org, FAQ 스키마, Product 스키마, BlogPosting 스키마, HowTo 스키마, 리치 결과, 구글 검색 스니펫, 티스토리 JSON-LD, 블로그스팟 스키마">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SEO 스키마(JSON-LD) 자동 생성기 — 블로그·쇼핑몰 구조화 데이터">
+<meta property="og:description" content="블로그 글·FAQ·상품·HowTo·브랜드 스키마를 입력만 하면 JSON-LD로 자동 생성! 복사해서 바로 붙여 넣기.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/seo-schema.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SEO 스키마(JSON-LD) 자동 생성기">
+<meta name="twitter:description" content="BlogPosting·FAQ·Product·HowTo·Organization JSON-LD를 30초 만에 생성·복사">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/seo-schema.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .type-tabs{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:14px}
+  .type-tab{
+    flex:1 1 104px; min-height:48px; padding:7px 8px; border-radius:12px; border:1.5px solid var(--line);
+    background:rgba(255,255,255,.04); color:var(--ink-dim); font:800 12.5px/1.25 var(--font-body); cursor:pointer;
+  }
+  .type-tab:hover{border-color:var(--line-2); color:var(--ink)}
+  .type-tab[aria-selected="true"]{background:rgba(255,216,77,.14); border-color:rgba(255,216,77,.65); color:var(--yellow)}
+  .list-editor{margin-top:6px}
+  .list-item{padding:12px 13px; border-radius:14px; border:1px solid var(--line); background:rgba(255,255,255,.025); margin-bottom:9px}
+  .list-item-head{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; font-size:12.5px; font-weight:900; color:var(--yellow)}
+  .list-item-head button{border:0; background:rgba(255,84,112,.15); color:#ffb8c8; border-radius:8px; padding:6px 10px; font-weight:800; font-size:11.5px; cursor:pointer}
+  .list-item-head button:hover{background:rgba(255,84,112,.3)}
+  .list-item .field:last-child{margin-bottom:0}
+  .list-item .input-unit, .list-item .textarea, .list-item select{background:rgba(4,7,18,.45)}
+  .preview-head{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:14px 0 0}
+  .preview-head h3{margin:0; font-size:14.5px; font-weight:900}
+  .valid-msg{font-size:12px; font-weight:800}
+  .valid-msg.is-ok{color:var(--lime)}
+  .valid-msg.is-err{color:var(--orange)}
+  .copy-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+  .copy-row .btn{flex:1 1 180px; min-height:48px; font-size:14px}
+  .test-links{display:flex; flex-wrap:wrap; gap:8px; margin-top:8px}
+  .test-links a{display:inline-flex; align-items:center; min-height:40px; padding:0 11px; border-radius:10px; border:1px solid var(--line); background:rgba(255,255,255,.04); color:var(--ink-dim); font-size:12px; font-weight:800; text-decoration:none}
+  .test-links a:hover{color:var(--ink); background:rgba(255,255,255,.09)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "SEO 스키마(JSON-LD) 자동 생성기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/seo-schema.html",
+  "description": "블로그 글(BlogPosting), FAQ, 상품(Product), HowTo, 조직(Organization) 구조화 데이터를 JSON-LD로 자동 생성해 주는 무료 SEO 도구.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "JSON-LD 구조화 데이터는 어디에 붙여 넣나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "블로그스팟(Blogger)은 글 편집 화면의 HTML 보기에서, 티스토리는 글 편집의 HTML 모드에서, 워드프레스는 사용자 정의 HTML 블록에 붙여 넣으면 됩니다. 반드시 글 본문 내용과 일치하는 정보만 입력하세요. 구글은 페이지에 보이지 않는 내용의 구조화 데이터를 스팸으로 간주할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "FAQ 스키마와 상품 스키마, 어떤 걸 써야 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "글 아래에 실제 질문·답변을 정리한 글이라면 FAQPage, 가격·재고를 파는 상품 페이지라면 Product, 블로그 정보성 글이라면 BlogPosting, 단계별 레시피·사용법이라면 HowTo를 쓰세요. 한 페이지에는 그 페이지의 내용에 맞는 스키마 하나를 중심으로 넣는 것이 좋습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "구조화 데이터를 넣으면 검색 순위가 올라가나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "구조화 데이터는 검색 순위를 직접 올려 주는 요소는 아닙니다. 하지만 검색 결과에서 별점·가격·FAQ 펼쳐 보기 같은 리치 스니펫이 표시될 가능성을 높여 클릭률을 높이는 데 도움이 됩니다. 구글 리치 결과 테스트로 오류가 없는지 꼭 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "스마트스토어에도 JSON-LD를 넣을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네이버 스마트스토어는 판매자가 HTML 헤드에 직접 스크립트를 넣는 기능을 제공하지 않는 경우가 많습니다. 스마트스토어 상품은 플랫폼이 자체적으로 구조화 데이터를 생성하니, 개인 블로그(블로그스팟·티스토리·워드프레스)나 직접 만든 사이트에 이 생성기를 활용하는 것이 현실적입니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#genPanel">스키마 생성기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">BIZ TOOL · SEO</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">SEO · JSON-LD GENERATOR</p>
+    <h1>SEO 스키마(JSON-LD)<br><span class="hl">자동 생성기</span></h1>
+    <p class="lead">블로그 글·FAQ·상품·HowTo·브랜드 정보를 입력만 하면 <strong>구글 권장 형식의 JSON-LD 구조화 데이터</strong>를 자동으로 만들어 드려요. 복사해서 블로그·쇼핑몰 HTML에 바로 붙여 넣으세요. 회원가입·설치 없음.</p>
+    <ul class="chips">
+      <li>🧩 스키마 5종 (글·FAQ·상품·HowTo·조직)</li>
+      <li>⚡ 입력 즉시 JSON-LD 생성</li>
+      <li>📋 JSON / script 태그 복사</li>
+      <li>✅ 필수 항목 검증</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="genPanel" aria-labelledby="genTitle">
+    <div class="panel-head">
+      <h2 id="genTitle">스키마 종류 선택 &amp; 내용 입력</h2>
+      <span class="panel-tag">AUTO JSON-LD</span>
+    </div>
+
+    <div class="type-tabs" role="tablist" aria-label="스키마 종류" id="typeTabs"></div>
+    <div id="formHost"></div>
+    <p class="hint" style="margin-top:10px">입력값은 이 브라우저에만 저장돼요. <strong>*</strong> 표시는 필수 항목이에요.</p>
+  </section>
+
+  <section class="panel result-panel" aria-labelledby="previewTitle">
+    <div class="preview-head">
+      <h3 id="previewTitle">📄 생성된 JSON-LD 미리보기</h3>
+      <span class="valid-msg" id="validMsg"></span>
+    </div>
+    <pre class="code-preview" id="jsonPreview" aria-live="polite"></pre>
+    <div class="copy-row">
+      <button class="btn btn-primary" type="button" id="copyJsonBtn" style="min-height:48px; font-size:14.5px">📋 JSON-LD 복사</button>
+      <button class="btn btn-soft" type="button" id="copyScriptBtn">📋 script 태그째 복사</button>
+    </div>
+    <div class="test-links">
+      <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener noreferrer">🔎 구글 리치 결과 테스트</a>
+      <a href="https://validator.schema.org/" target="_blank" rel="noopener noreferrer">🧪 Schema.org 검증기</a>
+    </div>
+    <p class="result-sub" style="margin:14px 0 0; font-weight:800; color:var(--ink)">이 도구가 유용했다면 공유해 보세요 👇</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">블로그·쇼핑몰 운영에 필요한 것</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="seo_book" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>블로그 글쓰기 노트 · 기획 노트</strong>
+        <span class="reco-desc">키워드·제목·구조를 정리하는 글쓰기 플래너</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="seo_mouse" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>무소음 마우스 · 키보드 손목받침</strong>
+        <span class="reco-desc">오래 글 쓰고 편집해도 편한 작업용 주변기기</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="seo_phoneholder" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>스마트폰 촬영 삼각대 · 링라이트</strong>
+        <span class="reco-desc">상품 사진·썸네일을 찍을 때 좋은 거치대</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="seo_notebook" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>아이디어 메모 노트 세트</strong>
+        <span class="reco-desc">키워드와 콘텐츠 아이디어를 적어 두는 노트</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="seo" data-coupang-title="블로그·스토어 운영 추천템" data-coupang-subtitle="작업용 주변기기·촬영용품 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="SEO·블로그 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">JSON-LD 구조화 데이터, 이렇게 쓰세요</h2>
+    <ul>
+      <li><strong>블로그스팟(Blogger):</strong> 글 편집 화면에서 연필 아이콘 → <strong>HTML 보기</strong>로 바꾼 뒤, 본문 맨 아래에 <code>&lt;script type="application/ld+json"&gt;…&lt;/script&gt;</code>를 붙여 넣고 게시하세요.</li>
+      <li><strong>티스토리·워드프레스:</strong> 티스토리는 글 편집의 HTML 모드, 워드프레스는 '사용자 정의 HTML' 블록에 붙여 넣으면 돼요.</li>
+      <li><strong>보이는 내용과 일치하게:</strong> 구글은 페이지에 실제로 보이지 않는 주장을 담은 구조화 데이터를 스팸으로 간주할 수 있어요. 글·상품에 있는 내용만 입력하세요.</li>
+      <li><strong>FAQ는 실제 질문·답변만:</strong> 사용자가 페이지에서 볼 수 있는 FAQ와 똑같이 적어야 해요. 답변은 간결하고 질문에 바로 답하세요.</li>
+      <li><strong>상품 스키마는 가격·재고·URL 정확히:</strong> 상품 페이지의 실제 판매가·재고 상태·통화를 맞추고, 리뷰·별점은 실제 리뷰가 있을 때만 넣으세요.</li>
+      <li><strong>게시 후 검증:</strong> 네이버 서치어드바이저·구글 서치 콘솔에 사이트를 등록하고, 구글 리치 결과 테스트로 오류·경고를 확인하세요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>JSON-LD 구조화 데이터는 어디에 붙여 넣나요?</summary>
+        <p>블로그스팟(Blogger)은 글 편집 화면의 HTML 보기에서, 티스토리는 글 편집의 HTML 모드에서, 워드프레스는 사용자 정의 HTML 블록에 붙여 넣으면 됩니다. 반드시 글 본문 내용과 일치하는 정보만 입력하세요. 구글은 페이지에 보이지 않는 내용의 구조화 데이터를 스팸으로 간주할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>FAQ 스키마와 상품 스키마, 어떤 걸 써야 하나요?</summary>
+        <p>글 아래에 실제 질문·답변을 정리한 글이라면 FAQPage, 가격·재고를 파는 상품 페이지라면 Product, 블로그 정보성 글이라면 BlogPosting, 단계별 레시피·사용법이라면 HowTo를 쓰세요. 한 페이지에는 그 페이지의 내용에 맞는 스키마 하나를 중심으로 넣는 것이 좋습니다.</p>
+      </details>
+      <details>
+        <summary>구조화 데이터를 넣으면 검색 순위가 올라가나요?</summary>
+        <p>구조화 데이터는 검색 순위를 직접 올려 주는 요소는 아닙니다. 하지만 검색 결과에서 별점·가격·FAQ 펼쳐 보기 같은 리치 스니펫이 표시될 가능성을 높여 클릭률을 높이는 데 도움이 됩니다. 구글 리치 결과 테스트로 오류가 없는지 꼭 확인하세요.</p>
+      </details>
+      <details>
+        <summary>스마트스토어에도 JSON-LD를 넣을 수 있나요?</summary>
+        <p>네이버 스마트스토어는 판매자가 HTML 헤드에 직접 스크립트를 넣는 기능을 제공하지 않는 경우가 많습니다. 스마트스토어 상품은 플랫폼이 자체적으로 구조화 데이터를 생성하니, 개인 블로그(블로그스팟·티스토리·워드프레스)나 직접 만든 사이트에 이 생성기를 활용하는 것이 현실적입니다.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 생성기는 schema.org 및 구글 검색 센터의 구조화 데이터 가이드를 참고해 일반적인 형식으로 JSON-LD를 만들어 주는 도구입니다. 검색 노출·리치 스니펫 표시는 구글이 페이지를 크롤링한 뒤 자체 판단으로 결정하며, 표시를 보장하지 않습니다. 최신 가이드와 리치 결과 테스트 결과를 함께 확인하세요.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>BIZ TOOL · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./ltv-cac.html">LTV·CAC 계산기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 도구는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_seo_schema_v1';
+
+  var today = A.todayKey(new Date());
+
+  /* ── 스키마 정의 ───────────────────────────────────────────────────── */
+  var TYPES = {
+    article: {
+      tab: '📝 블로그 글', schema: 'BlogPosting', title: '블로그 글 (BlogPosting)',
+      desc: '정보성 블로그 글의 제목·작성자·발행일 등을 구조화 데이터로 표시해요.',
+      fields: [
+        { key: 'headline', label: '글 제목', type: 'text', req: true, ph: '예: 자취 원룸 계약 체크리스트 7가지', val: '자취 원룸 계약 체크리스트 7가지 — 확정일자·등기부등본까지' },
+        { key: 'description', label: '글 요약 (메타 설명)', type: 'textarea', ph: '검색 결과에 보여질 1~2문장 요약', val: '원룸 계약 전 등기부등본 확인부터 확정일자·전입신고, 입주 필수품까지 처음 자취를 시작할 때 꼭 챙겨야 할 7가지를 정리했습니다.' },
+        { key: 'url', label: '글 주소 (URL)', type: 'url', ph: 'https://...', val: 'https://daily-life-tips-note.blogspot.com/2026/12/studio-checklist.html' },
+        { key: 'image', label: '대표 이미지 URL', type: 'url', ph: 'https://... (선택)' },
+        { key: 'author', label: '작성자', type: 'text', req: true, val: '생활꿀팁 리뷰노트' },
+        { key: 'publisher', label: '발행처 (블로그·사이트명)', type: 'text', req: true, val: '생활꿀팁 리뷰노트' },
+        { key: 'datePublished', label: '발행일', type: 'date', req: true, val: today },
+        { key: 'dateModified', label: '수정일', type: 'date', val: today },
+        { key: 'section', label: '카테고리 (선택)', type: 'text', ph: '예: 자취·살림', val: '자취·살림' },
+        { key: 'keywords', label: '키워드 (쉼표 구분, 선택)', type: 'text', ph: '예: 자취, 원룸 계약, 확정일자', val: '자취, 원룸 계약, 확정일자, 자취 필수품' }
+      ],
+      build: function (s) {
+        var d = s.article || {};
+        var o = { '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': d.headline.trim() };
+        if (d.description && d.description.trim()) o.description = d.description.trim();
+        if (d.image && d.image.trim()) o.image = [d.image.trim()];
+        o.datePublished = isoFromDate(d.datePublished);
+        o.dateModified = isoFromDate(d.dateModified || d.datePublished);
+        o.author = { '@type': 'Person', 'name': (d.author || '').trim() };
+        o.publisher = { '@type': 'Organization', 'name': (d.publisher || '').trim() };
+        if (d.url && d.url.trim()) { o.mainEntityOfPage = { '@type': 'WebPage', '@id': d.url.trim() }; o.url = d.url.trim(); }
+        if (d.section && d.section.trim()) o.articleSection = d.section.trim();
+        if (d.keywords && d.keywords.trim()) o.keywords = d.keywords.split(',').map(function (k) { return k.trim(); }).filter(Boolean).join(', ');
+        return o;
+      },
+      required: function (s) {
+        var d = s.article || {}, miss = [];
+        if (!d.headline || !d.headline.trim()) miss.push('글 제목');
+        if (!d.author || !d.author.trim()) miss.push('작성자');
+        if (!d.publisher || !d.publisher.trim()) miss.push('발행처');
+        if (!d.datePublished) miss.push('발행일');
+        return miss;
+      }
+    },
+    faq: {
+      tab: '❓ FAQ', schema: 'FAQPage', title: '자주 묻는 질문 (FAQPage)',
+      desc: '페이지에 실제로 보이는 질문·답변을 넣으면 검색 결과에서 펼쳐 보기 형태로 보일 수 있어요.',
+      listKey: 'faq', listLabel: '질문·답변',
+      listFields: [
+        { key: 'q', label: '질문', type: 'text', req: true, ph: '예: 원룸 계약 전 무엇을 확인해야 하나요?' },
+        { key: 'a', label: '답변', type: 'textarea', req: true, ph: '질문에 대한 간결한 답변을 적어 주세요' }
+      ],
+      build: function (s) {
+        var list = (s.faq || []).filter(function (it) { return (it.q || '').trim() && (it.a || '').trim(); });
+        return {
+          '@context': 'https://schema.org', '@type': 'FAQPage',
+          mainEntity: list.map(function (it) {
+            return { '@type': 'Question', 'name': it.q.trim(), 'acceptedAnswer': { '@type': 'Answer', 'text': it.a.trim() } };
+          })
+        };
+      },
+      required: function (s) {
+        var list = (s.faq || []).filter(function (it) { return (it.q || '').trim() && (it.a || '').trim(); });
+        return list.length >= 1 ? [] : ['질문과 답변 1개 이상'];
+      }
+    },
+    product: {
+      tab: '🛒 상품', schema: 'Product', title: '상품 정보 (Product)',
+      desc: '가격·재고·브랜드·별점을 넣어 상품 검색 결과에서 가격·별점이 표시되도록 도와요.',
+      fields: [
+        { key: 'name', label: '상품명', type: 'text', req: true, val: '센메타 자취 필수품 꾸러미' },
+        { key: 'description', label: '상품 설명', type: 'textarea', val: '원룸 입주 첫날 필요한 침구·청소·제습 용품을 한 번에 담은 자취 시작 꾸러미.' },
+        { key: 'image', label: '상품 이미지 URL', type: 'url', ph: 'https://... (권장)' },
+        { key: 'brand', label: '브랜드', type: 'text', val: '센메타' },
+        { key: 'sku', label: '상품 코드 (SKU)', type: 'text', ph: '예: SEN-001', val: 'SEN-001' },
+        { key: 'price', label: '가격 (숫자만)', type: 'number', req: true, val: '29900' },
+        { key: 'currency', label: '통화', type: 'select', options: [['KRW', '원 (KRW)'], ['USD', '달러 (USD)']], val: 'KRW' },
+        { key: 'availability', label: '재고 상태', type: 'select', options: [['InStock', '판매 중 (InStock)'], ['OutOfStock', '품절 (OutOfStock)'], ['PreOrder', '예약 판매 (PreOrder)']], val: 'InStock' },
+        { key: 'condition', label: '상품 상태', type: 'select', options: [['NewCondition', '신품 (NewCondition)'], ['UsedCondition', '중고 (UsedCondition)']], val: 'NewCondition' },
+        { key: 'url', label: '상품 페이지 URL', type: 'url', val: 'https://smartstore.naver.com/senmeta' },
+        { key: 'rating', label: '평균 별점 (선택 · 1~5)', type: 'number', ph: '예: 4.8' },
+        { key: 'reviews', label: '리뷰 수 (선택)', type: 'number', ph: '예: 32' }
+      ],
+      build: function (s) {
+        var d = s.product || {};
+        var o = { '@context': 'https://schema.org', '@type': 'Product', 'name': (d.name || '').trim() };
+        if (d.description && d.description.trim()) o.description = d.description.trim();
+        if (d.image && d.image.trim()) o.image = [d.image.trim()];
+        if (d.sku && d.sku.trim()) o.sku = d.sku.trim();
+        if (d.brand && d.brand.trim()) o.brand = { '@type': 'Brand', 'name': d.brand.trim() };
+        var price = parseFloat(d.price);
+        if (!isNaN(price) && price >= 0) {
+          var offer = { '@type': 'Offer', 'price': String(price), 'priceCurrency': d.currency || 'KRW', 'availability': 'https://schema.org/' + (d.availability || 'InStock'), 'itemCondition': 'https://schema.org/' + (d.condition || 'NewCondition') };
+          if (d.url && d.url.trim()) offer.url = d.url.trim();
+          o.offers = offer;
+        }
+        var rating = parseFloat(d.rating), reviews = parseInt(d.reviews, 10);
+        if (!isNaN(rating) && rating >= 1 && rating <= 5 && reviews >= 1) {
+          o.aggregateRating = { '@type': 'AggregateRating', 'ratingValue': String(rating), 'reviewCount': String(reviews) };
+        }
+        return o;
+      },
+      required: function (s) {
+        var d = s.product || {}, miss = [];
+        if (!d.name || !d.name.trim()) miss.push('상품명');
+        if (d.price == null || d.price === '' || isNaN(parseFloat(d.price))) miss.push('가격');
+        return miss;
+      }
+    },
+    howto: {
+      tab: '🛠 HowTo', schema: 'HowTo', title: '단계별 방법·레시피 (HowTo)',
+      desc: '레시피·사용법·절차처럼 순서가 있는 내용을 단계 카드로 보여 줄 수 있게 해요.',
+      fields: [
+        { key: 'name', label: '제목', type: 'text', req: true, val: '원룸 첫 자취 준비하는 방법' },
+        { key: 'description', label: '설명', type: 'textarea', val: '계약 전 확인부터 입주 첫날까지, 처음 자취를 시작할 때 순서대로 따라 하는 준비 절차입니다.' },
+        { key: 'totalTime', label: '총 소요 시간 (분)', type: 'number', ph: '예: 60', val: '90' },
+        { key: 'image', label: '대표 이미지 URL', type: 'url', ph: 'https://... (선택)' },
+        { key: 'supplies', label: '준비물 (쉼표 구분, 선택)', type: 'text', val: '등기부등본, 신분증, 계약금, 체크리스트' }
+      ],
+      listKey: 'steps', listLabel: '단계',
+      listFields: [
+        { key: 'name', label: '단계 제목', type: 'text', req: true, ph: '예: 등기부등본 확인' },
+        { key: 'text', label: '단계 설명', type: 'textarea', req: true, ph: '이 단계에서 무엇을 어떻게 하는지 적어 주세요' }
+      ],
+      build: function (s) {
+        var d = s.howto || {};
+        var o = { '@context': 'https://schema.org', '@type': 'HowTo', 'name': (d.name || '').trim() };
+        if (d.description && d.description.trim()) o.description = d.description.trim();
+        if (d.image && d.image.trim()) o.image = [d.image.trim()];
+        var mins = parseInt(d.totalTime, 10);
+        if (mins > 0) o.totalTime = 'PT' + (mins >= 60 ? (Math.floor(mins / 60) + 'H' + (mins % 60 ? (mins % 60) + 'M' : '')) : mins + 'M');
+        if (d.supplies && d.supplies.trim()) o.supply = d.supplies.split(',').map(function (x) { return x.trim(); }).filter(Boolean).map(function (x) { return { '@type': 'HowToSupply', 'name': x }; });
+        o.step = (s.steps || []).filter(function (it) { return (it.name || '').trim() || (it.text || '').trim(); }).map(function (it) {
+          var st = { '@type': 'HowToStep' };
+          if ((it.name || '').trim()) st.name = it.name.trim();
+          st.text = (it.text || '').trim();
+          return st;
+        });
+        return o;
+      },
+      required: function (s) {
+        var d = s.howto || {}, miss = [];
+        if (!d.name || !d.name.trim()) miss.push('제목');
+        var steps = (s.steps || []).filter(function (it) { return (it.name || '').trim() && (it.text || '').trim(); });
+        if (steps.length < 1) miss.push('단계 1개 이상');
+        return miss;
+      }
+    },
+    organization: {
+      tab: '🏢 브랜드·블로그', schema: 'Organization', title: '브랜드·블로그 정보 (Organization)',
+      desc: '블로그·브랜드의 이름·주소·로고·SNS를 검색엔진이 이해할 수 있게 정리해요.',
+      fields: [
+        { key: 'name', label: '브랜드·블로그 이름', type: 'text', req: true, val: '생활꿀팁 리뷰노트' },
+        { key: 'url', label: '홈페이지 URL', type: 'url', req: true, val: 'https://daily-life-tips-note.blogspot.com/' },
+        { key: 'logo', label: '로고 이미지 URL', type: 'url', ph: 'https://... (선택)' },
+        { key: 'description', label: '소개', type: 'textarea', val: '생활꿀팁, 리뷰, 레시피, 살림 정보를 매일 정리하는 블로그' },
+        { key: 'sameAs', label: 'SNS·채널 주소 (쉼표 구분, 선택)', type: 'text', val: 'https://smartstore.naver.com/senmeta, https://oruarcade.gumroad.com' }
+      ],
+      build: function (s) {
+        var d = s.organization || {};
+        var o = { '@context': 'https://schema.org', '@type': 'Organization', 'name': (d.name || '').trim(), 'url': (d.url || '').trim() };
+        if (d.logo && d.logo.trim()) o.logo = { '@type': 'ImageObject', 'url': d.logo.trim() };
+        if (d.description && d.description.trim()) o.description = d.description.trim();
+        if (d.sameAs && d.sameAs.trim()) o.sameAs = d.sameAs.split(',').map(function (x) { return x.trim(); }).filter(Boolean);
+        return o;
+      },
+      required: function (s) {
+        var d = s.organization || {}, miss = [];
+        if (!d.name || !d.name.trim()) miss.push('이름');
+        if (!d.url || !d.url.trim()) miss.push('홈페이지 URL');
+        return miss;
+      }
+    }
+  };
+  var TYPE_KEYS = Object.keys(TYPES);
+
+  function isoFromDate(str) {
+    if (!str) return '';
+    if (/^\d{4}-\d{2}-\d{2}$/.test(str)) return str + 'T09:00:00+09:00';
+    return str;
+  }
+
+  /* ── 상태 기본값 ───────────────────────────────────────────────────── */
+  function defaultState() {
+    return {
+      type: 'article',
+      article: {}, product: {}, howto: {}, organization: {},
+      faq: [
+        { q: '원룸 계약 전 무엇을 확인해야 하나요?', a: '등기부등본으로 소유자·근저당·가압류 여부를 확인하고, 건축물대장으로 주거용인지 확인하세요. 계약금은 등기부 소유자와 같은 이름의 계좌로 보내는 것이 안전합니다.' },
+        { q: '확정일자와 전입신고는 언제 해야 하나요?', a: '잔금을 치르고 열쇠를 받은 날 바로 전입신고와 확정일자를 받아야 대항력과 우선변제권을 안정적으로 확보할 수 있습니다.' }
+      ],
+      steps: [
+        { name: '등기부등본 확인', text: '계약 전 열람해서 소유자·근저당·가압류를 확인하고, 계약금은 소유자 명의 계좌로 보냅니다.' },
+        { name: '계약서 특약 작성', text: '기존 하자 수리, 원상복구 범위, 월세·관리비 인상 조건을 계약서 특약란에 적습니다.' },
+        { name: '확정일자·전입신고', text: '잔금일에 전입신고와 확정일자를 받고 계약서·이체 내역을 보관합니다.' }
+      ]
+    };
+  }
+  var saved = A.storeGet(STORE_KEY, null);
+  var state = defaultState();
+  if (saved && typeof saved === 'object') {
+    state.type = TYPES[saved.type] ? saved.type : 'article';
+    ['article', 'product', 'howto', 'organization'].forEach(function (k) {
+      if (saved[k] && typeof saved[k] === 'object') state[k] = Object.assign({}, state[k], saved[k]);
+    });
+    if (Array.isArray(saved.faq) && saved.faq.length) state.faq = saved.faq;
+    if (Array.isArray(saved.steps) && saved.steps.length) state.steps = saved.steps;
+  }
+  /* 각 타입 기본값 + 저장값 채우기 */
+  TYPE_KEYS.forEach(function (k) {
+    var def = TYPES[k];
+    if (def.fields) {
+      (def.fields.forEach ? def.fields : []).forEach(function (f) {
+        if (state[k][f.key] == null) state[k][f.key] = f.val != null ? f.val : '';
+      });
+    }
+  });
+  if (!state.article.headline) state.article.headline = TYPES.article.fields[0].val;
+
+  function save() { A.storeSet(STORE_KEY, state); }
+
+  /* ── 렌더: 타입 탭 ─────────────────────────────────────────────────── */
+  function renderTabs() {
+    $('#typeTabs').innerHTML = TYPE_KEYS.map(function (k) {
+      return '<button class="type-tab" type="button" role="tab" data-type="' + k + '" aria-selected="' + (state.type === k ? 'true' : 'false') + '">' + TYPES[k].tab + '</button>';
+    }).join('');
+    A.$$('[data-type]', $('#typeTabs')).forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.type = btn.getAttribute('data-type');
+        renderTabs();
+        renderForm();
+        renderPreview();
+        save();
+      });
+    });
+  }
+
+  /* ── 렌더: 폼 ──────────────────────────────────────────────────────── */
+  function fieldHTML(def, scope, prefix, val) {
+    var id = prefix + '_' + def.key;
+    var label = def.label + (def.req ? ' <span style="color:var(--red)">*</span>' : '');
+    var input;
+    if (def.type === 'textarea') {
+      input = '<textarea class="textarea" id="' + id + '" data-scope="' + scope + '" data-key="' + def.key + '" placeholder="' + A.esc(def.ph || '') + '">' + A.esc(val || '') + '</textarea>';
+    } else if (def.type === 'select') {
+      input = '<select id="' + id + '" data-scope="' + scope + '" data-key="' + def.key + '">' +
+        (def.options || []).map(function (o) {
+          var value = Array.isArray(o) ? o[0] : o, text = Array.isArray(o) ? o[1] : o;
+          return '<option value="' + A.esc(value) + '"' + (String(val) === String(value) ? ' selected' : '') + '>' + A.esc(text) + '</option>';
+        }).join('') + '</select>';
+    } else {
+      var type = def.type === 'number' ? 'number' : (def.type === 'date' ? 'date' : (def.type === 'url' ? 'url' : 'text'));
+      var extra = def.type === 'number' ? ' inputmode="decimal" step="any"' : '';
+      input = '<div class="input-unit"><input id="' + id + '" type="' + type + '"' + extra + ' data-scope="' + scope + '" data-key="' + def.key + '" value="' + A.esc(val || '') + '" placeholder="' + A.esc(def.ph || '') + '" autocomplete="off" style="text-align:left; font-family:var(--font-body); font-size:15px"></div>';
+    }
+    return '<div class="field"><label class="field-label" for="' + id + '">' + label + '</label>' + input + '</div>';
+  }
+
+  function listItemHTML(listKey, idx, item) {
+    var def = TYPES[state.type];
+    var fields = def.listFields.map(function (lf) {
+      var id = listKey + '_' + idx + '_' + lf.key;
+      var label = lf.label + (lf.req ? ' <span style="color:var(--red)">*</span>' : '');
+      var input = lf.type === 'textarea'
+        ? '<textarea class="textarea" id="' + id + '" data-list="' + listKey + '" data-idx="' + idx + '" data-key="' + lf.key + '" placeholder="' + A.esc(lf.ph || '') + '">' + A.esc(item[lf.key] || '') + '</textarea>'
+        : '<div class="input-unit"><input id="' + id + '" type="text" data-list="' + listKey + '" data-idx="' + idx + '" data-key="' + lf.key + '" value="' + A.esc(item[lf.key] || '') + '" placeholder="' + A.esc(lf.ph || '') + '" autocomplete="off" style="text-align:left; font-family:var(--font-body); font-size:14.5px"></div>';
+      return '<div class="field"><label class="field-label" for="' + id + '">' + label + '</label>' + input + '</div>';
+    }).join('');
+    return '<div class="list-item">' +
+      '<div class="list-item-head"><span>' + A.esc(def.listLabel || '항목') + ' ' + (idx + 1) + '</span>' +
+      '<button type="button" data-remove-list="' + listKey + '" data-remove-idx="' + idx + '">삭제</button></div>' +
+      fields + '</div>';
+  }
+
+  function renderForm() {
+    var def = TYPES[state.type];
+    var html = '<p class="hint" style="margin:0 0 12px">' + A.esc(def.desc) + '</p>';
+    if (def.fields) {
+      def.fields.forEach(function (f) {
+        html += fieldHTML(f, state.type, state.type, state[state.type][f.key]);
+      });
+    }
+    if (def.listKey) {
+      var list = state[def.listKey] || [];
+      html += '<div class="list-editor" data-list-editor="' + def.listKey + '">';
+      list.forEach(function (item, idx) { html += listItemHTML(def.listKey, idx, item); });
+      html += '</div>';
+      html += '<button class="btn btn-soft" type="button" id="addListItemBtn" data-add-list="' + def.listKey + '" style="width:100%; min-height:46px; font-size:13.5px">＋ ' + A.esc(def.listLabel || '항목') + ' 추가</button>';
+    }
+    $('#formHost').innerHTML = html;
+  }
+
+  /* ── 폼 이벤트 (위임) ──────────────────────────────────────────────── */
+  $('#formHost').addEventListener('input', function (ev) {
+    var t = ev.target;
+    if (t.hasAttribute('data-list')) {
+      var lk = t.getAttribute('data-list');
+      var idx = parseInt(t.getAttribute('data-idx'), 10);
+      var key = t.getAttribute('data-key');
+      if (state[lk] && state[lk][idx]) state[lk][idx][key] = t.value;
+    } else if (t.hasAttribute('data-scope')) {
+      var scope = t.getAttribute('data-scope');
+      var k = t.getAttribute('data-key');
+      state[scope][k] = t.value;
+    } else return;
+    renderPreview();
+    save();
+  });
+  $('#formHost').addEventListener('change', function (ev) {
+    var t = ev.target;
+    if (t.hasAttribute('data-list') || t.hasAttribute('data-scope')) {
+      if (t.hasAttribute('data-list')) {
+        var lk = t.getAttribute('data-list');
+        var idx = parseInt(t.getAttribute('data-idx'), 10);
+        if (state[lk] && state[lk][idx]) state[lk][idx][t.getAttribute('data-key')] = t.value;
+      } else {
+        state[t.getAttribute('data-scope')][t.getAttribute('data-key')] = t.value;
+      }
+      renderPreview();
+      save();
+    }
+  });
+  $('#formHost').addEventListener('click', function (ev) {
+    var addBtn = ev.target.closest('[data-add-list]');
+    if (addBtn) {
+      var lk = addBtn.getAttribute('data-add-list');
+      var empty = {};
+      TYPES[state.type].listFields.forEach(function (lf) { empty[lf.key] = ''; });
+      state[lk].push(empty);
+      renderForm();
+      renderPreview();
+      save();
+      var items = A.$$('.list-item');
+      if (items.length) { var last = items[items.length - 1]; last.scrollIntoView({ behavior: 'smooth', block: 'center' }); var firstInput = $('input,textarea', last); if (firstInput) firstInput.focus(); }
+      return;
+    }
+    var delBtn = ev.target.closest('[data-remove-list]');
+    if (delBtn) {
+      var lk2 = delBtn.getAttribute('data-remove-list');
+      var idx2 = parseInt(delBtn.getAttribute('data-remove-idx'), 10);
+      state[lk2].splice(idx2, 1);
+      renderForm();
+      renderPreview();
+      save();
+    }
+  });
+
+  /* ── JSON-LD 생성 & 미리보기 ───────────────────────────────────────── */
+  var currentJson = '';
+  function renderPreview() {
+    var def = TYPES[state.type];
+    var miss = def.required(state);
+    var msg = $('#validMsg');
+    var pre = $('#jsonPreview');
+    if (miss.length) {
+      msg.className = 'valid-msg is-err';
+      msg.textContent = '⚠️ 필수 입력: ' + miss.join(', ');
+      pre.textContent = '// 필수 항목을 입력하면 여기에 JSON-LD가 표시돼요.\n// 필수: ' + miss.join(', ');
+      currentJson = '';
+      updateCopyBtns(false);
+      return;
+    }
+    var obj = def.build(state);
+    var json = JSON.stringify(obj, null, 2);
+    currentJson = json;
+    msg.className = 'valid-msg is-ok';
+    msg.textContent = '✅ @type ' + obj['@type'] + ' · 유효한 JSON-LD';
+    pre.innerHTML = window.SeoTools ? window.SeoTools.highlightJSON(json) : A.esc(json);
+    updateCopyBtns(true);
+    renderShare(obj['@type']);
+  }
+  function updateCopyBtns(enabled) {
+    $('#copyJsonBtn').disabled = !enabled;
+    $('#copyScriptBtn').disabled = !enabled;
+    $('#copyJsonBtn').style.opacity = enabled ? '1' : '.45';
+    $('#copyScriptBtn').style.opacity = enabled ? '1' : '.45';
+  }
+  var lastShareType = '';
+  function renderShare(type) {
+    if (type === lastShareType) return;
+    lastShareType = type;
+    A.buildShareRow($('#shareRow'), { text: '🧩 ' + type + ' JSON-LD 구조화 데이터, 이 생성기로 30초 만에 만들었어요!', url: A.pageUrl() });
+  }
+
+  function copyOut(text, okMsg) {
+    if (!text) { A.toast('먼저 필수 항목을 입력해 주세요'); return; }
+    A.copyText(text).then(function (ok) {
+      A.toast(ok ? okMsg : '복사가 안 되면 미리보기 영역을 길게 눌러 복사해 주세요');
+    });
+  }
+  $('#copyJsonBtn').addEventListener('click', function () { copyOut(currentJson, 'JSON-LD를 복사했어요! 📋'); });
+  $('#copyScriptBtn').addEventListener('click', function () {
+    if (!currentJson) { A.toast('먼저 필수 항목을 입력해 주세요'); return; }
+    var snippet = '<scr' + 'ipt type="application/ld+json">\n' + currentJson + '\n<\/script>';
+    copyOut(snippet, '<script> 태그째 복사했어요! 글 HTML에 붙여 넣으세요');
+  });
+
+  renderTabs();
+  renderForm();
+  renderPreview();
+  updateCopyBtns(!!currentJson);
+})();
+</script>
+</body>
+</html>

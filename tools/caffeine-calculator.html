@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>카페인 반감기 계산기 — 커피 마신 시간별 잔존량·취침 시각 수면 위생 | 오루 아케이드</title>
+<meta name="description" content="아메리카노·콜드브루·에너지드링크에 든 카페인이 취침 시각에 몇 mg 남는지, 언제 50mg 아래로 빠지는지 반감기(3~7시간)로 바로 계산해 주세요. 카페인 반감기 계산기 + 수면 위생 체크리스트 무료.">
+<meta name="keywords" content="카페인 반감기 계산기, 카페인 계산기, 커피 카페인 잔존, 수면 위생 체크리스트, 아메리카노 카페인, 콜드브루 카페인, 취침 전 카페인, 카페인 400mg, 수면 방해 커피, 카페인 분해 시간">
+<meta property="og:type" content="website">
+<meta property="og:title" content="카페인 반감기 계산기 — 취침 시각에 남는 카페인은?">
+<meta property="og:description" content="커피·차·에너지드링크를 마신 시각을 넣으면 취침 시각 잔존 카페인과 50mg 아래로 떨어지는 시각을 계산!">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/caffeine-calculator.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="카페인 반감기 계산기 — 취침 시각 잔존량 확인">
+<meta name="twitter:description" content="아메리카노 150mg이 밤 11시에 몇 mg 남을까? 반감기로 계산 + 수면 위생 체크리스트">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/caffeine-calculator.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .drink-row{display:grid; grid-template-columns:1.5fr .7fr .9fr auto; gap:8px; align-items:end; margin-bottom:10px}
+  .drink-row .field{margin-bottom:0}
+  .drink-row .input-unit input{font-size:15px; text-align:center}
+  .drink-row select{font-size:13.5px; padding-left:11px}
+  .drink-remove{
+    width:44px; height:52px; border-radius:13px; border:1.5px solid rgba(255,84,112,.5); background:rgba(255,84,112,.1);
+    color:#ffb8c8; font-size:16px; font-weight:900; cursor:pointer;
+  }
+  .drink-remove:hover{background:rgba(255,84,112,.22)}
+  @media (max-width:560px){
+    .drink-row{grid-template-columns:1fr 1fr; gap:8px; padding:10px; border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.02); margin-bottom:10px}
+    .drink-row .f-drink{grid-column:1 / -1}
+    .drink-row .drink-remove{width:100%; grid-column:1 / -1; height:42px}
+    .drink-row label.f-label{display:block}
+  }
+  .timeline{margin-top:10px; border:1px solid var(--line); border-radius:16px; background:rgba(4,7,18,.4); padding:8px 12px; max-height:360px; overflow:auto}
+  .tl-row{display:grid; grid-template-columns:58px 1fr 68px; gap:8px; align-items:center; padding:5px 0; font-size:12px}
+  .tl-time{font-family:var(--font-mono); font-weight:800; color:var(--ink-dim); white-space:nowrap}
+  .tl-track{height:12px; border-radius:999px; background:rgba(255,255,255,.07); overflow:hidden}
+  .tl-fill{height:100%; border-radius:999px; background:linear-gradient(90deg, #35e0ff, #8dff5c)}
+  .tl-fill.is-warn{background:linear-gradient(90deg, #ffb547, #ffd84d)}
+  .tl-fill.is-bad{background:linear-gradient(90deg, #ff5470, #ff9f43)}
+  .tl-mg{font-family:var(--font-mono); font-weight:800; text-align:right; color:var(--ink); white-space:nowrap}
+  .tl-row.is-bed{background:rgba(255,77,157,.12); border-radius:8px; padding-inline:6px; margin-inline:-6px}
+  .tl-row.is-bed .tl-time{color:#ff9fd0}
+  .tl-row.is-drink .tl-time{color:var(--yellow)}
+  .threshold-wrap{display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 0}
+  .threshold{flex:1 1 150px; padding:11px 12px; border-radius:13px; border:1px solid var(--line); background:rgba(255,255,255,.035)}
+  .threshold span{display:block; font-size:11.5px; font-weight:700; color:var(--ink-faint)}
+  .threshold b{display:block; margin-top:2px; font-family:var(--font-mono); font-size:18px; color:var(--ink)}
+  .sleep-check{margin-top:14px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "카페인 반감기 계산기 & 수면 위생 체크리스트",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/caffeine-calculator.html",
+  "description": "커피·차·에너지드링크를 마신 시각과 양, 반감기를 입력하면 취침 시각에 남는 카페인 양과 50mg 아래로 떨어지는 시각을 계산하는 무료 도구.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "카페인 반감기는 몇 시간인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "건강한 성인 기준 카페인 반감기는 보통 4~6시간(평균 약 5시간)입니다. 흡연자는 더 빨리(약 3~4시간), 임신부·경구피임약 복용자·간 상태에 따라 더 느리게(7시간 이상) 대사될 수 있어요. 이 계산기는 3~7시간 중 선택할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "아메리카노 한 잔의 카페인은 몇 mg인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "브랜드와 원두·추출 방식에 따라 다르지만 아메리카노 1잔(약 355ml)은 대략 120~200mg, 카페라떼 1잔은 약 120mg, 콜드브루 1잔은 약 150~250mg 수준입니다. 녹차는 약 30mg, 홍차는 약 45mg, 콜라 355ml는 약 35mg 정도예요. 정확한 양은 제품 표시를 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "잠들기 몇 시간 전까지 커피를 마셔도 될까요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "성인 기준 하루 카페인 400mg 이하를 권장하며, 수면의 질을 위해 취침 전 6~8시간 이후에는 카페인을 피하는 것이 좋습니다. 이 계산기에서 취침 시각에 남는 카페인이 50mg을 넘으면 잠들기 어렵거나 깊은 잠이 줄 수 있으니 디카페인 음료나 시간대 조정을 권합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과가 사람마다 다른 이유는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "카페인 대사 속도는 유전적 요인(CYP1A2), 흡연, 임신, 약물 복용, 수면 부족 등에 따라 크게 달라집니다. 이 계산기는 일반 성인의 평균 반감기를 이용한 참고용 추정치이므로, 실제 민감도는 자신의 수면 기록으로 조정해 보세요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">계산기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">LIFE TOOL · 수면</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">CAFFEINE HALF-LIFE · SLEEP</p>
+    <h1>카페인 반감기<br><span class="hl">수면 위생 계산기</span></h1>
+    <p class="lead">오후 2시에 마신 아메리카노 한 잔, 밤 11시 취침 때 얼마나 남아 있을까요? 마신 시각과 음료 종류를 넣으면 <strong>취침 시각 잔존 카페인</strong>과 <strong>50mg 아래로 빠지는 시각</strong>을 바로 계산해 드려요.</p>
+    <ul class="chips">
+      <li>☕ 커피·차·에너지드링크 11종</li>
+      <li>⏱ 반감기 3~7시간 조절</li>
+      <li>🌙 수면 위생 체크리스트</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="calcPanel" aria-labelledby="calcTitle">
+    <div class="panel-head">
+      <h2 id="calcTitle">마신 카페인 입력</h2>
+      <span class="panel-tag">자동 계산</span>
+    </div>
+
+    <div id="drinkHost"></div>
+    <button class="btn btn-soft" type="button" id="addDrinkBtn" style="width:100%; min-height:46px; font-size:13.5px">＋ 다른 음료 추가</button>
+
+    <div class="input-row2" style="margin-top:16px">
+      <div class="field" style="margin-bottom:0">
+        <label class="field-label" for="bedtime">목표 취침 시각 <small>기본 23:30</small></label>
+        <div class="input-unit">
+          <input id="bedtime" type="time" value="23:30" aria-describedby="bedHint">
+        </div>
+        <p class="hint" id="bedHint">마신 시각보다 이르면 다음 날 취침으로 계산해요</p>
+      </div>
+      <div class="field" style="margin-bottom:0">
+        <label class="field-label" for="halfLife">카페인 반감기 <small>개인차 있어요</small></label>
+        <select id="halfLife" aria-describedby="hlHint">
+          <option value="3">3시간 · 매우 빠름 (흡연 등)</option>
+          <option value="4">4시간 · 빠름</option>
+          <option value="5" selected>5시간 · 평균 (건강한 성인)</option>
+          <option value="6">6시간 · 느림</option>
+          <option value="7">7시간 · 매우 느림 (임신·약물 등)</option>
+        </select>
+        <p class="hint" id="hlHint">카페인 양이 절반으로 줄어드는 데 걸리는 시간</p>
+      </div>
+    </div>
+    <p class="hint" style="text-align:center; margin-top:12px">입력하는 즉시 결과가 새로 계산돼요. 입력값은 이 브라우저에만 저장됩니다.</p>
+  </section>
+
+  <!-- ── 결과 ──────────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultLabel">
+    <div class="result-top">
+      <span class="result-badge" id="resultLabel">취침 시각 잔존 카페인</span>
+    </div>
+    <div class="result-amount"><span id="atBed">0</span><small>mg</small></div>
+    <p class="result-sub" id="resultMsg"></p>
+    <div id="warnArea"></div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">총 섭취 카페인</span><span class="v" id="totalIntake">0<small>mg</small></span></div>
+      <div class="stat-card"><span class="k">취침 시 잔존 비율</span><span class="v" id="remainPct">0<small>%</small></span></div>
+      <div class="stat-card"><span class="k">수면 영향 줄어드는 시각 (≤50mg)</span><span class="v" id="t50">–</span></div>
+      <div class="stat-card"><span class="k">거의 다 빠지는 시각 (≤10mg)</span><span class="v" id="t10">–</span></div>
+    </div>
+
+    <div class="threshold-wrap">
+      <div class="threshold"><span>☕ 마지막 음료</span><b id="lastDrinkTxt">–</b></div>
+      <div class="threshold"><span>🌙 목표 취침</span><b id="bedTxt">–</b></div>
+      <div class="threshold"><span>⏳ 경과 시간</span><b id="elapsedTxt">–</b></div>
+    </div>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:900">시간대별 카페인 잔존량</h3>
+    <p class="hint" style="margin-top:0">☕ 표시는 음료를 마신 시각, 분홍색 줄은 취침 시각이에요.</p>
+    <div class="timeline" id="timeline" aria-label="시간대별 카페인 잔존량 그래프"></div>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:800; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 수면 위생 체크리스트 ──────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="hygieneTitle">
+    <div class="panel-head">
+      <h2 id="hygieneTitle">수면 위생 체크리스트</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+    <p class="hint" style="margin-top:0">오늘 밤 실천할 수 있는 수면 습관이에요. 체크하면 이 기기에 저장돼요.</p>
+    <ul class="check-list sleep-check" id="sleepList">
+      <li><label class="check-row"><input type="checkbox" data-sleep="s1"><span class="check-text">기상 시간을 매일 비슷하게 유지했어요<span class="check-tip">주말에도 ±1시간 이내가 좋아요</span></span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-sleep="s2"><span class="check-text">취침 8시간 전부터는 카페인을 피했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-sleep="s3"><span class="check-text">취침 1시간 전 스마트폰·화면을 줄였어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-sleep="s4"><span class="check-text">침실을 어둡고 시원하게(18~20℃) 맞췄어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-sleep="s5"><span class="check-text">낮잠은 20분 이내로 짧게 잤어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-sleep="s6"><span class="check-text">오후 늦게 알코올·야식을 먹지 않았어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-sleep="s7"><span class="check-text">낮에 햇빛을 보고 가볍게 움직였어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-sleep="s8"><span class="check-text">잠자리에서 걱정거리를 메모하고 내려놓았어요</span></label></li>
+    </ul>
+    <p class="hint" id="sleepCount" style="margin-top:10px; text-align:right">0 / 8 실천</p>
+  </section>
+
+  <!-- ── 추천템 슬롯 ────────────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">잘 자고 싶을 때 찾는 아이템</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="caffeine_decaf" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>디카페인 커피 · 스틱</strong>
+        <span class="reco-desc">오후에도 부담 없는 디카페인 원두·믹스</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="caffeine_mask" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>3D 암막 수면 안대</strong>
+        <span class="reco-desc">빛을 차단해 깊은 잠을 돕는 착붙 수면 안대</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="caffeine_earplug" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>수면 귀마개 · 소음 차단</strong>
+        <span class="reco-desc">옆집 소리·도로 소음이 신경 쓰일 때</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="caffeine_curtain" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>암막 커튼 · 아침 햇빛 차단</strong>
+        <span class="reco-desc">해가 일찍 들어와 깨는 방을 위한 암막커튼</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="caffeine" data-coupang-title="수면 위생 추천템" data-coupang-subtitle="디카페인·안대·귀마개 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="수면·건강 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">카페인 반감기, 이렇게 계산했어요</h2>
+    <p>카페인은 간에서 분해되며 일정한 속도로 몸에서 빠져나가요. 체내 카페인 양은 <strong>남은 양 = 처음 양 × (1/2)<sup>(경과 시간 ÷ 반감기)</sup></strong> 공식으로 줄어듭니다. 반감기 5시간이면 5시간 뒤 절반, 10시간 뒤 4분의 1, 15시간 뒤 8분의 1로 줄어요.</p>
+    <div class="breakdown">
+      <div class="bd-row"><span class="k">아메리카노 1잔 (355ml)</span><span class="v">약 150mg</span></div>
+      <div class="bd-row"><span class="k">카페라떼 1잔</span><span class="v">약 120mg</span></div>
+      <div class="bd-row"><span class="k">콜드브루 1잔</span><span class="v">약 200mg</span></div>
+      <div class="bd-row"><span class="k">에너지드링크 1캔</span><span class="v">약 160mg</span></div>
+      <div class="bd-row"><span class="k">녹차 / 홍차 1잔</span><span class="v">약 30 / 45mg</span></div>
+      <div class="bd-row total"><span class="k">성인 1일 권장 상한</span><span class="v">400mg 이하</span></div>
+    </div>
+    <ul style="margin-top:12px">
+      <li><strong>취침 시각 기준으로 계산:</strong> 마신 시각이 취침 시각보다 늦으면 다음 날 취침으로 계산해요.</li>
+      <li><strong>50mg 기준:</strong> 잠들기 어려워지는 사람들이 많은 수준으로, 이 아래로 떨어지면 수면에 미치는 영향이 줄어든다고 볼 수 있어요.</li>
+      <li><strong>개인차가 커요:</strong> 흡연은 대사를 빠르게, 임신·경구피임약·간 질환은 느리게 만들 수 있어요. 반감기 옵션을 내 몸에 맞게 조절해 보세요.</li>
+      <li><strong>카페인에 예민하다면:</strong> 오후 1~2시 이후에는 디카페인으로 바꾸는 것이 가장 확실한 방법이에요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>카페인 반감기는 몇 시간인가요?</summary>
+        <p>건강한 성인 기준 반감기는 보통 4~6시간(평균 약 5시간)입니다. 흡연자는 더 빨리(약 3~4시간), 임신부·경구피임약 복용자·간 상태에 따라 더 느리게(7시간 이상) 대사될 수 있어요. 이 계산기는 3~7시간 중 선택할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>아메리카노 한 잔의 카페인은 몇 mg인가요?</summary>
+        <p>브랜드와 원두·추출 방식에 따라 다르지만 아메리카노 1잔(약 355ml)은 대략 120~200mg, 카페라떼 1잔은 약 120mg, 콜드브루 1잔은 약 150~250mg 수준입니다. 녹차는 약 30mg, 홍차는 약 45mg, 콜라 355ml는 약 35mg 정도예요. 정확한 양은 제품 표시를 확인하세요.</p>
+      </details>
+      <details>
+        <summary>잠들기 몇 시간 전까지 커피를 마셔도 될까요?</summary>
+        <p>성인 기준 하루 카페인 400mg 이하를 권장하며, 수면의 질을 위해 취침 전 6~8시간 이후에는 카페인을 피하는 것이 좋습니다. 이 계산기에서 취침 시각에 남는 카페인이 50mg을 넘으면 잠들기 어렵거나 깊은 잠이 줄 수 있으니 디카페인 음료나 시간대 조정을 권합니다.</p>
+      </details>
+      <details>
+        <summary>계산 결과가 사람마다 다른 이유는 무엇인가요?</summary>
+        <p>카페인 대사 속도는 유전적 요인(CYP1A2), 흡연, 임신, 약물 복용, 수면 부족 등에 따라 크게 달라집니다. 이 계산기는 일반 성인의 평균 반감기를 이용한 참고용 추정치이므로, 실제 민감도는 자신의 수면 기록으로 조정해 보세요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 계산기는 일반 성인의 카페인 반감기를 이용한 참고용 추정 도구이며 의학적 진단·치료 조언이 아닙니다. 수면 문제가 3개월 이상 이어지거나 일상생활에 지장이 있다면 의료 전문가와 상담하세요. 카페인 함량은 제품·브랜드·추출 방식에 따라 다를 수 있습니다.<br>
+    참고: 식품의약품안전처 카페인 일일섭취량 안내, FDA "Spilling the Beans: How Much Caffeine Is Too Much?"</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>LIFE TOOL · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./studio-checklist.html">자취 체크리스트</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_caffeine_calc_v1';
+  var SLEEP_KEY = 'oroo_sleep_hygiene_v1';
+
+  var DRINKS = [
+    { id: 'americano', name: '아메리카노 1잔 (355ml)', mg: 150 },
+    { id: 'latte', name: '카페라떼 1잔 (355ml)', mg: 120 },
+    { id: 'coldbrew', name: '콜드브루 1잔 (355ml)', mg: 200 },
+    { id: 'cappuccino', name: '카푸치노 1잔', mg: 120 },
+    { id: 'vanilla', name: '바닐라라떼 1잔', mg: 150 },
+    { id: 'energy', name: '에너지드링크 1캔', mg: 160 },
+    { id: 'greentea', name: '녹차 1잔', mg: 30 },
+    { id: 'blacktea', name: '홍차·밀크티 1잔', mg: 45 },
+    { id: 'cola', name: '콜라 1캔 (355ml)', mg: 35 },
+    { id: 'choco', name: '다크초콜릿 30g', mg: 20 },
+    { id: 'decaf', name: '디카페인 커피 1잔', mg: 10 },
+    { id: 'custom', name: '직접 입력 (mg)', mg: 0 }
+  ];
+
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var drinks = Array.isArray(saved.drinks) && saved.drinks.length ? saved.drinks : [{ type: 'americano', qty: 1, time: '14:00', customMg: 100 }];
+  var bedtime = saved.bedtime || '23:30';
+  var halfLife = parseFloat(saved.halfLife) || 5;
+
+  var host = $('#drinkHost');
+  $('#bedtime').value = bedtime;
+  $('#halfLife').value = String(halfLife);
+
+  function optionsHTML(sel) {
+    return DRINKS.map(function (d) {
+      return '<option value="' + d.id + '"' + (d.id === sel ? ' selected' : '') + '>' + A.esc(d.name) + (d.mg ? ' · ' + d.mg + 'mg' : '') + '</option>';
+    }).join('');
+  }
+
+  function renderDrinks() {
+    var html = '';
+    drinks.forEach(function (d, i) {
+      var isCustom = d.type === 'custom';
+      html += '<div class="drink-row" data-row="' + i + '">' +
+        '<div class="field f-drink">' +
+          '<label class="field-label" for="drink' + i + '">음료 ' + (i + 1) + '</label>' +
+          '<select id="drink' + i + '" data-k="type">' + optionsHTML(d.type) + '</select>' +
+        '</div>' +
+        '<div class="field">' +
+          '<label class="field-label" for="qty' + i + '">잔 수</label>' +
+          '<div class="input-unit"><input id="qty' + i + '" data-k="qty" type="number" inputmode="numeric" min="0.5" max="10" step="0.5" value="' + (d.qty || 1) + '"><span class="unit">잔</span></div>' +
+        '</div>' +
+        '<div class="field">' +
+          '<label class="field-label" for="time' + i + '">마신 시각</label>' +
+          '<div class="input-unit"><input id="time' + i + '" data-k="time" type="time" value="' + A.esc(d.time || '14:00') + '"></div>' +
+        '</div>' +
+        (drinks.length > 1
+          ? '<button class="drink-remove" type="button" data-remove="' + i + '" aria-label="음료 ' + (i + 1) + ' 삭제">✕</button>'
+          : '<span hidden></span>') +
+        (isCustom
+          ? '<div class="field" style="grid-column:1 / -1; margin:0 0 6px"><label class="field-label" for="custom' + i + '">1잔당 카페인 함량</label><div class="input-unit"><input id="custom' + i + '" data-k="customMg" type="number" inputmode="numeric" min="0" max="2000" step="5" value="' + (d.customMg || 100) + '"><span class="unit">mg</span></div></div>'
+          : '') +
+      '</div>';
+    });
+    host.innerHTML = html;
+  }
+
+  function syncFromDOM() {
+    A.$$('.drink-row', host).forEach(function (row, i) {
+      var d = drinks[i];
+      if (!d) return;
+      var typeEl = $('[data-k="type"]', row);
+      var qtyEl = $('[data-k="qty"]', row);
+      var timeEl = $('[data-k="time"]', row);
+      var customEl = $('[data-k="customMg"]', row);
+      d.type = typeEl ? typeEl.value : d.type;
+      d.qty = qtyEl ? Math.max(0.5, parseFloat(qtyEl.value) || 1) : d.qty;
+      d.time = timeEl ? (timeEl.value || d.time) : d.time;
+      if (customEl) d.customMg = Math.max(0, parseFloat(customEl.value) || 0);
+    });
+  }
+
+  host.addEventListener('change', function (ev) {
+    var t = ev.target;
+    if (t && t.getAttribute('data-k') === 'type') {
+      syncFromDOM();
+      renderDrinks();
+    }
+    calc();
+  });
+  host.addEventListener('input', function () { syncFromDOM(); calc(); });
+  host.addEventListener('click', function (ev) {
+    var btn = ev.target.closest('[data-remove]');
+    if (!btn) return;
+    var idx = parseInt(btn.getAttribute('data-remove'), 10);
+    syncFromDOM();
+    drinks.splice(idx, 1);
+    renderDrinks();
+    calc();
+  });
+  $('#addDrinkBtn').addEventListener('click', function () {
+    syncFromDOM();
+    if (drinks.length >= 6) { A.toast('음료는 최대 6개까지 추가할 수 있어요'); return; }
+    drinks.push({ type: 'latte', qty: 1, time: '10:00', customMg: 100 });
+    renderDrinks();
+    calc();
+  });
+  $('#bedtime').addEventListener('input', function () { bedtime = this.value || '23:30'; calc(); });
+  $('#halfLife').addEventListener('change', function () { halfLife = parseFloat(this.value) || 5; calc(); });
+
+  /* ── 시간 계산 유틸 ─────────────────────────────────────────────────── */
+  function toMin(t) {
+    var p = String(t || '00:00').split(':');
+    return (parseInt(p[0], 10) || 0) * 60 + (parseInt(p[1], 10) || 0);
+  }
+  function fmtClock(mins) {
+    var m = ((Math.round(mins) % 1440) + 1440) % 1440;
+    var h = Math.floor(m / 60), mm = m % 60;
+    var ap = h < 12 ? '오전' : '오후';
+    var h12 = h % 12; if (h12 === 0) h12 = 12;
+    return ap + ' ' + h12 + ':' + (mm < 10 ? '0' : '') + mm;
+  }
+  function fmtHM(mins) {
+    var m = ((Math.round(mins) % 1440) + 1440) % 1440;
+    var h = Math.floor(m / 60), mm = m % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (mm < 10 ? '0' : '') + mm;
+  }
+  function fmtDur(mins) {
+    if (mins < 0) mins += 1440;
+    var h = Math.floor(mins / 60), m = Math.round(mins % 60);
+    return (h ? h + '시간 ' : '') + m + '분';
+  }
+
+  function drinkMg(d) {
+    var def = DRINKS.filter(function (x) { return x.id === d.type; })[0] || DRINKS[0];
+    var per = d.type === 'custom' ? (parseFloat(d.customMg) || 0) : def.mg;
+    return per * (parseFloat(d.qty) || 1);
+  }
+
+  var lastShareSig = '';
+  function calc() {
+    syncFromDOM();
+    A.storeSet(STORE_KEY, { drinks: drinks, bedtime: bedtime, halfLife: halfLife });
+
+    var bedMin = toMin(bedtime);
+    var total = 0;
+    var valid = [];
+    drinks.forEach(function (d) {
+      var mg = drinkMg(d);
+      if (mg > 0) { total += mg; valid.push({ tMin: toMin(d.time), mg: mg }); }
+    });
+
+    var events = [], atBed = 0, t50 = null, t10 = null, lastTime = null, maxElapsed = 0;
+    var earliest = 0, bedOff = 0, maxOff = 0, levelAt = function () { return 0; }, off50 = null, drinkMarks = {};
+
+    if (valid.length) {
+      earliest = Math.min.apply(null, valid.map(function (e) { return e.tMin; }));
+      valid.forEach(function (e) {
+        events.push({ off: (e.tMin - earliest + 1440) % 1440, mg: e.mg, tMin: e.tMin });
+      });
+      events.sort(function (a, b) { return a.off - b.off; });
+      maxOff = events[events.length - 1].off;
+      bedOff = (bedMin - earliest + 1440) % 1440;
+      if (bedOff === 0) bedOff = 1440;
+      if (bedOff < maxOff) bedOff += 1440;
+
+      levelAt = function (tau) {
+        var sum = 0;
+        events.forEach(function (e) {
+          if (tau < e.off) return;
+          sum += e.mg * Math.pow(0.5, (tau - e.off) / 60 / halfLife);
+        });
+        return sum;
+      };
+      atBed = levelAt(bedOff);
+
+      var findBelow = function (th) {
+        if (levelAt(maxOff) <= th) return maxOff;
+        for (var tau = maxOff + 1; tau <= 60 * 48; tau++) {
+          if (levelAt(tau) <= th) return tau;
+        }
+        return null;
+      };
+      off50 = findBelow(50);
+      var off10 = findBelow(10);
+      t50 = off50 == null ? null : earliest + off50;
+      t10 = off10 == null ? null : earliest + off10;
+      lastTime = earliest + maxOff;
+      maxElapsed = bedOff - maxOff;
+      events.forEach(function (e) { drinkMarks[Math.floor(e.off / 60) * 60] = true; });
+    }
+
+    /* ── 결과 표시 ─────────────────────────────────────────────────── */
+    $('#atBed').textContent = Math.round(atBed);
+    var msg = '', cls = '';
+    if (!events.length) {
+      msg = '음료와 잔 수, 마신 시각을 입력하면 취침 시각에 남는 카페인을 계산해 드려요.';
+      cls = '';
+    } else if (atBed < 30) {
+      msg = '취침 시각에 남는 카페인이 ' + Math.round(atBed) + 'mg으로 적어요. 수면에 미치는 영향이 크지 않을 거예요.';
+      cls = 'is-good';
+    } else if (atBed < 80) {
+      msg = '취침 시각에 ' + Math.round(atBed) + 'mg이 남아요. 카페인에 민감하다면 잠들기 어려울 수 있으니 주의하세요.';
+      cls = 'is-warn';
+    } else {
+      msg = '취침 시각에 ' + Math.round(atBed) + 'mg이 남아요! 수면에 방해될 가능성이 높아요. 오후 카페인은 줄이거나 디카페인으로 바꿔 보세요.';
+      cls = 'is-bad';
+    }
+    $('#resultMsg').textContent = msg;
+
+    var warnHtml = '';
+    if (total > 400) {
+      warnHtml += '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>하루 카페인 ' + Math.round(total) + 'mg — 성인 권장 상한 400mg을 넘었어요.</b> 두근거림·불면·위장 불편이 생길 수 있으니 섭취량을 나눠 줄여 보세요.</span></div>';
+    } else if (total > 300) {
+      warnHtml += '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>하루 카페인 ' + Math.round(total) + 'mg.</b> 성인 권장 상한(400mg)에 가까워요. 오후에는 디카페인으로 바꾸는 걸 추천해요.</span></div>';
+    } else if (total > 0) {
+      warnHtml += '<div class="ok-box"><span aria-hidden="true">✅</span><span><b>하루 카페인 ' + Math.round(total) + 'mg — 성인 권장 상한 400mg 이하예요.</b></span></div>';
+    }
+    $('#warnArea').innerHTML = warnHtml;
+
+    $('#totalIntake').innerHTML = Math.round(total) + '<small>mg</small>';
+    $('#remainPct').innerHTML = (total > 0 ? Math.round(atBed / total * 100) : 0) + '<small>%</small>';
+    $('#t50').textContent = t50 == null ? '–' : fmtClock(t50);
+    $('#t10').textContent = t10 == null ? '–' : fmtClock(t10);
+    $('#lastDrinkTxt').textContent = lastTime == null ? '–' : fmtClock(lastTime);
+    $('#bedTxt').textContent = fmtClock(bedMin);
+    $('#elapsedTxt').textContent = valid.length ? fmtDur(maxElapsed) + ' 경과' : '–';
+
+    /* ── 타임라인 ──────────────────────────────────────────────────── */
+    var tl = $('#timeline');
+    if (!valid.length) {
+      tl.innerHTML = '<p class="hint" style="margin:8px 0">음료를 입력하면 시간대별 그래프가 표시돼요.</p>';
+    } else {
+      var endTau = Math.max(bedOff + 60, off50 != null ? off50 + 60 : bedOff + 120, 12 * 60);
+      endTau = Math.min(endTau, 36 * 60);
+      var rows = '';
+      var peak = Math.max(total, 1);
+      for (var t = 0; t <= endTau; t += 60) {
+        var lvl = levelAt(t);
+        var abs = (earliest + t) % 1440;
+        var isBed = bedOff >= t && bedOff < t + 60;
+        var isDrink = !!drinkMarks[t];
+        var pctW = Math.min(100, lvl / peak * 100);
+        var fcls = lvl >= 80 ? ' is-bad' : (lvl >= 30 ? ' is-warn' : '');
+        var rowCls = 'tl-row' + (isBed ? ' is-bed' : '') + (isDrink ? ' is-drink' : '');
+        var mark = isDrink ? '☕ ' : (isBed ? '🌙 ' : '');
+        rows += '<div class="' + rowCls + '">' +
+          '<span class="tl-time">' + mark + fmtHM(abs) + '</span>' +
+          '<span class="tl-track"><span class="tl-fill' + fcls + '" style="width:' + pctW.toFixed(1) + '%"></span></span>' +
+          '<span class="tl-mg">' + Math.round(lvl) + 'mg</span>' +
+        '</div>';
+      }
+      tl.innerHTML = rows;
+    }
+
+    /* ── 공유 문구 ─────────────────────────────────────────────────── */
+    var sig = Math.round(atBed) + '|' + Math.round(total) + '|' + bedtime + '|' + halfLife;
+    if (sig !== lastShareSig) {
+      lastShareSig = sig;
+      var text = valid.length
+        ? '☕ 취침 ' + fmtClock(bedMin) + ' 기준 남는 카페인 ' + Math.round(atBed) + 'mg! (총 ' + Math.round(total) + 'mg 섭취 · 50mg 아래로 ' + (t50 == null ? '–' : fmtClock(t50)) + ')'
+        : '☕ 카페인 반감기 계산기로 취침 시각 잔존 카페인 확인해 보세요!';
+      A.buildShareRow($('#shareRow'), { text: text, url: A.pageUrl() });
+    }
+  }
+
+  /* ── 수면 위생 체크리스트 ─────────────────────────────────────────── */
+  var sleepState = A.storeGet(SLEEP_KEY, {}) || {};
+  A.$$('[data-sleep]').forEach(function (cb) {
+    var id = cb.getAttribute('data-sleep');
+    cb.checked = !!sleepState[id];
+    cb.addEventListener('change', function () {
+      sleepState[id] = cb.checked;
+      A.storeSet(SLEEP_KEY, sleepState);
+      updateSleep();
+    });
+  });
+  function updateSleep() {
+    var n = A.$$('[data-sleep]').filter(function (cb) { return cb.checked; }).length;
+    $('#sleepCount').textContent = n + ' / 8 실천' + (n === 8 ? ' 🌙 완벽해요!' : '');
+  }
+  updateSleep();
+
+  renderDrinks();
+  calc();
+})();
+</script>
+</body>
+</html>

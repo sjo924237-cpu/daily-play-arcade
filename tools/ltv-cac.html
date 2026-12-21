@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>LTV·CAC·손익분기 계산기 — 1인 사업자·쇼핑몰 수익성 진단 무료 | 오루 아케이드</title>
+<meta name="description" content="객단가·원가율·재구매율·유지기간·광고비만 넣으면 LTV(고객생애가치), CAC(고객획득비용), LTV:CAC 비율, CAC 회수 기간, 손익분기 주문 수를 10초 만에 계산하는 1인 사업자·쇼핑몰 무료 계산기.">
+<meta name="keywords" content="LTV 계산기, CAC 계산기, LTV CAC 비율, 손익분기점 계산기, 쇼핑몰 손익분기, 1인 사업자 수익 계산, 스마트스토어 마진 계산, 고객획득비용, 고객생애가치, 광고비 회수 기간, BEP 계산, 페이백 계산">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LTV·CAC·손익분기 계산기 — 1인 사업자·쇼핑몰 수익성 진단">
+<meta property="og:description" content="LTV·CAC 비율, CAC 회수 기간, 손익분기 주문 수를 10초 만에 계산! 무료 웹 도구.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/ltv-cac.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LTV·CAC·손익분기 계산기">
+<meta name="twitter:description" content="쇼핑몰·1인 사업자 LTV, CAC, LTV:CAC 비율, CAC 회수 기간, 손익분기 주문 수 계산">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/ltv-cac.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .gauge-wrap{margin:14px 0 4px; padding:14px 14px 12px; border-radius:16px; border:1px solid var(--line); background:rgba(4,7,18,.4)}
+  .gauge-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:8px}
+  .gauge-head span{font-size:12.5px; font-weight:800; color:var(--ink-dim)}
+  .gauge-value{font-family:var(--font-mono); font-weight:900; font-size:22px; color:var(--yellow)}
+  .gauge-track{position:relative; height:16px; border-radius:999px; overflow:hidden; display:flex; border:1px solid var(--line)}
+  .gauge-zone{height:100%}
+  .gauge-zone.z1{width:16.666%; background:rgba(255,84,112,.75)}
+  .gauge-zone.z2{width:33.333%; background:rgba(255,159,67,.75)}
+  .gauge-zone.z3{width:50%; background:rgba(141,255,92,.65)}
+  .gauge-marker{position:absolute; top:-3px; width:4px; height:22px; border-radius:2px; background:#fff; box-shadow:0 0 8px rgba(255,255,255,.8); transform:translateX(-50%); transition:left .25s ease}
+  .gauge-labels{display:flex; justify-content:space-between; margin-top:5px; font:700 10.5px/1 var(--font-mono); color:var(--ink-faint)}
+  .gumroad-banner{
+    display:flex; align-items:center; gap:12px; margin:14px 0 0; padding:14px 15px; border-radius:16px; text-decoration:none;
+    border:1.5px solid rgba(255,77,157,.55); background:linear-gradient(120deg, rgba(255,77,157,.16), rgba(255,77,157,.04)); color:var(--ink);
+  }
+  .gumroad-banner:hover{background:linear-gradient(120deg, rgba(255,77,157,.25), rgba(255,77,157,.08))}
+  .gumroad-banner .gb-emoji{font-size:26px; flex:none}
+  .gumroad-banner strong{display:block; font-family:var(--font-black); font-size:16px; line-height:1.3}
+  .gumroad-banner span{display:block; font-size:12px; color:var(--ink-dim); line-height:1.5}
+  .gumroad-banner .gb-cta{flex:none; font-size:12.5px; font-weight:900; color:#ff9fd0; white-space:nowrap}
+  .formula{font-family:var(--font-mono); font-size:12px; color:var(--ink-dim)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "LTV·CAC·손익분기 계산기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/ltv-cac.html",
+  "description": "1인 사업자·쇼핑몰의 LTV, CAC, LTV:CAC 비율, CAC 회수 기간, 손익분기 주문 수를 계산하는 무료 도구.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "LTV:CAC 비율은 얼마가 적정한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "일반적으로 LTV:CAC 비율이 3:1 이상이면 건강한 수익 구조로 봅니다. 1:1 미만이면 고객을 얻을 때마다 손해가 나고 있다는 뜻이고, 1~3배 구간은 개선이 필요한 상태입니다. 다만 업종·재구매율·성장 단계에 따라 기준은 달라집니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "CAC(고객획득비용)와 LTV(고객생애가치)는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "CAC는 일정 기간의 마케팅·영업 비용을 그 기간에 획득한 신규 고객 수로 나눈 값입니다. LTV는 고객이 거래하는 동안 벌어들이는 평균 매출 또는 공헌이익으로, 이 계산기는 객단가 × 연 구매 횟수 × 평균 유지 기간 × 공헌이익률로 공헌이익 기준 LTV를 계산합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "손익분기점(BEP)은 어떻게 구하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "손익분기 주문 수는 월 고정비를 주문당 공헌이익(객단가 × 공헌이익률)으로 나눈 값입니다. 예를 들어 월 고정비 150만 원, 객단가 3.5만 원, 공헌이익률 55%라면 주문당 공헌이익은 19,250원이고 월 78건(하루 약 3건)이 손익분기점입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "CAC 회수 기간은 어떻게 보면 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "CAC 회수 기간은 고객 한 명을 얻는 데 쓴 비용을 그 고객이 매달 벌어다 주는 공헌이익으로 나눈 값입니다. 첫 구매에서 CAC를 바로 회수하면 광고비 부담이 적고, 회수에 6~12개월 이상 걸린다면 재구매율을 높이거나 CAC를 낮추는 개선이 필요합니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">계산기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">BIZ TOOL · 수익성</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">LTV · CAC · BREAK-EVEN</p>
+    <h1>LTV·CAC·손익분기<br><span class="hl">계산기</span></h1>
+    <p class="lead">1인 사업자·스마트스토어·디지털 상품 판매자라면 꼭 알아야 할 <strong>고객 한 명이 얼마나 벌어다 주는지(LTV)</strong>와 <strong>고객 한 명을 얻는 데 얼마가 드는지(CAC)</strong>, 그리고 <strong>손익분기 주문 수</strong>를 10초 만에 계산해 드려요.</p>
+    <ul class="chips">
+      <li>📊 LTV · CAC · 비율 자동 계산</li>
+      <li>⏳ CAC 회수 기간</li>
+      <li>🎯 손익분기 주문 수</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="calcPanel" aria-labelledby="calcTitle">
+    <div class="panel-head">
+      <h2 id="calcTitle">내 사업 숫자 입력</h2>
+      <span class="panel-tag">자동 계산</span>
+    </div>
+
+    <div class="field">
+      <div class="field-label" id="presetLabel">업종 예시로 빠르게 채우기 <small>참고용 기본값</small></div>
+      <div class="seg-row" role="group" aria-labelledby="presetLabel">
+        <button class="seg-btn" type="button" data-preset="smartstore" aria-pressed="false">🛒 스마트스토어</button>
+        <button class="seg-btn" type="button" data-preset="digital" aria-pressed="false">💾 디지털 상품</button>
+        <button class="seg-btn" type="button" data-preset="subscription" aria-pressed="false">🔁 정기구독</button>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="aov">객단가 <small>평균 주문 금액</small></label>
+        <div class="input-unit"><input id="aov" type="number" inputmode="numeric" min="0" max="10000000" step="1000" value="35000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="costRate">원가·변동비율 <small>결제수수료·배송 포함</small></label>
+        <div class="input-unit"><input id="costRate" type="number" inputmode="decimal" min="0" max="100" step="1" value="45"><span class="unit">%</span></div>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="freq">연 구매 횟수 <small>고객 1명당 1년에</small></label>
+        <div class="input-unit"><input id="freq" type="number" inputmode="decimal" min="0.1" max="52" step="0.1" value="2.5"><span class="unit">회</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="lifespan">평균 거래 유지 기간 <small>첫 구매~이탈까지</small></label>
+        <div class="input-unit"><input id="lifespan" type="number" inputmode="decimal" min="0.1" max="30" step="0.5" value="2"><span class="unit">년</span></div>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="field-label" id="cacModeLabel">CAC(고객획득비용) 계산 방법</div>
+      <div class="seg-row" role="group" aria-labelledby="cacModeLabel" style="margin-bottom:8px">
+        <button class="seg-btn" type="button" data-cacmode="calc" aria-pressed="true">📈 광고비 ÷ 신규 고객</button>
+        <button class="seg-btn" type="button" data-cacmode="direct" aria-pressed="false">✏️ 직접 입력</button>
+      </div>
+      <div id="cacCalcBox">
+        <div class="input-row2">
+          <div class="field" style="margin-bottom:0">
+            <label class="field-label" for="adSpend">월 광고·마케팅비 <small>광고·제휴·쿠폰 등</small></label>
+            <div class="input-unit"><input id="adSpend" type="number" inputmode="numeric" min="0" max="1000000000" step="10000" value="1500000"><span class="unit">원</span></div>
+          </div>
+          <div class="field" style="margin-bottom:0">
+            <label class="field-label" for="newCustomers">월 신규 고객 수 <small>같은 달 획득</small></label>
+            <div class="input-unit"><input id="newCustomers" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="80"><span class="unit">명</span></div>
+          </div>
+        </div>
+      </div>
+      <div id="cacDirectBox" hidden>
+        <div class="field" style="margin-bottom:0">
+          <label class="field-label" for="cacInput">고객 1명당 획득 비용(CAC) <small>직접 계산한 값</small></label>
+          <div class="input-unit"><input id="cacInput" type="number" inputmode="numeric" min="0" max="100000000" step="1000" value="18750"><span class="unit">원</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="fixedCost">월 고정비 <small>인건비·임대료·툴·구독</small></label>
+        <div class="input-unit"><input id="fixedCost" type="number" inputmode="numeric" min="0" max="1000000000" step="10000" value="500000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="targetProfit">목표 월 이익 <small>선택 · 목표 순이익</small></label>
+        <div class="input-unit"><input id="targetProfit" type="number" inputmode="numeric" min="0" max="1000000000" step="50000" value="2000000"><span class="unit">원</span></div>
+      </div>
+    </div>
+
+    <p class="hint" style="text-align:center; margin-top:4px">입력하는 즉시 계산되고 이 브라우저에만 저장돼요. 공헌이익률 = 100% − 원가·변동비율.</p>
+  </section>
+
+  <!-- ── 결과 ──────────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultLabel">
+    <div class="result-top">
+      <span class="result-badge" id="resultLabel">수익성 진단 결과</span>
+    </div>
+    <p class="result-sub" id="resultHeadline" style="margin-bottom:4px; font-weight:800; color:var(--ink)"></p>
+    <div class="result-amount"><span id="ratioBig">0</span><small>배 · LTV:CAC</small></div>
+    <p class="result-sub" id="resultSub"></p>
+
+    <div class="gauge-wrap">
+      <div class="gauge-head"><span>LTV : CAC 비율 게이지 (3배 이상이면 건강)</span><span class="gauge-value" id="gaugeVal">0배</span></div>
+      <div class="gauge-track">
+        <span class="gauge-zone z1"></span><span class="gauge-zone z2"></span><span class="gauge-zone z3"></span>
+        <span class="gauge-marker" id="gaugeMarker" style="left:0%"></span>
+      </div>
+      <div class="gauge-labels"><span>0배</span><span>1배 (손익분기)</span><span>3배 (권장)</span><span>6배+</span></div>
+    </div>
+
+    <div id="warnArea"></div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">LTV (매출 기준)</span><span class="v" id="ltvRev">0<small>원</small></span></div>
+      <div class="stat-card is-good"><span class="k">LTV (공헌이익 기준)</span><span class="v" id="ltvProfit">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">CAC (고객획득비용)</span><span class="v" id="cacOut">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">CAC 회수 기간</span><span class="v" id="payback">0<small>개월</small></span></div>
+    </div>
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">주문당 공헌이익</span><span class="v" id="marginPerOrder">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">손익분기 주문 수 (월)</span><span class="v" id="bepOrders">0<small>건</small></span></div>
+      <div class="stat-card"><span class="k">손익분기 주문 수 (일)</span><span class="v" id="bepDaily">0<small>건</small></span></div>
+      <div class="stat-card is-warn"><span class="k">목표 이익 달성 주문 (월)</span><span class="v" id="targetOrders">0<small>건</small></span></div>
+    </div>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:900">상세 계산 내역</h3>
+    <div class="breakdown" id="breakdown"></div>
+    <div class="note-box" id="noteBox"></div>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:800; color:var(--ink)">결과가 나왔다면 공유해 보세요 👇</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 추천 슬롯 (Gumroad 시트 강조) ────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">사업 관리에 필요한 것</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <a class="gumroad-banner" data-shop-link="gumroad" href="https://oruarcade.gumroad.com" target="_blank" rel="noopener noreferrer">
+      <span class="gb-emoji" aria-hidden="true">📊</span>
+      <span style="flex:1"><strong>LTV·CAC·손익분기 엑셀 시트 번들</strong>
+      <span>이 계산기를 구글시트·엑셀에서 목표별로 시뮬레이션할 수 있는 템플릿 (Gumroad)</span></span>
+      <span class="gb-cta">Gumroad →</span>
+    </a>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="ltv_book" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>사업자 장부 · 매출 정산 노트</strong>
+        <span class="reco-desc">매출·지출·정산을 한눈에 정리하는 장부</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="ltv_labelprinter" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>배송 라벨 프린터 · 감열지</strong>
+        <span class="reco-desc">1인 쇼핑몰 포장·발송을 줄여 주는 라벨 프린터</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="ltv_scale" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>포장용 전자 저울</strong>
+        <span class="reco-desc">택배 요금·원가 계산이 정확해지는 소형 저울</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="ltv_packing" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>포장·완충재 꾸러미</strong>
+        <span class="reco-desc">박스·완충재·테이프를 한 번에 채우는 포장 세트</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="ltv" data-coupang-title="1인 사업자 추천템" data-coupang-subtitle="라벨프린터·저울·포장용품 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="사업·절약 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">LTV·CAC·손익분기, 이렇게 계산했어요</h2>
+    <div class="breakdown">
+      <div class="bd-row"><span class="k">공헌이익률</span><span class="v formula">(100% − 원가·변동비율)</span></div>
+      <div class="bd-row"><span class="k">LTV (매출)</span><span class="v formula">객단가 × 연 구매 횟수 × 유지 기간</span></div>
+      <div class="bd-row"><span class="k">LTV (공헌이익)</span><span class="v formula">LTV(매출) × 공헌이익률</span></div>
+      <div class="bd-row"><span class="k">CAC</span><span class="v formula">월 광고비 ÷ 월 신규 고객 수</span></div>
+      <div class="bd-row"><span class="k">LTV:CAC 비율</span><span class="v formula">LTV(공헌이익) ÷ CAC</span></div>
+      <div class="bd-row"><span class="k">CAC 회수 기간</span><span class="v formula">CAC ÷ 월 공헌이익(고객 1명)</span></div>
+      <div class="bd-row total"><span class="k">손익분기 주문 수</span><span class="v formula">월 고정비 ÷ 주문당 공헌이익</span></div>
+    </div>
+    <ul style="margin-top:12px">
+      <li><strong>LTV:CAC 3배 이상이 목표:</strong> 고객 한 명에게 쓰는 돈보다 버는 돈이 3배 이상이면 광고를 늘려도 남는 구조예요.</li>
+      <li><strong>원가·변동비율에는 다 넣으세요:</strong> 상품 원가뿐 아니라 결제 수수료(약 2~3%), 배송비·포장비, 쿠폰·할인까지 포함해야 진짜 마진이 보여요.</li>
+      <li><strong>재구매가 LTV를 키웁니다:</strong> 광고비를 더 쓰기보다 재구매율·객단가를 올리는 것이 CAC 부담을 낮추는 가장 빠른 길이에요.</li>
+      <li><strong>손익분기 주문 수 확인:</strong> 하루 몇 건을 팔아야 고정비를 넘기는지 알고 있으면 목표 설정과 광고 예산 결정이 쉬워져요.</li>
+      <li><strong>숫자는 추정치로 시작하세요:</strong> 처음에는 대략 넣고, 2~3개월 데이터가 쌓이면 실제 값으로 바꿔 보세요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>LTV:CAC 비율은 얼마가 적정한가요?</summary>
+        <p>일반적으로 LTV:CAC 비율이 3:1 이상이면 건강한 수익 구조로 봅니다. 1:1 미만이면 고객을 얻을 때마다 손해가 나고 있다는 뜻이고, 1~3배 구간은 개선이 필요한 상태입니다. 다만 업종·재구매율·성장 단계에 따라 기준은 달라집니다.</p>
+      </details>
+      <details>
+        <summary>CAC와 LTV는 어떻게 계산하나요?</summary>
+        <p>CAC는 일정 기간의 마케팅·영업 비용을 그 기간에 획득한 신규 고객 수로 나눈 값입니다. LTV는 고객이 거래하는 동안 벌어들이는 평균 매출 또는 공헌이익으로, 이 계산기는 객단가 × 연 구매 횟수 × 평균 유지 기간 × 공헌이익률로 공헌이익 기준 LTV를 계산합니다.</p>
+      </details>
+      <details>
+        <summary>손익분기점(BEP)은 어떻게 구하나요?</summary>
+        <p>손익분기 주문 수는 월 고정비를 주문당 공헌이익(객단가 × 공헌이익률)으로 나눈 값입니다. 예를 들어 월 고정비 150만 원, 객단가 3.5만 원, 공헌이익률 55%라면 주문당 공헌이익은 19,250원이고 월 78건(하루 약 3건)이 손익분기점입니다.</p>
+      </details>
+      <details>
+        <summary>CAC 회수 기간은 어떻게 보면 되나요?</summary>
+        <p>CAC 회수 기간은 고객 한 명을 얻는 데 쓴 비용을 그 고객이 매달 벌어다 주는 공헌이익으로 나눈 값입니다. 첫 구매에서 CAC를 바로 회수하면 광고비 부담이 적고, 회수에 6~12개월 이상 걸린다면 재구매율을 높이거나 CAC를 낮추는 개선이 필요합니다.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 계산기는 일반적인 사업 수익성 분석을 돕기 위한 참고용 추정 도구이며 투자·세무·법률 자문이 아닙니다. 실제 수익은 반품·취소·세금·계절성 등에 따라 달라질 수 있으니 의사결정 시 실제 정산 데이터와 세무 전문가의 안내를 함께 확인하세요.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>BIZ TOOL · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./seo-schema.html">SEO 스키마 생성기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_ltv_cac_v1';
+
+  var PRESETS = {
+    smartstore: { aov: 35000, costRate: 45, freq: 2.5, lifespan: 2, adSpend: 1500000, newCustomers: 80, fixedCost: 500000, targetProfit: 2000000 },
+    digital: { aov: 49000, costRate: 15, freq: 1.5, lifespan: 3, adSpend: 800000, newCustomers: 30, fixedCost: 200000, targetProfit: 2000000 },
+    subscription: { aov: 9900, costRate: 20, freq: 12, lifespan: 1.5, adSpend: 600000, newCustomers: 60, fixedCost: 300000, targetProfit: 1500000 }
+  };
+  var FIELDS = ['aov', 'costRate', 'freq', 'lifespan', 'adSpend', 'newCustomers', 'cacInput', 'fixedCost', 'targetProfit'];
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var cacMode = saved.cacMode || 'calc';
+  var BASELINE = { aov: 35000, costRate: 45, freq: 2.5, lifespan: 2, adSpend: 1500000, newCustomers: 80, cacInput: 18750, fixedCost: 500000, targetProfit: 2000000 };
+  FIELDS.forEach(function (id) {
+    var el = $('#' + id);
+    if (saved[id] != null && saved[id] !== '') el.value = saved[id];
+    else if (el.value === '') el.value = BASELINE[id];
+  });
+  function applyCacModeUI() {
+    A.$$('[data-cacmode]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-cacmode') === cacMode ? 'true' : 'false');
+    });
+    $('#cacCalcBox').hidden = cacMode !== 'calc';
+    $('#cacDirectBox').hidden = cacMode !== 'direct';
+  }
+
+  function n(id) {
+    var v = parseFloat($('#' + id).value);
+    return isFinite(v) && v >= 0 ? v : 0;
+  }
+  function won(v) { return A.num(Math.round(v)) + '원'; }
+
+  var lastSig = '';
+  function calc() {
+    var vals = {};
+    FIELDS.forEach(function (id) { vals[id] = n(id); });
+    saved = Object.assign({}, vals, { cacMode: cacMode });
+    A.storeSet(STORE_KEY, saved);
+
+    var aov = vals.aov;
+    var costRate = A.clamp(vals.costRate, 0, 100);
+    var marginRate = 1 - costRate / 100;
+    var freq = vals.freq;
+    var lifespan = vals.lifespan;
+    var fixedCost = vals.fixedCost;
+    var targetProfit = vals.targetProfit;
+
+    var ltvRev = aov * freq * lifespan;
+    var ltvProfit = ltvRev * marginRate;
+    var cac = cacMode === 'calc' ? (vals.newCustomers > 0 ? vals.adSpend / vals.newCustomers : 0) : vals.cacInput;
+    var contribution = aov * marginRate;
+    var monthlyProfitPerCust = lifespan > 0 ? ltvProfit / (lifespan * 12) : 0;
+    var ratio = cac > 0 ? ltvProfit / cac : (ltvProfit > 0 ? Infinity : 0);
+    var paybackMonths = monthlyProfitPerCust > 0 ? cac / monthlyProfitPerCust : Infinity;
+    var firstOrderProfit = contribution - cac;
+
+    var bepOrders = contribution > 0 ? Math.ceil(fixedCost / contribution) : null;
+    var bepDaily = bepOrders != null ? bepOrders / 30 : null;
+    var bepWithAd = contribution > 0 && cacMode === 'calc' ? Math.ceil((fixedCost + vals.adSpend) / contribution) : null;
+    var targetOrders = contribution > 0 ? Math.ceil((fixedCost + targetProfit) / contribution) : null;
+    var bepCustomers = (bepOrders != null && freq > 0) ? Math.ceil(bepOrders * 12 / freq) : null;
+    var bepSales = bepOrders != null ? bepOrders * aov : null;
+
+    /* ── 히어로 결과 ───────────────────────────────────────────────── */
+    var ratioTxt = !isFinite(ratio) ? '∞' : (Math.round(ratio * 100) / 100).toLocaleString('ko-KR');
+    $('#ratioBig').textContent = ratioTxt;
+    var gaugeVal = $('#gaugeVal'), marker = $('#gaugeMarker');
+    gaugeVal.textContent = ratioTxt + '배';
+    gaugeVal.style.color = ratio < 1 ? 'var(--red)' : (ratio < 3 ? 'var(--orange)' : 'var(--lime)');
+    var gaugePct = isFinite(ratio) ? Math.min(100, Math.max(0, ratio / 6 * 100)) : 100;
+    marker.style.left = gaugePct + '%';
+
+    var cls = 'is-bad', head = '', sub = '', warnHtml = '';
+    if (cac <= 0) {
+      head = 'CAC를 입력하면 LTV:CAC 비율을 계산할 수 있어요';
+      sub = '광고비와 신규 고객 수(또는 CAC 직접 입력)를 넣어 주세요.';
+    } else if (ratio < 1) {
+      cls = 'is-bad';
+      head = '🚨 고객 한 명을 얻을 때마다 손해예요 (LTV가 CAC보다 낮음)';
+      sub = 'LTV(공헌이익) ' + won(ltvProfit) + ' < CAC ' + won(cac) + ' — 고객 1명당 약 ' + won(cac - ltvProfit) + '씩 손해 구조예요.';
+      warnHtml = '<div class="warn-box"><span aria-hidden="true">🚨</span><span><b>LTV:CAC ' + ratioTxt + '배 — 1배 미만이에요.</b> 광고 단가·객단가·원가율·재구매율을 먼저 점검하거나, 고객이 평생 더 많이 사도록 재구매·유지 구조를 만들어야 해요.</span></div>';
+    } else if (ratio < 3) {
+      cls = 'is-warn';
+      head = '⚠️ LTV:CAC ' + ratioTxt + '배 — 개선이 필요한 구간이에요';
+      sub = '3배 이상이 건강한 수익 구조예요. CAC를 낮추거나 재구매·객단가를 올려 볼 수 있어요.';
+      warnHtml = '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>LTV:CAC ' + ratioTxt + '배 — 3배 미만이에요.</b> 목표는 3배 이상! CAC를 ' + won(Math.max(0, ltvProfit / 3)) + ' 이하로 낮추거나 LTV를 ' + won(cac * 3) + ' 이상으로 올려 보세요.</span></div>';
+    } else {
+      cls = 'is-good';
+      head = '✅ LTV:CAC ' + ratioTxt + '배 — 건강한 수익 구조예요!';
+      sub = '고객 1명을 얻는 데 ' + won(cac) + '을(를) 써서 ' + won(ltvProfit) + '의 공헌이익을 벌어들여요.';
+      warnHtml = '<div class="ok-box"><span aria-hidden="true">✅</span><span><b>LTV:CAC ' + ratioTxt + '배.</b> ' + (firstOrderProfit >= 0 ? '첫 주문에서 CAC를 바로 회수할 수 있어요.' : '첫 주문에는 CAC를 다 못 회수하지만, 재구매까지 보면 회수돼요 (회수 기간 ' + (isFinite(paybackMonths) ? (Math.round(paybackMonths * 10) / 10) + '개월' : '–') + ').') + '</span></div>';
+    }
+    if (cac > 0 && marginRate <= 0) {
+      warnHtml += '<div class="warn-box"><span aria-hidden="true">🚨</span><span><b>공헌이익률이 ' + Math.round(marginRate * 100) + '%예요.</b> 원가·변동비율이 100%가 넘어 팔수록 손해예요. 가격과 원가 구조를 먼저 점검하세요.</span></div>';
+    }
+    if (cac > 0 && firstOrderProfit < 0 && ratio >= 1) {
+      warnHtml += '<div class="ok-box"><span aria-hidden="true">⏳</span><span><b>첫 주문 공헌이익(' + won(firstOrderProfit) + ')은 마이너스지만, 고객 유지 기간 전체로는 회수돼요.</b> 재구매율이 떨어지면 적자로 바뀔 수 있으니 재구매 관리가 중요해요.</span></div>';
+    }
+    $('#resultHeadline').textContent = head;
+    $('#resultSub').textContent = sub;
+    $('#warnArea').innerHTML = warnHtml;
+
+    $('#ltvRev').innerHTML = A.num(Math.round(ltvRev)) + '<small>원</small>';
+    $('#ltvProfit').innerHTML = A.num(Math.round(ltvProfit)) + '<small>원</small>';
+    $('#cacOut').innerHTML = A.num(Math.round(cac)) + '<small>원</small>';
+    $('#payback').innerHTML = (isFinite(paybackMonths) ? (Math.round(paybackMonths * 10) / 10).toLocaleString('ko-KR') : '∞') + '<small>개월</small>';
+    $('#marginPerOrder').innerHTML = A.num(Math.round(contribution)) + '<small>원</small>';
+    $('#bepOrders').innerHTML = bepOrders != null ? A.num(bepOrders) + '<small>건</small>' : '–';
+    $('#bepDaily').innerHTML = bepDaily != null ? (Math.round(bepDaily * 10) / 10).toLocaleString('ko-KR') + '<small>건</small>' : '–';
+    $('#targetOrders').innerHTML = targetOrders != null ? A.num(targetOrders) + '<small>건</small>' : '–';
+
+    var rows = [
+      ['공헌이익률', (Math.round(marginRate * 1000) / 10) + '%', '100% − 원가·변동비율 ' + costRate + '%'],
+      ['고객 1명당 총 주문 횟수', (Math.round(freq * lifespan * 10) / 10).toLocaleString('ko-KR') + '회', '연 ' + freq + '회 × ' + lifespan + '년'],
+      ['LTV (매출 기준)', won(ltvRev), won(aov) + ' × ' + (Math.round(freq * lifespan * 10) / 10) + '회'],
+      ['LTV (공헌이익 기준)', won(ltvProfit), won(ltvRev) + ' × ' + (Math.round(marginRate * 1000) / 10) + '%'],
+      ['CAC', won(cac), cacMode === 'calc' ? (won(vals.adSpend) + ' ÷ ' + A.num(vals.newCustomers) + '명') : '직접 입력'],
+      ['LTV : CAC 비율', ratioTxt + '배', won(ltvProfit) + ' ÷ ' + won(cac)],
+      ['월 공헌이익 (고객 1명)', won(monthlyProfitPerCust), 'LTV(공헌이익) ÷ ' + (lifespan * 12) + '개월'],
+      ['CAC 회수 기간', (isFinite(paybackMonths) ? (Math.round(paybackMonths * 10) / 10).toLocaleString('ko-KR') + '개월' : '계산 불가'), won(cac) + ' ÷ ' + won(monthlyProfitPerCust)],
+      ['첫 주문 공헌이익', won(firstOrderProfit), won(aov) + ' × ' + (Math.round(marginRate * 1000) / 10) + '% − CAC'],
+      ['손익분기 주문 수 (월)', bepOrders != null ? A.num(bepOrders) + '건' : '계산 불가', won(fixedCost) + ' ÷ ' + won(contribution)],
+      ['손익분기 매출 (월)', bepSales != null ? won(bepSales) : '–', A.num(bepOrders || 0) + '건 × ' + won(aov)],
+      ['손익분기 신규 고객 수 (월)', bepCustomers != null ? A.num(bepCustomers) + '명' : '–', A.num(bepOrders || 0) + '건 × 12 ÷ 연 ' + freq + '회']
+    ];
+    if (bepWithAd != null) rows.push(['광고비 포함 손익분기 (월)', A.num(bepWithAd) + '건', '(' + won(fixedCost) + ' + ' + won(vals.adSpend) + ') ÷ ' + won(contribution)]);
+    rows.push(['목표 이익 달성 주문 (월)', targetOrders != null ? A.num(targetOrders) + '건' : '계산 불가', '(' + won(fixedCost) + ' + ' + won(targetProfit) + ') ÷ ' + won(contribution)]);
+    if (bepOrders != null && vals.newCustomers > 0 && cacMode === 'calc') {
+      rows.push(['현재 신규 고객 수 기준 월 공헌이익', won(vals.newCustomers * ltvProfit), '월 신규 ' + A.num(vals.newCustomers) + '명 × LTV(공헌이익)']);
+    }
+
+    $('#breakdown').innerHTML = rows.map(function (r) {
+      return '<div class="bd-row"><span class="k">' + A.esc(r[0]) + '<small>' + A.esc(r[2]) + '</small></span><span class="v">' + A.esc(r[1]) + '</span></div>';
+    }).join('');
+
+    var note = '💡 ';
+    if (cac > 0 && ratio < 3) note += 'LTV:CAC 3배를 목표로 CAC를 ' + won(Math.max(0, ltvProfit / 3)) + ' 이하로 낮추거나, 연 구매 횟수·유지 기간·객단가를 올려 LTV를 ' + won(cac * 3) + ' 이상으로 만들어 보세요.';
+    else if (cac > 0) note += '현재 구조라면 광고비를 늘릴수록 공헌이익이 쌓여요. 단, 신규 고객 수가 늘 때 CAC가 급등하지 않는지 꼭 확인하세요.';
+    else note += 'CAC를 입력하면 LTV:CAC 비율과 회수 기간까지 한 번에 계산해 드려요.';
+    if (bepOrders != null) note += ' 손익분기점은 월 ' + A.num(bepOrders) + '건(하루 약 ' + Math.round(bepDaily * 10) / 10 + '건)이에요.';
+    $('#noteBox').textContent = note;
+
+    var sig = [Math.round(ltvProfit), Math.round(cac), ratioTxt, Math.round(bepOrders || 0), Math.round(targetOrders || 0)].join('|');
+    if (sig !== lastSig) {
+      lastSig = sig;
+      var text = '📊 LTV:CAC ' + ratioTxt + '배! LTV(공헌이익) ' + won(ltvProfit) + ' · CAC ' + won(cac) + ' · 회수 ' + (isFinite(paybackMonths) ? (Math.round(paybackMonths * 10) / 10) + '개월' : '–') + ' · 손익분기 월 ' + (bepOrders != null ? A.num(bepOrders) + '건' : '–');
+      A.buildShareRow($('#shareRow'), { text: text, url: A.pageUrl() });
+    }
+  }
+
+  /* ── 이벤트 ────────────────────────────────────────────────────────── */
+  FIELDS.forEach(function (id) {
+    $('#' + id).addEventListener('input', calc);
+    $('#' + id).addEventListener('change', calc);
+  });
+  A.$$('[data-cacmode]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      cacMode = btn.getAttribute('data-cacmode');
+      applyCacModeUI();
+      calc();
+    });
+  });
+  A.$$('[data-preset]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-preset');
+      var p = PRESETS[key];
+      if (!p) return;
+      Object.keys(p).forEach(function (id) { if ($('#' + id)) $('#' + id).value = p[id]; });
+      cacMode = 'calc';
+      applyCacModeUI();
+      A.$$('[data-preset]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      calc();
+      A.toast('“' + (key === 'smartstore' ? '스마트스토어' : key === 'digital' ? '디지털 상품' : '정기구독') + '” 예시값을 채웠어요. 내 숫자로 바꿔 보세요!');
+    });
+  });
+
+  applyCacModeUI();
+  calc();
+})();
+</script>
+</body>
+</html>

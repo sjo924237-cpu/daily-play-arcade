@@ -28,7 +28,15 @@ window.ARCADE_CONFIG = {
     image: "",                    // (선택) 쿠팡 파트너스에서 제공하는 배너 이미지 URL. 비우면 텍스트 배너로 표시
     title: "오늘의 추천 특가",
     subtitle: "쿠팡 파트너스 추천 상품 모아보기",
-    cta: "구경하기"
+    cta: "구경하기",
+    items: {}                     // (선택) 생활 도구 추천템 키별 링크. 예: { bedding: "https://link.coupang.com/a/...", caffeine: "..." }
+  },
+
+  /* 오루의 쇼핑·블로그·디지털 상품 채널 (생활 도구 6종 하단 배너) ---------- */
+  shop: {
+    blog:       { url: "https://daily-life-tips-note.blogspot.com/" },
+    smartstore: { url: "https://smartstore.naver.com/senmeta" },
+    gumroad:    { url: "https://oruarcade.gumroad.com" }
   },
 
   /* 방문자 카운터 (Abacus · 무료 · API 키 불필요 · HTTPS/CORS 실측 검증 완료) -- */

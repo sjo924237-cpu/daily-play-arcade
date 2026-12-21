@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>식단 매크로(탄단지) 계산기 &amp; 자동 장보기 리스트 생성기 — 무료 | 오루 아케이드</title>
+<meta name="description" content="키·몸무게·활동량으로 하루 탄수화물·단백질·지방 목표를 계산하고, 식품을 골라 식단을 짜면 장보기 리스트가 자동으로 만들어지는 무료 도구. 균형 자동 채우기, 장보기 체크·복사 기능 포함.">
+<meta name="keywords" content="식단 매크로 계산기, 탄단지 계산기, 단백질 섭취량 계산, 칼로리 계산기, 다이어트 식단, 자동 장보기 리스트, 식단 장보기, 벌크업 식단, 감량 식단, 기초대사량 계산, TDEE 계산기">
+<meta property="og:type" content="website">
+<meta property="og:title" content="식단 매크로(탄단지) &amp; 자동 장보기 리스트 생성기">
+<meta property="og:description" content="내 몸에 맞는 탄단지 목표를 계산하고 식단을 짜면 장보기 리스트까지 자동 완성!">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/macro-shopping.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="식단 매크로(탄단지) &amp; 자동 장보기 리스트 생성기">
+<meta name="twitter:description" content="탄단지 목표 계산 + 식단 구성 + 장보기 리스트 자동 생성 · 무료 웹 도구">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/macro-shopping.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .macro-bar{margin-top:10px; padding:12px 13px; border-radius:14px; border:1px solid var(--line); background:rgba(4,7,18,.4)}
+  .macro-bar .progress-label{margin-bottom:6px}
+  .macro-bar .progress-label span{color:var(--ink-dim)}
+  .macro-bar .progress-label b{font-size:13px}
+  .mf-p{background:linear-gradient(90deg,#35e0ff,#7df9ff)}
+  .mf-c{background:linear-gradient(90deg,#ffd84d,#ffb547)}
+  .mf-f{background:linear-gradient(90deg,#ff4d9d,#ff8fc2)}
+  .mf-over{background:linear-gradient(90deg,#ff5470,#ff9f43) !important}
+  .meal-tabs{display:flex; gap:6px; margin:4px 0 12px; flex-wrap:wrap}
+  .meal-tab{
+    flex:1 1 70px; min-height:50px; padding:6px 8px; border-radius:12px; border:1.5px solid var(--line);
+    background:rgba(255,255,255,.04); color:var(--ink-dim); font:800 13px/1.2 var(--font-body); cursor:pointer; text-align:center;
+  }
+  .meal-tab small{display:block; font:700 10.5px/1.3 var(--font-mono); color:var(--ink-faint); margin-top:3px}
+  .meal-tab[aria-selected="true"]{background:rgba(255,216,77,.14); border-color:rgba(255,216,77,.65); color:var(--yellow)}
+  .meal-tab[aria-selected="true"] small{color:var(--yellow)}
+  .add-food-row{display:grid; grid-template-columns:1fr 120px auto; gap:8px; align-items:end}
+  @media (max-width:480px){ .add-food-row{grid-template-columns:1fr 1fr} .add-food-row .btn{grid-column:1 / -1} }
+  .meal-items{list-style:none; margin:10px 0 0; padding:0; display:flex; flex-direction:column; gap:7px}
+  .meal-item{display:flex; align-items:center; gap:8px; padding:9px 11px; border-radius:12px; border:1px solid var(--line); background:rgba(255,255,255,.03); font-size:13px}
+  .meal-item .mi-name{flex:1; min-width:0; font-weight:800; color:var(--ink)}
+  .meal-item .mi-name small{display:block; font-weight:600; font-size:11px; color:var(--ink-faint)}
+  .meal-item input{width:58px; height:38px; border-radius:9px; border:1.5px solid var(--line-2); background:rgba(4,7,18,.55); color:var(--ink); font:800 13px/1 var(--font-mono); text-align:center}
+  .meal-item .mi-macro{flex:none; font-family:var(--font-mono); font-size:11.5px; color:var(--ink-dim); white-space:nowrap}
+  .mi-x{border:0; background:rgba(255,84,112,.14); color:#ffb8c8; width:36px; height:36px; border-radius:9px; font-weight:900; cursor:pointer}
+  .mi-x:hover{background:rgba(255,84,112,.3)}
+  .meal-empty{padding:16px; text-align:center; font-size:12.5px; color:var(--ink-faint); border:1.5px dashed var(--line); border-radius:12px; margin-top:10px}
+  .grocery-list{list-style:none; margin:10px 0 0; padding:0; display:flex; flex-direction:column; gap:6px}
+  .grocery-list .check-row:has(input:not(:checked)){border-color:var(--line); background:rgba(255,255,255,.03)}
+  .grocery-list .check-row:has(input:checked){border-color:rgba(141,255,92,.45); background:rgba(141,255,92,.06); opacity:.72}
+  .grocery-list .check-row:has(input:checked) .check-text{text-decoration:line-through}
+  .grocery-head{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:14px 0 4px; font-size:13.5px; font-weight:900; color:var(--ink)}
+  .grocery-head span{font:800 11px/1 var(--font-mono); color:var(--ink-faint)}
+  .auto-note{margin:10px 0 0; padding:11px 13px; border-radius:13px; border:1px solid rgba(53,224,255,.35); background:rgba(53,224,255,.06); font-size:12.5px; line-height:1.6; color:#c9f3ff; font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "식단 매크로(탄단지) & 자동 장보기 리스트 생성기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/macro-shopping.html",
+  "description": "성별·나이·키·몸무게·활동량으로 하루 칼로리와 탄수화물·단백질·지방 목표를 계산하고, 식단을 구성하면 장보기 리스트를 자동 생성하는 무료 도구.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "하루 단백질은 얼마나 먹어야 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "일반 성인은 체중 1kg당 0.8~1.0g, 근력 운동이나 다이어트 중이라면 1.6~2.0g/kg을 권장합니다. 예를 들어 65kg 성인이 1.6g/kg을 목표로 하면 하루 약 104g의 단백질이 필요합니다. 이 계산기에서 목표량을 자동으로 계산해 드려요." }
+    },
+    {
+      "@type": "Question",
+      "name": "탄단지 비율은 어떻게 정하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "단백질을 체중 기준으로 먼저 정하고, 지방은 총 칼로리의 20~30%, 남은 칼로리를 탄수화물로 채우는 방식이 계산하기 쉽고 유지하기 좋습니다. 감량기에는 단백질을 1.6~2.0g/kg, 지방 25%로 두고 탄수화물을 조절하는 경우가 많아요." }
+    },
+    {
+      "@type": "Question",
+      "name": "장보기 리스트는 어떻게 만들어지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아침·점심·저녁·간식에 추가한 식품과 수량을 실제 구매 단위(닭가슴살 g, 계란 개, 우유 ml 등)로 합산해 단백질·탄수화물·채소·유제품·양념 카테고리별 장보기 리스트를 자동으로 만들어 줍니다. 리스트는 복사하거나 체크하며 사용할 수 있어요." }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과가 정확한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Mifflin-St Jeor 공식으로 기초대사량을 추정하고 활동 계수와 목표를 반영한 참고용 계산입니다. 실제 소비 칼로리는 개인차가 크므로 2~4주 체중 변화를 보며 조정하는 것이 좋으며, 질환이나 임신·수유 중이라면 전문가와 상담하세요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">계산기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">LIFE TOOL · 식단</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">MACRO &amp; GROCERY · 식단</p>
+    <h1>식단 매크로(탄단지) &amp;<br><span class="hl">자동 장보기 리스트</span></h1>
+    <p class="lead">키·몸무게·활동량만 넣으면 하루 <strong>칼로리·탄수화물·단백질·지방 목표</strong>를 계산해 주고, 식품을 골라 식단을 짜면 <strong>장보기 리스트</strong>가 자동으로 만들어져요. 균형 잡힌 하루 식단을 버튼 한 번으로 채울 수도 있어요.</p>
+    <ul class="chips">
+      <li>🎯 탄단지 자동 계산</li>
+      <li>🍱 아침·점심·저녁·간식 식단</li>
+      <li>🛒 장보기 리스트 자동 생성</li>
+      <li>⚡ 균형 자동 채우기</li>
+    </ul>
+  </section>
+
+  <!-- ── 1. 목표 계산 ──────────────────────────────────────────────────── -->
+  <section class="panel" id="calcPanel" aria-labelledby="targetTitle">
+    <div class="panel-head">
+      <h2 id="targetTitle">1. 내 하루 목표 계산</h2>
+      <span class="panel-tag">자동 계산</span>
+    </div>
+
+    <div class="field">
+      <div class="field-label" id="genderLabel">성별</div>
+      <div class="seg-row" role="group" aria-labelledby="genderLabel">
+        <button class="seg-btn" type="button" data-gender="m" aria-pressed="true">👨 남성</button>
+        <button class="seg-btn" type="button" data-gender="f" aria-pressed="false">👩 여성</button>
+      </div>
+    </div>
+
+    <div class="field-row3">
+      <div class="field">
+        <label class="field-label" for="age">나이</label>
+        <div class="input-unit"><input id="age" type="number" inputmode="numeric" min="14" max="90" step="1" value="27"><span class="unit">세</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="height">키</label>
+        <div class="input-unit"><input id="height" type="number" inputmode="numeric" min="120" max="220" step="1" value="170"><span class="unit">cm</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="weight">몸무게</label>
+        <div class="input-unit"><input id="weight" type="number" inputmode="decimal" min="30" max="200" step="0.5" value="65"><span class="unit">kg</span></div>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="activity">활동량</label>
+        <select id="activity">
+          <option value="1.2">거의 없음 · 주로 앉아서 생활</option>
+          <option value="1.375">가벼움 · 주 1~3회 운동</option>
+          <option value="1.55" selected>보통 · 주 3~5회 운동</option>
+          <option value="1.725">활동적 · 주 6~7회 운동</option>
+          <option value="1.9">매우 활동적 · 육체노동·하루 2회 운동</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="goal">목표</label>
+        <select id="goal">
+          <option value="lose">🔥 감량 · 유지 칼로리 −15%</option>
+          <option value="maintain" selected>⚖️ 유지 · 현재 체중 유지</option>
+          <option value="gain">💪 증량 · 유지 칼로리 +10%</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="proteinKg">단백질 목표 <small>체중 1kg당</small></label>
+        <select id="proteinKg">
+          <option value="1.0">1.0g · 가볍게</option>
+          <option value="1.6" selected>1.6g · 표준 (운동·다이어트)</option>
+          <option value="2.0">2.0g · 고단백 (근성장·감량)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="fatPct">지방 비율 <small>총 칼로리 대비</small></label>
+        <select id="fatPct">
+          <option value="20">20% · 저지방</option>
+          <option value="25" selected>25% · 표준</option>
+          <option value="30">30% · 지중해식</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="stat-grid" aria-live="polite">
+      <div class="stat-card"><span class="k">기초대사량 (BMR)</span><span class="v" id="bmrOut">–<small>kcal</small></span></div>
+      <div class="stat-card"><span class="k">하루 소비 칼로리 (TDEE)</span><span class="v" id="tdeeOut">–<small>kcal</small></span></div>
+      <div class="stat-card is-good"><span class="k">🎯 하루 목표 칼로리</span><span class="v" id="kcalOut">–<small>kcal</small></span></div>
+    </div>
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">단백질</span><span class="v" id="pOut">–<small>g</small></span></div>
+      <div class="stat-card"><span class="k">탄수화물</span><span class="v" id="cOut">–<small>g</small></span></div>
+      <div class="stat-card"><span class="k">지방</span><span class="v" id="fOut">–<small>g</small></span></div>
+    </div>
+    <p class="hint">목표를 바꾸면 아래 식단 진행률과 장보기 리스트도 함께 다시 계산돼요.</p>
+  </section>
+
+  <!-- ── 2. 식단 구성 ──────────────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="mealTitle">
+    <div class="panel-head">
+      <h2 id="mealTitle">2. 오늘의 식단 구성</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+
+    <div class="meal-tabs" role="tablist" aria-label="끼니 선택">
+      <button class="meal-tab" type="button" role="tab" data-meal="breakfast" aria-selected="true">🌅 아침<small>0 kcal</small></button>
+      <button class="meal-tab" type="button" role="tab" data-meal="lunch" aria-selected="false">☀️ 점심<small>0 kcal</small></button>
+      <button class="meal-tab" type="button" role="tab" data-meal="dinner" aria-selected="false">🌙 저녁<small>0 kcal</small></button>
+      <button class="meal-tab" type="button" role="tab" data-meal="snack" aria-selected="false">🍎 간식<small>0 kcal</small></button>
+    </div>
+
+    <div class="add-food-row">
+      <div class="field" style="margin-bottom:0">
+        <label class="field-label" for="foodSelect">식품 선택 <small>1인분 기준</small></label>
+        <select id="foodSelect"></select>
+      </div>
+      <div class="field" style="margin-bottom:0">
+        <label class="field-label" for="foodQty">수량</label>
+        <div class="input-unit"><input id="foodQty" type="number" inputmode="decimal" min="0.25" max="20" step="0.5" value="1"><span class="unit">인분</span></div>
+      </div>
+      <button class="btn btn-primary" type="button" id="addFoodBtn" style="min-height:52px; width:auto; padding:0 18px; font-size:14.5px">＋ 추가</button>
+    </div>
+    <p class="hint" id="foodHint" style="margin-top:6px">–</p>
+
+    <ul class="meal-items" id="mealItems"></ul>
+    <div class="meal-empty" id="mealEmpty">아직 이 끼니에 식품이 없어요. 위에서 골라 추가하거나 아래 '균형 자동 채우기'를 눌러 보세요.</div>
+
+    <div class="btn-row">
+      <button class="btn btn-soft" type="button" id="autoFillBtn" style="border-color:rgba(53,224,255,.5); color:#bff3ff">⚡ 균형 자동 채우기</button>
+      <button class="btn btn-soft" type="button" id="clearMealBtn">↺ 식단 비우기</button>
+    </div>
+    <div class="auto-note" id="autoNote">‘균형 자동 채우기’는 목표 칼로리·탄단지에 맞춰 아침·점심·저녁·간식 예시 식단을 자동으로 구성해요. 취향에 맞게 수량을 조절하세요.</div>
+  </section>
+
+  <!-- ── 3. 오늘의 영양 요약 ───────────────────────────────────────────── -->
+  <section class="panel result-panel" id="summaryPanel" aria-live="polite" aria-labelledby="summaryTitle">
+    <div class="result-top">
+      <span class="result-badge">오늘의 영양 달성률</span>
+      <button class="btn btn-ghost" type="button" id="shareBtn" hidden>공유</button>
+    </div>
+    <h2 id="summaryTitle" style="margin:0 0 4px; font-family:var(--font-black); font-size:21px">총 <span id="totalKcal" style="color:var(--yellow)">0</span> kcal <small style="font-size:13px; color:var(--ink-dim); font-family:var(--font-body); font-weight:700">/ 목표 <span id="targetKcal">–</span> kcal</small></h2>
+    <p class="result-sub" id="remainMsg">식품을 추가하면 목표 대비 남은 칼로리와 탄단지 균형을 알려 드려요.</p>
+
+    <div class="macro-bar">
+      <div class="progress-label"><span>🥩 단백질</span><b><span id="pNow">0</span> / <span id="pGoal">–</span> g</b></div>
+      <div class="progress-track"><div class="progress-fill mf-p" id="pFill"></div></div>
+    </div>
+    <div class="macro-bar">
+      <div class="progress-label"><span>🍚 탄수화물</span><b><span id="cNow">0</span> / <span id="cGoal">–</span> g</b></div>
+      <div class="progress-track"><div class="progress-fill mf-c" id="cFill"></div></div>
+    </div>
+    <div class="macro-bar">
+      <div class="progress-label"><span>🥑 지방</span><b><span id="fNow">0</span> / <span id="fGoal">–</span> g</b></div>
+      <div class="progress-track"><div class="progress-fill mf-f" id="fFill"></div></div>
+    </div>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:800; color:var(--ink)">식단 결과 공유하기 👇</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 4. 장보기 리스트 ──────────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="groceryTitle">
+    <div class="panel-head">
+      <h2 id="groceryTitle">3. 자동 장보기 리스트</h2>
+      <span class="panel-tag">AUTO LIST</span>
+    </div>
+    <p class="hint" style="margin-top:0">오늘 식단에 넣은 식품과 수량을 실제 구매 단위로 합산했어요. 체크한 항목은 이 기기에 저장됩니다.</p>
+    <div id="groceryHost"><div class="meal-empty">식단에 식품을 추가하면 여기에 장보기 리스트가 자동으로 만들어져요.</div></div>
+    <div class="btn-row">
+      <button class="btn btn-soft" type="button" id="copyGroceryBtn">📋 장보기 리스트 복사</button>
+      <button class="btn btn-soft" type="button" id="resetBoughtBtn">↺ 구매 체크 초기화</button>
+    </div>
+  </section>
+
+  <!-- ── 추천템 슬롯 ────────────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">식단 관리에 필요한 아이템</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="macro_scale" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>디지털 주방 저울</strong>
+        <span class="reco-desc">1g 단위로 재는 식단 필수 저울</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="macro_mealprep" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>식단 도시락통 · 밀프렙 용기</strong>
+        <span class="reco-desc">전자레인지 OK, 칸 나뉜 식단 도시락</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="macro_shaker" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>단백질 쉐이커 보틀</strong>
+        <span class="reco-desc">거품 없이 잘 섞이는 스테인리스 볼 쉐이커</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="macro_protein" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>단백질 보충제 · 프로틴</strong>
+        <span class="reco-desc">부족한 단백질을 간편하게 채우는 프로틴</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="macro" data-coupang-title="식단 관리 추천템" data-coupang-subtitle="저울·도시락·쉐이커 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="식단·건강 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">탄단지 계산, 이렇게 활용하세요</h2>
+    <ul>
+      <li><strong>단백질 먼저 정하기:</strong> 체중 1kg당 1.6g(운동·다이어트)이면 근손실을 줄이고 포만감을 챙기기 좋아요. 65kg 기준 약 104g이에요.</li>
+      <li><strong>지방은 25% 정도:</strong> 호르몬·피부·포만감을 위해 지방을 너무 줄이지 마세요. 아몬드·올리브오일·아보카도·연어가 좋은 재료예요.</li>
+      <li><strong>탄수화물은 남은 칼로리로:</strong> 현미밥·고구마·오트밀처럼 포만감이 오래가는 복합 탄수화물을 중심으로 구성해 보세요.</li>
+      <li><strong>2~4주 후 조정:</strong> 계산은 출발점일 뿐이에요. 체중·허리둘레·컨디션을 보며 ±5~10% 안에서 조정하면 유지하기 쉬워요.</li>
+      <li><strong>장보기 리스트 활용:</strong> 만든 리스트를 복사해 마트에서 체크하며 장을 보면 충동구매와 음식 낭비를 줄일 수 있어요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>하루 단백질은 얼마나 먹어야 하나요?</summary>
+        <p>일반 성인은 체중 1kg당 0.8~1.0g, 근력 운동이나 다이어트 중이라면 1.6~2.0g/kg을 권장합니다. 예를 들어 65kg 성인이 1.6g/kg을 목표로 하면 하루 약 104g의 단백질이 필요합니다. 위 계산기에서 목표량을 자동으로 계산해 드려요.</p>
+      </details>
+      <details>
+        <summary>탄단지 비율은 어떻게 정하나요?</summary>
+        <p>단백질을 체중 기준으로 먼저 정하고, 지방은 총 칼로리의 20~30%, 남은 칼로리를 탄수화물로 채우는 방식이 계산하기 쉽고 유지하기 좋습니다. 감량기에는 단백질을 1.6~2.0g/kg, 지방 25%로 두고 탄수화물을 조절하는 경우가 많아요.</p>
+      </details>
+      <details>
+        <summary>장보기 리스트는 어떻게 만들어지나요?</summary>
+        <p>아침·점심·저녁·간식에 추가한 식품과 수량을 실제 구매 단위(닭가슴살 g, 계란 개, 우유 ml 등)로 합산해 단백질·탄수화물·채소·유제품·양념 카테고리별 장보기 리스트를 자동으로 만들어 줍니다. 리스트는 복사하거나 체크하며 사용할 수 있어요.</p>
+      </details>
+      <details>
+        <summary>계산 결과가 정확한가요?</summary>
+        <p>Mifflin-St Jeor 공식으로 기초대사량을 추정하고 활동 계수와 목표를 반영한 참고용 계산입니다. 실제 소비 칼로리는 개인차가 크므로 2~4주 체중 변화를 보며 조정하는 것이 좋으며, 질환이나 임신·수유 중이라면 전문가와 상담하세요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 도구는 일반 성인을 위한 참고용 영양 계산기이며 의학적 진단·치료·개인별 영양 처방이 아닙니다. 식품 영양 성분은 조리법·브랜드·원산지에 따라 달라질 수 있습니다. 특정 질환이 있거나 성장기·임신·수유 중이라면 의사 또는 영양사와 상담하세요.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>LIFE TOOL · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./supplement-compare.html">영양제 중복 체크</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_macro_shopping_v1';
+
+  /* ── 식품 DB (1인분 기준) ──────────────────────────────────────────── */
+  var FOODS = {
+    chicken: { name: '닭가슴살', emoji: '🍗', cat: 'protein', unitLabel: '100g', p: 23, c: 0, f: 2, shopCat: '단백질', shopName: '닭가슴살', shopUnit: 'g', per: 100 },
+    egg: { name: '계란', emoji: '🥚', cat: 'protein', unitLabel: '1개', p: 6, c: 0.4, f: 5, shopCat: '단백질', shopName: '계란', shopUnit: '개', per: 1 },
+    tofu: { name: '두부', emoji: '⬜', cat: 'protein', unitLabel: '100g', p: 8, c: 2, f: 4, shopCat: '단백질', shopName: '두부', shopUnit: 'g', per: 100 },
+    salmon: { name: '연어', emoji: '🐟', cat: 'protein', unitLabel: '100g', p: 20, c: 0, f: 13, shopCat: '단백질', shopName: '연어', shopUnit: 'g', per: 100 },
+    beef: { name: '소고기 우둔살', emoji: '🥩', cat: 'protein', unitLabel: '100g', p: 21, c: 0, f: 5, shopCat: '단백질', shopName: '소고기 우둔살', shopUnit: 'g', per: 100 },
+    pork: { name: '돼지고기 목살', emoji: '🥓', cat: 'protein', unitLabel: '100g', p: 20, c: 0, f: 13, shopCat: '단백질', shopName: '돼지고기 목살', shopUnit: 'g', per: 100 },
+    tuna: { name: '참치캔', emoji: '🥫', cat: 'protein', unitLabel: '1캔(100g)', p: 22, c: 0, f: 1, shopCat: '단백질', shopName: '참치캔', shopUnit: '개', per: 1 },
+    greekyogurt: { name: '그릭요거트', emoji: '🥛', cat: 'protein', unitLabel: '100g', p: 10, c: 4, f: 0, shopCat: '유제품·견과', shopName: '그릭요거트', shopUnit: 'g', per: 100 },
+    shake: { name: '단백질 쉐이크', emoji: '🥤', cat: 'protein', unitLabel: '1스쿱(30g)', p: 24, c: 3, f: 1.5, shopCat: '유제품·견과', shopName: '단백질 쉐이크', shopUnit: '스쿱', per: 1 },
+
+    brownrice: { name: '현미밥', emoji: '🍚', cat: 'carb', unitLabel: '1공기(210g)', p: 6, c: 45, f: 1.5, shopCat: '탄수화물', shopName: '현미밥(즉석밥)', shopUnit: '개', per: 1 },
+    whiterice: { name: '백미밥', emoji: '🍚', cat: 'carb', unitLabel: '1공기(210g)', p: 4, c: 50, f: 1, shopCat: '탄수화물', shopName: '백미밥(즉석밥)', shopUnit: '개', per: 1 },
+    sweetpotato: { name: '고구마', emoji: '🍠', cat: 'carb', unitLabel: '1개(150g)', p: 2, c: 30, f: 0.2, shopCat: '탄수화물', shopName: '고구마', shopUnit: '개', per: 1 },
+    oatmeal: { name: '오트밀', emoji: '🥣', cat: 'carb', unitLabel: '40g', p: 5, c: 27, f: 3, shopCat: '탄수화물', shopName: '오트밀', shopUnit: 'g', per: 40 },
+    bread: { name: '통밀식빵', emoji: '🍞', cat: 'carb', unitLabel: '1장', p: 4, c: 15, f: 1, shopCat: '탄수화물', shopName: '통밀식빵', shopUnit: '장', per: 1 },
+    banana: { name: '바나나', emoji: '🍌', cat: 'carb', unitLabel: '1개', p: 1, c: 27, f: 0.4, shopCat: '탄수화물', shopName: '바나나', shopUnit: '개', per: 1 },
+    pasta: { name: '파스타면', emoji: '🍝', cat: 'carb', unitLabel: '건면 100g', p: 12, c: 72, f: 1.5, shopCat: '탄수화물', shopName: '파스타면', shopUnit: 'g', per: 100 },
+    potato: { name: '감자', emoji: '🥔', cat: 'carb', unitLabel: '1개(150g)', p: 3, c: 26, f: 0.2, shopCat: '탄수화물', shopName: '감자', shopUnit: '개', per: 1 },
+
+    broccoli: { name: '브로콜리', emoji: '🥦', cat: 'veg', unitLabel: '100g', p: 3, c: 4, f: 0.4, shopCat: '채소·과일', shopName: '브로콜리', shopUnit: 'g', per: 100 },
+    tomato: { name: '방울토마토', emoji: '🍅', cat: 'veg', unitLabel: '100g', p: 1, c: 4, f: 0.2, shopCat: '채소·과일', shopName: '방울토마토', shopUnit: 'g', per: 100 },
+    cabbage: { name: '양배추', emoji: '🥬', cat: 'veg', unitLabel: '100g', p: 1, c: 6, f: 0.2, shopCat: '채소·과일', shopName: '양배추', shopUnit: 'g', per: 100 },
+    spinach: { name: '시금치', emoji: '🥬', cat: 'veg', unitLabel: '100g', p: 3, c: 4, f: 0.4, shopCat: '채소·과일', shopName: '시금치', shopUnit: 'g', per: 100 },
+    paprika: { name: '파프리카', emoji: '🫑', cat: 'veg', unitLabel: '1개', p: 1, c: 6, f: 0.3, shopCat: '채소·과일', shopName: '파프리카', shopUnit: '개', per: 1 },
+    cucumber: { name: '오이', emoji: '🥒', cat: 'veg', unitLabel: '1개', p: 1, c: 3, f: 0.2, shopCat: '채소·과일', shopName: '오이', shopUnit: '개', per: 1 },
+    onion: { name: '양파', emoji: '🧅', cat: 'veg', unitLabel: '1개', p: 1, c: 10, f: 0.1, shopCat: '채소·과일', shopName: '양파', shopUnit: '개', per: 1 },
+    leek: { name: '대파', emoji: '🌿', cat: 'veg', unitLabel: '50g', p: 1, c: 3, f: 0.2, shopCat: '채소·과일', shopName: '대파', shopUnit: 'g', per: 50 },
+    lettuce: { name: '상추', emoji: '🥗', cat: 'veg', unitLabel: '100g', p: 1, c: 3, f: 0.2, shopCat: '채소·과일', shopName: '상추', shopUnit: 'g', per: 100 },
+    apple: { name: '사과', emoji: '🍎', cat: 'carb', unitLabel: '1개', p: 0.3, c: 25, f: 0.3, shopCat: '채소·과일', shopName: '사과', shopUnit: '개', per: 1 },
+
+    milk: { name: '우유', emoji: '🥛', cat: 'dairy', unitLabel: '200ml', p: 6, c: 10, f: 6, shopCat: '유제품·견과', shopName: '우유', shopUnit: 'ml', per: 200 },
+    almond: { name: '아몬드', emoji: '🌰', cat: 'fat', unitLabel: '20g', p: 4, c: 4, f: 10, shopCat: '유제품·견과', shopName: '아몬드', shopUnit: 'g', per: 20 },
+    peanut: { name: '땅콩버터', emoji: '🥜', cat: 'fat', unitLabel: '1큰술(15g)', p: 4, c: 3, f: 8, shopCat: '유제품·견과', shopName: '땅콩버터', shopUnit: 'g', per: 15 },
+    oliveoil: { name: '올리브오일', emoji: '🫒', cat: 'fat', unitLabel: '1큰술(15g)', p: 0, c: 0, f: 14, shopCat: '양념·기타', shopName: '올리브오일', shopUnit: 'g', per: 15 },
+    avocado: { name: '아보카도', emoji: '🥑', cat: 'fat', unitLabel: '1/2개', p: 1, c: 6, f: 10, shopCat: '채소·과일', shopName: '아보카도', shopUnit: '개', per: 0.5 },
+    sesameoil: { name: '참기름', emoji: '🫙', cat: 'fat', unitLabel: '1큰술(15g)', p: 0, c: 0, f: 14, shopCat: '양념·기타', shopName: '참기름', shopUnit: 'g', per: 15 },
+    kimchi: { name: '김치', emoji: '🥬', cat: 'sauce', unitLabel: '50g', p: 1, c: 2, f: 0, shopCat: '양념·기타', shopName: '김치', shopUnit: 'g', per: 50 },
+    soy: { name: '간장', emoji: '🍶', cat: 'sauce', unitLabel: '1큰술', p: 1, c: 1, f: 0, shopCat: '양념·기타', shopName: '간장', shopUnit: '큰술', per: 1 },
+    mayo: { name: '마요네즈', emoji: '🥫', cat: 'sauce', unitLabel: '1큰술', p: 0, c: 0, f: 10, shopCat: '양념·기타', shopName: '마요네즈', shopUnit: '큰술', per: 1 },
+    ketchup: { name: '케찹', emoji: '🍅', cat: 'sauce', unitLabel: '1큰술', p: 0, c: 4, f: 0, shopCat: '양념·기타', shopName: '케찹', shopUnit: '큰술', per: 1 }
+  };
+  var CAT_LABEL = { protein: '단백질·알류', carb: '밥·면·탄수화물', veg: '채소·과일', dairy: '유제품', fat: '견과·오일', sauce: '양념·반찬' };
+  var MEALS = [
+    { id: 'breakfast', name: '아침', icon: '🌅' },
+    { id: 'lunch', name: '점심', icon: '☀️' },
+    { id: 'dinner', name: '저녁', icon: '🌙' },
+    { id: 'snack', name: '간식', icon: '🍎' }
+  ];
+  var SHOP_ORDER = ['단백질', '탄수화물', '채소·과일', '유제품·견과', '양념·기타'];
+
+  /* ── 상태 복원 ─────────────────────────────────────────────────────── */
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var profile = Object.assign({ gender: 'm', age: 27, height: 170, weight: 65, activity: '1.55', goal: 'maintain', proteinKg: '1.6', fatPct: '25' }, saved.profile || {});
+  var meals = { breakfast: [], lunch: [], dinner: [], snack: [] };
+  if (saved.meals) {
+    MEALS.forEach(function (m) {
+      if (Array.isArray(saved.meals[m.id])) meals[m.id] = saved.meals[m.id].filter(function (it) { return FOODS[it.id] && it.qty > 0; });
+    });
+  }
+  var bought = saved.bought || {};
+  var activeMeal = 'breakfast';
+
+  /* ── 프로필 필드 초기화 ────────────────────────────────────────────── */
+  $('#age').value = profile.age; $('#height').value = profile.height; $('#weight').value = profile.weight;
+  $('#activity').value = profile.activity; $('#goal').value = profile.goal;
+  $('#proteinKg').value = profile.proteinKg; $('#fatPct').value = profile.fatPct;
+  A.$$('[data-gender]').forEach(function (b) {
+    b.setAttribute('aria-pressed', b.getAttribute('data-gender') === profile.gender ? 'true' : 'false');
+  });
+
+  function target() {
+    var age = A.clamp(parseFloat($('#age').value) || 27, 14, 90);
+    var h = A.clamp(parseFloat($('#height').value) || 170, 120, 220);
+    var w = A.clamp(parseFloat($('#weight').value) || 65, 30, 200);
+    var act = parseFloat($('#activity').value) || 1.55;
+    var bmr = profile.gender === 'm' ? 10 * w + 6.25 * h - 5 * age + 5 : 10 * w + 6.25 * h - 5 * age - 161;
+    var tdee = bmr * act;
+    var factor = profile.goal === 'lose' ? 0.85 : (profile.goal === 'gain' ? 1.10 : 1);
+    var kcal = Math.max(1200, Math.round(tdee * factor / 10) * 10);
+    var p = Math.round(w * (parseFloat(profile.proteinKg) || 1.6));
+    var f = Math.round(kcal * (parseFloat(profile.fatPct) || 25) / 100 / 9);
+    var c = Math.max(0, Math.round((kcal - p * 4 - f * 9) / 4));
+    return { bmr: Math.round(bmr), tdee: Math.round(tdee), kcal: kcal, p: p, c: c, f: f };
+  }
+
+  /* ── 식품 선택 드롭다운 ────────────────────────────────────────────── */
+  function buildFoodSelect() {
+    var groups = {};
+    Object.keys(FOODS).forEach(function (id) {
+      var f = FOODS[id];
+      if (!groups[f.cat]) groups[f.cat] = [];
+      groups[f.cat].push({ id: id, f: f });
+    });
+    var html = '';
+    Object.keys(CAT_LABEL).forEach(function (cat) {
+      if (!groups[cat]) return;
+      html += '<optgroup label="' + A.esc(CAT_LABEL[cat]) + '">';
+      groups[cat].forEach(function (x) {
+        var kcal = Math.round(x.f.p * 4 + x.f.c * 4 + x.f.f * 9);
+        html += '<option value="' + x.id + '">' + x.f.emoji + ' ' + A.esc(x.f.name) + ' · ' + A.esc(x.f.unitLabel) + ' · ' + kcal + 'kcal</option>';
+      });
+      html += '</optgroup>';
+    });
+    $('#foodSelect').innerHTML = html;
+    updateFoodHint();
+  }
+  function updateFoodHint() {
+    var f = FOODS[$('#foodSelect').value];
+    if (!f) return;
+    $('#foodHint').textContent = f.emoji + ' ' + f.name + ' 1인분(' + f.unitLabel + ') = ' + Math.round(f.p * 4 + f.c * 4 + f.f * 9) + 'kcal · 단백질 ' + f.p + 'g · 탄수화물 ' + f.c + 'g · 지방 ' + f.f + 'g';
+  }
+
+  /* ── 계산 ──────────────────────────────────────────────────────────── */
+  function foodMacros(id, qty) {
+    var f = FOODS[id] || FOODS.chicken;
+    var q = parseFloat(qty) || 0;
+    return { p: f.p * q, c: f.c * q, f: f.f * q, kcal: (f.p * 4 + f.c * 4 + f.f * 9) * q };
+  }
+  function mealTotals(mealId) {
+    var t = { p: 0, c: 0, f: 0, kcal: 0 };
+    (meals[mealId] || []).forEach(function (it) {
+      var m = foodMacros(it.id, it.qty);
+      t.p += m.p; t.c += m.c; t.f += m.f; t.kcal += m.kcal;
+    });
+    return t;
+  }
+  function dayTotals() {
+    var t = { p: 0, c: 0, f: 0, kcal: 0 };
+    MEALS.forEach(function (m) {
+      var mt = mealTotals(m.id);
+      t.p += mt.p; t.c += mt.c; t.f += mt.f; t.kcal += mt.kcal;
+    });
+    return t;
+  }
+
+  function save() {
+    A.storeSet(STORE_KEY, { profile: profile, meals: meals, bought: bought });
+  }
+
+  function renderTarget() {
+    var t = target();
+    $('#bmrOut').innerHTML = A.num(t.bmr) + '<small>kcal</small>';
+    $('#tdeeOut').innerHTML = A.num(t.tdee) + '<small>kcal</small>';
+    $('#kcalOut').innerHTML = A.num(t.kcal) + '<small>kcal</small>';
+    $('#pOut').innerHTML = A.num(t.p) + '<small>g</small>';
+    $('#cOut').innerHTML = A.num(t.c) + '<small>g</small>';
+    $('#fOut').innerHTML = A.num(t.f) + '<small>g</small>';
+    $('#targetKcal').textContent = A.num(t.kcal);
+    $('#pGoal').textContent = t.p;
+    $('#cGoal').textContent = t.c;
+    $('#fGoal').textContent = t.f;
+    return t;
+  }
+
+  function renderMealTabs() {
+    A.$$('.meal-tab').forEach(function (tab) {
+      var id = tab.getAttribute('data-meal');
+      var mt = mealTotals(id);
+      var small = $('small', tab);
+      if (small) small.textContent = Math.round(mt.kcal) + ' kcal';
+      tab.setAttribute('aria-selected', id === activeMeal ? 'true' : 'false');
+    });
+  }
+
+  function renderActiveMeal() {
+    var host = $('#mealItems');
+    var list = meals[activeMeal] || [];
+    if (!list.length) {
+      host.innerHTML = '';
+      $('#mealEmpty').hidden = false;
+      return;
+    }
+    $('#mealEmpty').hidden = true;
+    host.innerHTML = list.map(function (it, idx) {
+      var f = FOODS[it.id];
+      var m = foodMacros(it.id, it.qty);
+      return '<li class="meal-item">' +
+        '<span class="mi-name">' + f.emoji + ' ' + A.esc(f.name) + ' <small>' + A.esc(f.unitLabel) + ' × ' + it.qty + '인분</small></span>' +
+        '<span class="mi-macro">' + Math.round(m.kcal) + 'kcal<br>P' + Math.round(m.p) + ' C' + Math.round(m.c) + ' F' + Math.round(m.f) + '</span>' +
+        '<input type="number" inputmode="decimal" min="0.25" max="20" step="0.5" value="' + it.qty + '" data-qty-idx="' + idx + '" aria-label="' + A.esc(f.name) + ' 수량">' +
+        '<button class="mi-x" type="button" data-del-idx="' + idx + '" aria-label="' + A.esc(f.name) + ' 삭제">✕</button>' +
+      '</li>';
+    }).join('');
+  }
+
+  function renderSummary(t) {
+    var d = dayTotals();
+    $('#totalKcal').textContent = Math.round(d.kcal);
+    var diff = t.kcal - d.kcal;
+    var msg;
+    if (d.kcal === 0) msg = '식품을 추가하면 목표 대비 남은 칼로리와 탄단지 균형을 알려 드려요.';
+    else if (diff > 150) msg = '목표보다 ' + Math.round(diff) + 'kcal 덜 먹었어요. 식품을 더 추가해 보세요.';
+    else if (diff < -150) msg = '목표보다 ' + Math.round(-diff) + 'kcal 더 먹었어요. 수량을 조금 줄여 보세요.';
+    else msg = '목표 칼로리 범위 안에 들어왔어요! 단백질·탄수화물·지방 비율도 확인해 보세요.';
+
+    var pPct = d.p / t.p * 100, cPct = d.c / t.c * 100, fPct = d.f / t.f * 100;
+    [
+      ['#pFill', '#pNow', d.p, pPct],
+      ['#cFill', '#cNow', d.c, cPct],
+      ['#fFill', '#fNow', d.f, fPct]
+    ].forEach(function (row) {
+      var fill = $(row[0]);
+      fill.style.width = Math.min(100, row[3]) + '%';
+      fill.classList.toggle('mf-over', row[3] > 110);
+      $(row[1]).textContent = Math.round(row[2]);
+    });
+    $('#remainMsg').textContent = msg;
+
+    var sig = Math.round(d.kcal) + '|' + Math.round(d.p) + '|' + Math.round(d.c) + '|' + Math.round(d.f);
+    if (sig !== renderSummary._sig) {
+      renderSummary._sig = sig;
+      var text = '🥗 오늘 식단 ' + Math.round(d.kcal) + 'kcal (단백질 ' + Math.round(d.p) + 'g · 탄수 ' + Math.round(d.c) + 'g · 지방 ' + Math.round(d.f) + 'g) / 목표 ' + t.kcal + 'kcal';
+      A.buildShareRow($('#shareRow'), { text: text, url: A.pageUrl() });
+    }
+  }
+
+  /* ── 장보기 리스트 ─────────────────────────────────────────────────── */
+  function aggregateGrocery() {
+    var map = {};
+    MEALS.forEach(function (m) {
+      (meals[m.id] || []).forEach(function (it) {
+        var f = FOODS[it.id];
+        if (!f) return;
+        var key = f.shopCat + '|' + f.shopName + '|' + f.shopUnit;
+        if (!map[key]) map[key] = { cat: f.shopCat, name: f.shopName, unit: f.shopUnit, amount: 0 };
+        map[key].amount += it.qty * f.per;
+      });
+    });
+    return Object.keys(map).map(function (k) { return map[k]; });
+  }
+  function fmtAmount(amount, unit) {
+    var n;
+    if (unit === 'g' || unit === 'ml') n = amount >= 100 ? Math.round(amount / 10) * 10 : Math.round(amount / 5) * 5;
+    else n = Math.round(amount * 10) / 10;
+    if (n === 0) n = Math.round(amount * 10) / 10;
+    var s = (n % 1 === 0) ? String(n) : n.toFixed(1).replace(/\.0$/, '');
+    return s + ' ' + unit;
+  }
+  function renderGrocery() {
+    var items = aggregateGrocery();
+    var host = $('#groceryHost');
+    if (!items.length) {
+      host.innerHTML = '<div class="meal-empty">식단에 식품을 추가하면 여기에 장보기 리스트가 자동으로 만들어져요.</div>';
+      return;
+    }
+    var byCat = {};
+    items.forEach(function (it) {
+      if (!byCat[it.cat]) byCat[it.cat] = [];
+      byCat[it.cat].push(it);
+    });
+    var html = '';
+    SHOP_ORDER.forEach(function (cat) {
+      if (!byCat[cat]) return;
+      html += '<div class="grocery-head">' + A.esc(cat) + '<span>' + byCat[cat].length + '개</span></div><ul class="grocery-list">';
+      byCat[cat].forEach(function (it) {
+        var key = it.cat + '|' + it.name + '|' + it.unit;
+        var amt = fmtAmount(it.amount, it.unit);
+        html += '<li><label class="check-row"><input type="checkbox" data-buy="' + A.esc(key) + '"' + (bought[key] ? ' checked' : '') + '>' +
+          '<span class="check-text">' + A.esc(it.name) + ' <b style="color:var(--yellow); font-family:var(--font-mono)">' + A.esc(amt) + '</b></span></label></li>';
+      });
+      html += '</ul>';
+    });
+    host.innerHTML = html;
+    A.$$('[data-buy]', host).forEach(function (cb) {
+      cb.addEventListener('change', function () {
+        var k = cb.getAttribute('data-buy');
+        if (cb.checked) bought[k] = true; else delete bought[k];
+        save();
+      });
+    });
+  }
+
+  function groceryText() {
+    var items = aggregateGrocery();
+    if (!items.length) return '🛒 장보기 리스트: 아직 식단에 추가된 식품이 없어요.';
+    var lines = ['🛒 오늘의 장보기 리스트'];
+    var byCat = {};
+    items.forEach(function (it) { (byCat[it.cat] = byCat[it.cat] || []).push(it); });
+    SHOP_ORDER.forEach(function (cat) {
+      if (!byCat[cat]) return;
+      lines.push('', '[' + cat + ']');
+      byCat[cat].forEach(function (it) { lines.push('☐ ' + it.name + ' ' + fmtAmount(it.amount, it.unit)); });
+    });
+    return lines.join('\n');
+  }
+
+  function renderAll() {
+    var t = renderTarget();
+    renderMealTabs();
+    renderActiveMeal();
+    renderSummary(t);
+    renderGrocery();
+    save();
+  }
+
+  /* ── 이벤트 ────────────────────────────────────────────────────────── */
+  A.$$('[data-gender]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      profile.gender = btn.getAttribute('data-gender');
+      A.$$('[data-gender]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      renderAll();
+    });
+  });
+  ['age', 'height', 'weight', 'activity', 'goal', 'proteinKg', 'fatPct'].forEach(function (id) {
+    $('#' + id).addEventListener('input', function () {
+      profile[id] = $('#' + id).value;
+      renderAll();
+    });
+    $('#' + id).addEventListener('change', function () {
+      profile[id] = $('#' + id).value;
+      renderAll();
+    });
+  });
+  $('#foodSelect').addEventListener('change', updateFoodHint);
+  $('#addFoodBtn').addEventListener('click', function () {
+    var id = $('#foodSelect').value;
+    var qty = A.clamp(parseFloat($('#foodQty').value) || 1, 0.25, 20);
+    if (!FOODS[id]) return;
+    var existing = meals[activeMeal].filter(function (it) { return it.id === id; })[0];
+    if (existing) existing.qty = Math.min(20, existing.qty + qty);
+    else meals[activeMeal].push({ id: id, qty: qty });
+    $('#foodQty').value = 1;
+    renderAll();
+    A.toast(FOODS[id].emoji + ' ' + FOODS[id].name + '을(를) ' + MEALS.filter(function (m) { return m.id === activeMeal; })[0].name + '에 추가했어요');
+  });
+  A.$$('.meal-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      activeMeal = tab.getAttribute('data-meal');
+      renderMealTabs();
+      renderActiveMeal();
+    });
+  });
+  $('#mealItems').addEventListener('change', function (ev) {
+    var inp = ev.target.closest('[data-qty-idx]');
+    if (!inp) return;
+    var idx = parseInt(inp.getAttribute('data-qty-idx'), 10);
+    var qty = A.clamp(parseFloat(inp.value) || 1, 0.25, 20);
+    if (meals[activeMeal][idx]) meals[activeMeal][idx].qty = qty;
+    renderAll();
+  });
+  $('#mealItems').addEventListener('click', function (ev) {
+    var btn = ev.target.closest('[data-del-idx]');
+    if (!btn) return;
+    var idx = parseInt(btn.getAttribute('data-del-idx'), 10);
+    meals[activeMeal].splice(idx, 1);
+    renderAll();
+  });
+
+  /* ── 균형 자동 채우기 ──────────────────────────────────────────────── */
+  function roundHalf(x) { return Math.max(0.5, Math.round(x * 2) / 2); }
+  function fillMeal(mealId, plan, mealP, mealC, mealF) {
+    var pF = FOODS[plan.pro], cF = FOODS[plan.carb], vF = FOODS[plan.veg], fF = FOODS[plan.fat];
+    var list = [];
+    var pQty = roundHalf(mealP * 0.78 / pF.p);
+    list.push({ id: plan.pro, qty: pQty });
+    var usedC = pQty * pF.c;
+    var cQty = roundHalf(Math.max(0, mealC - usedC) * 0.9 / cF.c);
+    list.push({ id: plan.carb, qty: cQty });
+    list.push({ id: plan.veg, qty: 1 });
+    var usedF = pQty * pF.f + cQty * cF.f + vF.f;
+    var remF = mealF - usedF;
+    if (fF && remF > 3) {
+      var fQty = roundHalf(remF / fF.f);
+      list.push({ id: plan.fat, qty: fQty });
+    }
+    meals[mealId] = list;
+  }
+  $('#autoFillBtn').addEventListener('click', function () {
+    var hasAny = MEALS.some(function (m) { return meals[m.id].length > 0; });
+    if (hasAny && !window.confirm('기존 식단을 새 자동 식단으로 바꿀까요?')) return;
+    var t = target();
+    var ratios = { breakfast: 0.25, lunch: 0.35, dinner: 0.30, snack: 0.10 };
+    var plans = {
+      breakfast: { pro: 'egg', carb: 'oatmeal', veg: 'banana', fat: 'almond' },
+      lunch: { pro: 'chicken', carb: 'brownrice', veg: 'broccoli', fat: 'oliveoil' },
+      dinner: { pro: 'salmon', carb: 'sweetpotato', veg: 'cabbage', fat: 'avocado' },
+      snack: { pro: 'greekyogurt', carb: 'apple', veg: 'tomato', fat: 'almond' }
+    };
+    // 단백질은 간식 비중을 조금 줄이고 메인 끼니로 나눠 배분
+    var pRatios = { breakfast: 0.25, lunch: 0.32, dinner: 0.31, snack: 0.12 };
+    MEALS.forEach(function (m) {
+      fillMeal(m.id, plans[m.id], t.p * pRatios[m.id], t.c * ratios[m.id], t.f * ratios[m.id]);
+    });
+    activeMeal = 'breakfast';
+    renderAll();
+    A.toast('⚡ 목표 탄단지에 맞춰 식단을 채웠어요! 수량은 자유롭게 조절하세요');
+  });
+  $('#clearMealBtn').addEventListener('click', function () {
+    var hasAny = MEALS.some(function (m) { return meals[m.id].length > 0; });
+    if (!hasAny) { A.toast('비울 식단이 없어요'); return; }
+    if (!window.confirm('오늘 구성한 식단을 모두 비울까요? (장보기 리스트도 비워져요)')) return;
+    MEALS.forEach(function (m) { meals[m.id] = []; });
+    renderAll();
+    A.toast('식단을 비웠어요');
+  });
+
+  $('#copyGroceryBtn').addEventListener('click', function () {
+    A.copyText(groceryText()).then(function (ok) {
+      A.toast(ok ? '장보기 리스트를 복사했어요! 🛒' : '복사가 안 되면 리스트를 길게 눌러 복사해 주세요');
+    });
+  });
+  $('#resetBoughtBtn').addEventListener('click', function () {
+    bought = {};
+    save();
+    renderGrocery();
+    A.toast('구매 체크를 초기화했어요');
+  });
+
+  buildFoodSelect();
+  renderAll();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>영양제 성분표·함량 비교 &amp; 중복 체크 도구 — 무료 | 오루 아케이드</title>
+<meta name="description" content="종합비타민·비타민D·오메가3·마그네슘 등 먹고 있는 영양제를 고르면 성분 함량을 한눈에 비교하고, 겹치는 성분과 1일 상한섭취량 초과 여부를 자동으로 체크해 주는 무료 도구.">
+<meta name="keywords" content="영양제 중복 체크, 영양제 성분 비교, 영양제 함량 계산, 비타민D 상한, 마그네슘 상한, 아연 상한, 엽산 상한, 종합비타민 중복, 오메가3 함량, 영양제 과다복용, 건강기능식품 성분표">
+<meta property="og:type" content="website">
+<meta property="og:title" content="영양제 성분표·함량 비교 &amp; 중복 체크 도구">
+<meta property="og:description" content="먹고 있는 영양제를 고르면 겹치는 성분과 상한 초과 여부를 바로 체크! 무료 웹 도구.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/supplement-compare.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="영양제 성분표·함량 비교 &amp; 중복 체크 도구">
+<meta name="twitter:description" content="종합비타민·비타민D·마그네슘… 겹치는 성분과 상한 초과를 한눈에 체크">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/supplement-compare.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .dup-list{display:flex; flex-direction:column; gap:8px; margin-top:10px}
+  .dup-card{padding:11px 13px; border-radius:13px; border:1.5px solid var(--line); background:rgba(255,255,255,.03)}
+  .dup-card.is-risk{border-color:rgba(255,84,112,.55); background:rgba(255,84,112,.08)}
+  .dup-card.is-near{border-color:rgba(255,159,67,.5); background:rgba(255,159,67,.07)}
+  .dup-top{display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap}
+  .dup-top strong{font-size:14px; font-weight:900; color:var(--ink)}
+  .dup-top .dup-amt{font-family:var(--font-mono); font-weight:900; color:var(--yellow); font-size:13.5px}
+  .dup-prods{margin:5px 0 0; font-size:12px; line-height:1.55; color:var(--ink-dim); font-weight:600}
+  .custom-box{margin-top:12px; padding:12px 13px; border-radius:14px; border:1px dashed var(--line-2); background:rgba(255,255,255,.02)}
+  .custom-box h3{margin:0 0 8px; font-size:13.5px; font-weight:900; color:var(--ink)}
+  .custom-row{display:grid; grid-template-columns:1fr 1.1fr .8fr auto; gap:8px; align-items:end}
+  @media (max-width:560px){ .custom-row{grid-template-columns:1fr 1fr} .custom-row .btn{grid-column:1 / -1} }
+  .custom-row .field{margin-bottom:0}
+  .custom-row .input-unit input{font-size:15px}
+  .custom-list{list-style:none; margin:8px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:6px}
+  .custom-list li{display:inline-flex; align-items:center; gap:6px; padding:5px 8px 5px 10px; border-radius:999px; border:1px solid var(--line); background:rgba(255,255,255,.05); font-size:11.5px; font-weight:700; color:var(--ink-dim)}
+  .custom-list button{border:0; background:none; color:#ff9fb5; font-weight:900; cursor:pointer; font-size:12px; padding:2px 4px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "영양제 성분표·함량 비교 & 중복 체크 도구",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/supplement-compare.html",
+  "description": "복용 중인 영양제를 선택하면 성분별 총 함량을 비교하고, 중복 성분과 1일 상한섭취량 초과 여부를 자동으로 체크하는 무료 도구.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "영양제 중복 복용은 왜 위험한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "종합비타민과 개별 영양제를 함께 먹으면 같은 성분이 겹쳐 1일 상한섭취량을 넘기기 쉽습니다. 특히 비타민A·D·E 같은 지용성 비타민과 아연·철분·셀레늄은 장기간 과다 섭취 시 부작용이 생길 수 있어, 제품별 성분표를 합산해 확인하는 것이 좋습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "비타민D 하루 상한섭취량은 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "성인 기준 비타민D 1일 상한섭취량은 4,000IU(100mcg)입니다. 권장섭취량은 보통 400~800IU 수준이며, 종합비타민(400IU)과 비타민D 1000IU·2000IU를 함께 먹으면 쉽게 2,000~4,000IU에 도달하므로 합계를 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "아연·마그네슘·철분은 얼마까지 먹어도 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "성인 상한섭취량은 아연 35mg, 마그네슘(보충제 기준) 350mg, 철분 45mg, 엽산(합성 엽산 기준) 1,000mcg입니다. 이 계산기에서 제품을 선택하면 성분별 합계와 상한 대비 비율을 자동으로 보여 줍니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "이 계산기 결과만 믿고 영양제를 끊거나 늘려도 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 이 도구는 일반적인 성인 기준 참고치와 예시 제품 성분을 바탕으로 한 참고용 계산기입니다. 질환이 있거나 약을 복용 중(와파린·항생제·갑상선약 등), 임신·수유 중이라면 반드시 의사·약사와 상담하세요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#pickPanel">영양제 선택으로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">LIFE TOOL · 영양제</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">SUPPLEMENT CHECK · 중복 체크</p>
+    <h1>영양제 성분표·함량 비교 &amp;<br><span class="hl">중복 체크 도구</span></h1>
+    <p class="lead">종합비타민과 개별 영양제를 같이 먹고 있다면 <strong>같은 성분이 겹쳐 상한섭취량을 넘기기 쉬워요.</strong> 먹고 있는 영양제를 고르기만 하면 성분별 총 함량, 중복 성분, 상한 초과 여부를 한눈에 보여 드려요.</p>
+    <ul class="chips">
+      <li>💊 주요 영양제 16종 프리셋</li>
+      <li>🧪 직접 제품 추가 가능</li>
+      <li>⚠️ 중복·상한 초과 자동 경고</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <!-- ── 1. 제품 선택 ──────────────────────────────────────────────────── -->
+  <section class="panel" id="pickPanel" aria-labelledby="pickTitle">
+    <div class="panel-head">
+      <h2 id="pickTitle">1. 먹고 있는 영양제를 골라 주세요</h2>
+      <span class="panel-tag">1일 1회 기준</span>
+    </div>
+    <p class="hint" style="margin-top:0">각 제품은 <strong>1일 1회(1정·1캡슐)</strong> 섭취 기준이에요. 하루에 2정 이상 먹는다면 직접 추가에서 2배로 넣거나 아래 '하루 섭취량'을 조절하세요.</p>
+    <div class="pick-grid" id="prodGrid"></div>
+
+    <div class="custom-box">
+      <h3>➕ 목록에 없는 제품 직접 추가</h3>
+      <div class="custom-row">
+        <div class="field">
+          <label class="field-label" for="customName">제품 이름</label>
+          <div class="input-unit"><input id="customName" type="text" maxlength="24" placeholder="예: 비타민D 5000" style="text-align:left; font-family:var(--font-body); font-size:14px"></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="customIng">주요 성분</label>
+          <select id="customIng"></select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="customAmt">1회 함량 <small id="customUnit">IU</small></label>
+          <div class="input-unit"><input id="customAmt" type="number" inputmode="numeric" min="0" step="1" value="1000"></div>
+        </div>
+        <button class="btn btn-primary" type="button" id="addCustomBtn" style="min-height:52px; width:auto; padding:0 16px; font-size:14px">추가</button>
+      </div>
+      <ul class="custom-list" id="customList"></ul>
+    </div>
+  </section>
+
+  <!-- ── 2. 결과 ───────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultTitle">
+    <div class="result-top">
+      <span class="result-badge" id="resultTitle">성분 합산 &amp; 중복 체크 결과</span>
+      <button class="btn btn-ghost" type="button" id="clearBtn">전체 해제</button>
+    </div>
+    <h2 style="margin:0 0 4px; font-family:var(--font-black); font-size:21px" id="headline">영양제를 선택하면 결과가 나와요</h2>
+    <p class="result-sub" id="summaryMsg">겹치는 성분과 상한 초과 성분을 자동으로 알려 드려요.</p>
+
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">선택한 제품</span><span class="v" id="statCount">0<small>개</small></span></div>
+      <div class="stat-card" id="cardDup"><span class="k">중복 성분</span><span class="v" id="statDup">0<small>개</small></span></div>
+      <div class="stat-card" id="cardRisk"><span class="k">상한 초과·근접</span><span class="v" id="statRisk">0<small>개</small></span></div>
+      <div class="stat-card"><span class="k">총 성분 종류</span><span class="v" id="statIng">0<small>개</small></span></div>
+    </div>
+    <div id="warnArea"></div>
+
+    <h3 style="margin:16px 0 4px; font-size:14.5px; font-weight:900">성분별 총 함량표</h3>
+    <div class="table-wrap">
+      <table class="data-table" id="ingTable">
+        <thead>
+          <tr><th>성분</th><th style="text-align:right">총 함량</th><th style="text-align:right">1일 권장</th><th style="text-align:right">상한</th><th>상태</th><th style="text-align:right">제품 수</th></tr>
+        </thead>
+        <tbody id="ingBody"></tbody>
+      </table>
+    </div>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:900">🔁 겹치는 성분 (중복 체크)</h3>
+    <div class="dup-list" id="dupList"></div>
+    <p class="hint" id="dupEmpty" hidden>겹치는 성분이 없어요. 👍</p>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:800; color:var(--ink)">결과를 복사하거나 공유해 보세요 👇</p>
+    <div class="btn-row" style="margin-top:10px">
+      <button class="btn btn-soft" type="button" id="copyResultBtn">📋 결과 요약 복사</button>
+    </div>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 추천템 슬롯 ────────────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">영양제 잘 챙겨 먹는 아이템</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="supplement_pillbox" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>주간 알약 케이스 · 영양제 정리함</strong>
+        <span class="reco-desc">요일·시간별로 나눠 담는 휴대용 케이스</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="supplement_pillcutter" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>알약 분할기 · 반으로 자르기</strong>
+        <span class="reco-desc">큰 영양제를 반으로 나눌 때 편한 커터</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="supplement_fridgebox" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>유산균 냉장 보관함 · 소분 용기</strong>
+        <span class="reco-desc">냉장 보관이 필요한 제품을 깔끔하게 정리</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="supplement_bottle" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>대용량 물병 · 텀블러</strong>
+        <span class="reco-desc">영양제와 함께 매일 물 챙겨 마시는 보틀</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="supplement" data-coupang-title="영양제 챙김 추천템" data-coupang-subtitle="알약 케이스·분할기·물병 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="건강·영양 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">영양제 성분표, 이렇게 확인하세요</h2>
+    <ul>
+      <li><strong>먼저 합계를 확인:</strong> 종합비타민 하나에 이미 비타민D·아연·엽산·B군이 들어 있어요. 개별 영양제를 추가할 때는 겹치는 성분의 합계를 꼭 보세요.</li>
+      <li><strong>상한섭취량(UL)은 '최대치':</strong> 권장섭취량이 아니라, 넘지 말아야 할 상한이에요. 상한 이하라고 해서 부족분을 다 채워야 하는 것은 아니고요.</li>
+      <li><strong>지용성 비타민은 천천히 축적:</strong> 비타민A·D·E·K는 몸에 저장되므로 고함량을 오래 먹으면 부작용이 생길 수 있어요.</li>
+      <li><strong>미네랄은 흡수 경쟁:</strong> 아연·철분·칼슘을 한 번에 많이 먹으면 서로 흡수를 방해할 수 있어요. 아연은 구리와 균형도 중요해요.</li>
+      <li><strong>약과 함께 먹을 땐 상담:</strong> 항응고제(와파린)와 비타민K·오메가3, 항생제와 미네랄 등 상호작용이 있으니 복용 중인 약이 있으면 의사·약사에게 확인하세요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>영양제 중복 복용은 왜 위험한가요?</summary>
+        <p>종합비타민과 개별 영양제를 함께 먹으면 같은 성분이 겹쳐 1일 상한섭취량을 넘기기 쉽습니다. 특히 비타민A·D·E 같은 지용성 비타민과 아연·철분·셀레늄은 장기간 과다 섭취 시 부작용이 생길 수 있어, 제품별 성분표를 합산해 확인하는 것이 좋습니다.</p>
+      </details>
+      <details>
+        <summary>비타민D 하루 상한섭취량은 얼마인가요?</summary>
+        <p>성인 기준 비타민D 1일 상한섭취량은 4,000IU(100mcg)입니다. 권장섭취량은 보통 400~800IU 수준이며, 종합비타민(400IU)과 비타민D 1000IU·2000IU를 함께 먹으면 쉽게 2,000~4,000IU에 도달하므로 합계를 확인하세요.</p>
+      </details>
+      <details>
+        <summary>아연·마그네슘·철분은 얼마까지 먹어도 되나요?</summary>
+        <p>성인 상한섭취량은 아연 35mg, 마그네슘(보충제 기준) 350mg, 철분 45mg, 엽산(합성 엽산 기준) 1,000mcg입니다. 위 계산기에서 제품을 선택하면 성분별 합계와 상한 대비 비율을 자동으로 보여 줍니다.</p>
+      </details>
+      <details>
+        <summary>이 계산기 결과만 믿고 영양제를 끊거나 늘려도 되나요?</summary>
+        <p>아니요. 이 도구는 일반적인 성인 기준 참고치와 예시 제품 성분을 바탕으로 한 참고용 계산기입니다. 실제 제품은 브랜드·원료·함량이 다르니 <strong>제품 뒷면의 '영양·기능정보'와 1일 섭취량</strong>을 기준으로 입력하세요. 질환이 있거나 약을 복용 중(와파린·항생제·갑상선약 등), 임신·수유 중이라면 반드시 의사·약사와 상담하세요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 도구는 일반 성인 기준의 참고용 정보 제공 도구이며 의학적 진단·치료·처방이 아닙니다. 성분별 권장량·상한섭취량은 한국인 영양소 섭취기준 및 식품의약품안전처 안내를 참고한 대략적인 수치예요. 제품 성분·함량은 제품 라벨을 우선 확인하세요.<br>
+    참고: 식품의약품안전처 건강기능식품 정보, 보건복지부 한국인 영양소 섭취기준</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>LIFE TOOL · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./macro-shopping.html">식단 매크로 계산기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_supplement_compare_v1';
+
+  /* ── 성분 기준 (일반 성인 참고치) ──────────────────────────────────── */
+  var ING = {
+    vitaminD:   { name: '비타민D', unit: 'IU', rda: 800, ul: 4000, note: '성인 권장 400~800IU' },
+    omega3:     { name: '오메가3 (EPA+DHA)', unit: 'mg', rda: 500, ul: 3000, note: 'EPA+DHA 합계 기준' },
+    magnesium:  { name: '마그네슘', unit: 'mg', rda: 340, ul: 350, note: '보충제 기준 상한' },
+    vitaminC:   { name: '비타민C', unit: 'mg', rda: 100, ul: 2000 },
+    zinc:       { name: '아연', unit: 'mg', rda: 10, ul: 35 },
+    iron:       { name: '철분', unit: 'mg', rda: 12, ul: 45 },
+    calcium:    { name: '칼슘', unit: 'mg', rda: 750, ul: 2500 },
+    folate:     { name: '엽산', unit: 'mcg', rda: 400, ul: 1000, note: '합성 엽산(엽산 보충제) 기준' },
+    vitaminB6:  { name: '비타민B6', unit: 'mg', rda: 1.5, ul: 100 },
+    vitaminB12: { name: '비타민B12', unit: 'mcg', rda: 2.4, ul: null },
+    vitaminA:   { name: '비타민A', unit: 'mcg RAE', rda: 750, ul: 3000 },
+    vitaminE:   { name: '비타민E', unit: 'mg', rda: 12, ul: 540 },
+    selenium:   { name: '셀레늄', unit: 'mcg', rda: 55, ul: 400 },
+    iodine:     { name: '요오드', unit: 'mcg', rda: 150, ul: 2400 },
+    lutein:     { name: '루테인', unit: 'mg', rda: 15, ul: null, note: '권장 10~20mg 참고' },
+    coq10:      { name: '코엔자임Q10', unit: 'mg', rda: 100, ul: null, note: '권장량 기준 참고용' },
+    milkthistle:{ name: '밀크씨슬 추출물', unit: 'mg', rda: 130, ul: null, note: '실리마린 기준 제품별 차이' },
+    probiotics: { name: '유산균 (프로바이오틱스)', unit: '억 CFU', rda: 10, ul: null, note: '권장 10억~100억 CFU 참고' }
+  };
+
+  /* ── 프리셋 제품 (1일 1회 기준 예시 성분) ─────────────────────────── */
+  var PRODUCTS = {
+    multivitamin: { name: '종합비타민 (멀티비타민)', emoji: '💊', serving: '1정', ing: { vitaminA: 500, vitaminC: 100, vitaminD: 400, vitaminE: 10, vitaminB6: 1.5, vitaminB12: 2.4, zinc: 8, folate: 400, selenium: 55 } },
+    vitd1000: { name: '비타민D 1000IU', emoji: '☀️', serving: '1캡슐', ing: { vitaminD: 1000 } },
+    vitd2000: { name: '비타민D 2000IU', emoji: '☀️', serving: '1캡슐', ing: { vitaminD: 2000 } },
+    omega3: { name: '오메가3 (EPA+DHA)', emoji: '🐟', serving: '1캡슐', ing: { omega3: 600 } },
+    mag: { name: '마그네슘', emoji: '✨', serving: '1정', ing: { magnesium: 300 } },
+    vitc: { name: '비타민C 1000', emoji: '🍊', serving: '1정', ing: { vitaminC: 1000 } },
+    zinc: { name: '아연', emoji: '🛡️', serving: '1정', ing: { zinc: 15 } },
+    iron: { name: '철분', emoji: '🩸', serving: '1정', ing: { iron: 14 } },
+    folate: { name: '엽산 400mcg', emoji: '🌿', serving: '1정', ing: { folate: 400 } },
+    vitb: { name: '비타민B군 (B콤플렉스)', emoji: '⚡', serving: '1정', ing: { vitaminB6: 10, vitaminB12: 50, folate: 400 } },
+    calmag: { name: '칼슘·마그네슘·D', emoji: '🦴', serving: '1정', ing: { calcium: 500, magnesium: 100, vitaminD: 400 } },
+    lutein: { name: '루테인', emoji: '👁️', serving: '1캡슐', ing: { lutein: 20 } },
+    coq10: { name: '코엔자임Q10', emoji: '❤️', serving: '1캡슐', ing: { coq10: 100 } },
+    milkthistle: { name: '밀크씨슬', emoji: '🌱', serving: '1정', ing: { milkthistle: 130 } },
+    probiotics: { name: '유산균 (프로바이오틱스)', emoji: '🦠', serving: '1캡슐', ing: { probiotics: 10 } },
+    b12: { name: '비타민B12 1000mcg', emoji: '⚡', serving: '1정', ing: { vitaminB12: 1000 } }
+  };
+
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var selected = Array.isArray(saved.selected) ? saved.selected : ['multivitamin', 'vitd1000'];
+  var customs = Array.isArray(saved.customs) ? saved.customs : [];
+
+  function allProducts() {
+    var obj = Object.assign({}, PRODUCTS);
+    customs.forEach(function (c) { obj[c.id] = c; });
+    return obj;
+  }
+  function prodById(id) { return allProducts()[id]; }
+
+  function fmtNum(n) {
+    if (n >= 100) return Math.round(n).toLocaleString('ko-KR');
+    if (n >= 10) return (Math.round(n * 10) / 10).toLocaleString('ko-KR');
+    return (Math.round(n * 100) / 100).toLocaleString('ko-KR');
+  }
+  function save() {
+    A.storeSet(STORE_KEY, { selected: selected, customs: customs });
+  }
+
+  /* ── 제품 선택 그리드 ──────────────────────────────────────────────── */
+  function renderProducts() {
+    var all = allProducts();
+    var html = Object.keys(all).map(function (id) {
+      var p = all[id];
+      var keys = Object.keys(p.ing);
+      var summary = keys.slice(0, 3).map(function (k) { return ING[k].name + ' ' + fmtNum(p.ing[k]) + ING[k].unit; }).join(' · ');
+      if (keys.length > 3) summary += ' 외 ' + (keys.length - 3) + '종';
+      return '<label class="pick-card">' +
+        '<input type="checkbox" data-prod="' + id + '"' + (selected.indexOf(id) !== -1 ? ' checked' : '') + '>' +
+        '<span><b>' + p.emoji + ' ' + A.esc(p.name) + '</b><small>' + A.esc(p.serving) + ' · ' + A.esc(summary) + '</small></span>' +
+      '</label>';
+    }).join('');
+    $('#prodGrid').innerHTML = html;
+    A.$$('[data-prod]', $('#prodGrid')).forEach(function (cb) {
+      cb.addEventListener('change', function () {
+        var id = cb.getAttribute('data-prod');
+        if (cb.checked) { if (selected.indexOf(id) === -1) selected.push(id); }
+        else selected = selected.filter(function (x) { return x !== id; });
+        calc();
+      });
+    });
+
+    var cl = $('#customList');
+    cl.innerHTML = customs.map(function (c) {
+      var keys = Object.keys(c.ing);
+      return '<li>' + c.emoji + ' ' + A.esc(c.name) + ' · ' + keys.map(function (k) { return ING[k].name + ' ' + fmtNum(c.ing[k]) + ING[k].unit; }).join(', ') +
+        ' <button type="button" data-del-custom="' + c.id + '" aria-label="' + A.esc(c.name) + ' 삭제">✕</button></li>';
+    }).join('');
+    A.$$('[data-del-custom]', cl).forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var id = btn.getAttribute('data-del-custom');
+        customs = customs.filter(function (c) { return c.id !== id; });
+        selected = selected.filter(function (x) { return x !== id; });
+        renderProducts();
+        calc();
+      });
+    });
+  }
+
+  /* ── 직접 추가 폼 ──────────────────────────────────────────────────── */
+  function buildCustomSelect() {
+    $('#customIng').innerHTML = Object.keys(ING).map(function (k) {
+      return '<option value="' + k + '">' + A.esc(ING[k].name) + ' (' + A.esc(ING[k].unit) + ')</option>';
+    }).join('');
+    updateCustomUnit();
+  }
+  function updateCustomUnit() {
+    var k = $('#customIng').value;
+    $('#customUnit').textContent = ING[k] ? ING[k].unit : '';
+    var defaults = { vitaminD: 1000, omega3: 600, magnesium: 300, vitaminC: 1000, zinc: 15, iron: 14, calcium: 500, folate: 400, vitaminB6: 10, vitaminB12: 100, vitaminA: 1000, vitaminE: 10, selenium: 55, iodine: 150, lutein: 20, coq10: 100, milkthistle: 130, probiotics: 10 };
+    $('#customAmt').value = defaults[k] || 100;
+  }
+  $('#customIng').addEventListener('change', updateCustomUnit);
+  $('#addCustomBtn').addEventListener('click', function () {
+    var name = ($('#customName').value || '').trim();
+    var k = $('#customIng').value;
+    var amt = parseFloat($('#customAmt').value);
+    if (!ING[k]) return;
+    if (!(amt > 0)) { A.toast('1회 함량을 입력해 주세요'); return; }
+    if (!name) name = ING[k].name + ' ' + fmtNum(amt) + ING[k].unit;
+    var id = 'custom_' + Date.now();
+    customs.push({ id: id, name: name, emoji: '🧪', serving: '1회', ing: (function () { var o = {}; o[k] = amt; return o; })() });
+    selected.push(id);
+    $('#customName').value = '';
+    renderProducts();
+    calc();
+    A.toast('“' + name + '”을(를) 추가했어요');
+  });
+
+  /* ── 계산 및 렌더 ──────────────────────────────────────────────────── */
+  var lastSig = '';
+  function calc() {
+    save();
+    var all = allProducts();
+    selected = selected.filter(function (id) { return !!all[id]; });
+    var totals = {};
+    var counts = {};
+    var byIng = {};
+    var selCount = selected.length;
+
+    selected.forEach(function (id) {
+      var p = all[id];
+      Object.keys(p.ing).forEach(function (k) {
+        if (!ING[k]) return;
+        var amt = parseFloat(p.ing[k]) || 0;
+        totals[k] = (totals[k] || 0) + amt;
+        counts[k] = (counts[k] || 0) + 1;
+        (byIng[k] = byIng[k] || []).push(p.name);
+      });
+    });
+
+    var ingKeys = Object.keys(totals).sort(function (a, b) {
+      var risk = function (k) {
+        var i = ING[k], t = totals[k];
+        if (i.ul && t > i.ul) return 3;
+        if (i.ul && t > i.ul * 0.8) return 2;
+        if ((counts[k] || 0) >= 2) return 1;
+        return 0;
+      };
+      return risk(b) - risk(a) || totals[b] - totals[a];
+    });
+
+    var dupCount = 0, riskCount = 0, nearCount = 0, overCount = 0;
+    var warnings = [];
+    var rows = '';
+    ingKeys.forEach(function (k) {
+      var i = ING[k], t = totals[k], c = counts[k];
+      var status, pillCls;
+      if (i.ul && t > i.ul) { status = '상한 초과'; pillCls = 'bad'; overCount++; riskCount++; warnings.push(k); }
+      else if (i.ul && t > i.ul * 0.8) { status = '상한 근접'; pillCls = 'warn'; nearCount++; riskCount++; }
+      else if (c >= 2) { status = '중복 주의'; pillCls = 'warn'; }
+      else if (i.rda && t >= i.rda * 0.9) { status = '권장 충족'; pillCls = 'ok'; }
+      else if (i.rda) { status = '일부 충족'; pillCls = ''; }
+      else { status = '참고'; pillCls = ''; }
+      if (c >= 2) dupCount++;
+
+      rows += '<tr>' +
+        '<td class="name">' + A.esc(i.name) + (c >= 2 ? ' <span class="pill warn">중복</span>' : '') + '</td>' +
+        '<td class="num" style="color:' + (pillCls === 'bad' ? 'var(--red)' : (pillCls === 'warn' ? 'var(--orange)' : 'var(--ink)')) + '">' + fmtNum(t) + ' <span style="font-weight:600; color:var(--ink-faint)">' + A.esc(i.unit) + '</span></td>' +
+        '<td class="num" style="color:var(--ink-dim)">' + (i.rda ? fmtNum(i.rda) : '–') + '</td>' +
+        '<td class="num" style="color:var(--ink-dim)">' + (i.ul ? fmtNum(i.ul) : '없음') + '</td>' +
+        '<td><span class="pill ' + pillCls + '">' + status + '</span></td>' +
+        '<td class="num">' + c + '개</td>' +
+      '</tr>';
+    });
+    $('#ingBody').innerHTML = rows || '<tr><td colspan="6" style="text-align:center; color:var(--ink-faint); padding:18px">제품을 선택하면 성분별 함량이 여기에 표시돼요</td></tr>';
+
+    $('#statCount').innerHTML = selCount + '<small>개</small>';
+    $('#statDup').innerHTML = dupCount + '<small>개</small>';
+    $('#statRisk').innerHTML = riskCount + '<small>개</small>';
+    $('#statIng').innerHTML = ingKeys.length + '<small>개</small>';
+    $('#cardDup').className = 'stat-card' + (dupCount ? ' is-warn' : '');
+    $('#cardRisk').className = 'stat-card' + (overCount ? ' is-bad' : (nearCount ? ' is-warn' : (selCount ? ' is-good' : '')));
+
+    /* 경고 영역 */
+    var warnHtml = '';
+    if (overCount) {
+      var overNames = warnings.map(function (k) { return ING[k].name + ' ' + fmtNum(totals[k]) + ING[k].unit + ' (상한 ' + fmtNum(ING[k].ul) + ')'; }).join(', ');
+      warnHtml += '<div class="warn-box"><span aria-hidden="true">🚨</span><span><b>상한섭취량을 넘은 성분이 ' + overCount + '개 있어요!</b><br>' + A.esc(overNames) + ' — 해당 성분이 든 제품 하나를 줄이거나 빼는 것을 검토하세요.</span></div>';
+    } else if (nearCount) {
+      warnHtml += '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>상한섭취량에 가까운 성분이 ' + nearCount + '개 있어요.</b> 제품을 추가로 더 먹기 전에 합계를 확인하세요.</span></div>';
+    } else if (selCount && dupCount) {
+      warnHtml += '<div class="ok-box"><span aria-hidden="true">🔁</span><span><b>겹치는 성분이 ' + dupCount + '개 있지만 상한 이내예요.</b> 아래 중복 체크에서 어떤 제품이 겹치는지 확인해 보세요.</span></div>';
+    } else if (selCount) {
+      warnHtml += '<div class="ok-box"><span aria-hidden="true">✅</span><span><b>중복 성분도 없고 상한 초과도 없어요.</b></span></div>';
+    }
+    $('#warnArea').innerHTML = warnHtml;
+
+    if (selCount === 0) {
+      $('#headline').textContent = '영양제를 선택하면 결과가 나와요';
+      $('#summaryMsg').textContent = '겹치는 성분과 상한 초과 성분을 자동으로 알려 드려요.';
+    } else if (overCount) {
+      $('#headline').textContent = '⚠️ 상한 초과 ' + overCount + '개 · 중복 성분 ' + dupCount + '개';
+      $('#summaryMsg').textContent = '제품 구성을 조정해 상한을 넘지 않도록 해 주세요.';
+    } else if (dupCount) {
+      $('#headline').textContent = '중복 성분 ' + dupCount + '개 발견 · 상한 초과는 없어요';
+      $('#summaryMsg').textContent = '겹치는 성분의 합계가 상한 이내인지 표에서 확인하세요.';
+    } else {
+      $('#headline').textContent = '✅ 중복도 상한 초과도 없어요';
+      $('#summaryMsg').textContent = '선택한 ' + selCount + '개 제품, 성분 ' + ingKeys.length + '종을 합산했어요.';
+    }
+
+    /* 중복 리스트 */
+    var dupKeys = ingKeys.filter(function (k) { return counts[k] >= 2; }).sort(function (a, b) { return counts[b] - counts[a] || totals[b] - totals[a]; });
+    var dupHtml = dupKeys.map(function (k) {
+      var i = ING[k], t = totals[k], c = counts[k];
+      var cls = (i.ul && t > i.ul) ? ' is-risk' : ((i.ul && t > i.ul * 0.8) ? ' is-near' : '');
+      var ratio = i.ul ? ' · 상한의 ' + Math.round(t / i.ul * 100) + '%' : '';
+      return '<div class="dup-card' + cls + '">' +
+        '<div class="dup-top"><strong>' + A.esc(i.name) + ' · ' + c + '개 제품에 겹침</strong><span class="dup-amt">합계 ' + fmtNum(t) + ' ' + A.esc(i.unit) + ratio + '</span></div>' +
+        '<p class="dup-prods">' + A.esc(byIng[k].join(' + ')) + '</p>' +
+      '</div>';
+    }).join('');
+    $('#dupList').innerHTML = dupHtml;
+    $('#dupEmpty').hidden = dupKeys.length > 0 || selCount === 0;
+
+    /* 공유/복사 문구 */
+    var sig = JSON.stringify([selected.slice().sort(), totals]);
+    if (sig !== lastSig) {
+      lastSig = sig;
+      var text = selCount ? ('💊 영양제 ' + selCount + '개 합산: ' + (overCount ? '상한 초과 ' + overCount + '개' : '상한 초과 없음') + ' · 중복 성분 ' + dupCount + '개') : '💊 영양제 성분표·중복 체크 도구';
+      A.buildShareRow($('#shareRow'), { text: text, url: A.pageUrl() });
+    }
+    calc._summary = { selCount: selCount, dupCount: dupCount, overCount: overCount, nearCount: nearCount, ingKeys: ingKeys, totals: totals, counts: counts, warnings: warnings };
+  }
+
+  $('#clearBtn').addEventListener('click', function () {
+    selected = [];
+    renderProducts();
+    calc();
+    A.toast('선택을 모두 해제했어요');
+  });
+
+  $('#copyResultBtn').addEventListener('click', function () {
+    var s = calc._summary;
+    if (!s || !s.selCount) { A.toast('먼저 영양제를 선택해 주세요'); return; }
+    var lines = ['💊 영양제 성분 합산 결과 (' + s.selCount + '개 제품)'];
+    lines.push('상한 초과 ' + s.overCount + '개 · 상한 근접 ' + s.nearCount + '개 · 중복 성분 ' + s.dupCount + '개');
+    if (s.warnings.length) lines.push('🚨 상한 초과: ' + s.warnings.map(function (k) { return ING[k].name + ' ' + fmtNum(s.totals[k]) + ING[k].unit + '(상한 ' + fmtNum(ING[k].ul) + ')'; }).join(', '));
+    lines.push('', '[성분별 합계]');
+    s.ingKeys.forEach(function (k) {
+      var i = ING[k], t = s.totals[k];
+      var flag = (i.ul && t > i.ul) ? ' ⚠️상한초과' : ((i.ul && t > i.ul * 0.8) ? ' ⚠️상한근접' : ((s.counts[k] || 0) >= 2 ? ' 🔁중복' : ''));
+      lines.push('• ' + i.name + ': ' + fmtNum(t) + ' ' + i.unit + (i.ul ? ' (상한 ' + fmtNum(i.ul) + ')' : '') + flag);
+    });
+    lines.push('', '오루 아케이드 영양제 중복 체크: ' + A.pageUrl());
+    A.copyText(lines.join('\n')).then(function (ok) {
+      A.toast(ok ? '결과 요약을 복사했어요! 📋' : '복사가 안 되면 화면의 표를 길게 눌러 복사해 주세요');
+    });
+  });
+
+  buildCustomSelect();
+  renderProducts();
+  calc();
+})();
+</script>
+</body>
+</html>

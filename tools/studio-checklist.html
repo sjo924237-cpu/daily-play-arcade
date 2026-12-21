@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>자취·원룸 계약 &amp; 필수품 체크리스트 — 진행률 자동 저장 무료 | 오루 아케이드</title>
+<meta name="description" content="원룸·자취방 계약 전 등기부등본·확정일자·전입신고부터 입주 필수품 48개까지 한 번에 체크하는 무료 인터랙티브 체크리스트. 진행률이 자동 저장되고 남은 항목만 복사해 공유할 수 있어요. 설치·가입 없음.">
+<meta name="keywords" content="자취 체크리스트, 원룸 계약 체크리스트, 자취 필수품 목록, 원룸 계약 주의사항, 등기부등본 확인, 확정일자, 전입신고, 자취 준비물, 첫 자취, 자취생 필수품, 원룸 이사 체크리스트">
+<meta property="og:type" content="website">
+<meta property="og:title" content="자취·원룸 계약 &amp; 필수품 체크리스트 — 진행률 자동 저장">
+<meta property="og:description" content="계약 전 서류 확인·특약·입주 필수품·생활 안전까지 48개 체크! 진행률 자동 저장 + 남은 항목 복사·공유.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/studio-checklist.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="자취·원룸 계약 &amp; 필수품 체크리스트">
+<meta name="twitter:description" content="원룸 계약 전 확인부터 자취 필수품까지 48개 체크리스트 · 진행률 자동 저장 · 무료">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/studio-checklist.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .hero-progress{
+    margin:12px 0 0; padding:14px 16px; border-radius:18px; border:1.5px solid rgba(255,216,77,.4);
+    background:linear-gradient(160deg, rgba(255,216,77,.1), rgba(255,255,255,.02));
+  }
+  .cat-chips{display:flex; flex-wrap:wrap; gap:7px; margin:10px 0 2px}
+  .cat-chip{display:inline-flex; align-items:center; gap:5px; padding:6px 10px; border-radius:999px; border:1px solid var(--line); background:rgba(255,255,255,.04); font-size:12px; font-weight:800; color:var(--ink-dim)}
+  .cat-chip b{font-family:var(--font-mono); color:var(--yellow)}
+  .cat-chip.is-done{border-color:rgba(141,255,92,.5); color:var(--lime); background:rgba(141,255,92,.08)}
+  .cat-chip.is-done b{color:var(--lime)}
+  .float-tools{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+  .float-tools .btn-soft{flex:1 1 150px; min-height:46px; font-size:13.5px; padding:0 12px}
+  .done-banner{
+    margin:14px 0 0; padding:13px 14px; border-radius:14px; border:1.5px solid rgba(141,255,92,.5);
+    background:rgba(141,255,92,.08); color:#e2ffd4; font-size:13.5px; font-weight:700; line-height:1.6;
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "자취·원룸 계약 & 필수품 인터랙티브 체크리스트",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/studio-checklist.html",
+  "description": "원룸·자취방 계약 전 서류 확인, 계약·입주 절차, 자취 필수품, 생활 안전까지 48개 항목을 체크하고 진행률을 자동 저장하는 무료 체크리스트.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "원룸 계약 전에 꼭 확인해야 할 서류는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "등기부등본(소유자·근저당·가압류 확인), 건축물대장(주거용 여부·위반건축물 확인), 임대인 신분증과 계약금 입금 계좌 예금주 일치 여부를 확인하세요. 잔금 후에는 확정일자와 전입신고로 보증금 보호(대항력·우선변제권)를 확보하는 것이 핵심입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "자취 첫 입주 때 필수품은 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "침구 세트, 암막커튼, 욕실용품, 주방 기본(냄비·프라이팬·식기), 세탁용품과 건조대, 청소도구, 수납·정리용품, 멀티탭·조명, 제습제, 두루마리 휴지 같은 생필품이 우선입니다. 이 체크리스트에서 우선순위대로 담을 수 있어요." }
+    },
+    {
+      "@type": "Question",
+      "name": "체크리스트 진행 상황이 저장되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. 이 브라우저(기기)의 로컬 저장소에 자동 저장되어 다음에 다시 열어도 체크한 상태가 유지됩니다. 서버로 전송되지 않으며, 하단의 '전체 초기화'로 언제든 지울 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "월세 세액공제를 받으려면 자취할 때 무엇을 챙겨야 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "임대차계약서, 계좌이체 등 월세 지급 증빙, 주민등록등본(계약서 주소와 전입 주소 일치)을 보관하세요. 월세 납부 내역을 매달 이체로 남기고 12월 31일 전 연말정산 서류를 챙기면 세액공제 신청이 수월합니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#checkPanel">체크리스트로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">LIFE TOOL · 자취</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">FIRST STUDIO · 자취 체크리스트</p>
+    <h1>자취·원룸 계약 &amp;<br><span class="hl">필수품 체크리스트</span></h1>
+    <p class="lead">처음 자취를 시작한다면 하나 놓치기 쉬운 게 <strong>등기부등본 확인·확정일자·전입신고</strong>예요. 계약 전 확인부터 입주 필수품, 생활 안전까지 48개 항목을 체크하며 준비해 보세요. 진행률은 이 기기에 자동 저장돼요.</p>
+    <ul class="chips">
+      <li>✅ 총 48개 항목</li>
+      <li>💾 진행률 자동 저장</li>
+      <li>📋 남은 항목 복사·공유</li>
+      <li>🔒 입력값 서버 전송 없음</li>
+    </ul>
+    <div class="hero-progress" aria-live="polite">
+      <div class="progress-wrap">
+        <div class="progress-label"><span>전체 준비 진행률</span><b id="heroPct">0%</b></div>
+        <div class="progress-track"><div class="progress-fill" id="heroFill"></div></div>
+        <p class="hint" id="heroCount">0 / 48 항목 완료</p>
+      </div>
+      <div class="cat-chips" id="catChips"></div>
+    </div>
+  </section>
+
+  <section class="panel confetti-host" id="checkPanel" aria-labelledby="checkTitle">
+    <div class="panel-head">
+      <h2 id="checkTitle">내 자취 준비 체크리스트</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+
+    <div class="seg-row" role="group" aria-label="항목 필터">
+      <button class="seg-btn" type="button" data-filter="all" aria-pressed="true">전체 보기</button>
+      <button class="seg-btn" type="button" data-filter="todo" aria-pressed="false">남은 항목만</button>
+      <button class="seg-btn" type="button" data-filter="done" aria-pressed="false">완료 항목만</button>
+    </div>
+
+    <div id="checkListHost"></div>
+    <div class="done-banner" id="doneBanner" hidden>🎉 48개 항목을 모두 체크했어요! 이제 이사만 남았네요. 체크 결과를 공유해 보세요.</div>
+
+    <div class="float-tools">
+      <button class="btn btn-soft" type="button" id="copyTodoBtn">📋 남은 항목 복사</button>
+      <button class="btn btn-soft" type="button" id="resetBtn">↺ 전체 초기화</button>
+    </div>
+    <p class="hint" style="text-align:center; margin-top:10px">체크한 내용은 이 브라우저(기기)에만 저장돼요. 서버로 보내지 않아요.</p>
+  </section>
+
+  <!-- 결과 · 공유 -->
+  <section class="panel result-panel" id="sharePanel" aria-labelledby="shareTitle">
+    <div class="result-top">
+      <span class="result-badge">자취 준비 현황</span>
+    </div>
+    <h2 id="shareTitle" style="margin:0 0 6px; font-size:20px; font-family:var(--font-black)">완료 <span id="shareDone" style="color:var(--yellow)">0</span> / <span id="shareTotal">48</span> · <span id="sharePct" style="color:var(--lime)">0%</span></h2>
+    <p class="result-sub" id="shareSummary">계약 전 항목부터 하나씩 체크해 보세요.</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 추천 자취템 슬롯 ──────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">입주할 때 많이 찾는 자취템</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 해당 상품 링크로 자동 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="studio_bedding" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>원룸 침구 세트 · 이불·베개 커버</strong>
+        <span class="reco-desc">좁은 침대에도 맞는 자취용 사계절 침구 세트</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="studio_curtain" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>암막 커튼 · 압축봉 세트</strong>
+        <span class="reco-desc">못 없이 설치하는 원룸 암막커튼 + 커튼봉</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="studio_storage" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>멀티 수납장 · 문걸이 정리함</strong>
+        <span class="reco-desc">좁은 원룸 공간을 살리는 접이식 수납·정리 아이템</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="studio_cleaning" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>첫 입주 청소·제습 꾸러미</strong>
+        <span class="reco-desc">제습제·걸레·밀대·분리배출 봉투까지 한 번에</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="studio" data-coupang-title="자취 필수품 추천 특가" data-coupang-subtitle="침구·수납·청소용품 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <!-- ── 채널 유입 배너 ────────────────────────────────────────────────── -->
+  <section class="shop-promo" data-shop-promo data-shop-title="자취 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">자취 첫 계약, 이것만은 꼭 확인하세요</h2>
+    <ul>
+      <li><strong>등기부등본은 계약 전·잔금일 두 번 확인:</strong> 소유자 이름, 근저당·가압류·신탁 등기 여부를 보고, 계약금은 반드시 등기부 소유자와 같은 이름의 계좌로 보내세요.</li>
+      <li><strong>확정일자 + 전입신고 = 보증금 보호:</strong> 잔금일 열쇠를 받고 그날 바로 전입신고와 확정일자를 받아야 대항력·우선변제권이 안정적으로 확보돼요.</li>
+      <li><strong>특약은 계약서에 적어야 효력:</strong> '기존 하자 수리', '원상복구 범위', '월세·관리비 인상 조건'은 말로만 하지 말고 계약서 특약란에 적으세요.</li>
+      <li><strong>월세는 계좌이체로:</strong> 연말정산 월세 세액공제를 받으려면 이체 내역·계약서·주민등록등본이 필요해요. 현금 납부 시 현금영수증을 꼭 받으세요.</li>
+      <li><strong>입주 첫날 체크:</strong> 가스·전기 차단기 위치, 수압·온수, 곰팡이·누수 흔적, 도어락 비밀번호 변경까지 확인하면 첫날 밤이 편해요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>원룸 계약 전에 꼭 확인해야 할 서류는 무엇인가요?</summary>
+        <p>등기부등본(소유자·근저당·가압류 확인), 건축물대장(주거용 여부·위반건축물 확인), 임대인 신분증과 계약금 입금 계좌 예금주 일치 여부를 확인하세요. 잔금 후에는 확정일자와 전입신고로 보증금 보호(대항력·우선변제권)를 확보하는 것이 핵심입니다.</p>
+      </details>
+      <details>
+        <summary>자취 첫 입주 때 필수품은 무엇인가요?</summary>
+        <p>침구 세트, 암막커튼, 욕실용품, 주방 기본(냄비·프라이팬·식기), 세탁용품과 건조대, 청소도구, 수납·정리용품, 멀티탭·조명, 제습제, 두루마리 휴지 같은 생필품이 우선입니다. 위 체크리스트의 '입주 필수품' 그룹을 우선순위대로 채워 보세요.</p>
+      </details>
+      <details>
+        <summary>체크리스트 진행 상황이 저장되나요?</summary>
+        <p>네. 이 브라우저(기기)의 로컬 저장소에 자동 저장되어 다음에 다시 열어도 체크한 상태가 유지됩니다. 서버로 전송되지 않으며, '전체 초기화' 버튼으로 언제든 지울 수 있어요.</p>
+      </details>
+      <details>
+        <summary>월세 세액공제를 받으려면 자취할 때 무엇을 챙겨야 하나요?</summary>
+        <p>임대차계약서, 계좌이체 등 월세 지급 증빙, 주민등록등본(계약서 주소와 전입 주소 일치)을 보관하세요. 월세 납부 내역을 매달 이체로 남기면 연말정산 때 세액공제 신청이 수월합니다. <a href="./tax-calculator.html">월세 세액공제 계산기</a>로 예상 환급액도 확인해 보세요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 체크리스트는 일반적인 자취·원룸 계약 정보를 바탕으로 한 참고용 안내이며 법률·세무 자문이 아닙니다. 보증금 보호·계약 조건은 주택임대차보호법 및 최신 기준을 확인하고, 필요하면 주택임대차 상담(대한법률구조공단 132)이나 전문가에게 문의하세요.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>LIFE TOOL · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./caffeine-calculator.html">카페인 계산기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 체크리스트는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_studio_checklist_v1';
+
+  var CATS = [
+    {
+      id: 'before', icon: '🔎', title: '계약 전 — 집 보고 계약 준비', items: [
+        { id: 'b1', text: '등기부등본 확인', tip: '소유자·근저당·가압류·신탁 등기 여부를 확인하세요.' },
+        { id: 'b2', text: '건축물대장 확인', tip: '용도가 주거용인지, 위반건축물·불법 증개축이 없는지 확인.' },
+        { id: 'b3', text: '임대인 신분증·계좌 대조', tip: '계약금 입금 계좌 예금주가 등기부 소유자와 같은지 확인.' },
+        { id: 'b4', text: '보증금 수준 점검', tip: '주변 시세 대비 과도하게 높거나 낮지 않은지(깡통전세 주의).' },
+        { id: 'b5', text: '집 상태 사진·영상 촬영', tip: '곰팡이·누수·수압·문틀·가스 차단기를 그날의 증빙으로 남기세요.' },
+        { id: 'b6', text: '채광·통풍·소음 확인', tip: '낮 시간에 방문해 해 방향, 창문 샌바람, 도로·층간 소음 체크.' },
+        { id: 'b7', text: '관리비 내역 요청', tip: '전기·수도·인터넷·청소 포함 항목과 평소 금액을 확인.' },
+        { id: 'b8', text: '반려동물·주차·소음 규칙 확인', tip: '집주인·관리규약에 별도 제한이 있는지 확인.' },
+        { id: 'b9', text: '인터넷·TV 설치 가능 여부', tip: '통신사 망과 설치 일정을 미리 예약해 두면 입주일이 편해요.' },
+        { id: 'b10', text: '계약금·잔금·입주일 협의', tip: '잔금일에 열쇠 인도·전입신고가 가능한지 일정을 정리.' }
+      ]
+    },
+    {
+      id: 'contract', icon: '✍️', title: '계약·입주 — 서류와 보증금 보호', items: [
+        { id: 'c1', text: '계약서 특약 기재', tip: '기존 하자 수리, 원상복구 범위, 월세·관리비 인상 조건을 적으세요.' },
+        { id: 'c2', text: '원상복구 범위 합의', tip: '페인트·못·가구 배치 등 어디까지 수리비 부담인지 확인.' },
+        { id: 'c3', text: '계약서·임대인 정보 사본 수령', tip: '임대인 인적사항·연락처가 계약서에 기재됐는지 확인.' },
+        { id: 'c4', text: '잔금일 확정일자 받기', tip: '주민센터 또는 인터넷등기소에서 확정일자를 부여받으세요.' },
+        { id: 'c5', text: '전입신고 완료', tip: '잔금·입주 후 주민센터 또는 정부24에서 전입신고(대항력 확보).' },
+        { id: 'c6', text: '계약서·납부 증빙 보관', tip: '계좌이체 내역·현금영수증 등 월세 납부 증빙을 모아 두세요.' },
+        { id: 'c7', text: '관리비·공과금 명의 이전', tip: '전기·가스·수도·인터넷 고객센터에 입주일 기준으로 문의.' },
+        { id: 'c8', text: '가스 안전점검·타이머 확인', tip: '가스레인지 호스 상태와 누설 여부를 점검하세요.' },
+        { id: 'c9', text: '보증금 보호 장치 확인', tip: '필요 시 전세보증금반환보증(HUG·SGI) 가입 가능 여부 확인.' },
+        { id: 'c10', text: '집주인·관리인 연락처 저장', tip: '누수·고장 시 연락할 루트를 폰에 저장해 두세요.' }
+      ]
+    },
+    {
+      id: 'goods', icon: '📦', title: '입주 필수품 — 첫 장보기 목록', items: [
+        { id: 'g1', text: '침구 세트(이불·베개·매트리스 커버)' },
+        { id: 'g2', text: '암막커튼·커튼봉(압축봉)' },
+        { id: 'g3', text: '욕실용품(샤워기 필터·욕실 매트·변기 커버)' },
+        { id: 'g4', text: '주방 기본(냄비·프라이팬·식기·컵·수저)' },
+        { id: 'g5', text: '세탁용품(세제·유연제·건조대·빨래 바구니)' },
+        { id: 'g6', text: '청소도구(밀대·걸레·청소기·쓰레기통·분리배출 봉투)' },
+        { id: 'g7', text: '수납·정리(옷걸이·서랍장·멀티 수납대·문걸이 후크)' },
+        { id: 'g8', text: '전자·조명(멀티탭·USB 충전기·스탠드·LED 전구)' },
+        { id: 'g9', text: '제습·환기(제습제·제습기·환풍기 필터)' },
+        { id: 'g10', text: '초기 생필품(두루마리 휴지·물티슈·비누·샴푸·치약)' },
+        { id: 'g11', text: '비상용품(구급함·손전등·소화기)' },
+        { id: 'g12', text: '도구함(가위·테이프·드라이버·줄자·벽 앵커)' },
+        { id: 'g13', text: '현관 정리(신발장·현관 매트·우산꽂이)' },
+        { id: 'g14', text: '주방 소모품(랩·호일·지퍼백·밀폐용기)' },
+        { id: 'g15', text: '인터넷 공유기·랜선(설치 예약 확인)' },
+        { id: 'g16', text: '첫날 장보기(생수·간단 조리 식재료·스낵)' }
+      ]
+    },
+    {
+      id: 'living', icon: '🛡️', title: '입주 후 — 생활 안전·루틴', items: [
+        { id: 'l1', text: '가스·전기 차단기 위치 파악' },
+        { id: 'l2', text: '누전차단기·화재경보기 동작 확인' },
+        { id: 'l3', text: '현관 도어락 비밀번호 변경' },
+        { id: 'l4', text: '이웃 소음 피해 시간대 파악(층간·세탁·악기)' },
+        { id: 'l5', text: '분리배출 요일·장소 확인' },
+        { id: 'l6', text: '관리비 고지서 확인일·납부일 캘린더 등록' },
+        { id: 'l7', text: '계약 만료 6개월 전 재계약·이사 계획 체크' },
+        { id: 'l8', text: '월세 납부일·이체 내역 저장(세액공제 증빙)' },
+        { id: 'l9', text: '하루 2~3회 정기 환기(습기·곰팡이 예방)' },
+        { id: 'l10', text: '응급 연락처(119·관리실·집주인) 저장' }
+      ]
+    }
+  ];
+  var ALL = [];
+  CATS.forEach(function (c) { c.items.forEach(function (it) { it.cat = c.id; ALL.push(it); }); });
+  var TOTAL = ALL.length;
+
+  var state = {};
+  var filter = 'all';
+
+  var host = $('#checkListHost');
+  var memo = A.storeGet(STORE_KEY, null);
+  if (memo && typeof memo === 'object') state = memo;
+
+  /* ── 체크리스트 렌더 ─────────────────────────────────────────────── */
+  function build() {
+    var html = '';
+    CATS.forEach(function (cat) {
+      html += '<div class="check-group" data-cat="' + cat.id + '">' +
+        '<h3>' + cat.icon + ' ' + cat.title + ' <span data-cat-count="' + cat.id + '"></span></h3>' +
+        '<ul class="check-list">';
+      cat.items.forEach(function (it) {
+        html += '<li data-item-li="' + it.id + '">' +
+          '<label class="check-row">' +
+            '<input type="checkbox" data-check="' + it.id + '"' + (state[it.id] ? ' checked' : '') + '>' +
+            '<span class="check-text">' + A.esc(it.text) +
+              (it.tip ? '<span class="check-tip">' + A.esc(it.tip) + '</span>' : '') +
+            '</span>' +
+          '</label>' +
+        '</li>';
+      });
+      html += '</ul></div>';
+    });
+    host.innerHTML = html;
+
+    host.addEventListener('change', function (ev) {
+      var cb = ev.target.closest('input[data-check]');
+      if (!cb) return;
+      state[cb.getAttribute('data-check')] = cb.checked;
+      A.storeSet(STORE_KEY, state);
+      update();
+      if (cb.checked) A.burst($('#checkPanel'), 4);
+    });
+  }
+
+  function doneCount(catId) {
+    var n = 0;
+    ALL.forEach(function (it) { if ((!catId || it.cat === catId) && state[it.id]) n++; });
+    return n;
+  }
+  function catTotal(catId) {
+    return ALL.filter(function (it) { return it.cat === catId; }).length;
+  }
+
+  function applyFilter() {
+    A.$$('.check-group').forEach(function (g) {
+      var catId = g.getAttribute('data-cat');
+      g.classList.remove('is-hidden');
+      A.$$('[data-item-li]', g).forEach(function (li) {
+        var id = li.getAttribute('data-item-li');
+        var done = !!state[id];
+        var show = filter === 'all' || (filter === 'todo' && !done) || (filter === 'done' && done);
+        li.hidden = !show;
+      });
+      if (filter !== 'all') {
+        var visible = A.$$('[data-item-li]', g).filter(function (li) { return !li.hidden; }).length;
+        if (!visible) g.classList.add('is-hidden');
+      }
+    });
+  }
+
+  function update() {
+    var done = doneCount();
+    var pct = Math.round(done / TOTAL * 100);
+    var fill = $('#heroFill');
+    fill.style.width = pct + '%';
+    fill.classList.remove('is-low', 'is-mid');
+    if (pct < 34) fill.classList.add('is-low');
+    else if (pct < 70) fill.classList.add('is-mid');
+    $('#heroPct').textContent = pct + '%';
+    $('#heroCount').textContent = done + ' / ' + TOTAL + ' 항목 완료';
+    $('#shareDone').textContent = done;
+    $('#shareTotal').textContent = TOTAL;
+    $('#sharePct').textContent = pct + '%';
+
+    var chips = '';
+    CATS.forEach(function (cat) {
+      var d = doneCount(cat.id), t = catTotal(cat.id);
+      chips += '<span class="cat-chip' + (d === t ? ' is-done' : '') + '">' + cat.icon + ' ' + cat.title.split('—')[0].trim() + ' <b>' + d + '/' + t + '</b></span>';
+      var cc = $('[data-cat-count="' + cat.id + '"]');
+      if (cc) cc.textContent = d + ' / ' + t;
+    });
+    $('#catChips').innerHTML = chips;
+
+    var remaining = TOTAL - done;
+    var msg;
+    if (done === 0) msg = '계약 전 항목부터 하나씩 체크해 보세요. 체크한 내용은 자동으로 저장돼요.';
+    else if (remaining === 0) msg = '모든 준비를 마쳤어요! 이제 이사만 남았네요 🎉';
+    else {
+      var nextTodo = ALL.filter(function (it) { return !state[it.id]; })[0];
+      msg = '아직 ' + remaining + '개 항목이 남았어요. 다음 추천 항목: “' + nextTodo.text + '”';
+    }
+    $('#shareSummary').textContent = msg;
+    $('#doneBanner').hidden = remaining !== 0;
+
+    $('#shareRow').dataset.done = done;
+    buildShare(done, pct, remaining);
+    applyFilter();
+  }
+
+  var lastShareSig = '';
+  function buildShare(done, pct, remaining) {
+    var sig = done + '|' + pct;
+    if (sig === lastShareSig) return;
+    lastShareSig = sig;
+    var text = '🏠 자취 체크리스트 ' + done + '/' + TOTAL + ' 완료 (' + pct + '%)' + (remaining ? ' · 남은 항목 ' + remaining + '개' : ' · ALL CLEAR!');
+    A.buildShareRow($('#shareRow'), { text: text, url: A.pageUrl() });
+  }
+
+  /* 필터 버튼 */
+  A.$$('[data-filter]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filter = btn.getAttribute('data-filter');
+      A.$$('[data-filter]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 남은 항목 복사 */
+  $('#copyTodoBtn').addEventListener('click', function () {
+    var lines = ['🏠 자취 체크리스트 — 남은 항목'];
+    var n = 0;
+    CATS.forEach(function (cat) {
+      var rest = cat.items.filter(function (it) { return !state[it.id]; });
+      if (!rest.length) return;
+      lines.push('', cat.icon + ' ' + cat.title);
+      rest.forEach(function (it) { lines.push('☐ ' + it.text); n++; });
+    });
+    if (!n) lines = ['🎉 자취 체크리스트: 남은 항목이 없어요! 모든 준비 완료!'];
+    A.copyText(lines.join('\n')).then(function (ok) {
+      A.toast(ok ? '남은 항목을 복사했어요! 📋' : '복사가 안 되면 화면의 글을 길게 눌러 복사해 주세요');
+    });
+  });
+
+  /* 초기화 */
+  $('#resetBtn').addEventListener('click', function () {
+    if (!window.confirm('체크한 내용을 모두 지울까요?')) return;
+    state = {};
+    A.storeSet(STORE_KEY, state);
+    A.$$('input[data-check]').forEach(function (cb) { cb.checked = false; });
+    update();
+    A.toast('체크리스트를 초기화했어요');
+  });
+
+  build();
+  update();
+})();
+</script>
+</body>
+</html>
