@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF9F6">
+<title>ORU Live Ticker — 코인·미국주식 미니 시세 크롬 확장프로그램 (무료 ZIP) | 오루 라이프 도구</title>
+<meta name="description" content="BTC·ETH·SOL·XRP와 SOXL·TQQQ·NVDA·TSLA 시세, 최신 뉴스 속보 5건을 팝업 한 번에 보여주는 초경량 Chrome 확장프로그램. 권한 요청 0개, 계정·개인정보 수집 없음, 36KB 무료 ZIP 다운로드.">
+<meta name="keywords" content="크롬 확장프로그램, chrome extension, 코인 시세 확장프로그램, 주식 시세 위젯, 비트코인 시세, SOXL, TQQQ, 미국주식 시세, 뉴스 속보, Manifest V3, ORU Live Ticker, 무료 확장프로그램, 엣지 확장프로그램">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ORU Live Ticker — 코인·미국주식 미니 시세 & 뉴스 속보 크롬 확장프로그램">
+<meta property="og:description" content="BTC·ETH·SOL·XRP, SOXL·TQQQ·NVDA·TSLA 시세와 최신 뉴스 속보 5건을 팝업 한 번에. 권한 요청 0개 · 계정 불필요 · 36KB · 무료.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/extension/">
+<meta property="og:site_name" content="오루 라이프 도구">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/extension/img/og-cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ORU Live Ticker — 코인·미국주식 미니 시세 크롬 확장프로그램 (무료)">
+<meta name="twitter:description" content="BTC·ETH·SOL·SOXL·TQQQ 시세 + 뉴스 속보 5건 + 텔레그램/차트/뉴스 바로가기. 권한 요청 0개, 36KB, 무료 ZIP.">
+<meta name="twitter:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/extension/img/og-cover.png">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/extension/">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../tools/assets/tools.css">
+<link rel="stylesheet" href="../tools/assets/seo-tools.css">
+<style>
+  .ext-hero-cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px}
+  .ext-hero-cta .btn{flex:1 1 210px; min-height:52px; display:inline-flex; align-items:center; justify-content:center; gap:8px; text-align:center; text-decoration:none; font-size:14.5px; padding:0 16px}
+  .ext-hero-cta .btn-primary{background:linear-gradient(135deg,#E8846B,#D96A50)}
+  .ext-note{margin:10px 2px 0; color:var(--ink-faint); font-size:12px; line-height:1.6}
+  .ext-shots{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:8px 0 4px}
+  .ext-shot{margin:0; padding:16px 14px 13px; border:1px solid var(--line); border-radius:22px; background:#fff; text-align:center; box-shadow:0 14px 34px -28px rgba(43,42,40,.45)}
+  .ext-shot img{width:min(100%, 300px); height:auto; margin:0 auto; border-radius:16px; box-shadow:0 12px 28px -18px rgba(11,15,26,.55)}
+  .ext-shot figcaption{margin-top:10px; font-size:12.5px; font-weight:700; color:var(--ink-dim)}
+  .ext-sec{margin-top:30px}
+  .ext-sec h2{font-size:21px; font-weight:800; letter-spacing:-.03em; margin:0 0 4px; color:var(--ink)}
+  .ext-sec .ext-sub{margin:0 0 14px; color:var(--ink-dim); font-size:13.5px; line-height:1.65}
+  .ext-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:12px}
+  .ext-card{--accent:#E8846B; padding:16px 16px 15px; border-radius:18px; border:1px solid var(--line); background:#fff; display:flex; flex-direction:column; gap:6px}
+  .ext-card .ico{width:40px; height:40px; border-radius:13px; display:inline-flex; align-items:center; justify-content:center; font-size:19px; background:color-mix(in srgb, var(--accent) 14%, #FFFFFF); border:1px solid color-mix(in srgb, var(--accent) 26%, #FFFFFF)}
+  .ext-card strong{font-size:15px; font-weight:800; letter-spacing:-.02em; color:var(--ink); line-height:1.4}
+  .ext-card p{margin:0; font-size:12.8px; line-height:1.65; color:var(--ink-dim)}
+  .ext-steps{list-style:none; margin:0; padding:0; display:grid; gap:10px; counter-reset:step}
+  .ext-steps li{position:relative; padding:14px 16px 14px 58px; border-radius:16px; border:1px solid var(--line); background:#fff; font-size:13.5px; line-height:1.65; color:var(--ink-dim)}
+  .ext-steps li::before{counter-increment:step; content:counter(step); position:absolute; left:15px; top:13px; width:30px; height:30px; border-radius:10px; background:var(--coral-soft); border:1px solid #F1DCD3; color:var(--coral-deep); font-weight:800; font-size:14px; display:flex; align-items:center; justify-content:center}
+  .ext-steps li b{color:var(--ink); font-weight:700}
+  .ext-steps code{font-family:var(--font-mono); font-size:12px; background:var(--sand); border:1px solid var(--line); border-radius:7px; padding:2px 6px; color:var(--ink)}
+  .ext-kbd{display:inline-block; font-family:var(--font-mono); font-size:12px; background:#fff; border:1px solid var(--line-2); border-bottom-width:2px; border-radius:7px; padding:1px 6px; color:var(--ink)}
+  .ext-tbl{width:100%; border-collapse:separate; border-spacing:0; border:1px solid var(--line); border-radius:16px; overflow:hidden; background:#fff; font-size:13px}
+  .ext-tbl th,.ext-tbl td{padding:11px 13px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); line-height:1.6}
+  .ext-tbl tr:last-child td{border-bottom:0}
+  .ext-tbl th{background:#FCFBF8; font-weight:800; color:var(--ink); white-space:nowrap}
+  .ext-tbl td:first-child{font-weight:700; color:var(--ink); white-space:nowrap}
+  .ext-ok{color:var(--sage-deep); font-weight:800}
+  .ext-no{color:var(--coral-deep); font-weight:800}
+  .ext-table-wrap{overflow-x:auto; border-radius:16px}
+  .ext-faq{display:grid; gap:8px}
+  .ext-faq details{border:1px solid var(--line); border-radius:14px; background:#fff; padding:0 15px}
+  .ext-faq summary{cursor:pointer; padding:13px 0; font-weight:700; font-size:13.5px; color:var(--ink); list-style:none; display:flex; align-items:center; justify-content:space-between; gap:10px}
+  .ext-faq summary::-webkit-details-marker{display:none}
+  .ext-faq summary::after{content:"+"; flex:none; width:22px; height:22px; border-radius:8px; background:var(--sand); color:var(--ink-dim); font-weight:700; display:grid; place-items:center; font-size:15px; line-height:1}
+  .ext-faq details[open] summary::after{content:"−"}
+  .ext-faq details p{margin:0 0 14px; font-size:13px; line-height:1.7; color:var(--ink-dim)}
+  .ext-warn{margin:14px 0 0; padding:12px 14px; border-radius:14px; border:1px solid #F1DCD3; background:var(--coral-soft); color:var(--ink-dim); font-size:12.5px; line-height:1.65; font-weight:600}
+  .ext-warn b{color:var(--ink)}
+  .ext-links{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+  .ext-links a{display:inline-flex; align-items:center; min-height:40px; padding:0 13px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--ink-dim); font-size:12.5px; font-weight:700; text-decoration:none}
+  .ext-links a:hover{background:var(--sand); color:var(--ink)}
+  .tg-banner{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:14px; padding:14px 15px; border-radius:16px; background:linear-gradient(120deg,#EAF6FD,#F8FCFE); border:1px solid #BFE2F6; text-decoration:none; color:var(--ink)}
+  .tg-banner strong{display:block; font-weight:700; font-size:14.5px; line-height:1.35}
+  .tg-banner small{display:block; margin-top:2px; color:var(--ink-dim); font-size:12px; line-height:1.45}
+  .tg-cta{flex:none; display:inline-flex; align-items:center; min-height:40px; padding:0 13px; border-radius:999px; background:#229ED9; color:#fff; font-weight:700; font-size:12.5px; white-space:nowrap}
+  @media (max-width:620px){
+    .ext-shots{grid-template-columns:1fr}
+    .ext-hero-cta .btn{flex:1 1 100%}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ORU Live Ticker — 코인·미국주식 미니 시세 & 뉴스 속보",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/extension/",
+  "downloadUrl": "https://sjo924237-cpu.github.io/daily-play-arcade/extension/ORU_Live_Ticker_ChromeExt_v1.0.zip",
+  "softwareVersion": "1.0.0",
+  "fileSize": "36KB",
+  "operatingSystem": "Chrome, Edge, Whale (Chromium 110+)",
+  "applicationCategory": "FinanceApplication",
+  "applicationSubCategory": "BrowserExtension",
+  "description": "BTC·ETH·SOL·XRP와 SOXL·TQQQ·NVDA·TSLA 시세, 최신 뉴스 속보 5건을 팝업 한 번에 보여주는 Manifest V3 Chrome 확장프로그램. 권한 요청 0개, 계정·개인정보 수집 없음.",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "featureList": [
+    "코인 시세 BTC·ETH·SOL·XRP (USD·원화 환산·24시간 변동률)",
+    "미국주식 SOXL·TQQQ·NVDA·TSLA 시세 (지연 시세)",
+    "최신 뉴스 속보 5건 (코인·국내주식·미국주식)",
+    "텔레그램 무료 속보방·실시간 차트·뉴스 허브 바로가기",
+    "다크/라이트 테마, 오프라인 캐시",
+    "권한 요청 0개, 개인정보 수집 없음"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ORU Live Ticker 크롬 확장프로그램은 무료인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네, 완전 무료입니다. ZIP 파일을 내려받아 설치하면 계정·회원가입·결제 없이 모든 기능을 쓸 수 있습니다. 선택적으로 Gumroad에서 $0+ 후원으로 받을 수도 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "Chrome 웹 스토어에 없는데 어떻게 설치하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "하단 ZIP을 내려받아 압축을 풀고, chrome://extensions에서 오른쪽 위 개발자 모드를 켠 뒤 압축해제된 확장 프로그램을 로드합니다 버튼으로 manifest.json이 있는 폴더를 선택하면 됩니다. Edge와 Whale도 같은 방식으로 설치할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "어떤 개인정보나 권한을 요청하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "저장소·탭·알람 같은 확장 권한을 전혀 요청하지 않습니다. 시세 조회를 위해 Binance, Yahoo Finance, 오루 아케이드 뉴스 허브의 공개 API 3곳에만 접속하며, 이름·이메일·전화번호·방문 기록을 수집하거나 저장하지 않습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "시세와 뉴스는 어디서 가져오나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "코인 시세는 Binance 공개 API의 24시간 티커, 미국주식과 원/달러 환율은 Yahoo Finance 공개 차트 API(지연 시세), 뉴스는 30분 주기로 갱신되는 오루 아케이드 뉴스 허브 데이터를 사용합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "미국주식 가격이 실제 거래 가격과 다른데요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "미국주식 시세는 Yahoo Finance 공개 API 기준의 지연 시세이며 실시간 호가가 아닙니다. 또한 이 확장프로그램은 정보 제공 전용으로 투자 권유나 매매 추천이 아닙니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "인터넷이 끊기면 팝업이 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "마지막으로 성공한 시세와 뉴스를 최대 24시간까지 브라우저 localStorage 캐시에서 보여주고 상태 바에 오프라인 캐시 표시 중이라고 안내합니다. 캐시가 없으면 새로고침을 안내하는 메시지를 보여줍니다." }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "오루 라이프 도구", "item": "https://sjo924237-cpu.github.io/daily-play-arcade/" },
+    { "@type": "ListItem", "position": 2, "name": "도구 모음", "item": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "ORU Live Ticker 크롬 확장프로그램", "item": "https://sjo924237-cpu.github.io/daily-play-arcade/extension/" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#download">무료 다운로드로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="../tools/index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 라이프 도구 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 라이프 도구</span> <span class="brand-sub">CHROME EXTENSION · ORU LIVE TICKER</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero" id="download">
+    <p class="kicker">CHROME EXTENSION · MANIFEST V3 · FREE · v1.0</p>
+    <h1>ORU Live Ticker<br><span class="hl">코인·미국주식 미니 시세 &amp; 뉴스 속보</span></h1>
+    <p class="lead">툴바 아이콘 한 번이면 <strong>비트코인·이더리움·솔라나·리플</strong>, <strong>SOXL·TQQQ·NVDA·TSLA</strong> 시세와 원화 환산, <strong>최신 뉴스 속보 5건</strong>, <strong>텔레그램 무료 속보방·실시간 차트·뉴스 허브</strong> 바로가기가 팝업 한 화면에 딱 나옵니다. 서버도 계정도 결제도 필요 없는 초경량 확장프로그램입니다.</p>
+    <ul class="chips">
+      <li>🪙 BTC · ETH · SOL · XRP 실시간 시세</li>
+      <li>📈 SOXL · TQQQ · NVDA · TSLA 미국주식</li>
+      <li>📰 최신 뉴스 속보 5건</li>
+      <li>🌗 다크 / 라이트 테마</li>
+      <li>🔒 권한 요청 0개 · 계정 불필요</li>
+      <li>📦 36KB 초경량</li>
+    </ul>
+    <div class="ext-hero-cta">
+      <a class="btn btn-primary" href="./ORU_Live_Ticker_ChromeExt_v1.0.zip" download="ORU_Live_Ticker_ChromeExt_v1.0.zip">⬇ 무료 다운로드 (ZIP · 36KB)</a>
+      <a class="btn btn-soft" href="https://oruarcade.gumroad.com/l/oru-live-ticker" target="_blank" rel="noopener noreferrer">Gumroad에서 받기 ($0+ 후원)</a>
+      <a class="btn btn-ghost" href="https://t.me/oru_live_news_2612" target="_blank" rel="noopener noreferrer">텔레그램 속보방 입장</a>
+    </div>
+    <p class="ext-note">Chrome · Edge · Whale 호환 (Chromium 110+) · 개발자 모드에서 폴더 로드 · 설치 1분 · 개인정보 수집 없음 · 정보 제공 전용(투자 권유 아님)</p>
+  </section>
+
+  <section class="ext-shots" aria-label="확장프로그램 팝업 화면 미리보기">
+    <figure class="ext-shot">
+      <img src="./img/popup-dark.png" alt="ORU Live Ticker 팝업 다크 테마 — 코인·미국주식 시세, 뉴스 속보 5건, 텔레그램 속보방 바로가기" width="776" height="1856" loading="eager">
+      <figcaption>다크 테마 — 기본 화면</figcaption>
+    </figure>
+    <figure class="ext-shot">
+      <img src="./img/popup-light.png" alt="ORU Live Ticker 팝업 라이트 테마 — 코인·미국주식 시세, 뉴스 속보 5건, 텔레그램 속보방 바로가기" width="776" height="1856" loading="lazy">
+      <figcaption>라이트 테마 — 우측 상단 버튼으로 전환</figcaption>
+    </figure>
+  </section>
+
+  <section class="ext-sec" aria-labelledby="featTitle">
+    <h2 id="featTitle">한눈에 보는 기능</h2>
+    <p class="ext-sub">복잡한 설정 없이 설치 직후 바로 동작합니다. 모든 데이터는 공개 API에서 브라우저 안으로만 가져옵니다.</p>
+    <div class="ext-grid">
+      <div class="ext-card" style="--accent:#D9A35F"><span class="ico" aria-hidden="true">🪙</span><strong>코인 시세 4종</strong><p>BTC · ETH · SOL · XRP의 현재가(USD), 원화 환산액, 24시간 변동률을 Binance 공개 시세로 실시간 표시합니다.</p></div>
+      <div class="ext-card" style="--accent:#A999D6"><span class="ico" aria-hidden="true">📈</span><strong>미국주식 핵심 4종</strong><p>SOXL(반도체 3X) · TQQQ(나스닥 3X) · NVDA · TSLA의 가격과 변동률을 원화 환산과 함께 보여줍니다. (지연 시세)</p></div>
+      <div class="ext-card" style="--accent:#E8846B"><span class="ico" aria-hidden="true">📰</span><strong>뉴스 속보 5건</strong><p>코인·국내주식·미국주식 최신 헤드라인 5건을 출처·시각과 함께 표시하고, 클릭하면 원문이 새 탭으로 열립니다.</p></div>
+      <div class="ext-card" style="--accent:#7FA8A0"><span class="ico" aria-hidden="true">📲</span><strong>유입 바로가기 3종</strong><p>텔레그램 무료 속보방, 실시간 코인 차트, 뉴스 허브로 언제든 한 번에 이동할 수 있습니다.</p></div>
+      <div class="ext-card" style="--accent:#D98A9A"><span class="ico" aria-hidden="true">🌗</span><strong>다크/라이트 + 오프라인 캐시</strong><p>테마 선택이 저장되고, 네트워크가 끊겨도 마지막 성공 데이터를 최대 24시간 캐시로 보여줍니다.</p></div>
+      <div class="ext-card" style="--accent:#8FAE8B"><span class="ico" aria-hidden="true">🔒</span><strong>최소 권한 · PII 0</strong><p>저장소·탭·알람 권한을 요청하지 않습니다. 공개 API 3곳에 GET 요청만 사용하며 개인정보를 수집·전송하지 않습니다.</p></div>
+    </div>
+  </section>
+
+  <section class="ext-sec" aria-labelledby="installTitle">
+    <h2 id="installTitle">설치 방법 — 1분이면 끝</h2>
+    <p class="ext-sub">ZIP을 내려받아 압축을 푼 뒤 Chrome에 폴더를 올려 주세요. Chrome 웹 스토어 등록 전 v1.0은 개발자 모드 ZIP 배포입니다.</p>
+    <ol class="ext-steps">
+      <li><b>ZIP 다운로드 &amp; 압축 해제</b> — 위 <b>무료 다운로드</b> 버튼을 눌러 <code>ORU_Live_Ticker_ChromeExt_v1.0.zip</code>을 받고 압축을 풉니다. 안에 <code>manifest.json</code>이 있는 폴더를 그대로 둡니다.</li>
+      <li><b>확장 프로그램 관리 열기</b> — Chrome 주소창에 <code>chrome://extensions</code> 입력 후 Enter. (Edge는 <code>edge://extensions</code>, Whale은 <code>whale://extensions</code>)</li>
+      <li><b>개발자 모드 켜기</b> — 오른쪽 위 <b>개발자 모드</b> 스위치를 켭니다.</li>
+      <li><b>압축해제된 확장 프로그램 로드</b> — 왼쪽 위 버튼을 누르고 1단계에서 압축을 푼 폴더를 선택합니다.</li>
+      <li><b>툴바에 고정</b> — 주소창 오른쪽 퍼즐 아이콘을 눌러 <b>ORU Live Ticker</b> 옆 핀을 고정하면 아이콘 클릭 한 번으로 팝업이 열립니다.</li>
+    </ol>
+    <p class="ext-note">업데이트할 때는 새 ZIP을 같은 폴더에 덮어쓴 뒤 <code>chrome://extensions</code>에서 새로고침(↻) 아이콘을 누르면 됩니다. 자세한 안내는 ZIP 안의 <code>INSTALL_GUIDE_KO.txt</code>를 참고하세요.</p>
+  </section>
+
+  <section class="ext-sec" aria-labelledby="privTitle">
+    <h2 id="privTitle">권한·개인정보 — 무엇을 읽고 무엇을 읽지 않나</h2>
+    <p class="ext-sub">최소 권한 원칙에 따라 꼭 필요한 공개 API 3곳에만 접속합니다. 계정·로그인·결제·광고·추적·원격 코드가 없습니다.</p>
+    <div class="ext-table-wrap">
+      <table class="ext-tbl">
+        <thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><td>확장 권한</td><td><span class="ext-ok">없음</span> — <code>permissions</code> 비어 있음 (저장소·탭·알람·쿠키 권한 요청 안 함)</td></tr>
+          <tr><td>접속 도메인</td><td><code>data-api.binance.vision</code> (코인 시세) · <code>query1.finance.yahoo.com</code> (미국주식·환율) · <code>sjo924237-cpu.github.io</code> (뉴스 JSON) — GET 요청만</td></tr>
+          <tr><td>로컬 저장</td><td>테마 선택과 최근 시세·뉴스 캐시만 브라우저 <code>localStorage</code>에 저장. 기기 밖으로 전송하지 않음</td></tr>
+          <tr><td>수집 정보</td><td><span class="ext-no">없음</span> — 이름·이메일·전화번호·위치·방문 기록·계정 정보를 읽거나 전송하지 않음</td></tr>
+          <tr><td>추적·광고</td><td><span class="ext-no">없음</span> — 분석 도구, 광고 스크립트, 쿠키 없음</td></tr>
+          <tr><td>원격 코드</td><td><span class="ext-no">없음</span> — 모든 코드가 ZIP에 포함, 인라인 스크립트 없음 (MV3 CSP 준수)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="ext-warn"><b>안내</b> — ORU Live Ticker는 정보 제공 전용 도구이며 투자 자문·투자 권유·매매 추천이 아닙니다. 시세와 뉴스는 지연되거나 실제와 다를 수 있으며, 이를 이용한 투자 판단과 결과의 책임은 이용자 본인에게 있습니다.</p>
+  </section>
+
+  <section class="ext-sec" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">자주 묻는 질문</h2>
+    <div class="ext-faq">
+      <details open><summary>정말 무료인가요? 계정이 필요한가요?</summary><p>네, 무료입니다. ZIP을 내려받아 설치하면 회원가입·로그인·결제 없이 모든 기능을 쓸 수 있습니다. 선택적으로 Gumroad에서 $0+ 후원 형태로 받을 수도 있습니다.</p></details>
+      <details><summary>Chrome 웹 스토어에 없는데 어떻게 설치하나요?</summary><p>위 설치 방법대로 <code>chrome://extensions</code> → 개발자 모드 → 압축해제된 확장 프로그램 로드 → 압축을 푼 폴더 선택 순서로 설치합니다. Edge(<code>edge://extensions</code>)와 Whale(<code>whale://extensions</code>)도 동일합니다.</p></details>
+      <details><summary>어떤 개인정보나 권한을 요청하나요?</summary><p>확장 권한을 전혀 요청하지 않습니다. 시세·뉴스를 위해 공개 API 3곳에 GET 요청만 보내며, 이름·이메일·전화번호·방문 기록 등을 수집하거나 저장하지 않습니다.</p></details>
+      <details><summary>시세와 뉴스는 어디서 가져오나요?</summary><p>코인은 Binance 공개 24시간 티커, 미국주식과 원/달러 환율은 Yahoo Finance 공개 차트 API(지연 시세), 뉴스는 30분 주기로 갱신되는 <a href="../news/">오루 뉴스 허브</a> 데이터를 사용합니다.</p></details>
+      <details><summary>미국주식 가격이 실제 거래 가격과 다른데요?</summary><p>미국주식 가격은 Yahoo Finance 공개 API 기준의 지연 시세이며 실시간 호가가 아닙니다. 참고용으로만 확인해 주세요.</p></details>
+      <details><summary>인터넷이 끊기면 팝업이 어떻게 되나요?</summary><p>마지막으로 성공한 시세와 뉴스를 최대 24시간까지 캐시에서 보여주고 상태 바에 “오프라인 캐시 표시 중”이라고 안내합니다. 캐시도 없으면 새로고침을 안내하는 메시지가 표시됩니다.</p></details>
+    </div>
+  </section>
+
+  <section class="ext-sec" aria-labelledby="moreTitle">
+    <h2 id="moreTitle">함께 쓰면 좋은 무료 도구</h2>
+    <p class="ext-sub">확장프로그램과 같은 데이터·브랜드로 만든 100% 무료 웹 도구입니다. 로그인·설치 없이 바로 열립니다.</p>
+    <div class="ext-links">
+      <a href="../chart/">📈 실시간 코인 차트 &amp; 스캐너</a>
+      <a href="../news/">📰 코인·주식 뉴스 허브</a>
+      <a href="../tools/index.html">🛠 무료 생활 도구 모음</a>
+      <a href="../tools/unemployment-benefit.html">💼 실업급여 모의 계산기</a>
+      <a href="../tools/youth-rent-support.html">🏠 청년월세 지원금 자가진단</a>
+    </div>
+    <a class="tg-banner" href="https://t.me/oru_live_news_2612" target="_blank" rel="noopener noreferrer" aria-label="오루 텔레그램 무료 속보방 입장 (새 창)">
+      <span>
+        <strong>📲 텔레그램 무료 속보방 — 코인·주식 속보를 가장 빠르게</strong>
+        <small>새 속보가 올라오면 텔레그램으로 바로 받아보세요 · @oru_live_news_2612 · 무료</small>
+      </span>
+      <span class="tg-cta">입장하기 →</span>
+    </a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 라이프 도구</strong>
+        <span>CHROME EXTENSION · ORU LIVE TICKER · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">홈</a>
+      <a href="../tools/index.html">도구 모음</a>
+      <a href="../chart/">실시간 차트</a>
+      <a href="../news/">뉴스 허브</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 확장프로그램은 참고용 정보 제공 도구이며 투자 권유·매매 추천이 아닙니다. 시세 데이터는 각 제공처(Binance, Yahoo Finance) 및 뉴스 원문 매체에 저작권이 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="../tools/assets/tools.js"></script>
+<script src="../tools/assets/seo-tools.js"></script>
+</body>
+</html>
