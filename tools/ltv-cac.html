@@ -449,7 +449,7 @@
     } else {
       cls = 'is-good';
       head = '✅ LTV:CAC ' + ratioTxt + '배 — 건강한 수익 구조예요!';
-      sub = '고객 1명을 얻는 데 ' + won(cac) + '을(를) 써서 ' + won(ltvProfit) + '의 공헌이익을 벌어들여요.';
+      sub = '고객 1명을 얻는 데 ' + won(cac) + '을 써서 ' + won(ltvProfit) + '의 공헌이익을 벌어들여요.';
       warnHtml = '<div class="ok-box"><span aria-hidden="true">✅</span><span><b>LTV:CAC ' + ratioTxt + '배.</b> ' + (firstOrderProfit >= 0 ? '첫 주문에서 CAC를 바로 회수할 수 있어요.' : '첫 주문에는 CAC를 다 못 회수하지만, 재구매까지 보면 회수돼요 (회수 기간 ' + (isFinite(paybackMonths) ? (Math.round(paybackMonths * 10) / 10) + '개월' : '–') + ').') + '</span></div>';
     }
     if (cac > 0 && marginRate <= 0) {

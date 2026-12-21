@@ -760,7 +760,7 @@
   function fillMeal(mealId, plan, mealP, mealC, mealF) {
     var pF = FOODS[plan.pro], cF = FOODS[plan.carb], vF = FOODS[plan.veg], fF = FOODS[plan.fat];
     var list = [];
-    var pQty = roundHalf(mealP * 0.78 / pF.p);
+    var pQty = roundHalf(mealP * 0.55 / pF.p);
     list.push({ id: plan.pro, qty: pQty });
     var usedC = pQty * pF.c;
     var cQty = roundHalf(Math.max(0, mealC - usedC) * 0.9 / cF.c);
@@ -780,10 +780,10 @@
     var t = target();
     var ratios = { breakfast: 0.25, lunch: 0.35, dinner: 0.30, snack: 0.10 };
     var plans = {
-      breakfast: { pro: 'egg', carb: 'oatmeal', veg: 'banana', fat: 'almond' },
+      breakfast: { pro: 'egg', carb: 'oatmeal', veg: 'tomato', fat: 'almond' },
       lunch: { pro: 'chicken', carb: 'brownrice', veg: 'broccoli', fat: 'oliveoil' },
       dinner: { pro: 'salmon', carb: 'sweetpotato', veg: 'cabbage', fat: 'avocado' },
-      snack: { pro: 'greekyogurt', carb: 'apple', veg: 'tomato', fat: 'almond' }
+      snack: { pro: 'greekyogurt', carb: 'apple', veg: 'cucumber', fat: 'almond' }
     };
     // 단백질은 간식 비중을 조금 줄이고 메인 끼니로 나눠 배분
     var pRatios = { breakfast: 0.25, lunch: 0.32, dinner: 0.31, snack: 0.12 };
