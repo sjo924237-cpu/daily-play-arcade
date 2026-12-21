@@ -682,9 +682,9 @@
       bd('원가구 재산', fmtWon(state.parentAssets * 10000) + ' · 기준 4억 7,000만원 ' + (parentAssetsOk ? '✓' : '✗'));
     }
     bd('기본 요건', missingConds.length === 0 ? '5개 모두 확인 ✓' : '미확인 ' + missingConds.length + '개');
-    bd('월 지원금', 'min(월세 ' + fmtWon(rentWon) + ', 20만원) = ' + fmtWon(monthlySupport));
-    bd('남은 지원 개월', '24개월 − ' + state.usedMonths + '개월 = ' + remainMonths + '개월');
-    bd('청년월세 총 지원금', fmtWon(monthlySupport) + ' × ' + remainMonths + '개월 = ' + fmtWon(totalSupport));
+    bd('월 지원금', eligible ? ('min(월세 ' + fmtWon(rentWon) + ', 20만원) = ' + fmtWon(monthlySupport)) : '요건 미충족 — 0원');
+    bd('남은 지원 개월', eligible ? ('24개월 − ' + state.usedMonths + '개월 = ' + remainMonths + '개월') : '–');
+    bd('청년월세 총 지원금', eligible ? (fmtWon(monthlySupport) + ' × ' + remainMonths + '개월 = ' + fmtWon(totalSupport)) : '0원');
     bd('<b>② 월세 세액공제 (연말정산)</b>', '');
     bd('연간 월세 지급액', fmtWon(rentWon) + ' × ' + state.months + '개월 = ' + fmtWon(annualRent));
     bd('공제 대상 월세액', taxSalaryOk ? 'min(연간 월세, 1,000만원) = ' + fmtWon(rentBase) : '총급여 8,000만원 초과로 대상 아님');
