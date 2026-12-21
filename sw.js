@@ -6,7 +6,7 @@
    · 광고 스크립트(AdSense 등 외부 도메인) 요청은 절대 가로채지 않습니다.
    · 파일을 수정해 다시 배포할 때는 아래 VERSION 문자열을 올려 주세요.
    ============================================================================ */
-const VERSION = 'oroo-arcade-v2.6.0';
+const VERSION = 'oroo-arcade-v2.6.1';
 const BASE = new URL('./', self.location.href);
 const url = (p) => new URL(p, BASE).href;
 
