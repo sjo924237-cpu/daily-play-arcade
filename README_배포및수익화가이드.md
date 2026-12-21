@@ -31,6 +31,7 @@ arcade_portal/
 │   ├── jelly-merge.html            ← 07 「네온 젤리 머지」 (수박게임류 물리 합치기 퍼즐 · 콤보 · 다음 젤리 미리보기)
 │   ├── duel-battle.html            ← 08 「1초 컷! 친구 대전 & 도전장 배틀」 (같은 폰 2P 5라운드 · 카톡 도전장 1:1 · 결과 카드 PNG)
 │   ├── idol-producer.html          ← 09 「30일 아이돌 데뷔 프로듀싱」 (연습생 3인 육성 · 랜덤 이벤트 · 엔딩 도감 5종 · 공유 보상)
+│   ├── bull-flip.html              ← 10 「불 플립 — 60초 차트 질주 (BULL FLIP)」 (원터치 리듬 · 60초 세션 · 한/영 · Web Audio · itch.io 동시 배포)
 │   └── share-reward.js             ← 게임 1~9호 공통 「친구에게 공유하고 부활권/보너스 받기」 모듈 (판당 1회)
 └── tools/
     ├── assets/tools.css            ← 미니툴 공용 스타일 (포털과 같은 네온 톤)
