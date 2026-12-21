@@ -1,0 +1,59 @@
+name: News Bot — 코인·국내주식·미국주식 실시간 속보
+
+# 30분마다 자동 실행 + GitHub Actions 화면에서 수동 실행(workflow_dispatch) 지원
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      welcome:
+        description: '채널 상단 고정용 [이용 안내 & 무료 링크 모음] 메시지도 함께 발송'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-bot
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Send welcome guide (optional)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.welcome }}
+        env:
+          TELEGRAM_NEWS_BOT_TOKEN: ${{ secrets.TELEGRAM_NEWS_BOT_TOKEN }}
+        run: python3 scripts/news_bot.py --welcome
+
+      - name: Collect news & send Telegram alerts
+        env:
+          TELEGRAM_NEWS_BOT_TOKEN: ${{ secrets.TELEGRAM_NEWS_BOT_TOKEN }}
+        run: python3 scripts/news_bot.py
+
+      - name: Commit updated news data to main
+        run: |
+          git config user.name "oru-news-bot"
+          git config user.email "oru-news-bot@users.noreply.github.com"
+          git add news/data/latest.json
+          if [ -f data/news_seen.json ]; then git add data/news_seen.json; fi
+          if git diff --cached --quiet; then
+            echo "변경 사항 없음 — 커밋을 건너뜁니다."
+            exit 0
+          fi
+          git commit -m "chore(news): 실시간 뉴스 데이터 자동 갱신 (30분 주기)"
+          git pull --rebase origin main
+          git push origin main
