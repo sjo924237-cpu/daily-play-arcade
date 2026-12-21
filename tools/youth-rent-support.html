@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF9F6">
+<title>2026 청년월세 지원금 · 자취생 월세 세액공제 30초 자가진단기 | 오루 라이프 도구</title>
+<meta name="description" content="출생연도·월 소득·재산·월세만 넣으면 2026~2027년 청년월세 지원사업(월 최대 20만원 × 24개월) 자가진단과 자취생 월세 세액공제(17%·15%, 연 1,000만원 한도) 예상 환급액을 30초 만에 계산해 드려요. 기준 중위소득 60%·100% 반영, 무료 자가진단기.">
+<meta name="keywords" content="청년월세 지원금, 청년월세 지원사업, 청년월세 자가진단, 청년월세 신청 조건, 월세 세액공제, 월세 세액공제 계산기, 자취생 월세 환급, 2026 청년월세, 2027 청년월세, 기준중위소득 60%, 원가구 소득, 연말정산 월세, 13월의 월급, 자취생 지원금">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 청년월세 지원금 · 자취생 월세 세액공제 30초 자가진단기">
+<meta property="og:description" content="청년월세 지원금 대상 여부와 예상 지원금, 월세 세액공제 환급액을 30초 만에 무료로 확인해 보세요.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/youth-rent-support.html">
+<meta property="og:site_name" content="오루 라이프 도구">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="청년월세 지원금 · 월세 세액공제 30초 자가진단기">
+<meta name="twitter:description" content="청년월세 지원금·월세 세액공제, 내가 받을 수 있는지 30초 만에 확인!">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/youth-rent-support.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .tip-strip{
+    display:flex; align-items:flex-start; gap:10px; margin:0 0 16px; padding:12px 14px; border-radius:14px;
+    border:1px solid #F1DCD3; background:var(--coral-soft); color:var(--ink-dim); font-size:13px; line-height:1.6; font-weight:600;
+  }
+  .tip-strip b{color:var(--ink)}
+  .tip-strip .ico{flex:none; font-size:18px; line-height:1.2}
+  .sub-head{margin:20px 0 10px; font-size:14.5px; font-weight:700; color:var(--ink); display:flex; align-items:center; gap:8px}
+  .sub-head .badge{display:inline-flex; align-items:center; padding:3px 8px; border-radius:999px; background:var(--coral-soft); border:1px solid #F1DCD3; color:var(--coral-deep); font:700 10px/1 var(--font-mono); letter-spacing:.06em}
+  .check-group{margin-top:6px}
+  .check-group .check-list{gap:7px}
+  .monetize-block{margin-top:18px; padding:16px 14px 14px; border:1px solid var(--line); background:#FCFBF8; border-radius:18px}
+  .mon-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap:10px; margin-top:10px}
+  .mon-card{
+    --accent:#E8846B; display:flex; flex-direction:column; gap:5px; padding:14px 15px; border-radius:16px;
+    border:1px solid color-mix(in srgb, var(--accent) 32%, #EFECE6); text-decoration:none; color:var(--ink);
+    background:linear-gradient(165deg, color-mix(in srgb, var(--accent) 11%, #FFFFFF), #FFFFFF 75%); transition:transform .15s;
+  }
+  .mon-card:hover{transform:translateY(-2px)}
+  .mon-badge{display:inline-flex; align-self:flex-start; align-items:center; gap:5px; padding:4px 8px; border-radius:999px; font:700 9.5px/1 var(--font-mono); letter-spacing:.08em; background:#fff; border:1px solid var(--line); color:var(--ink-dim)}
+  .mon-card strong{font-family:var(--font-body); font-weight:700; font-size:15.5px; line-height:1.35; color:var(--ink)}
+  .mon-card span.mon-desc{color:var(--ink-dim); font-size:12.5px; line-height:1.55; flex:1}
+  .mon-card .mon-cta{font-weight:700; font-size:12.5px; color:var(--accent)}
+  .mon-links{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px}
+  .mon-links a{display:inline-flex; align-items:center; min-height:38px; padding:0 11px; border-radius:10px; background:#fff; border:1px solid var(--line); color:var(--ink-dim); font-size:12px; font-weight:600; text-decoration:none}
+  .mon-links a:hover{background:var(--sand); color:var(--ink)}
+  .tg-banner{
+    display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:10px; padding:14px 15px; border-radius:16px;
+    background:linear-gradient(120deg,#EAF6FD,#F8FCFE); border:1px solid #BFE2F6; text-decoration:none; color:var(--ink);
+  }
+  .tg-banner strong{display:block; font-family:var(--font-body); font-weight:700; font-size:14.5px; line-height:1.35}
+  .tg-banner small{display:block; margin-top:2px; color:var(--ink-dim); font-size:12px; line-height:1.45}
+  .tg-cta{flex:none; display:inline-flex; align-items:center; min-height:40px; padding:0 13px; border-radius:999px; background:#229ED9; color:#fff; font-weight:700; font-size:12.5px; white-space:nowrap}
+  .disclosure{margin:10px 2px 0; color:var(--ink-faint); font-size:11.5px; line-height:1.55}
+  .rent-table td:first-child{font-weight:700; color:var(--ink)}
+  .two-col{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  @media (max-width:560px){ .two-col{grid-template-columns:1fr} }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 청년월세 지원금 · 월세 세액공제 30초 자가진단기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/youth-rent-support.html",
+  "description": "출생연도·소득·재산·월세를 입력하면 청년월세 지원사업 대상 여부와 예상 지원금, 월세 세액공제 예상 환급액을 계산하는 무료 자가진단기.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 청년월세 지원사업 대상은 누구인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "만 19~34세(2026년 신청 기준 1991~2007년생) 무주택 청년으로 부모님과 별도 거주(전입신고 필수)해야 합니다. 청년가구 소득은 기준 중위소득 60% 이하, 원가구(청년+부모) 소득은 기준 중위소득 100% 이하이어야 하고, 재산은 청년가구 1억 2,200만원 이하, 원가구 4억 7,000만원 이하입니다. 2026년은 3월 30일부터 5월 29일까지 복지로 또는 행정복지센터에서 신청했습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "청년월세 지원금은 얼마나 받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "실제 납부하는 월세 범위에서 월 최대 20만원, 최대 24개월(생애 1회) 동안 매월 지원받아 총 최대 480만원까지 받을 수 있습니다. 임차보증금과 관리비는 제외하며, 지원금은 청년 본인 명의 계좌로 지급됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "월급이 220만원이면 청년월세 지원을 받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 1인 가구 기준 중위소득 60%는 월 1,538,543원이지만, 소득평가액은 근로·사업소득의 30%를 공제한 금액으로 판정합니다. 다른 소득이 없는 1인 가구라면 월 급여 약 220만원까지(220만원 × 70% ≈ 154만원) 기준에 해당할 수 있습니다. 재산 기준(1억 2,200만원 이하)과 원가구 소득 기준도 함께 충족해야 합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "부모 소득 기준(원가구)은 항상 보나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "만 30세 이상이거나 혼인한 경우 등 청년독립가구가 별도 가구로 인정되면 원가구 소득·재산 기준은 보지 않고 청년가구 소득(60% 이하)만 확인합니다. 그 외에는 청년+부모를 합한 원가구 소득이 기준 중위소득 100% 이하, 재산 4억 7,000만원 이하인지 함께 심사합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "월세 세액공제는 얼마나 돌려받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "총급여 8,000만원(종합소득금액 7,000만원) 이하 무주택 세대주 등이 대상이며, 연간 월세액 1,000만원까지 공제 대상입니다. 총급여 5,500만원 이하(종합소득금액 4,500만원 이하)는 17%, 5,500만원 초과 8,000만원 이하는 15%를 세액공제해 최대 170만원(17%) 또는 150만원(15%)이 줄고, 지방소득세 10%를 더하면 약 187만원·165만원의 절감 효과가 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "청년월세 지원금과 월세 세액공제를 함께 받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "청년월세 지원금은 국토교통부의 주거비 지원사업이고 월세 세액공제는 연말정산 세제 지원으로 제도가 다릅니다. 원칙적으로 함께 챙길 수 있지만, 월세 세액공제는 총급여 8,000만원 이하·무주택 세대주·임대차계약서 주소와 주민등록 주소 일치 등 별도 요건을 충족해야 합니다. 지자체 자체 월세지원 사업은 국토부 사업과 중복 수혜가 제한될 수 있어요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">자가진단기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 라이프 도구 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 라이프 도구</span> <span class="brand-sub">BENEFIT · YOUTH RENT</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">YOUTH RENT SUPPORT · TAX CREDIT · 2026~2027</p>
+    <h1>청년월세 지원금 &amp; 월세 세액공제<br><span class="hl">30초 자가진단기</span></h1>
+    <p class="lead">자취 중인 청년이라면 꼭 확인해야 할 두 가지 — <strong>청년월세 지원사업(월 최대 20만원 × 최대 24개월)</strong>과 <strong>자취생 월세 세액공제(17%·15%)</strong>. 출생연도·소득·재산·월세만 넣으면 30초 만에 대상 여부와 예상 지원금·환급액을 알려 드려요.</p>
+    <ul class="chips">
+      <li>🏠 청년월세 지원금 자가진단</li>
+      <li>💳 월세 세액공제 환급액 계산</li>
+      <li>📊 2026·2027 중위소득 반영</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="calcPanel" aria-labelledby="calcTitle">
+    <div class="panel-head">
+      <h2 id="calcTitle">내 월세·소득 정보 입력</h2>
+      <span class="panel-tag">2026~2027 기준 · 자동 계산</span>
+    </div>
+
+    <div class="tip-strip">
+      <span class="ico" aria-hidden="true">🏠</span>
+      <span><b>2026년 청년월세 지원 신청은 3월 30일 ~ 5월 29일 마감!</b> 다음 모집은 2027년 상반기 예정이에요. 그 전에 자가진단으로 내 소득·재산 기준을 미리 확인해 두세요. (2027년 모집 기준은 공고 전이라 2026년 사업 기준으로 추정)</span>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="applyYear">신청 연도 <small>모집 기준</small></label>
+        <select id="applyYear">
+          <option value="2026" selected>2026년 (1991~2007년생)</option>
+          <option value="2027">2027년 예정 (1992~2008년생)</option>
+        </select>
+        <p class="hint" id="ageYearHint">2026년 신청 가능 출생연도: 1991년 ~ 2007년생</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="birthYear">출생연도 <small>4자리</small></label>
+        <div class="input-unit"><input id="birthYear" type="number" inputmode="numeric" min="1980" max="2012" step="1" value="1999"><span class="unit">년생</span></div>
+        <p class="hint" id="ageHint">만 나이 기준으로 확인해요</p>
+      </div>
+    </div>
+
+    <div class="sub-head"><span class="badge">STEP 1</span> 청년월세 지원사업 자가진단</div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="youthSize">청년독립가구 인원 <small>본인 포함</small></label>
+        <select id="youthSize">
+          <option value="1" selected>1인 가구 (혼자 자취)</option>
+          <option value="2">2인 가구</option>
+          <option value="3">3인 가구</option>
+          <option value="4">4인 가구</option>
+        </select>
+        <p class="hint" id="youthSizeHint">2026년 1인 기준 중위소득 60% = 1,538,543원</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="youthIncome">청년가구 월 소득 <small>세전 · 근로소득 기준</small></label>
+        <div class="input-unit"><input id="youthIncome" type="number" inputmode="numeric" min="0" max="5000" step="10" value="180"><span class="unit">만원</span></div>
+        <p class="hint" id="youthIncomeHint">근로·사업소득 30% 공제 후 평가액으로 판정해요</p>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="youthAssets">청년가구 재산 <small>총재산가액</small></label>
+        <div class="input-unit"><input id="youthAssets" type="number" inputmode="numeric" min="0" max="100000" step="100" value="3000"><span class="unit">만원</span></div>
+        <p class="hint">기준: 1억 2,200만원 이하 (부채 인정 시 차감)</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="rent">한 달 월세 <small>관리비·보증금 제외</small></label>
+        <div class="input-unit"><input id="rent" type="number" inputmode="numeric" min="0" max="500" step="1" value="50"><span class="unit">만원</span></div>
+        <p class="hint">실제 납부하는 월세의 최대 20만원까지 지원 (월세 세액공제에도 사용)</p>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="parentSize">원가구 인원 <small>청년 + 부모 등</small></label>
+        <select id="parentSize">
+          <option value="2">2인 가구</option>
+          <option value="3" selected>3인 가구 (청년 + 부모 2명)</option>
+          <option value="4">4인 가구</option>
+          <option value="5">5인 가구</option>
+          <option value="6">6인 가구</option>
+          <option value="7">7인 가구</option>
+        </select>
+        <p class="hint" id="parentSizeHint">2026년 3인 기준 중위소득 100% = 5,359,036원</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="parentIncome">원가구 월 소득 <small>부모 포함 합계 · 세전</small></label>
+        <div class="input-unit"><input id="parentIncome" type="number" inputmode="numeric" min="0" max="10000" step="10" value="400"><span class="unit">만원</span></div>
+        <p class="hint" id="parentIncomeHint">청년+부모 합산 소득 (근로·사업소득 30% 공제 후 판정)</p>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="parentAssets">원가구 재산 <small>부모 포함 합계</small></label>
+        <div class="input-unit"><input id="parentAssets" type="number" inputmode="numeric" min="0" max="100000" step="100" value="20000"><span class="unit">만원</span></div>
+        <p class="hint">기준: 4억 7,000만원 이하</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="usedMonths">이미 지원받은 개월 수 <small>생애 1회 · 최대 24개월</small></label>
+        <div class="input-unit"><input id="usedMonths" type="number" inputmode="numeric" min="0" max="24" step="1" value="0"><span class="unit">개월</span></div>
+        <p class="hint">처음 신청이면 0개월 그대로 두세요</p>
+      </div>
+    </div>
+
+    <label class="check-row" style="margin-bottom:10px"><input type="checkbox" id="skipParent"><span class="check-text">원가구 소득 기준 미적용 대상이에요 <span class="check-tip">만 30세 이상 · 기혼(사실혼 포함) · 30세 미만이라도 소득 50% 이상 경제활동으로 별도가구 인정 시 원가구 소득·재산을 보지 않아요</span></span></label>
+
+    <div class="field-label" id="condLabel" style="margin-top:6px">청년월세 지원 기본 요건 확인 <small>5가지 체크</small></div>
+    <ul class="check-list" aria-labelledby="condLabel">
+      <li><label class="check-row"><input type="checkbox" id="ycond1" checked><span class="check-text">부모님과 별도 거주(독립거주) 중인 무주택자예요<span class="check-tip">주택·분양권·입주권 없음</span></span></label></li>
+      <li><label class="check-row"><input type="checkbox" id="ycond2" checked><span class="check-text">임대차계약서·전입신고·최근 3개월 월세 이체 내역이 있어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" id="ycond3" checked><span class="check-text">2촌 이내 친족 집 · 공공임대 · 1실 다수 전대차가 아니에요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" id="ycond4" checked><span class="check-text">이전에 청년월세 지원을 받은 적 없고, 국토부·지자체 월세지원을 중복으로 받고 있지 않아요<span class="check-tip">생애 1회 · 24개월 한도</span></span></label></li>
+      <li><label class="check-row"><input type="checkbox" id="ycond5" checked><span class="check-text">보증금·관리비를 뺀 실제 납부 월세예요</span></label></li>
+    </ul>
+
+    <div class="sub-head"><span class="badge">STEP 2</span> 자취생 월세 세액공제 (연말정산)</div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="salary">연간 총급여 <small>세전 · 비과세 제외</small></label>
+        <div class="input-unit"><input id="salary" type="number" inputmode="numeric" min="0" max="20000" step="10" value="3600"><span class="unit">만원</span></div>
+        <p class="hint" id="salaryHint">총급여 8,000만원 이하만 대상 (5,500만원 이하 17% · 초과 15%)</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="months">올해 월세 낸 개월 수 <small>기본 12개월</small></label>
+        <div class="input-unit"><input id="months" type="number" inputmode="numeric" min="1" max="12" step="1" value="12"><span class="unit">개월</span></div>
+        <p class="hint">1월부터 12월까지 실제로 월세를 낸 달만</p>
+      </div>
+    </div>
+
+    <div class="field-label" id="taxReqLabel">월세 세액공제 요건 확인 <small>4가지 체크</small></div>
+    <ul class="check-list" aria-labelledby="taxReqLabel">
+      <li><label class="check-row"><input type="checkbox" id="tReq1" checked><span class="check-text">무주택 세대주예요 (세대원·요건을 갖춘 따로 사는 배우자도 가능)</span></label></li>
+      <li><label class="check-row"><input type="checkbox" id="tReq2" checked><span class="check-text">본인 명의 임대차계약 · 계약서 주소와 주민등록 주소가 같아요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" id="tReq3" checked><span class="check-text">전용면적 85㎡ 이하 또는 기준시가 4억원 이하 주택(주거용 오피스텔·고시원 포함)</span></label></li>
+      <li><label class="check-row"><input type="checkbox" id="tReq4" checked><span class="check-text">월세를 계좌이체 등으로 낸 증빙(이체 내역·영수증)이 있어요</span></label></li>
+    </ul>
+    <p class="hint" style="text-align:center; margin-top:10px">입력하는 즉시 결과가 자동 계산되며, 값은 이 브라우저에만 저장돼요.</p>
+  </section>
+
+  <!-- ── 결과 ──────────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultLabel">
+    <div class="result-top">
+      <span class="result-badge" id="resultLabel">예상 총 혜택 (청년월세 + 월세 세액공제)</span>
+      <span class="result-badge" id="yearTag" style="background:var(--sand);border-color:var(--line);color:var(--ink-dim)">2026년 기준</span>
+    </div>
+    <div class="result-amount"><span id="totalBenefit">0</span><small>원</small></div>
+    <p class="result-sub" id="resultMsg"></p>
+    <div id="warnArea"></div>
+
+    <div class="stat-grid">
+      <div class="stat-card" id="verdictCard"><span class="k">청년월세 자가진단</span><span class="v" id="verdict" style="font-family:var(--font-body);font-size:16px">–</span></div>
+      <div class="stat-card"><span class="k">청년월세 월 지원금</span><span class="v" id="monthlySupport">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">청년월세 총 지원금</span><span class="v" id="totalSupport">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">월세 세액공제 (연)</span><span class="v" id="taxCredit">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">지방소득세 포함 절감</span><span class="v" id="totalSaving">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">세액공제율</span><span class="v" id="rateTag" style="font-family:var(--font-body);font-size:16px">–</span></div>
+    </div>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:700">계산 내역</h3>
+    <div class="breakdown" id="breakdown"></div>
+
+    <div class="note-box" id="actionNote" style="margin-top:12px"></div>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:700; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+    <div class="share-row" id="shareRow"></div>
+
+    <!-- ── 결과 화면 하단 · 다음에 챙길 것 (텔레그램 · 블로그 · 쿠팡 파트너스) ── -->
+    <div class="monetize-block" aria-label="다음에 챙기면 좋은 것">
+      <div class="promo-head"><strong>월세 아낀 김에, 자취방 살림도 챙겨 보세요</strong><span>NEXT STEPS</span></div>
+
+      <a class="tg-banner" href="https://t.me/oru_live_news_2612" target="_blank" rel="noopener noreferrer" aria-label="오루 텔레그램 무료 속보방 입장 (새 창)">
+        <span>
+          <strong>📢 오루 텔레그램 무료 속보방</strong>
+          <small>지원금·환급·정책 소식이 올라오면 가장 빠르게 받아보세요 · @oru_live_news_2612</small>
+        </span>
+        <span class="tg-cta">무료 입장 →</span>
+      </a>
+
+      <div class="mon-grid">
+        <a class="mon-card" href="https://daily-life-tips-note.blogspot.com/2026/12/4060.html" target="_blank" rel="noopener noreferrer" style="--accent:#7FA58C">
+          <span class="mon-badge">📝 BLOGSPOT · 자취 꿀팁</span>
+          <strong>자취방 겨울 결로·곰팡이 예방 제습·환기 가이드</strong>
+          <span class="mon-desc">실내 적정 습도 40~60% 맞추는 법과 제습 용품 고르는 기준 — 월세 아끼고 집 관리도 챙기기</span>
+          <span class="mon-cta">꿀팁 읽어보기 →</span>
+        </a>
+        <a class="mon-card" href="https://link.coupang.com/a/jEAcgBI05c" target="_blank" rel="noopener sponsored" style="--accent:#E8846B">
+          <span class="mon-badge">🛒 COUPANG PARTNERS · 추천</span>
+          <strong>홈플래닛 컴팩트 저소음 제습기, T8 — 31,990원</strong>
+          <span class="mon-desc">원룸 결로·습기 잡는 미니 제습기 (정가 57,000원·43% 할인). 실내 습도 40~60% 유지에 유용해요</span>
+          <span class="mon-cta">쿠팡에서 보기 →</span>
+        </a>
+      </div>
+      <div class="mon-links">
+        <a href="https://daily-life-tips-note.blogspot.com/" target="_blank" rel="noopener noreferrer">📝 생활꿀팁 노트 전체 글</a>
+        <a href="https://daily-life-tips-note.blogspot.com/2026/12/15-10.html" target="_blank" rel="noopener noreferrer">자취방 겨울 가성비 꿀템 15</a>
+        <a href="https://daily-life-tips-note.blogspot.com/2026/12/1-3.html" target="_blank" rel="noopener noreferrer">연말 자취방 대청소 체크리스트</a>
+        <a href="https://link.coupang.com/a/jEAbnSixRA" target="_blank" rel="noopener sponsored">쿠팡 · 제습제 11,960원</a>
+      </div>
+      <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고·할인은 시간이 지나면 달라질 수 있어요.</p>
+    </div>
+  </section>
+
+  <!-- ── 신청 준비 체크리스트 ──────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="checkTitle">
+    <div class="panel-head">
+      <h2 id="checkTitle">청년월세 신청 준비 체크리스트</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+    <p class="hint" style="margin-top:0">자가진단 결과가 가능성 있다면, 신청 전에 아래 서류를 미리 준비해 두세요. 체크한 내용은 이 기기에 저장돼요.</p>
+
+    <div class="progress-wrap" style="margin-top:14px">
+      <div class="progress-label"><span>📋 신청 서류 준비율</span><b id="progTxt">0 / 10</b></div>
+      <div class="progress-track"><div class="progress-fill" id="progFill"></div></div>
+    </div>
+    <div class="check-group">
+      <ul class="check-list">
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r1"><span class="check-text">복지로 '청년월세지원 자가진단'을 먼저 해봤어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r2"><span class="check-text">임대차계약서(확정일자) 사본을 준비했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r3"><span class="check-text">최근 3개월 월세 계좌이체 증빙 내역을 준비했어요<span class="check-tip">최근 계약이면 최소 1개월(회) 이상</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r4"><span class="check-text">임대차계약 주소지로 전입신고가 되어 있어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r5"><span class="check-text">청년 본인 명의 통장 사본이 있어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r6"><span class="check-text">가족관계증명서(원가구 구성원, 본인 포함)를 준비했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r7"><span class="check-text">주민등록등본(원가구 구성원, 본인 포함)을 준비했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r8"><span class="check-text">소득·재산 신고서 내용을 정리했어요<span class="check-tip">부채는 증빙 제출 시에만 인정</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r9"><span class="check-text">연말정산용 월세 이체 내역·임대차계약서를 따로 보관했어요<span class="check-tip">월세 세액공제는 1~2월 연말정산 때 제출</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-rent-check="r10"><span class="check-text">복지로 또는 주소지 행정복지센터 신청 일정을 확인했어요</span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="자취·월세·절세 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">청년월세 지원사업 · 월세 세액공제 한눈에 보기</h2>
+
+    <h3 style="margin:12px 0 6px; font-size:15px; font-weight:700">① 국토교통부 청년월세 지원사업 (2026년 기준)</h3>
+    <div class="breakdown">
+      <div class="bd-row"><span class="k">지원 대상</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">만 19~34세(2026년 1991~2007년생) · 부모와 별도 거주 · 무주택 청년</span></div>
+      <div class="bd-row"><span class="k">지원 내용</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">실제 월세 범위에서 월 최대 20만원 × 최대 24개월 (생애 1회 · 최대 480만원)</span></div>
+      <div class="bd-row"><span class="k">소득 기준</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">청년가구 기준 중위소득 60% 이하 · 원가구 기준 중위소득 100% 이하</span></div>
+      <div class="bd-row"><span class="k">재산 기준</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">청년가구 1억 2,200만원 이하 · 원가구 4억 7,000만원 이하</span></div>
+      <div class="bd-row"><span class="k">신청 방법</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">복지로 온라인 신청 또는 주소지 행정복지센터 방문 (본인 신청 원칙)</span></div>
+      <div class="bd-row total"><span class="k">2026년 일정</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">2026.3.30 ~ 5.29 접수 · 9월 선정 발표 · 5월분부터 소급 지원</span></div>
+    </div>
+    <p class="hint" style="margin-top:8px">원가구는 청년독립가구에 1촌 이내 직계혈족(부모)을 더한 가구예요. 만 30세 이상·기혼 등으로 별도 가구로 인정되면 원가구 소득·재산은 보지 않아요. 주거급여 수급자는 주거급여 월차임분을 차감해 지원해요.</p>
+
+    <h3 style="margin:20px 0 6px; font-size:15px; font-weight:700">2026·2027년 기준 중위소득 (월)</h3>
+    <div class="table-wrap">
+      <table class="data-table rent-table">
+        <thead><tr><th>가구원 수</th><th class="num">2026 100%</th><th class="num">2026 60%</th><th class="num">2027 100%</th><th class="num">2027 60%</th></tr></thead>
+        <tbody>
+          <tr><td>1인</td><td class="num">2,564,238원</td><td class="num">1,538,543원</td><td class="num">2,736,042원</td><td class="num">1,641,625원</td></tr>
+          <tr><td>2인</td><td class="num">4,199,292원</td><td class="num">2,519,575원</td><td class="num">4,480,645원</td><td class="num">2,688,387원</td></tr>
+          <tr><td>3인</td><td class="num">5,359,036원</td><td class="num">3,215,422원</td><td class="num">5,718,091원</td><td class="num">3,430,855원</td></tr>
+          <tr><td>4인</td><td class="num">6,494,738원</td><td class="num">3,896,843원</td><td class="num">6,929,885원</td><td class="num">4,157,931원</td></tr>
+          <tr><td>5인</td><td class="num">7,556,719원</td><td class="num">4,534,031원</td><td class="num">8,063,019원</td><td class="num">4,837,811원</td></tr>
+          <tr><td>6인</td><td class="num">8,555,952원</td><td class="num">5,133,571원</td><td class="num">9,129,201원</td><td class="num">5,477,521원</td></tr>
+          <tr><td>7인</td><td class="num">9,515,150원</td><td class="num">5,709,090원</td><td class="num">10,152,665원</td><td class="num">6,091,599원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint" style="margin-top:8px">출처: 보건복지부 고시 제2025-135호(2026년 기준 중위소득), 보건복지부 기준 중위소득 공표(2027년). 소득 판정은 근로·사업소득의 30%를 공제한 <b>소득평가액</b>으로 하므로, 소득이 근로소득뿐인 1인 가구라면 월 급여 약 220만원(220만원 × 70% ≈ 154만원)까지 60% 기준에 해당할 수 있어요.</p>
+
+    <h3 style="margin:20px 0 6px; font-size:15px; font-weight:700">② 자취생 월세 세액공제 (2026년 귀속)</h3>
+    <div class="breakdown">
+      <div class="bd-row"><span class="k">대상</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">총급여 8,000만원(종합소득금액 7,000만원) 이하 무주택 세대주 등</span></div>
+      <div class="bd-row"><span class="k">공제율</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">총급여 5,500만원 이하 17% · 5,500만원 초과 8,000만원 이하 15%</span></div>
+      <div class="bd-row"><span class="k">한도</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">연간 월세액 1,000만원 → 최대 170만원·150만원 (+ 지방소득세 10%)</span></div>
+      <div class="bd-row"><span class="k">대상 주택</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">전용 85㎡ 이하 또는 기준시가 4억원 이하 (주거용 오피스텔·고시원 포함)</span></div>
+      <div class="bd-row total"><span class="k">필요 서류</span><span class="v" style="font-family:var(--font-body);font-weight:700;font-size:13px">주민등록등본 · 임대차계약서 사본 · 계좌이체 영수증 등 지급 증빙</span></div>
+    </div>
+    <p class="hint" style="margin-top:8px">더 자세한 계산은 <a href="./tax-calculator.html">2026 연말정산 월세 세액공제 계산기</a>에서 연금저축·IRP까지 함께 확인해 보세요.</p>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>2026년 청년월세 지원사업 대상은 누구인가요?</summary>
+        <p>만 19~34세(2026년 신청 기준 1991~2007년생) 무주택 청년으로 부모님과 별도 거주(전입신고 필수)해야 합니다. 청년가구 소득은 기준 중위소득 60% 이하, 원가구(청년+부모) 소득은 기준 중위소득 100% 이하이어야 하고, 재산은 청년가구 1억 2,200만원 이하, 원가구 4억 7,000만원 이하입니다. 2026년은 3월 30일부터 5월 29일까지 복지로 또는 행정복지센터에서 신청했습니다.</p>
+      </details>
+      <details>
+        <summary>청년월세 지원금은 얼마나 받나요?</summary>
+        <p>실제 납부하는 월세 범위에서 월 최대 20만원, 최대 24개월(생애 1회) 동안 매월 지원받아 총 최대 480만원까지 받을 수 있습니다. 임차보증금과 관리비는 제외하며, 지원금은 청년 본인 명의 계좌로 지급됩니다.</p>
+      </details>
+      <details>
+        <summary>월급이 220만원이면 청년월세 지원을 받을 수 있나요?</summary>
+        <p>2026년 1인 가구 기준 중위소득 60%는 월 1,538,543원이지만, 소득평가액은 근로·사업소득의 30%를 공제한 금액으로 판정합니다. 다른 소득이 없는 1인 가구라면 월 급여 약 220만원까지 기준에 해당할 수 있어요. 재산 기준(1억 2,200만원 이하)과 원가구 소득 기준도 함께 충족해야 합니다.</p>
+      </details>
+      <details>
+        <summary>부모 소득 기준(원가구)은 항상 보나요?</summary>
+        <p>만 30세 이상이거나 혼인한 경우 등 청년독립가구가 별도 가구로 인정되면 원가구 소득·재산 기준은 보지 않고 청년가구 소득(60% 이하)만 확인합니다. 그 외에는 청년+부모를 합한 원가구 소득이 기준 중위소득 100% 이하, 재산 4억 7,000만원 이하인지 함께 심사합니다.</p>
+      </details>
+      <details>
+        <summary>월세 세액공제는 얼마나 돌려받나요?</summary>
+        <p>총급여 8,000만원(종합소득금액 7,000만원) 이하 무주택 세대주 등이 대상이며, 연간 월세액 1,000만원까지 공제 대상입니다. 총급여 5,500만원 이하(종합소득금액 4,500만원 이하)는 17%, 5,500만원 초과 8,000만원 이하는 15%를 세액공제해 최대 170만원(17%) 또는 150만원(15%)이 줄고, 지방소득세 10%를 더하면 약 187만원·165만원의 절감 효과가 있습니다.</p>
+      </details>
+      <details>
+        <summary>청년월세 지원금과 월세 세액공제를 함께 받을 수 있나요?</summary>
+        <p>청년월세 지원금은 국토교통부의 주거비 지원사업이고 월세 세액공제는 연말정산 세제 지원으로 제도가 다릅니다. 원칙적으로 함께 챙길 수 있지만, 월세 세액공제는 총급여 8,000만원 이하·무주택 세대주·임대차계약서 주소와 주민등록 주소 일치 등 별도 요건을 충족해야 합니다. 지자체 자체 월세지원 사업은 국토부 사업과 중복 수혜가 제한될 수 있어요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 자가진단기는 국토교통부 청년월세 지원사업(2026년 기준)과 국세청 연말정산 월세 세액공제 자료를 바탕으로 단순화한 참고용 추정 도구이며, 실제 선정과 환급액을 보장하지 않습니다. 소득평가액·재산가액 산정(부채 인정, 재산종류별 평가), 지자체별 선정 인원, 2027년 모집 기준 변경에 따라 결과가 달라질 수 있으니 신청 전 복지로·행정복지센터·홈택스 공고를 꼭 확인하세요.<br>
+    출처: <a href="https://www.myhome.go.kr" target="_blank" rel="noopener noreferrer">마이홈포털</a>, <a href="https://www.bokjiro.go.kr" target="_blank" rel="noopener noreferrer">복지로</a>, <a href="https://www.mohw.go.kr" target="_blank" rel="noopener noreferrer">보건복지부 기준 중위소득 고시</a>, <a href="https://www.nts.go.kr" target="_blank" rel="noopener noreferrer">국세청 연말정산 안내</a></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 라이프 도구</strong>
+        <span>BENEFIT · YOUTH RENT · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./unemployment-benefit.html">실업급여 모의 계산기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_youth_rent_support_v1';
+  var CHECK_KEY = 'oroo_youth_rent_check_v1';
+
+  /* 보건복지부 기준 중위소득 (2026: 고시 제2025-135호, 2027: 공표) */
+  var MEDIAN = {
+    2026: { 1: 2564238, 2: 4199292, 3: 5359036, 4: 6494738, 5: 7556719, 6: 8555952, 7: 9515150 },
+    2027: { 1: 2736042, 2: 4480645, 3: 5718091, 4: 6929885, 5: 8063019, 6: 9129201, 7: 10152665 }
+  };
+  var SUPPORT_MONTHLY_CAP = 200000;   // 월 최대 20만원
+  var SUPPORT_MAX_MONTHS = 24;        // 최대 24개월
+  var YOUTH_ASSET_LIMIT = 122000000;  // 1억 2,200만원
+  var PARENT_ASSET_LIMIT = 470000000; // 4억 7,000만원
+  var SOUND_DEDUCTION = 0.7;          // 근로·사업소득 30% 공제
+  var RENT_CREDIT_LIMIT = 10000000;   // 월세 세액공제 연 1,000만원 한도
+  var RENT_CREDIT_SALARY_CAP = 80000000;
+  var RENT_CREDIT_SALARY_17 = 55000000;
+
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var state = Object.assign({
+    applyYear: '2026', birthYear: 1999, youthSize: 1, youthIncome: 180, youthAssets: 3000,
+    parentSize: 3, parentIncome: 400, parentAssets: 20000, rent: 50, usedMonths: 0,
+    skipParent: false, salary: 3600, months: 12,
+    ycond1: true, ycond2: true, ycond3: true, ycond4: true, ycond5: true,
+    tReq1: true, tReq2: true, tReq3: true, tReq4: true
+  }, saved);
+
+  $('#applyYear').value = state.applyYear;
+  $('#youthSize').value = state.youthSize;
+  $('#parentSize').value = state.parentSize;
+  ['birthYear', 'youthIncome', 'youthAssets', 'parentIncome', 'parentAssets', 'rent', 'usedMonths', 'salary', 'months'].forEach(function (id) {
+    if (state[id] != null) $('#' + id).value = state[id];
+  });
+  ['skipParent', 'ycond1', 'ycond2', 'ycond3', 'ycond4', 'ycond5', 'tReq1', 'tReq2', 'tReq3', 'tReq4'].forEach(function (id) {
+    if (typeof state[id] === 'boolean') $('#' + id).checked = state[id];
+  });
+
+  function fmtWon(n) { return A.num(Math.round(n)) + '원'; }
+  function el(id) { return document.getElementById(id); }
+  function manwonShort(n) { return A.num(Math.round(n / 10000)) + '만원'; }
+
+  var lastShareSig = '';
+
+  function calc() {
+    state.applyYear = $('#applyYear').value;
+    state.birthYear = parseInt($('#birthYear').value, 10) || 1999;
+    state.youthSize = parseInt($('#youthSize').value, 10) || 1;
+    state.youthIncome = Math.max(0, parseFloat($('#youthIncome').value) || 0);
+    state.youthAssets = Math.max(0, parseFloat($('#youthAssets').value) || 0);
+    state.parentSize = parseInt($('#parentSize').value, 10) || 3;
+    state.parentIncome = Math.max(0, parseFloat($('#parentIncome').value) || 0);
+    state.parentAssets = Math.max(0, parseFloat($('#parentAssets').value) || 0);
+    state.rent = Math.max(0, parseFloat($('#rent').value) || 0);
+    state.usedMonths = Math.max(0, Math.min(SUPPORT_MAX_MONTHS, parseInt($('#usedMonths').value, 10) || 0));
+    state.skipParent = $('#skipParent').checked;
+    state.salary = Math.max(0, parseFloat($('#salary').value) || 0);
+    state.months = Math.max(1, Math.min(12, parseInt($('#months').value, 10) || 12));
+    ['ycond1', 'ycond2', 'ycond3', 'ycond4', 'ycond5', 'tReq1', 'tReq2', 'tReq3', 'tReq4'].forEach(function (id) {
+      state[id] = $('#' + id).checked;
+    });
+    A.storeSet(STORE_KEY, state);
+
+    var year = state.applyYear === '2027' ? 2027 : 2026;
+    var yearTxt = year + '년';
+    var birthMin = year - 35, birthMax = year - 19;
+    var median = MEDIAN[year];
+    var rentWon = state.rent * 10000;
+
+    /* ── ① 청년월세 지원사업 자가진단 ──────────────────────────────── */
+    var ageOk = state.birthYear >= birthMin && state.birthYear <= birthMax;
+
+    var youthIncomeEval = state.youthIncome * 10000 * SOUND_DEDUCTION;
+    var youthIncomeLimit = Math.round(median[state.youthSize] * 0.6);
+    var youthIncomeOk = youthIncomeEval <= youthIncomeLimit;
+    var youthIncomeMaxGross = youthIncomeLimit / SOUND_DEDUCTION;
+
+    var youthAssetsWon = state.youthAssets * 10000;
+    var youthAssetsOk = youthAssetsWon <= YOUTH_ASSET_LIMIT;
+
+    var parentIncomeEval = state.parentIncome * 10000 * SOUND_DEDUCTION;
+    var parentIncomeLimit = median[state.parentSize];
+    var parentIncomeMaxGross = parentIncomeLimit / SOUND_DEDUCTION;
+    var parentIncomeOk = true, parentAssetsOk = true;
+    if (!state.skipParent) {
+      parentIncomeOk = parentIncomeEval <= parentIncomeLimit;
+      parentAssetsOk = state.parentAssets * 10000 <= PARENT_ASSET_LIMIT;
+    }
+
+    var conds = [
+      { ok: state.ycond1, text: '부모와 별도 거주 · 무주택' },
+      { ok: state.ycond2, text: '임대차계약서 · 전입신고 · 월세 이체 내역' },
+      { ok: state.ycond3, text: '2촌 이내 친족 집 · 공공임대 · 1실 다수 전대차 아님' },
+      { ok: state.ycond4, text: '생애 1회 · 중복 수혜 아님' },
+      { ok: state.ycond5, text: '보증금·관리비 제외 실제 월세' }
+    ];
+    var missingConds = conds.filter(function (c) { return !c.ok; }).map(function (c) { return c.text; });
+
+    var eligible = ageOk && youthIncomeOk && youthAssetsOk && parentIncomeOk && parentAssetsOk && missingConds.length === 0;
+    var monthlySupport = eligible ? Math.min(rentWon, SUPPORT_MONTHLY_CAP) : 0;
+    var remainMonths = eligible ? Math.max(0, SUPPORT_MAX_MONTHS - state.usedMonths) : 0;
+    var totalSupport = monthlySupport * remainMonths;
+
+    /* ── ② 월세 세액공제 ──────────────────────────────────────────── */
+    var salaryWon = state.salary * 10000;
+    var annualRent = rentWon * state.months;
+    var taxSalaryOk = salaryWon <= RENT_CREDIT_SALARY_CAP && salaryWon > 0;
+    var taxRate = salaryWon <= RENT_CREDIT_SALARY_17 ? 0.17 : 0.15;
+    var rentBase = taxSalaryOk ? Math.min(annualRent, RENT_CREDIT_LIMIT) : 0;
+    var taxCredit = Math.round(rentBase * taxRate);
+    var totalSaving = taxCredit + Math.round(taxCredit * 0.1);
+    var taxMissing = [];
+    if (!state.tReq1) taxMissing.push('무주택 세대주(또는 세대원·배우자)');
+    if (!state.tReq2) taxMissing.push('임대차계약·주민등록 주소 일치');
+    if (!state.tReq3) taxMissing.push('전용 85㎡ 이하 또는 기준시가 4억원 이하');
+    if (!state.tReq4) taxMissing.push('월세 지급 증빙 보유');
+
+    var totalBenefit = totalSupport + totalSaving;
+
+    /* ── 동적 힌트 ───────────────────────────────────────────────── */
+    el('ageYearHint').textContent = year + '년 신청 가능 출생연도: ' + birthMin + '년 ~ ' + birthMax + '년생';
+    el('ageHint').textContent = '만 ' + (year - state.birthYear) + '세 (기준: 만 19~34세)';
+    el('youthSizeHint').textContent = year + '년 ' + state.youthSize + '인 기준 중위소득 60% = ' + fmtWon(youthIncomeLimit);
+    el('youthIncomeHint').textContent = '소득평가액 ' + fmtWon(youthIncomeEval) + ' (세전 월 약 ' + manwonShort(youthIncomeMaxGross) + '까지 가능)';
+    el('parentSizeHint').textContent = year + '년 ' + state.parentSize + '인 기준 중위소득 100% = ' + fmtWon(parentIncomeLimit);
+    el('parentIncomeHint').textContent = state.skipParent ? '원가구 기준 미적용 대상으로 설정됨' : '소득평가액 ' + fmtWon(parentIncomeEval) + ' (세전 월 약 ' + manwonShort(parentIncomeMaxGross) + '까지 가능)';
+
+    /* ── 결과 표시 ───────────────────────────────────────────────── */
+    el('yearTag').textContent = yearTxt + (year === 2027 ? ' 예정 기준' : ' 기준');
+    el('totalBenefit').textContent = A.num(Math.round(totalBenefit));
+    el('monthlySupport').innerHTML = A.num(Math.round(monthlySupport)) + '<small>원</small>';
+    el('totalSupport').innerHTML = A.num(Math.round(totalSupport)) + '<small>원</small>';
+    el('taxCredit').innerHTML = A.num(Math.round(taxCredit)) + '<small>원</small>';
+    el('totalSaving').innerHTML = A.num(Math.round(totalSaving)) + '<small>원</small>';
+    el('rateTag').textContent = taxSalaryOk ? Math.round(taxRate * 100) + '%' : '대상 아님';
+
+    var verdictCard = el('verdictCard');
+    var verdict = el('verdict');
+    if (eligible) {
+      verdict.textContent = '대상 가능 ✅';
+      verdictCard.className = 'stat-card is-good';
+    } else if (ageOk && youthIncomeOk && youthAssetsOk) {
+      verdict.textContent = '조건 확인 필요';
+      verdictCard.className = 'stat-card is-warn';
+    } else {
+      verdict.textContent = '기준 미충족';
+      verdictCard.className = 'stat-card is-bad';
+    }
+
+    if (eligible && totalSaving > 0) {
+      el('resultMsg').textContent = '🎉 청년월세 지원 요건을 모두 충족해요! 월 최대 ' + fmtWon(monthlySupport) + ' × ' + remainMonths + '개월 = ' + fmtWon(totalSupport) + ' + 월세 세액공제 약 ' + fmtWon(totalSaving) + ' (지방소득세 포함).';
+    } else if (eligible) {
+      el('resultMsg').textContent = '🎉 청년월세 지원 요건을 모두 충족해요! 월 최대 ' + fmtWon(monthlySupport) + ' × ' + remainMonths + '개월 = ' + fmtWon(totalSupport) + ' 예상.';
+    } else if (totalSaving > 0) {
+      el('resultMsg').textContent = '청년월세 지원은 조건 확인이 필요하지만, 월세 세액공제로 연 약 ' + fmtWon(totalSaving) + '을 돌려받을 수 있어요.';
+    } else {
+      el('resultMsg').textContent = '청년월세 지원과 월세 세액공제 모두 입력값 기준으로는 해당 요건을 충족하지 않았어요. 아래 항목을 확인해 주세요.';
+    }
+
+    /* ── 경고 / 안내 ─────────────────────────────────────────────── */
+    var warn = '';
+    if (eligible) {
+      warn += '<div class="ok-box"><span aria-hidden="true">✅</span><span><b>청년월세 지원 대상 요건을 모두 충족해요(입력값 기준).</b> 실제 선정은 소득·재산 심사와 지역별 선정 인원에 따라 달라질 수 있어요. 2026년 신청은 5월 29일 마감, 다음 모집은 2027년 상반기 예정이에요.</span></div>';
+    } else {
+      var fails = [];
+      if (!ageOk) fails.push('나이(출생연도 ' + state.birthYear + '년 → ' + year + '년 기준 ' + birthMin + '~' + birthMax + '년생 해당)');
+      if (!youthIncomeOk) fails.push('청년가구 소득평가액 ' + fmtWon(youthIncomeEval) + ' > 기준 ' + fmtWon(youthIncomeLimit));
+      if (!youthAssetsOk) fails.push('청년가구 재산 ' + fmtWon(youthAssetsWon) + ' > 기준 1억 2,200만원');
+      if (!state.skipParent && !parentIncomeOk) fails.push('원가구 소득평가액 ' + fmtWon(parentIncomeEval) + ' > 기준 ' + fmtWon(parentIncomeLimit));
+      if (!state.skipParent && !parentAssetsOk) fails.push('원가구 재산 ' + fmtWon(state.parentAssets * 10000) + ' > 기준 4억 7,000만원');
+      if (missingConds.length) fails.push('기본 요건 미확인: ' + missingConds.join(' · '));
+      if (fails.length) {
+        warn += '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>청년월세 지원 기준에 맞지 않거나 확인이 필요한 항목이 있어요.</b><br>' + fails.map(function (t) { return A.esc(t); }).join('<br>') + '</span></div>';
+      }
+    }
+    if (state.skipParent) {
+      warn += '<div class="ok-box"><span aria-hidden="true">🏠</span><span><b>원가구 소득·재산 기준 미적용 대상으로 설정했어요.</b> 만 30세 이상·기혼(사실혼 포함) 등 별도가구로 인정되는 경우 청년가구 소득(60% 이하)만 확인해요.</span></div>';
+    }
+    if (year === 2027) {
+      warn += '<div class="warn-box"><span aria-hidden="true">📅</span><span><b>2027년 모집 기준은 공고 전이에요.</b> 2026년 사업 기준과 발표된 2027년 기준 중위소득(1인 100% 2,736,042원)으로 추정했어요. 실제 기준은 복지로 공고를 확인하세요.</span></div>';
+    }
+    if (salaryWon > RENT_CREDIT_SALARY_CAP) {
+      warn += '<div class="warn-box"><span aria-hidden="true">💳</span><span><b>월세 세액공제 대상이 아니에요.</b> 총급여 8,000만원(종합소득금액 7,000만원) 이하 무주택 세대주만 받을 수 있어요.</span></div>';
+    } else if (taxMissing.length) {
+      warn += '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>월세 세액공제 요건을 체크하지 않았어요.</b> 미확인 항목: ' + A.esc(taxMissing.join(' · ')) + '</span></div>';
+    }
+    if (state.usedMonths >= SUPPORT_MAX_MONTHS && eligible) {
+      warn += '<div class="warn-box"><span aria-hidden="true">⏳</span><span><b>이미 24개월을 모두 지원받았어요.</b> 청년월세 지원은 생애 1회, 최대 24개월까지만 받을 수 있어요.</span></div>';
+    }
+    el('warnArea').innerHTML = warn;
+
+    /* ── 상세 내역 ───────────────────────────────────────────────── */
+    var rows = [];
+    function bd(k, v, cls) { rows.push('<div class="bd-row' + (cls ? ' ' + cls : '') + '"><span class="k">' + k + '</span><span class="v">' + v + '</span></div>'); }
+
+    bd('<b>① 청년월세 지원사업</b>', '<span class="pill ' + (eligible ? 'ok' : 'warn') + '">' + (eligible ? '요건 충족' : '조건 확인 필요') + '</span>');
+    bd('나이 요건', state.birthYear + '년생 → ' + year + '년 기준 만 ' + (year - state.birthYear) + '세 · 대상 ' + birthMin + '~' + birthMax + '년생 ' + (ageOk ? '✓' : '✗'));
+    bd('청년가구 소득평가액', fmtWon(youthIncomeEval) + ' (월 소득 × 70%) · 기준 ' + fmtWon(youthIncomeLimit) + ' ' + (youthIncomeOk ? '✓' : '✗'));
+    bd('청년가구 재산', fmtWon(youthAssetsWon) + ' · 기준 1억 2,200만원 ' + (youthAssetsOk ? '✓' : '✗'));
+    if (state.skipParent) {
+      bd('원가구 소득·재산', '원가구 미적용 대상');
+    } else {
+      bd('원가구 소득평가액', fmtWon(parentIncomeEval) + ' (월 소득 × 70%) · 기준 ' + fmtWon(parentIncomeLimit) + ' ' + (parentIncomeOk ? '✓' : '✗'));
+      bd('원가구 재산', fmtWon(state.parentAssets * 10000) + ' · 기준 4억 7,000만원 ' + (parentAssetsOk ? '✓' : '✗'));
+    }
+    bd('기본 요건', missingConds.length === 0 ? '5개 모두 확인 ✓' : '미확인 ' + missingConds.length + '개');
+    bd('월 지원금', 'min(월세 ' + fmtWon(rentWon) + ', 20만원) = ' + fmtWon(monthlySupport));
+    bd('남은 지원 개월', '24개월 − ' + state.usedMonths + '개월 = ' + remainMonths + '개월');
+    bd('청년월세 총 지원금', fmtWon(monthlySupport) + ' × ' + remainMonths + '개월 = ' + fmtWon(totalSupport));
+    bd('<b>② 월세 세액공제 (연말정산)</b>', '');
+    bd('연간 월세 지급액', fmtWon(rentWon) + ' × ' + state.months + '개월 = ' + fmtWon(annualRent));
+    bd('공제 대상 월세액', taxSalaryOk ? 'min(연간 월세, 1,000만원) = ' + fmtWon(rentBase) : '총급여 8,000만원 초과로 대상 아님');
+    bd('적용 공제율', taxSalaryOk ? (salaryWon <= RENT_CREDIT_SALARY_17 ? '17% (총급여 5,500만원 이하)' : '15% (총급여 5,500만원 초과 8,000만원 이하)') : '–');
+    bd('월세 세액공제', fmtWon(taxCredit));
+    bd('지방소득세 10% 포함 절감액', '약 ' + fmtWon(totalSaving));
+    bd('예상 총 혜택 (청년월세 + 세액공제)', fmtWon(totalBenefit), 'total');
+    el('breakdown').innerHTML = rows.join('');
+
+    var note = '💡 <strong>신청 안내:</strong> 청년월세 지원은 <strong>복지로</strong> 온라인 또는 주소지 <strong>행정복지센터</strong>에서 본인이 신청해요. 월세 세액공제는 회사에 제출하는 서류(임대차계약서 사본·월세 이체 내역)를 1~2월 연말정산 때 챙기면 돼요.';
+    if (eligible) {
+      note += '<br>📅 2026년 신규 선정자는 <strong>5월분부터 소급 지원</strong>돼요. 선정 발표는 9월 예정이었고, 2026년 신청은 5월 29일 마감했어요. 다음 모집(2027년 상반기 예정) 공고를 확인해 두세요.';
+    }
+    note += '<br>📊 세액공제 공제율 17%는 총급여 5,500만원 이하 + 종합소득금액 4,500만원 이하 기준이에요. 사업·금융소득이 있어 종합소득금액이 4,500만원을 넘으면 15%가 적용돼요.';
+    el('actionNote').innerHTML = note;
+
+    /* ── 공유 ───────────────────────────────────────────────────── */
+    var sig = eligible + '|' + Math.round(totalSupport) + '|' + Math.round(taxCredit) + '|' + Math.round(totalBenefit) + '|' + year;
+    if (sig !== lastShareSig) {
+      lastShareSig = sig;
+      var shareText = eligible
+        ? '🏠 청년월세 지원금 최대 ' + manwonShort(totalSupport) + ' + 월세 세액공제 ' + manwonShort(totalSaving) + '! 내가 받을 수 있는지 30초 자가진단 해보기 👉'
+        : '🏠 청년월세 지원금·월세 세액공제, 내가 받을 수 있는지 30초 만에 자가진단 해보기 👉';
+      A.buildShareRow(el('shareRow'), { text: shareText, url: A.pageUrl() });
+    }
+  }
+
+  ['#applyYear', '#birthYear', '#youthSize', '#youthIncome', '#youthAssets', '#parentSize', '#parentIncome',
+   '#parentAssets', '#rent', '#usedMonths', '#skipParent', '#salary', '#months',
+   '#ycond1', '#ycond2', '#ycond3', '#ycond4', '#ycond5', '#tReq1', '#tReq2', '#tReq3', '#tReq4'
+  ].forEach(function (sel) {
+    var node = $(sel);
+    node.addEventListener('input', calc);
+    node.addEventListener('change', calc);
+  });
+
+  /* ── 체크리스트 ─────────────────────────────────────────────────── */
+  var checkState = A.storeGet(CHECK_KEY, {}) || {};
+  var boxes = A.$$('[data-rent-check]');
+  boxes.forEach(function (cb) {
+    var id = cb.getAttribute('data-rent-check');
+    cb.checked = !!checkState[id];
+    cb.addEventListener('change', function () {
+      checkState[id] = cb.checked;
+      A.storeSet(CHECK_KEY, checkState);
+      updateCheck();
+    });
+  });
+  function updateCheck() {
+    var n = boxes.filter(function (cb) { return cb.checked; }).length;
+    el('progTxt').textContent = n + ' / ' + boxes.length + (n === boxes.length ? ' 🎉' : '');
+    var p = n / boxes.length;
+    el('progFill').style.width = (p * 100) + '%';
+    el('progFill').className = 'progress-fill' + (p < 0.4 ? ' is-low' : (p < 0.75 ? ' is-mid' : ''));
+  }
+  updateCheck();
+  calc();
+})();
+</script>
+</body>
+</html>
