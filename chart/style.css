@@ -302,6 +302,22 @@ button{font-family:inherit}
 .sc-pro strong{font:800 12.5px/1.3 var(--font)}
 .sc-pro p{margin:0;font:500 11.5px/1.5 var(--font);color:#9aa6b8}
 
+/* ── 텔레그램 무료입장 후킹 배너 ──────────────────────────────────────── */
+.tg-banner{
+  display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;text-decoration:none;color:#fff;
+  background:linear-gradient(115deg,#0f6f99,#1d95cd 55%,#2aa6e0);
+  border:1px solid rgba(53,180,230,.55);box-shadow:0 14px 32px -20px rgba(34,158,217,.75);
+  transition:transform .15s ease,filter .15s ease;
+}
+.tg-banner:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.tg-banner:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.tg-banner-ico{flex:none;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:rgba(255,255,255,.18);font-size:20px}
+.tg-banner-txt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.tg-banner-kicker{font:800 10px/1.2 var(--mono);letter-spacing:.09em;color:#c4ecff}
+.tg-banner-txt strong{font:800 13.5px/1.35 var(--font);letter-spacing:-.01em;color:#fff}
+.tg-banner-txt small{font:600 11.5px/1.45 var(--font);color:rgba(255,255,255,.92)}
+.tg-banner-cta{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 14px;border-radius:999px;background:#fff;color:#0d6e98;font:800 12px/1 var(--font);white-space:nowrap}
+
 /* ── 푸터 ────────────────────────────────────────────────────────────────── */
 .site-footer{padding:14px 16px 26px;margin-top:8px;border-top:1px solid var(--line);color:var(--ink-faint);font-size:11px;line-height:1.6}
 .foot-in{max-width:1800px;margin:0 auto}
@@ -441,6 +457,9 @@ button{font-family:inherit}
   .lg-sym{font-size:10.5px}
   .rsi-label{left:6px;bottom:calc(var(--rsi-h) - 19px);font-size:10px}
   .ai-brief{padding:10px;border-radius:12px}
+  .tg-banner{flex-wrap:wrap;gap:8px 10px;padding:11px 12px}
+  .tg-banner-ico{width:36px;height:36px;font-size:18px}
+  .tg-banner-cta{width:100%;min-height:40px}
   .sc-tabs{padding:5px 8px 3px}
   .sc-tabs button{padding:5px 7px;font-size:11px}
   .r-left small{max-width:150px}

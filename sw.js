@@ -6,7 +6,7 @@
    · 광고 스크립트(AdSense 등 외부 도메인) 요청은 절대 가로채지 않습니다.
    · 파일을 수정해 다시 배포할 때는 아래 VERSION 문자열을 올려 주세요.
    ============================================================================ */
-const VERSION = 'oroo-arcade-v2.5.0';
+const VERSION = 'oroo-arcade-v2.6.0';
 const BASE = new URL('./', self.location.href);
 const url = (p) => new URL(p, BASE).href;
 
@@ -56,7 +56,9 @@ const SHELL = [
   './tools/interior-quote.html',
   './tools/cosmetic-ingredient-check.html',
   './tools/freelancer-tax-deduction.html',
-  './tools/baking-calculator.html'
+  './tools/baking-calculator.html',
+  './news/index.html',
+  './news/news.css'
 ];
 
 self.addEventListener('install', (event) => {
@@ -83,6 +85,9 @@ self.addEventListener('fetch', (event) => {
   try { target = new URL(req.url); } catch (_) { return; }
   // 같은 사이트(오리진) 요청만 처리 → AdSense·쿠팡 등 외부 요청은 그대로 네트워크로
   if (target.origin !== self.location.origin) return;
+
+  // 뉴스 데이터(/news/data/*.json)는 항상 네트워크에서 최신본을 받아온다 (캐시 우회)
+  if (target.pathname.indexOf('/news/data/') !== -1) return;
 
   // 1) 페이지 이동(HTML): 네트워크 우선 → 실패(오프라인) 시 캐시 → 오프라인 안내 페이지
   if (req.mode === 'navigate') {

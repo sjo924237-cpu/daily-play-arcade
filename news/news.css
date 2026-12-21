@@ -1,0 +1,210 @@
+/* ============================================================================
+   오루 실시간 뉴스 허브 (news/news.css)
+   tools/assets/tools.css + tools/assets/seo-tools.css 위에 덧붙이는 페이지 전용 스타일
+   라이트 매거진 테마(#FAF9F6 웜 아이보리 · 순백 카드 · 파스텔 포인트) 통일
+   ========================================================================== */
+
+/* ── 상단 텔레그램 무료입장 후킹 배너 ─────────────────────────────────── */
+.tg-hook{
+  position:relative; display:block; overflow:hidden; margin:6px 0 14px;
+  padding:18px 18px 17px; border-radius:20px; text-decoration:none; color:#fff;
+  background:linear-gradient(120deg,#1C8FC4 0%,#229ED9 48%,#4DB5E6 100%);
+  border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 20px 38px -26px rgba(24,120,170,.75);
+  transition:transform .16s ease, box-shadow .16s ease;
+}
+.tg-hook:hover{transform:translateY(-2px); box-shadow:0 24px 44px -24px rgba(24,120,170,.8)}
+.tg-hook:focus-visible{outline:3px solid #C96F58; outline-offset:3px}
+.tg-hook::after{
+  content:""; position:absolute; right:-46px; top:-58px; width:190px; height:190px; border-radius:50%;
+  background:radial-gradient(circle at 38% 38%, rgba(255,255,255,.34), rgba(255,255,255,0) 68%);
+  pointer-events:none;
+}
+.tg-hook-top{display:flex; align-items:center; gap:9px; flex-wrap:wrap; margin-bottom:8px}
+.tg-hook-badge{
+  display:inline-flex; align-items:center; gap:5px; padding:5px 10px; border-radius:999px;
+  background:#fff; color:#1577A6; font:800 11px/1 var(--font-body); letter-spacing:.01em;
+}
+.tg-hook-live{
+  display:inline-flex; align-items:center; gap:6px; padding:4px 9px; border-radius:999px;
+  background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35);
+  font:700 10.5px/1 var(--font-mono); letter-spacing:.04em; color:#EAF8FF;
+}
+.tg-hook-live i{width:7px; height:7px; border-radius:50%; background:#9BFF9B; box-shadow:0 0 0 3px rgba(155,255,155,.25); animation:tgPulse 1.8s ease-in-out infinite}
+@keyframes tgPulse{0%,100%{opacity:1}50%{opacity:.45}}
+.tg-hook strong{
+  display:block; margin:0; font-family:var(--font-body); font-weight:800;
+  font-size:clamp(16.5px, 2.3vw, 20.5px); line-height:1.4; letter-spacing:-.025em; color:#fff;
+  text-shadow:0 1px 0 rgba(0,0,0,.08);
+}
+.tg-hook .tg-hook-sub{
+  display:block; margin-top:5px; font-size:clamp(12.5px, 1.5vw, 14px); line-height:1.6;
+  color:rgba(255,255,255,.94); font-weight:600;
+}
+.tg-hook .tg-hook-sub b{color:#FFF3B8; font-weight:800}
+.tg-hook-cta{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; margin-top:12px;
+  min-height:44px; padding:0 18px; border-radius:999px; background:#fff; color:#1577A6;
+  font:800 13.5px/1 var(--font-body); letter-spacing:-.01em;
+  box-shadow:0 10px 22px -14px rgba(0,0,0,.45);
+}
+.tg-hook:hover .tg-hook-cta{background:#FFF8E1; color:#0F638C}
+
+/* ── 시세 요약 스트립 ─────────────────────────────────────────────────── */
+.quote-panel{padding:16px 16px 14px}
+.quote-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px}
+.quote-head h2{margin:0; font-family:var(--font-body); font-weight:800; font-size:15.5px; color:var(--ink); letter-spacing:-.02em}
+.quote-head .quote-time{font:700 10.5px/1.2 var(--font-mono); color:var(--ink-faint); white-space:nowrap}
+.quote-strip{
+  display:flex; gap:9px; overflow-x:auto; padding:2px 1px 6px; margin:0 -2px;
+  scrollbar-width:thin; -webkit-overflow-scrolling:touch; scroll-snap-type:x proximity;
+}
+.quote-chip{
+  flex:0 0 auto; min-width:132px; padding:11px 12px; border-radius:14px;
+  border:1px solid var(--line); background:#FCFBF8; scroll-snap-align:start;
+}
+.quote-chip .q-k{display:flex; align-items:center; gap:5px; font-size:11.5px; font-weight:700; color:var(--ink-dim); white-space:nowrap}
+.quote-chip .q-k i{font-style:normal; font-size:12.5px}
+.quote-chip .q-v{display:block; margin-top:3px; font:800 15.5px/1.25 var(--font-mono); color:var(--ink); letter-spacing:-.02em; white-space:nowrap}
+.quote-chip .q-sub{display:block; margin-top:1px; font:600 10.5px/1.3 var(--font-mono); color:var(--ink-faint); white-space:nowrap}
+.quote-chip .q-c{display:inline-block; margin-top:5px; font:800 11.5px/1 var(--font-mono); padding:4px 7px; border-radius:999px; white-space:nowrap}
+.quote-chip .q-c.up{color:#B6473F; background:#FDF1EF; border:1px solid #F2D2CC}
+.quote-chip .q-c.down{color:#2E6C9E; background:#EEF6FC; border:1px solid #CFE2F1}
+.quote-chip .q-c.flat{color:var(--ink-dim); background:var(--sand); border:1px solid var(--line)}
+.quote-note{margin:4px 2px 0; font-size:11px; color:var(--ink-faint); line-height:1.5}
+
+/* ── 뉴스 컨트롤 패널 ─────────────────────────────────────────────────── */
+.news-controls{padding:18px 18px 16px}
+.news-search{position:relative; margin-bottom:12px}
+.news-search input{
+  width:100%; min-height:50px; padding:0 18px 0 44px; border-radius:999px;
+  border:1px solid var(--line-2); background:#FCFBF8; color:var(--ink);
+  font:500 14.5px/1 var(--font-body); outline:0;
+}
+.news-search input::placeholder{color:#B3ADA3}
+.news-search input:focus{border-color:var(--coral); background:#fff; box-shadow:0 0 0 3px rgba(232,132,107,.12)}
+.news-search .ns-ico{position:absolute; left:16px; top:50%; transform:translateY(-50%); font-size:16px; opacity:.6; pointer-events:none}
+.news-tabs{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px}
+.news-tab{
+  flex:1 1 auto; min-height:44px; padding:0 14px; border-radius:999px; border:1px solid var(--line);
+  background:#FCFBF8; color:var(--ink-dim); font:700 13.5px/1.2 var(--font-body); cursor:pointer;
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; white-space:nowrap;
+  transition:background .15s, border-color .15s, color .15s;
+}
+.news-tab:hover{border-color:var(--line-2); color:var(--ink); background:#fff}
+.news-tab[aria-pressed="true"]{background:var(--coral-soft); border-color:#EBC7B8; color:var(--coral-deep)}
+.news-tab b{font:800 10.5px/1 var(--font-mono); padding:3px 6px; border-radius:999px; background:rgba(43,42,40,.07); color:inherit}
+.news-meta-row{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap}
+.news-status{margin:0; font-size:12.5px; color:var(--ink-faint); line-height:1.55}
+.news-status b{color:var(--ink-dim); font-weight:700}
+.news-actions{display:flex; gap:7px; flex-wrap:wrap}
+.n-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:40px; padding:0 13px;
+  border-radius:999px; border:1px solid var(--line-2); background:#fff; color:var(--ink-dim);
+  font:700 12.5px/1 var(--font-body); text-decoration:none; cursor:pointer; white-space:nowrap;
+}
+.n-btn:hover{background:var(--sand); color:var(--ink)}
+.n-btn--chart{border-color:#CFE0DD; background:var(--sky-soft); color:#3F7169}
+.n-btn--tg{border-color:#BFE1F3; background:#EEF8FD; color:#1577A6}
+
+/* ── 카테고리 섹션 · 뉴스 카드 ────────────────────────────────────────── */
+.news-section{margin-top:18px}
+.news-section[hidden]{display:none}
+.cat-head{display:flex; align-items:center; gap:9px; margin:0 2px 10px}
+.cat-head .cat-emoji{
+  display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:11px;
+  background:color-mix(in srgb, var(--cat, #E8846B) 14%, #FFFFFF);
+  border:1px solid color-mix(in srgb, var(--cat, #E8846B) 28%, #FFFFFF); font-size:17px;
+}
+.cat-head h2{
+  margin:0; font-family:var(--font-body); font-weight:800; font-size:clamp(17px, 2.2vw, 20px);
+  color:var(--ink); letter-spacing:-.02em;
+}
+.cat-head .cat-count{margin-left:auto; font:700 11px/1 var(--font-mono); color:var(--ink-faint); letter-spacing:.04em}
+.news-list{display:flex; flex-direction:column; gap:9px}
+.news-card{
+  --cat:#E8846B;
+  display:block; padding:14px 15px 13px; border-radius:16px; border:1px solid var(--line);
+  background:#fff; color:var(--ink); text-decoration:none;
+  transition:transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.news-card:hover{transform:translateY(-1px); border-color:color-mix(in srgb, var(--cat) 42%, #EFECE6); box-shadow:0 16px 30px -26px rgba(43,42,40,.4)}
+.news-card.is-hidden{display:none}
+.news-card-top{display:flex; align-items:center; gap:7px; flex-wrap:wrap; margin-bottom:5px}
+.news-badge{
+  display:inline-flex; align-items:center; gap:4px; padding:4px 8px; border-radius:999px;
+  background:color-mix(in srgb, var(--cat) 14%, #FFFFFF); border:1px solid color-mix(in srgb, var(--cat) 30%, #EFECE6);
+  color:color-mix(in srgb, var(--cat) 78%, #4A4742); font:700 10.5px/1 var(--font-body); white-space:nowrap;
+}
+.news-src{font-size:11.5px; font-weight:700; color:var(--ink-dim); white-space:nowrap; max-width:46vw; overflow:hidden; text-overflow:ellipsis}
+.news-time{margin-left:auto; font:600 10.5px/1.2 var(--font-mono); color:var(--ink-faint); white-space:nowrap}
+.news-card h3{margin:0; font-family:var(--font-body); font-weight:800; font-size:15.5px; line-height:1.45; letter-spacing:-.02em; color:var(--ink)}
+.news-card:hover h3{color:var(--coral-deep)}
+.news-summary{margin:6px 0 0; font-size:12.8px; line-height:1.62; color:var(--ink-dim); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.news-card-cta{display:inline-flex; margin-top:7px; font-size:12px; font-weight:700; color:color-mix(in srgb, var(--cat) 82%, #4A4742)}
+.news-empty{
+  margin-top:16px; padding:30px 18px; border-radius:16px; border:1px dashed var(--line-2);
+  background:#FCFBF8; text-align:center; color:var(--ink-faint); font-size:13.5px; line-height:1.7;
+}
+.news-empty b{display:block; color:var(--ink-dim); font-size:14.5px; margin-bottom:3px}
+.news-error{
+  margin-top:14px; padding:14px 16px; border-radius:14px; border:1px solid #EBC6C6;
+  background:#FDF4F4; color:#8E4A4A; font-size:13px; line-height:1.6;
+  display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+}
+.news-skeleton{padding:18px 16px; border-radius:16px; border:1px solid var(--line); background:#FCFBF8; color:var(--ink-faint); font-size:13px; text-align:center}
+
+/* ── 하단 파이프라인 링크 · 디스클레이머 ─────────────────────────────── */
+.pipe-panel{padding:18px 18px 16px}
+.pipe-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap:9px; margin-top:10px}
+.pipe-card{
+  --accent:#E8846B; display:flex; flex-direction:column; gap:3px; padding:13px 14px; border-radius:15px;
+  border:1px solid var(--line); background:#FCFBF8; color:var(--ink); text-decoration:none;
+  transition:transform .15s ease, border-color .15s ease, background .15s ease;
+}
+.pipe-card:hover{transform:translateY(-2px); border-color:color-mix(in srgb, var(--accent) 40%, #EFECE6); background:#fff}
+.pipe-card strong{font-size:14px; font-weight:800; letter-spacing:-.01em}
+.pipe-card span{font-size:12px; line-height:1.5; color:var(--ink-dim)}
+.pipe-card em{font-style:normal; font-size:12px; font-weight:700; color:color-mix(in srgb, var(--accent) 82%, #4A4742)}
+.news-disclaimer{
+  margin:16px 0 0; padding:14px 16px; border-radius:14px; border:1px solid var(--line);
+  background:var(--sand); color:var(--ink-faint); font-size:11.8px; line-height:1.65;
+}
+.news-disclaimer b{color:var(--ink-dim)}
+
+/* ── 모바일 하단 고정 텔레그램 바 ─────────────────────────────────────── */
+.tg-fixed{
+  display:none; position:fixed; left:0; right:0; bottom:0; z-index:70;
+  padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+  background:rgba(250,249,246,.94); border-top:1px solid var(--line);
+  backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+}
+.tg-fixed a{
+  display:flex; align-items:center; justify-content:center; gap:7px; width:100%; min-height:48px;
+  border-radius:999px; background:linear-gradient(120deg,#1C8FC4,#229ED9 55%,#4DB5E6);
+  color:#fff; font:800 13.5px/1.2 var(--font-body); text-decoration:none; letter-spacing:-.01em;
+  box-shadow:0 12px 24px -16px rgba(24,120,170,.8);
+}
+.tg-fixed a small{font:700 10.5px/1 var(--font-mono); opacity:.9}
+
+/* ── 반응형 ───────────────────────────────────────────────────────────── */
+@media (min-width:640px){
+  .tg-hook{padding:22px 24px 20px}
+  .news-controls{padding:22px 22px 18px}
+  .news-card{padding:16px 18px 15px}
+  .news-card h3{font-size:16.5px}
+}
+@media (max-width:760px){
+  .tg-fixed{display:block}
+  body{padding-bottom:74px}
+}
+@media (max-width:420px){
+  .news-tab{flex:1 1 calc(50% - 8px); padding:0 10px; font-size:12.8px}
+  .news-time{margin-left:0; width:100%}
+  .quote-chip{min-width:122px}
+}
+@media (prefers-reduced-motion:reduce){
+  .tg-hook, .news-card, .pipe-card{transition:none !important}
+  .tg-hook:hover, .news-card:hover, .pipe-card:hover{transform:none !important}
+  .tg-hook-live i{animation:none !important}
+}
