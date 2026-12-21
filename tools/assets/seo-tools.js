@@ -22,19 +22,19 @@
 
   var SHOP_DEFAULTS = {
     blog: {
-      badge: 'BLOGSPOT', accent: '#8dff5c', emoji: '📝', kicker: '생활꿀팁 리뷰노트',
+      badge: 'BLOGSPOT', accent: '#7FA58C', emoji: '📝', kicker: '생활꿀팁 리뷰노트',
       title: '자취·살림·절약 꿀팁 매일 업데이트',
       desc: '생활꿀팁, 리뷰, 레시피, 살림 정보를 정리하는 블로그',
       cta: '블로그 보러가기', url: 'https://daily-life-tips-note.blogspot.com/'
     },
     smartstore: {
-      badge: 'SMARTSTORE', accent: '#35e0ff', emoji: '🛒', kicker: '센메타 스마트스토어',
+      badge: 'SMARTSTORE', accent: '#6FA3A8', emoji: '🛒', kicker: '센메타 스마트스토어',
       title: '생활 아이템 · 디지털 상품 모음',
       desc: '자취·건강·식단에 필요한 아이템을 엄선해 올리는 스마트스토어',
       cta: '스토어 구경하기', url: 'https://smartstore.naver.com/senmeta'
     },
     gumroad: {
-      badge: 'GUMROAD', accent: '#ff4d9d', emoji: '💾', kicker: '오루 아케이드 Gumroad',
+      badge: 'GUMROAD', accent: '#C97B93', emoji: '💾', kicker: '오루 아케이드 Gumroad',
       title: '계산 시트 · 디지털 템플릿',
       desc: 'LTV·CAC 시트, 식단·가계부 템플릿 등 바로 쓰는 디지털 상품',
       cta: 'Gumroad 가기', url: 'https://oruarcade.gumroad.com'

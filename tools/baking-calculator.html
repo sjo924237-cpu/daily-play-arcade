@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF9F6">
+<title>홈베이킹 배합률(베이커스 퍼센트) &amp; 오븐 온도 변환기 | 오루 라이프 도구</title>
+<meta name="description" content="밀가루 무게와 물·소금·이스트·설탕·버터 비율(%)만 넣으면 재료별 그램(g)과 완성 빵 무게, 개수가 자동 계산! °C↔°F 변환, 컨벤션(열풍) 오븐 온도 보정, 계량컵·스푼 그램 변환까지 한 번에.">
+<meta name="keywords" content="베이커스 퍼센트 계산기, 배합률 계산기, 홈베이킹 계산기, 오븐 온도 변환, 섭씨 화씨 변환, 컨벤션 오븐 온도, 열풍 오븐 온도, 빵 수분율, 계량컵 그램, 제빵 배합표, 바게트 레시피 비율">
+<meta property="og:type" content="website">
+<meta property="og:title" content="홈베이킹 배합률(베이커스 퍼센트) &amp; 오븐 온도 변환기">
+<meta property="og:description" content="베이커스 퍼센트로 재료 g을 자동 계산하고, °C↔°F·열풍 오븐 온도·계량컵 그램까지 한 번에 변환!">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/baking-calculator.html">
+<meta property="og:site_name" content="오루 라이프 도구">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="홈베이킹 배합률(베이커스 퍼센트) &amp; 오븐 온도 변환기">
+<meta name="twitter:description" content="베이커스 퍼센트 배합 계산 + 오븐 °C/°F/열풍 온도 변환을 무료로!">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/baking-calculator.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .ing-row{display:grid; grid-template-columns:1fr 150px 120px; gap:10px; align-items:center; padding:9px 12px; border-radius:14px; border:1px solid var(--line); background:#FCFBF8; margin-bottom:8px}
+  .ing-row.is-flour{border-color:#EBC7B8; background:var(--coral-soft)}
+  .ing-row .ing-name{font-size:13.5px; font-weight:700; color:var(--ink)}
+  .ing-row .ing-name small{display:block; font-weight:500; font-size:11.5px; color:var(--ink-faint); margin-top:1px}
+  .ing-row .ing-pct{display:flex; align-items:center; gap:6px}
+  .ing-row .ing-pct input{width:78px; height:44px; border-radius:11px; border:1px solid var(--line-2); background:#fff; color:var(--ink); font:700 15px/1 var(--font-mono); text-align:right; padding:0 10px}
+  .ing-row .ing-pct input:focus{outline:0; border-color:var(--coral); box-shadow:0 0 0 3px rgba(232,132,107,.14)}
+  .ing-row .ing-pct span{font-size:12px; font-weight:600; color:var(--ink-faint)}
+  .ing-row .ing-gram{text-align:right; font-family:var(--font-mono); font-weight:700; font-size:15px; color:var(--ink); white-space:nowrap}
+  .ing-row .ing-gram.is-empty{color:var(--ink-faint); font-weight:500}
+  @media (max-width:520px){
+    .ing-row{grid-template-columns:1fr 112px; gap:6px 8px}
+    .ing-row .ing-gram{grid-column:1 / -1; text-align:right; font-size:13.5px; padding-top:2px}
+  }
+  .preset-row{display:flex; flex-wrap:wrap; gap:8px; margin:2px 0 14px}
+  .preset-btn{display:inline-flex; align-items:center; gap:5px; min-height:42px; padding:0 14px; border-radius:999px; border:1px solid var(--line); background:#FCFBF8; color:var(--ink-dim); font:600 13px/1 var(--font-body); cursor:pointer; transition:all .15s}
+  .preset-btn:hover{border-color:#EBC7B8; background:var(--coral-soft); color:var(--coral-deep)}
+  .temp-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:10px; margin:12px 0 4px}
+  .temp-card{padding:14px; border-radius:16px; border:1px solid var(--line); background:#FCFBF8}
+  .temp-card.is-main{border-color:#EBC7B8; background:var(--coral-soft)}
+  .temp-card .k{display:block; font-size:11.5px; font-weight:600; color:var(--ink-faint); margin-bottom:4px}
+  .temp-card .v{display:block; font-family:var(--font-mono); font-weight:800; font-size:21px; color:var(--ink); letter-spacing:-.02em}
+  .temp-card.is-main .v{color:var(--coral-deep)}
+  .temp-card small{display:block; margin-top:3px; font-size:11px; color:var(--ink-faint)}
+  .convert-out{margin-top:12px; padding:14px 15px; border-radius:16px; border:1px solid #EBC7B8; background:var(--coral-soft); display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+  .convert-out .co-k{font-size:12.5px; font-weight:600; color:var(--ink-dim)}
+  .convert-out strong{font-family:var(--font-mono); font-size:22px; font-weight:800; color:var(--coral-deep)}
+  .hydr-note{margin-top:10px; padding:12px 14px; border-radius:14px; border:1px solid #CFE0DD; background:var(--sky-soft); color:#4F7A74; font-size:12.8px; line-height:1.6; font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "홈베이킹 배합률(베이커스 퍼센트) & 오븐 온도 변환기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/baking-calculator.html",
+  "description": "밀가루 무게와 재료 비율(%)로 베이커스 퍼센트 배합을 계산하고, 오븐 온도 °C↔°F·컨벤션(열풍) 보정·계량컵 그램 변환을 제공하는 무료 홈베이킹 도구.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "베이커스 퍼센트(베이킹 퍼센트)란 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "밀가루(가루) 무게를 항상 100%로 두고, 다른 재료의 무게를 밀가루 대비 비율로 나타내는 제빵 공식이에요. 예를 들어 물 70%면 밀가루 500g에 물 350g을 넣는다는 뜻이에요. 반죽 크기를 바꿔도 비율이 그대로라 레시피를 늘리거나 줄이기 쉬워요." }
+    },
+    {
+      "@type": "Question",
+      "name": "수분율(물 비율)은 얼마가 적당한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "빵 종류에 따라 달라요. 베이글·쿠키는 55~60%, 식빵·피자 도우는 60~70%, 바게트·치아바타는 70~80%, 포카치아·고수분 식빵은 80% 이상이 일반적이에요. 밀가루 종류(강력분·중력분)와 습도에 따라 흡수량이 다르니 물은 조금 남겨 두고 반죽 상태를 보며 넣는 것이 좋아요." }
+    },
+    {
+      "@type": "Question",
+      "name": "드라이이스트와 생이스트는 얼마나 다르나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "인스턴트 드라이이스트 기준으로 밀가루의 0.8~1.2% 정도가 일반적인 사용량이에요. 생이스트는 드라이이스트의 약 2.5~3배 양을 쓰고, 장시간 저온 발효를 할 때는 이스트를 0.3~0.5%로 줄여요. 소금은 보통 밀가루의 1.8~2%예요." }
+    },
+    {
+      "@type": "Question",
+      "name": "오븐 온도 °C와 °F, 컨벤션(열풍)은 어떻게 변환하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "화씨(°F) = 섭씨(°C) × 9/5 + 32예요. 예를 들어 180°C는 356°F예요. 컨벤션(열풍) 오븐은 팬으로 바람을 순환시켜 더 빠르게 구워지므로, 일반 오븐 레시피를 열풍으로 구울 때는 보통 15~20°C 낮춰요(180°C → 160~165°C). 반대로 열풍 레시피를 일반 오븐으로 구울 때는 15~20°C 올려요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">계산기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 라이프 도구 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 라이프 도구</span> <span class="brand-sub">KITCHEN · BAKING</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">BAKER'S PERCENTAGE · OVEN TEMP</p>
+    <h1>홈베이킹 배합률<br><span class="hl">베이커스 퍼센트 · 오븐 온도 변환</span></h1>
+    <p class="lead">밀가루를 <strong>100%</strong>로 두고 물·소금·이스트·설탕·버터 비율만 넣으면 <strong>재료별 그램(g)</strong>과 <strong>완성 빵 무게·개수</strong>가 바로 계산돼요. <strong>°C↔°F</strong>, <strong>컨벤션(열풍) 오븐 온도 보정</strong>, <strong>계량컵·스푼 그램 변환</strong>까지 한 페이지에 담았어요.</p>
+    <ul class="chips">
+      <li>🥖 베이커스 퍼센트 자동 계산</li>
+      <li>🌡 °C ↔ °F · 열풍 오븐 보정</li>
+      <li>🥄 계량컵·스푼 → g 변환</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="calcPanel" aria-labelledby="calcTitle">
+    <div class="panel-head">
+      <h2 id="calcTitle">베이커스 퍼센트 계산기</h2>
+      <span class="panel-tag">자동 계산</span>
+    </div>
+
+    <div class="seg-row" role="group" aria-label="계산 기준 선택">
+      <button class="seg-btn" type="button" data-mode="flour" aria-pressed="true">🌾 가루 무게 기준</button>
+      <button class="seg-btn" type="button" data-mode="total" aria-pressed="false">⚖ 총 반죽 무게 기준</button>
+    </div>
+
+    <div class="input-row2">
+      <div class="field" id="flourField">
+        <label class="field-label" for="flourG">밀가루(가루) 무게 <small>100% 기준</small></label>
+        <div class="input-unit"><input id="flourG" type="number" inputmode="numeric" min="10" max="20000" step="10" value="500"><span class="unit">g</span></div>
+      </div>
+      <div class="field" id="targetField" hidden>
+        <label class="field-label" for="targetG">완성 반죽 총 무게 <small>만들고 싶은 양</small></label>
+        <div class="input-unit"><input id="targetG" type="number" inputmode="numeric" min="50" max="50000" step="10" value="1000"><span class="unit">g</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="lossRate">굽기 손실률 <small>수분 증발</small></label>
+        <div class="input-unit"><input id="lossRate" type="number" inputmode="decimal" min="0" max="40" step="1" value="12"><span class="unit">%</span></div>
+      </div>
+    </div>
+
+    <p class="hint" style="margin:-4px 0 8px">레시피 프리셋을 누르면 재료 비율이 자동으로 채워져요.</p>
+    <div class="preset-row">
+      <button class="preset-btn" type="button" data-preset="baguette">🥖 바게트</button>
+      <button class="preset-btn" type="button" data-preset="loaf">🍞 식빵</button>
+      <button class="preset-btn" type="button" data-preset="pizza">🍕 피자 도우</button>
+      <button class="preset-btn" type="button" data-preset="brioche">🥐 브리오슈</button>
+      <button class="preset-btn" type="button" data-preset="ciabatta">🫓 치아바타(고수분)</button>
+    </div>
+
+    <div id="ingHost"></div>
+
+    <div class="input-row2" style="margin-top:14px">
+      <div class="field" style="margin-bottom:0">
+        <label class="field-label" for="pieceG">빵 1개 완성 무게 <small>선택 · g</small></label>
+        <div class="input-unit"><input id="pieceG" type="number" inputmode="numeric" min="10" max="2000" step="10" value="250"><span class="unit">g</span></div>
+      </div>
+      <div class="field" style="margin-bottom:0">
+        <label class="field-label" for="eggNote">계란 사용 <small>메모</small></label>
+        <div class="input-unit"><input id="eggNote" type="text" value="계란 1개 ≈ 50g(껍질 제외)" style="font-size:13px; text-align:left; font-family:var(--font-body); font-weight:500" aria-label="계란 무게 참고 메모"></div>
+      </div>
+    </div>
+    <p class="hint" style="text-align:center; margin-top:10px">입력하는 즉시 결과가 자동 계산되며, 값은 이 브라우저에만 저장돼요.</p>
+  </section>
+
+  <!-- ── 결과 ──────────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultLabel">
+    <div class="result-top">
+      <span class="result-badge" id="resultLabel">총 반죽 무게</span>
+      <span class="result-badge" id="modeTag" style="background:var(--sand);border-color:var(--line);color:var(--ink-dim)">가루 무게 기준</span>
+    </div>
+    <div class="result-amount"><span id="totalDough">0</span><small>g</small></div>
+    <p class="result-sub" id="resultMsg"></p>
+    <div id="warnArea"></div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">밀가루(100%)</span><span class="v" id="flourOut">0<small>g</small></span></div>
+      <div class="stat-card"><span class="k">물 · 수분율</span><span class="v" id="waterOut">0<small>g</small></span></div>
+      <div class="stat-card"><span class="k">완성 빵 무게 (손실 반영)</span><span class="v" id="bakedOut">0<small>g</small></span></div>
+      <div class="stat-card"><span class="k">만들 수 있는 개수</span><span class="v" id="piecesOut">0<small>개</small></span></div>
+      <div class="stat-card"><span class="k">총 배합률 합계</span><span class="v" id="totalPctOut">0<small>%</small></span></div>
+      <div class="stat-card"><span class="k">소금 비율</span><span class="v" id="saltPctOut">0<small>%</small></span></div>
+    </div>
+
+    <div class="hydr-note" id="hydrNote"></div>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:700">재료별 무게</h3>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>재료</th><th class="num">배합률</th><th class="num">무게 (g)</th></tr></thead>
+        <tbody id="ingTable"></tbody>
+      </table>
+    </div>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:700; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 오븐 온도 변환기 ─────────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="ovenTitle">
+    <div class="panel-head">
+      <h2 id="ovenTitle">오븐 온도 변환기 (°C ↔ °F · 열풍)</h2>
+      <span class="panel-tag">자동 변환</span>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="ovenTemp">레시피에 적힌 오븐 온도</label>
+        <div class="input-unit"><input id="ovenTemp" type="number" inputmode="decimal" min="0" max="500" step="5" value="180"><span class="unit" id="ovenUnitLabel">°C</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="ovenType">레시피 오븐 종류</label>
+        <select id="ovenType">
+          <option value="conventional" selected>일반 오븐 (상하열)</option>
+          <option value="fan">컨벤션 · 열풍 오븐</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="seg-row" role="group" aria-label="온도 단위 선택" style="margin-bottom:6px">
+      <button class="seg-btn" type="button" data-tempunit="c" aria-pressed="true">섭씨 °C로 입력</button>
+      <button class="seg-btn" type="button" data-tempunit="f" aria-pressed="false">화씨 °F로 입력</button>
+    </div>
+
+    <div class="temp-grid" id="tempCards"></div>
+    <p class="hint" style="margin-top:8px">컨벤션(열풍)은 일반 오븐보다 15~20°C 낮추는 것이 일반적이에요(이 계산기는 −20°C 적용). 오븐마다 실제 온도가 다를 수 있으니 오븐 온도계로 확인하면 좋아요.</p>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:700">자주 쓰는 오븐 온도표</h3>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>일반 오븐 °C</th><th class="num">화씨 °F</th><th class="num">컨벤션(열풍) °C</th><th class="num">가스 마크(UK)</th><th>주요 용도</th></tr></thead>
+        <tbody>
+          <tr><td class="name">140°C</td><td class="num">284°F</td><td class="num">120°C</td><td class="num">1</td><td>머랭 건조·크림 치즈케익</td></tr>
+          <tr><td class="name">150°C</td><td class="num">302°F</td><td class="num">130°C</td><td class="num">2</td><td>쉬폰·스펀지 케이크</td></tr>
+          <tr><td class="name">160°C</td><td class="num">320°F</td><td class="num">140°C</td><td class="num">3</td><td>파운드케이크·쿠키</td></tr>
+          <tr><td class="name">170°C</td><td class="num">338°F</td><td class="num">150°C</td><td class="num">3~4</td><td>마카롱·타르트</td></tr>
+          <tr><td class="name">180°C</td><td class="num">356°F</td><td class="num">160°C</td><td class="num">4</td><td>쿠키·머핀·식빵</td></tr>
+          <tr><td class="name">190°C</td><td class="num">374°F</td><td class="num">170°C</td><td class="num">5</td><td>타르트·페이스트리</td></tr>
+          <tr><td class="name">200°C</td><td class="num">392°F</td><td class="num">180°C</td><td class="num">6</td><td>피자·그라탕</td></tr>
+          <tr><td class="name">220°C</td><td class="num">428°F</td><td class="num">200°C</td><td class="num">7</td><td>바게트·수제 피자</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── 계량컵 변환기 ─────────────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="measureTitle">
+    <div class="panel-head">
+      <h2 id="measureTitle">계량컵·스푼 → 그램 변환기</h2>
+      <span class="panel-tag">빠른 변환</span>
+    </div>
+    <div class="field-row3">
+      <div class="field">
+        <label class="field-label" for="mIng">재료</label>
+        <select id="mIng">
+          <option value="flour" selected>밀가루 (강력분·중력분)</option>
+          <option value="sugar">설탕 (백설탕)</option>
+          <option value="brown">흑설탕</option>
+          <option value="cocoa">코코아가루</option>
+          <option value="water">물 · 우유</option>
+          <option value="butter">버터</option>
+          <option value="oil">식용유</option>
+          <option value="honey">꿀 · 물엿</option>
+          <option value="yogurt">요거트</option>
+          <option value="yeast">드라이이스트</option>
+          <option value="salt">소금</option>
+          <option value="bakingpowder">베이킹파우더</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="mUnit">단위</label>
+        <select id="mUnit">
+          <option value="cup" selected>컵 (240ml)</option>
+          <option value="tbsp">큰술 (15ml)</option>
+          <option value="tsp">작은술 (5ml)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="mQty">수량</label>
+        <div class="input-unit"><input id="mQty" type="number" inputmode="decimal" min="0" max="100" step="0.25" value="1"><span class="unit">개</span></div>
+      </div>
+    </div>
+    <div class="convert-out" aria-live="polite">
+      <span class="co-k" id="mDesc">밀가루 1컵</span>
+      <strong id="mResult">약 120g</strong>
+    </div>
+    <p class="hint" style="margin-top:8px">재료마다 밀도가 달라 같은 1컵도 무게가 달라요. 정확한 베이킹은 저울을 쓰는 것이 가장 좋고, 이 표는 저울이 없을 때의 참고값이에요.</p>
+  </section>
+
+  <!-- ── 베이킹 성공 체크리스트 ────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="checkTitle">
+    <div class="panel-head">
+      <h2 id="checkTitle">홈베이킹 성공 체크리스트</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+    <ul class="check-list">
+      <li><label class="check-row"><input type="checkbox" data-bake-check="k1"><span class="check-text">오븐을 레시피 온도로 최소 15~20분 예열했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-bake-check="k2"><span class="check-text">밀가루·설탕·버터 등 재료를 g 단위로 계량했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-bake-check="k3"><span class="check-text">이스트가 유통기한이 지나지 않았고, 물 온도는 35~38℃를 넘지 않았어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-bake-check="k4"><span class="check-text">반죽을 1차·2차 발효하고 손가락 테스트로 발효 상태를 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-bake-check="k5"><span class="check-text">오븐 온도계로 실제 온도가 설정 온도와 맞는지 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-bake-check="k6"><span class="check-text">완성 후 식힘망에서 충분히 식혀 수분이 빠지게 했어요</span></label></li>
+    </ul>
+    <p class="hint" id="checkCount" style="margin-top:10px; text-align:right">0 / 6 확인</p>
+  </section>
+
+  <!-- ── 추천템 슬롯 ────────────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">홈베이킹 시작할 때 필요한 것</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="bake_scale" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>디지털 주방 저울 (0.1g)</strong>
+        <span class="reco-desc">이스트·소금처럼 적은 양도 정확하게 계량</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="bake_thermo" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>오븐 온도계 · 타이머</strong>
+        <span class="reco-desc">오븐 실제 온도를 확인해 실패를 줄여 주는 온도계</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="bake_mold" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>식빵 팬 · 바게트 틀 · 쿠키팬</strong>
+        <span class="reco-desc">레시피별로 필요한 기본 베이킹 팬</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="bake_yeast" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>드라이이스트 · 강력분 · 제빵 재료</strong>
+        <span class="reco-desc">홈베이킹 필수 재료와 소분 포장 재료</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="baking" data-coupang-title="홈베이킹 추천템" data-coupang-subtitle="저울·온도계·베이킹팬 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="레시피·주방 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">베이커스 퍼센트·오븐 온도, 이렇게 계산했어요</h2>
+    <p><strong>베이커스 퍼센트(Baker's Percentage)</strong>는 모든 재료를 밀가루(가루) 무게에 대한 비율로 나타내는 제빵 공식이에요. 밀가루를 100%로 두고, 물 70%면 밀가루 500g에 물 350g을 넣는 식이에요. 재료 무게(g) = 밀가루 무게 × 재료 비율 ÷ 100. 총 반죽 무게 기준으로 만들 때는 <strong>밀가루 무게 = 목표 반죽 무게 ÷ (전체 배합률 합계 ÷ 100)</strong>으로 먼저 가루 양을 구해요.</p>
+    <div class="breakdown" style="margin-top:12px">
+      <div class="bd-row"><span class="k">수분율(물 비율) 가이드</span><span class="v">베이글·쿠키 55~60% · 식빵·피자 60~70% · 바게트·치아바타 70~80% · 고수분 80%+</span></div>
+      <div class="bd-row"><span class="k">소금</span><span class="v">밀가루의 1.8~2.0%</span></div>
+      <div class="bd-row"><span class="k">인스턴트 드라이이스트</span><span class="v">보통 0.8~1.2% · 장시간 발효 0.3~0.5% · 생이스트는 2.5~3배</span></div>
+      <div class="bd-row"><span class="k">설탕·버터</span><span class="v">식빵 설탕 4~6% · 버터 4~8% · 브리오슈 버터 25~30%</span></div>
+      <div class="bd-row"><span class="k">오븐 온도</span><span class="v">°F = °C × 9/5 + 32 · 컨벤션(열풍) = 일반 오븐 − 20°C</span></div>
+      <div class="bd-row total"><span class="k">완성 빵 무게</span><span class="v">총 반죽 무게 × (1 − 굽기 손실률)</span></div>
+    </div>
+    <ul style="margin-top:12px">
+      <li><strong>물은 조금 남겨 두세요:</strong> 밀가루 종류·습도에 따라 흡수량이 달라요. 레시피 물의 90%만 먼저 넣고 반죽 상태를 보며 나머지를 더하는 것이 안전해요.</li>
+      <li><strong>이스트 물 온도:</strong> 인스턴트 드라이이스트는 40℃ 이상의 뜨거운 물에서 활성이 떨어져요. 겨울에는 미지근한 물(30℃ 전후), 여름에는 찬물을 쓰면 발효 속도를 조절할 수 있어요.</li>
+      <li><strong>오븐 온도는 오븐마다 달라요:</strong> 표시 온도와 실제 온도가 10~20℃ 차이 나는 경우가 많아요. 오븐 온도계로 한 번 확인해 두면 실패가 확 줄어요.</li>
+      <li><strong>계량은 g으로:</strong> 컵·스푼은 재료 밀도와 담는 방식에 따라 오차가 커요. 특히 이스트·소금·베이킹파우더는 0.1g 저울이 좋아요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>베이커스 퍼센트(베이킹 퍼센트)란 무엇인가요?</summary>
+        <p>밀가루(가루) 무게를 항상 100%로 두고, 다른 재료의 무게를 밀가루 대비 비율로 나타내는 제빵 공식이에요. 예를 들어 물 70%면 밀가루 500g에 물 350g을 넣는다는 뜻이에요. 반죽 크기를 바꿔도 비율이 그대로라 레시피를 늘리거나 줄이기 쉬워요.</p>
+      </details>
+      <details>
+        <summary>수분율(물 비율)은 얼마가 적당한가요?</summary>
+        <p>빵 종류에 따라 달라요. 베이글·쿠키는 55~60%, 식빵·피자 도우는 60~70%, 바게트·치아바타는 70~80%, 포카치아·고수분 식빵은 80% 이상이 일반적이에요. 밀가루 종류(강력분·중력분)와 습도에 따라 흡수량이 다르니 물은 조금 남겨 두고 반죽 상태를 보며 넣는 것이 좋아요.</p>
+      </details>
+      <details>
+        <summary>드라이이스트와 생이스트는 얼마나 다르나요?</summary>
+        <p>인스턴트 드라이이스트 기준으로 밀가루의 0.8~1.2% 정도가 일반적인 사용량이에요. 생이스트는 드라이이스트의 약 2.5~3배 양을 쓰고, 장시간 저온 발효를 할 때는 이스트를 0.3~0.5%로 줄여요. 소금은 보통 밀가루의 1.8~2%예요.</p>
+      </details>
+      <details>
+        <summary>오븐 온도 °C와 °F, 컨벤션(열풍)은 어떻게 변환하나요?</summary>
+        <p>화씨(°F) = 섭씨(°C) × 9/5 + 32예요. 예를 들어 180°C는 356°F예요. 컨벤션(열풍) 오븐은 팬으로 바람을 순환시켜 더 빠르게 구워지므로, 일반 오븐 레시피를 열풍으로 구울 때는 보통 15~20°C 낮춰요(180°C → 160~165°C). 반대로 열풍 레시피를 일반 오븐으로 구울 때는 15~20°C 올려요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 도구는 일반적인 제빵 비율과 표준 오븐 변환값을 바탕으로 한 참고용 계산 도구입니다. 밀가루 종류·브랜드·습도·오븐 성능에 따라 최적의 수분율과 온도는 달라질 수 있으니, 첫 시도는 레시피대로 소량 테스트해 보세요.<br>
+    참고: 일반 제빵 베이커스 퍼센트 공식, UK 가스 마크·컨벤션 오븐 표준 변환표</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 라이프 도구</strong>
+        <span>KITCHEN BAKING · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./macro-shopping.html">식단 매크로 계산기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 도구는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_baking_calc_v1';
+  var CHECK_KEY = 'oroo_bake_check_v1';
+
+  var INGREDIENTS = [
+    { key: 'water', name: '물', hint: '수분율 — 빵 종류에 따라 55~85%', def: 70 },
+    { key: 'salt', name: '소금', hint: '보통 1.8~2.0%', def: 2 },
+    { key: 'yeast', name: '이스트 (인스턴트 드라이이스트)', hint: '보통 0.8~1.2% · 생이스트는 2.5~3배', def: 1 },
+    { key: 'sugar', name: '설탕', hint: '식빵 4~6% · 브리오슈 10%', def: 0 },
+    { key: 'butter', name: '버터 · 오일', hint: '식빵 4~8% · 브리오슈 25~30%', def: 0 },
+    { key: 'milk', name: '우유 · 분유', hint: '우유 10~30%, 분유 2~4%', def: 0 },
+    { key: 'egg', name: '계란', hint: '계란 1개 ≈ 50g', def: 0 },
+    { key: 'other', name: '기타 (꿀·몰트 등)', hint: '꿀 2~5% 등', def: 0 }
+  ];
+  var PRESETS = {
+    baguette: { label: '바게트', p: { water: 72, salt: 2, yeast: 1, sugar: 0, butter: 0, milk: 0, egg: 0, other: 0 } },
+    loaf:     { label: '식빵', p: { water: 65, salt: 1.8, yeast: 1.2, sugar: 5, butter: 4, milk: 3, egg: 0, other: 0 } },
+    pizza:    { label: '피자 도우', p: { water: 65, salt: 2, yeast: 1, sugar: 2, butter: 3, milk: 0, egg: 0, other: 0 } },
+    brioche:  { label: '브리오슈', p: { water: 55, salt: 2, yeast: 1.5, sugar: 10, butter: 30, milk: 0, egg: 15, other: 0 } },
+    ciabatta: { label: '치아바타(고수분)', p: { water: 82, salt: 2, yeast: 0.8, sugar: 1, butter: 2, milk: 0, egg: 0, other: 0 } }
+  };
+  var MEASURE = {
+    flour: { name: '밀가루', cup: 120, tbsp: 8, tsp: 2.6 },
+    sugar: { name: '설탕', cup: 200, tbsp: 12.5, tsp: 4.2 },
+    brown: { name: '흑설탕', cup: 180, tbsp: 11.5, tsp: 3.8 },
+    cocoa: { name: '코코아가루', cup: 90, tbsp: 6, tsp: 2 },
+    water: { name: '물·우유', cup: 240, tbsp: 15, tsp: 5 },
+    butter: { name: '버터', cup: 227, tbsp: 14, tsp: 4.7 },
+    oil: { name: '식용유', cup: 218, tbsp: 13.6, tsp: 4.5 },
+    honey: { name: '꿀·물엿', cup: 340, tbsp: 21, tsp: 7 },
+    yogurt: { name: '요거트', cup: 245, tbsp: 15, tsp: 5 },
+    yeast: { name: '드라이이스트', cup: 150, tbsp: 9, tsp: 3 },
+    salt: { name: '소금', cup: 290, tbsp: 18, tsp: 6 },
+    bakingpowder: { name: '베이킹파우더', cup: 192, tbsp: 12, tsp: 4 }
+  };
+  var GAS_MARKS = [
+    { c: 140, g: '1' }, { c: 150, g: '2' }, { c: 160, g: '3' }, { c: 170, g: '3~4' },
+    { c: 180, g: '4' }, { c: 190, g: '5' }, { c: 200, g: '6' }, { c: 210, g: '6~7' },
+    { c: 220, g: '7' }, { c: 230, g: '8' }, { c: 240, g: '9' }
+  ];
+
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var state = Object.assign({
+    mode: 'flour', flourG: 500, targetG: 1000, lossRate: 12, pieceG: 250,
+    pct: {}, ovenTemp: 180, ovenUnit: 'c', ovenType: 'conventional',
+    mIng: 'flour', mUnit: 'cup', mQty: 1
+  }, saved);
+  state.pct = Object.assign({ water: 70, salt: 2, yeast: 1, sugar: 0, butter: 0, milk: 0, egg: 0, other: 0 }, state.pct || {});
+
+  $('#flourG').value = state.flourG;
+  $('#targetG').value = state.targetG;
+  $('#lossRate').value = state.lossRate;
+  $('#pieceG').value = state.pieceG;
+  $('#ovenTemp').value = state.ovenTemp;
+  $('#ovenType').value = state.ovenType;
+  $('#mIng').value = state.mIng;
+  $('#mUnit').value = state.mUnit;
+  $('#mQty').value = state.mQty;
+
+  /* 성분 행 렌더 */
+  var host = $('#ingHost');
+  function renderRows() {
+    var html = '<div class="ing-row is-flour"><span class="ing-name">🌾 밀가루 (기준)<small>가루 무게 = 항상 100%</small></span>' +
+      '<span class="ing-pct"><span style="font-family:var(--font-mono); font-weight:800; font-size:15px; color:var(--coral-deep)">100</span><span>%</span></span>' +
+      '<span class="ing-gram" id="gramFlour">–</span></div>';
+    INGREDIENTS.forEach(function (ing) {
+      var v = state.pct[ing.key];
+      if (v == null) v = ing.def;
+      html += '<div class="ing-row" data-ing="' + ing.key + '">' +
+        '<span class="ing-name">' + A.esc(ing.name) + '<small>' + A.esc(ing.hint) + '</small></span>' +
+        '<span class="ing-pct"><input type="number" inputmode="decimal" min="0" max="300" step="0.5" value="' + v + '" data-pct="' + ing.key + '" aria-label="' + A.esc(ing.name) + ' 배합률"><span>%</span></span>' +
+        '<span class="ing-gram" id="gram_' + ing.key + '">–</span>' +
+      '</div>';
+    });
+    host.innerHTML = html;
+  }
+
+  function setModeUI() {
+    A.$$('[data-mode]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-mode') === state.mode ? 'true' : 'false'); });
+    $('#flourField').hidden = state.mode !== 'flour';
+    $('#targetField').hidden = state.mode !== 'total';
+    $('#modeTag').textContent = state.mode === 'flour' ? '가루 무게 기준' : '총 반죽 무게 기준';
+  }
+
+  function syncPct() {
+    A.$$('[data-pct]').forEach(function (inp) {
+      state.pct[inp.getAttribute('data-pct')] = Math.max(0, parseFloat(inp.value) || 0);
+    });
+  }
+
+  var lastShareSig = '';
+  function calc() {
+    syncPct();
+    state.flourG = Math.max(0, parseFloat($('#flourG').value) || 0);
+    state.targetG = Math.max(0, parseFloat($('#targetG').value) || 0);
+    state.lossRate = Math.max(0, Math.min(90, parseFloat($('#lossRate').value) || 0));
+    state.pieceG = Math.max(0, parseFloat($('#pieceG').value) || 0);
+    A.storeSet(STORE_KEY, state);
+
+    var sumPct = 100;
+    INGREDIENTS.forEach(function (ing) { sumPct += (state.pct[ing.key] || 0); });
+
+    var flourG;
+    if (state.mode === 'total') {
+      flourG = state.targetG > 0 ? state.targetG / (sumPct / 100) : 0;
+    } else {
+      flourG = state.flourG;
+    }
+    var totalDough = flourG * sumPct / 100;
+    var baked = totalDough * (1 - state.lossRate / 100);
+    var pieces = state.pieceG > 0 ? baked / state.pieceG : 0;
+
+    $('#totalDough').textContent = A.num(Math.round(totalDough));
+    $('#flourOut').innerHTML = A.num(Math.round(flourG)) + '<small>g</small>';
+    $('#waterOut').innerHTML = A.num(Math.round(flourG * (state.pct.water || 0) / 100)) + '<small>g</small>';
+    $('#bakedOut').innerHTML = A.num(Math.round(baked)) + '<small>g</small>';
+    $('#piecesOut').innerHTML = (pieces > 0 ? (pieces % 1 === 0 ? pieces : pieces.toFixed(1)) : 0) + '<small>개</small>';
+    $('#totalPctOut').innerHTML = sumPct.toFixed(1) + '<small>%</small>';
+    $('#saltPctOut').innerHTML = (state.pct.salt || 0).toFixed(1) + '<small>%</small>';
+
+    $('#gramFlour').textContent = A.num(Math.round(flourG)) + ' g';
+    var tableHtml = '<tr><td class="name">밀가루</td><td class="num">100%</td><td class="num">' + A.num(Math.round(flourG)) + ' g</td></tr>';
+    INGREDIENTS.forEach(function (ing) {
+      var p = state.pct[ing.key] || 0;
+      var g = flourG * p / 100;
+      var el = $('#gram_' + ing.key);
+      if (el) {
+        el.textContent = p > 0 ? A.num(Math.round(g * 10) / 10) + ' g' : '0 g';
+        el.className = 'ing-gram' + (p > 0 ? '' : ' is-empty');
+      }
+      tableHtml += '<tr><td class="name">' + A.esc(ing.name) + '</td><td class="num">' + p.toFixed(1) + '%</td><td class="num">' + (p > 0 ? A.num(Math.round(g * 10) / 10) + ' g' : '–') + '</td></tr>';
+    });
+    tableHtml += '<tr><td class="name"><strong>총 반죽 무게</strong></td><td class="num">' + sumPct.toFixed(1) + '%</td><td class="num"><strong>' + A.num(Math.round(totalDough)) + ' g</strong></td></tr>';
+    $('#ingTable').innerHTML = tableHtml;
+
+    var water = state.pct.water || 0;
+    var hydrText, hydrTitle;
+    if (water < 58) { hydrTitle = '단단한 반죽 (베이글·쿠키·파스타)'; hydrText = '수분율 ' + water + '% — 쫄깃하고 단단한 식감을 위한 반죽이에요.'; }
+    else if (water < 66) { hydrTitle = '식빵·모닝빵 구간'; hydrText = '수분율 ' + water + '% — 다루기 쉬운 식빵·모닝빵·피자 도우 구간이에요.'; }
+    else if (water < 75) { hydrTitle = '바게트·치아바타 구간'; hydrText = '수분율 ' + water + '% — 바게트·치아바타·포카치아에 알맞은 촉촉한 반죽이에요.'; }
+    else if (water < 85) { hydrTitle = '고수분 반죽 (포카치아·고수분 식빵)'; hydrText = '수분율 ' + water + '% — 끈적하고 다루기 어렵지만 식으면 촉촉한 빵이 돼요.'; }
+    else { hydrTitle = '초고수분 반죽'; hydrText = '수분율 ' + water + '% — 초고수분 반죽이에요. 강력분으로 반죽하고 스크레이퍼를 사용하세요.'; }
+    $('#hydrNote').textContent = '💧 ' + hydrTitle + ' · ' + hydrText;
+
+    var msg = '밀가루 ' + A.num(Math.round(flourG)) + 'g 기준, 총 반죽 ' + A.num(Math.round(totalDough)) + 'g · 구우면 약 ' + A.num(Math.round(baked)) + 'g' + (pieces > 0 ? ' (' + (pieces % 1 === 0 ? pieces : pieces.toFixed(1)) + '개)' : '') + '이에요.';
+    $('#resultMsg').textContent = msg;
+
+    var warn = '';
+    if (water <= 0) {
+      warn = '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>물 비율이 0%예요.</b> 빵을 만드려면 물(또는 우유) 비율을 55~85% 사이로 넣어 주세요.</span></div>';
+    } else if ((state.pct.salt || 0) > 3) {
+      warn = '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>소금이 ' + state.pct.salt + '%로 높아요.</b> 일반적인 빵은 1.8~2%예요. 짜거나 이스트 발효가 늦어질 수 있어요.</span></div>';
+    } else if ((state.pct.yeast || 0) > 3) {
+      warn = '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>이스트가 ' + state.pct.yeast + '%로 많아요.</b> 보통 0.8~1.2%면 충분하고, 많으면 이스트 향이 강하고 발효가 금방 지나갈 수 있어요.</span></div>';
+    } else if ((state.pct.yeast || 0) === 0) {
+      warn = '<div class="note-box">💡 이스트 비율이 0%예요. 발효 없는 납작빵·쿠키 레시피라면 괜찮아요.</div>';
+    } else {
+      var y = state.pct.yeast;
+      var yTip = y < 0.5 ? '장시간 발효(저온 숙성)에 좋은 적은 이스트 양이에요.' : (y <= 1.5 ? '일반적인 이스트 사용량이에요. 생이스트를 쓴다면 약 ' + (y * 2.8).toFixed(1) + '% 정도예요.' : '빠르게 발효되는 많은 양이에요. 풍미는 조금 덜할 수 있어요.');
+      warn = '<div class="ok-box"><span aria-hidden="true">🍞</span><span><b>이스트 ' + y + '%</b> — ' + yTip + '</span></div>';
+    }
+    $('#warnArea').innerHTML = warn;
+
+    var sig = Math.round(totalDough) + '|' + Math.round(flourG) + '|' + Math.round(water * 10) + '|' + state.mode;
+    if (sig !== lastShareSig) {
+      lastShareSig = sig;
+      var text = '🥖 베이커스 퍼센트: 밀가루 ' + A.num(Math.round(flourG)) + 'g · 물 ' + water + '% · 총 반죽 ' + A.num(Math.round(totalDough)) + 'g (완성 빵 약 ' + A.num(Math.round(baked)) + 'g)';
+      A.buildShareRow($('#shareRow'), { text: text, url: A.pageUrl() });
+    }
+  }
+
+  /* ── 오븐 온도 ──────────────────────────────────────────────────── */
+  function nearestGas(c) {
+    var best = GAS_MARKS[0], diff = Infinity;
+    GAS_MARKS.forEach(function (gm) { var d = Math.abs(gm.c - c); if (d < diff) { diff = d; best = gm; } });
+    return best.g;
+  }
+  function calcOven() {
+    var raw = parseFloat($('#ovenTemp').value) || 0;
+    var unit = state.ovenUnit;
+    var type = $('#ovenType').value;
+    state.ovenTemp = raw; state.ovenType = type;
+    A.storeSet(STORE_KEY, state);
+
+    var c = unit === 'f' ? (raw - 32) * 5 / 9 : raw;
+    var f = c * 9 / 5 + 32;
+    var conv, fan;
+    if (type === 'fan') {
+      conv = c; fan = c;               // 레시피가 열풍 기준
+      var convEquiv = c + 20;          // 일반 오븐으로 구울 때
+    } else {
+      conv = c;                        // 레시피가 일반 오븐 기준
+      fan = c - 20;                    // 열풍으로 구울 때
+    }
+    var fFan = fan * 9 / 5 + 32;
+    var gas = nearestGas(c);
+
+    var cards =
+      '<div class="temp-card is-main"><span class="k">레시피 기준 온도</span><span class="v">' + Math.round(c) + '°C</span><small>' + Math.round(f) + '°F</small></div>' +
+      '<div class="temp-card"><span class="k">일반 오븐 (상하열)</span><span class="v">' + Math.round(type === 'fan' ? c + 20 : c) + '°C</span><small>' + Math.round((type === 'fan' ? c + 20 : c) * 9 / 5 + 32) + '°F</small></div>' +
+      '<div class="temp-card"><span class="k">컨벤션 (열풍)</span><span class="v">' + Math.round(type === 'fan' ? c : c - 20) + '°C</span><small>' + Math.round((type === 'fan' ? c : c - 20) * 9 / 5 + 32) + '°F</small></div>' +
+      '<div class="temp-card"><span class="k">가스 마크 (UK 참고)</span><span class="v">' + gas + '</span><small>' + Math.round(c) + '°C 기준 가장 가까운 단계</small></div>';
+    $('#tempCards').innerHTML = cards;
+  }
+  A.$$('[data-tempunit]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var u = b.getAttribute('data-tempunit');
+      if (u === state.ovenUnit) return;
+      var cur = parseFloat($('#ovenTemp').value) || 0;
+      var curC = state.ovenUnit === 'f' ? (cur - 32) * 5 / 9 : cur;
+      state.ovenUnit = u;
+      A.$$('[data-tempunit]').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-tempunit') === u ? 'true' : 'false'); });
+      $('#ovenUnitLabel').textContent = u === 'c' ? '°C' : '°F';
+      $('#ovenTemp').value = u === 'f' ? Math.round(curC * 9 / 5 + 32) : Math.round(curC);
+      calcOven();
+    });
+  });
+  $('#ovenTemp').addEventListener('input', calcOven);
+  $('#ovenType').addEventListener('change', calcOven);
+
+  /* ── 계량컵 변환 ────────────────────────────────────────────────── */
+  function calcMeasure() {
+    var ing = MEASURE[$('#mIng').value] || MEASURE.flour;
+    var unit = $('#mUnit').value;
+    var qty = Math.max(0, parseFloat($('#mQty').value) || 0);
+    var unitLabel = unit === 'cup' ? '컵' : (unit === 'tbsp' ? '큰술' : '작은술');
+    var grams = ing[unit] * qty;
+    $('#mDesc').textContent = ing.name + ' ' + qty + unitLabel + ' → 그램';
+    $('#mResult').textContent = '약 ' + (Math.round(grams * 10) / 10) + 'g';
+    state.mIng = $('#mIng').value; state.mUnit = unit; state.mQty = qty;
+    A.storeSet(STORE_KEY, state);
+  }
+  ['#mIng', '#mUnit', '#mQty'].forEach(function (id) { $(id).addEventListener('input', calcMeasure); $(id).addEventListener('change', calcMeasure); });
+
+  /* ── 모드·프리셋 ────────────────────────────────────────────────── */
+  A.$$('[data-mode]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.mode = b.getAttribute('data-mode');
+      setModeUI(); calc();
+    });
+  });
+  A.$$('[data-preset]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var pr = PRESETS[b.getAttribute('data-preset')];
+      if (!pr) return;
+      state.pct = Object.assign({}, pr.p);
+      renderRows();
+      calc();
+      A.toast(pr.label + ' 배합률을 불러왔어요');
+    });
+  });
+  host.addEventListener('input', function (ev) {
+    if (ev.target && ev.target.getAttribute('data-pct')) calc();
+  });
+
+  ['#flourG', '#targetG', '#lossRate', '#pieceG'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+
+  /* ── 체크리스트 ─────────────────────────────────────────────────── */
+  var checkState = A.storeGet(CHECK_KEY, {}) || {};
+  A.$$('[data-bake-check]').forEach(function (cb) {
+    var id = cb.getAttribute('data-bake-check');
+    cb.checked = !!checkState[id];
+    cb.addEventListener('change', function () {
+      checkState[id] = cb.checked;
+      A.storeSet(CHECK_KEY, checkState);
+      updateCheck();
+    });
+  });
+  function updateCheck() {
+    var n = A.$$('[data-bake-check]').filter(function (cb) { return cb.checked; }).length;
+    $('#checkCount').textContent = n + ' / 6 확인' + (n === 6 ? ' 🥖 홈베이킹 준비 완료!' : '');
+  }
+  updateCheck();
+
+  setModeUI();
+  A.$$('[data-tempunit]').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-tempunit') === state.ovenUnit ? 'true' : 'false'); });
+  $('#ovenUnitLabel').textContent = state.ovenUnit === 'c' ? '°C' : '°F';
+
+  renderRows();
+  calc();
+  calcOven();
+  calcMeasure();
+})();
+</script>
+</body>
+</html>

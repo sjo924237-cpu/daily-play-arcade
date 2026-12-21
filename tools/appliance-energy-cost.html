@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF9F6">
+<title>가전 에너지효율 등급별 전기요금 차이 계산기 — 냉장고·에어컨·세탁기 | 오루 라이프 도구</title>
+<meta name="description" content="에너지소비효율 1등급과 5등급 가전의 연간 소비전력량 차이를 전기요금으로 바꿔 계산해 드려요. 냉장고·에어컨·세탁기·TV·밥솥 등급별 전기요금 차이, 10년 누적 절약액, 가격 차이 회수 기간까지 한 번에.">
+<meta name="keywords" content="에너지효율 등급 전기요금, 에너지효율 1등급 5등급 차이, 가전 전기요금 계산기, 냉장고 전기요금, 에어컨 전기요금, 가전 에너지효율 비교, 연간 에너지비용, 누진제 전기요금, 1등급 가전 절약">
+<meta property="og:type" content="website">
+<meta property="og:title" content="가전 에너지효율 등급별 전기요금 차이 계산기">
+<meta property="og:description" content="1등급 가전과 5등급 가전, 전기요금은 1년에 얼마나 차이 날까? 10년 누적 절약액과 회수 기간까지 계산!">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/appliance-energy-cost.html">
+<meta property="og:site_name" content="오루 라이프 도구">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="가전 에너지효율 등급별 전기요금 차이 계산기">
+<meta name="twitter:description" content="냉장고·에어컨·세탁기 등급별 전기요금 차이와 10년 절약액을 계산해 보세요.">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/appliance-energy-cost.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .versus{display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:stretch; margin:14px 0 4px}
+  .vs-card{padding:16px 14px; border-radius:16px; border:1px solid var(--line); background:#FCFBF8}
+  .vs-card.is-mine{border-color:#EBC7B8; background:var(--coral-soft)}
+  .vs-card .vs-k{display:block; font-size:11.5px; font-weight:600; color:var(--ink-faint); margin-bottom:4px}
+  .vs-card .vs-grade{display:block; font-size:22px; font-weight:800; color:var(--ink); line-height:1.2}
+  .vs-card .vs-kwh{display:block; margin-top:4px; font-family:var(--font-mono); font-size:12.5px; color:var(--ink-dim)}
+  .vs-card .vs-cost{display:block; margin-top:8px; font-family:var(--font-mono); font-size:19px; font-weight:800; color:var(--coral-deep); word-break:keep-all}
+  .vs-card.is-compare .vs-cost{color:var(--ink)}
+  .vs-arrow{align-self:center; font-size:14px; font-weight:700; color:var(--ink-faint); font-family:var(--font-mono)}
+  @media (max-width:520px){ .versus{grid-template-columns:1fr} .vs-arrow{text-align:center} }
+  .bar-wrap{margin-top:8px; border:1px solid var(--line); border-radius:16px; background:#FCFBF8; padding:12px 14px}
+  .bar-line{display:grid; grid-template-columns:74px 1fr 92px; gap:8px; align-items:center; margin:7px 0; font-size:12px}
+  .bar-name{font-weight:700; color:var(--ink-dim)}
+  .bar-track{height:14px; border-radius:999px; background:#EFECE6; overflow:hidden}
+  .bar-fill{height:100%; border-radius:999px; background:linear-gradient(90deg,#A9C5A5,#C8DCC4)}
+  .bar-fill.is-b{background:linear-gradient(90deg,#E8846B,#F0A68F)}
+  .bar-val{font-family:var(--font-mono); font-weight:700; text-align:right; color:var(--ink); white-space:nowrap}
+  .grade-chip{display:inline-flex; align-items:center; gap:6px; padding:5px 10px; border-radius:999px; background:var(--sand); border:1px solid var(--line); color:var(--ink-dim); font:600 11.5px/1.2 var(--font-body)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "가전 에너지효율 등급별 전기요금 차이 계산기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/appliance-energy-cost.html",
+  "description": "냉장고·에어컨·세탁기·TV 등 가전제품의 에너지소비효율 등급별 연간 소비전력량 차이를 전기요금과 10년 누적 절약액, 가격 차이 회수 기간으로 계산하는 무료 도구.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "에너지효율 1등급과 5등급은 전기요금이 얼마나 차이 나나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "품목과 용량에 따라 다릅니다. 한국에너지공단 공개 자료(2017년 하반기 기준)에서 830L 냉장고는 1등급 연 369.8kWh, 5등급 연 588.4kWh로 1년에 218.6kWh 차이였고, 6,500W 에어컨은 1등급 247.6kWh, 5등급 653.2kWh로 405.6kWh 차이였습니다. kWh당 194원 기준이면 냉장고는 연 약 4만 2천 원, 에어컨은 연 약 7만 9천 원 차이예요." }
+    },
+    {
+      "@type": "Question",
+      "name": "에너지효율 등급이 높으면 무조건 전기를 덜 쓰나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 등급은 용량을 감안한 효율 지표라서, 용량이 큰 1등급 제품이 작은 3등급 제품보다 전기를 더 쓸 수 있습니다. 제품을 비교할 때는 등급과 함께 라벨의 월간·연간 소비전력량(kWh) 숫자를 나란히 확인하는 것이 정확합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "라벨의 연간 에너지비용과 실제 전기요금은 같은가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "라벨의 연간 에너지비용은 연간 소비전력량에 표준 단가(예: kWh당 160원, 에어컨 221원)를 곱한 참고값입니다. 실제 요금은 가정의 누진 구간, 계절(하계 완화 구간), 기후환경요금·연료비조정요금 등에 따라 달라질 수 있어요." }
+    },
+    {
+      "@type": "Question",
+      "name": "고효율 가전으로 바꾸면 가격 차이를 몇 년 만에 회수하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "가격 차이 ÷ 연간 전기요금 절약액으로 계산합니다. 계산기에서 1등급 제품이 더 비싼 금액을 입력하면 회수 기간(년)을 보여 드려요. 매일 오래 쓰는 제품(냉장고·에어컨)일수록, 누진 구간이 높은 가정일수록 회수 기간이 짧아집니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">계산기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 라이프 도구 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 라이프 도구</span> <span class="brand-sub">HOME · ENERGY</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">ENERGY EFFICIENCY · HOME</p>
+    <h1>가전 에너지효율 등급별<br><span class="hl">전기요금 차이 계산기</span></h1>
+    <p class="lead">같은 냉장고, 같은 에어컨인데 1등급과 5등급의 전기요금은 1년에 얼마나 차이 날까요? <strong>등급별 연간 소비전력량</strong>을 우리 집 전기요금 단가로 바꿔 <strong>연간·월간 차이</strong>와 <strong>10년 누적 절약액</strong>, 제품 가격 차이의 <strong>회수 기간</strong>까지 계산해 드려요.</p>
+    <ul class="chips">
+      <li>⚡ 냉장고·에어컨·세탁기·TV·밥솥</li>
+      <li>📅 연간 · 10년 누적 차이</li>
+      <li>💰 가격 차이 회수 기간</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="calcPanel" aria-labelledby="calcTitle">
+    <div class="panel-head">
+      <h2 id="calcTitle">가전 정보 입력</h2>
+      <span class="panel-tag">자동 계산</span>
+    </div>
+
+    <div class="field">
+      <label class="field-label" for="appliance">가전 품목 <small>한국에너지공단 공개 예시 기준</small></label>
+      <select id="appliance">
+        <option value="fridge" selected>냉장고 (830L급)</option>
+        <option value="aircon">에어컨 (6,500W급)</option>
+        <option value="washer">드럼세탁기 (17kg급)</option>
+        <option value="tv">TV (80cm급)</option>
+        <option value="rice">전기밥솥 (10인용)</option>
+        <option value="custom">직접 입력 (라벨의 연간 소비전력량)</option>
+      </select>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="gradeA">내 제품(또는 비교 A) 등급</label>
+        <select id="gradeA">
+          <option value="1" selected>1등급</option><option value="2">2등급</option><option value="3">3등급</option><option value="4">4등급</option><option value="5">5등급</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="gradeB">비교할 제품(B) 등급</label>
+        <select id="gradeB">
+          <option value="1">1등급</option><option value="2">2등급</option><option value="3">3등급</option><option value="4">4등급</option><option value="5" selected>5등급</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="kwhA">A 연간 소비전력량 <small>kWh/년</small></label>
+        <div class="input-unit"><input id="kwhA" type="number" inputmode="decimal" min="1" max="5000" step="0.1" value="369.8"><span class="unit">kWh</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="kwhB">B 연간 소비전력량 <small>kWh/년</small></label>
+        <div class="input-unit"><input id="kwhB" type="number" inputmode="decimal" min="1" max="5000" step="0.1" value="588.4"><span class="unit">kWh</span></div>
+      </div>
+    </div>
+    <p class="hint" style="margin-top:-6px">품목·등급을 바꾸면 예시 값이 자동으로 채워지고, 라벨에 적힌 실제 소비전력량으로 직접 수정할 수 있어요.</p>
+
+    <div class="input-row2" style="margin-top:14px">
+      <div class="field" style="margin-bottom:0">
+        <label class="field-label" for="rateSel">전기요금 단가 <small>주택용 저압 · 부가세·기금 포함 체감</small></label>
+        <select id="rateSel">
+          <option value="157.5">월 200kWh 이하 · 약 157.5원/kWh</option>
+          <option value="194.3" selected>월 201~400kWh · 약 194.3원/kWh</option>
+          <option value="254.6">월 400kWh 초과 · 약 254.6원/kWh</option>
+          <option value="custom">직접 입력</option>
+        </select>
+      </div>
+      <div class="field" style="margin-bottom:0">
+        <label class="field-label" for="rate">적용 단가 <small>원/kWh</small></label>
+        <div class="input-unit"><input id="rate" type="number" inputmode="decimal" min="0" max="2000" step="0.1" value="194.3"><span class="unit">원/kWh</span></div>
+      </div>
+    </div>
+
+    <div class="field" style="margin-top:14px; margin-bottom:0">
+      <label class="field-label" for="priceDiff">A 제품이 B 제품보다 비싼 가격 차이 <small>선택 · 원</small></label>
+      <div class="input-unit"><input id="priceDiff" type="number" inputmode="numeric" min="0" max="10000000" step="10000" value="300000"><span class="unit">원</span></div>
+    </div>
+    <p class="hint" style="text-align:center; margin-top:10px">입력하는 즉시 결과가 자동 계산되며, 값은 이 브라우저에만 저장돼요.</p>
+  </section>
+
+  <!-- ── 결과 ──────────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultLabel">
+    <div class="result-top">
+      <span class="result-badge" id="resultLabel">연간 전기요금 차이</span>
+      <span class="grade-chip" id="appTag">냉장고 830L · 1등급 vs 5등급</span>
+    </div>
+    <div class="result-amount"><span id="annualDiff">0</span><small>원 / 년</small></div>
+    <p class="result-sub" id="resultMsg"></p>
+    <div id="warnArea"></div>
+
+    <div class="versus">
+      <div class="vs-card is-mine">
+        <span class="vs-k">A 제품 · <span id="gradeATxt">1등급</span></span>
+        <span class="vs-grade" id="kwhATxt">369.8 kWh</span>
+        <span class="vs-kwh">월 약 <b id="monthlyKwhA">30.8</b> kWh</span>
+        <span class="vs-cost" id="costA">0원</span>
+      </div>
+      <span class="vs-arrow" aria-hidden="true">VS</span>
+      <div class="vs-card is-compare">
+        <span class="vs-k">B 제품 · <span id="gradeBTxt">5등급</span></span>
+        <span class="vs-grade" id="kwhBTxt">588.4 kWh</span>
+        <span class="vs-kwh">월 약 <b id="monthlyKwhB">49.0</b> kWh</span>
+        <span class="vs-cost" id="costB">0원</span>
+      </div>
+    </div>
+
+    <div class="bar-wrap" aria-label="연간 전기요금 비교 막대">
+      <div class="bar-line"><span class="bar-name">A · 1등급</span><span class="bar-track"><span class="bar-fill" id="barA" style="width:0%"></span></span><span class="bar-val" id="barValA">0원</span></div>
+      <div class="bar-line"><span class="bar-name">B · 5등급</span><span class="bar-track"><span class="bar-fill is-b" id="barB" style="width:0%"></span></span><span class="bar-val" id="barValB">0원</span></div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">연간 전력량 차이</span><span class="v" id="kwhDiff">0<small>kWh</small></span></div>
+      <div class="stat-card"><span class="k">월 평균 요금 차이</span><span class="v" id="monthlyDiff">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">10년 누적 차이</span><span class="v" id="tenYearDiff">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">CO₂ 감축량 (연간)</span><span class="v" id="co2">0<small>kg</small></span></div>
+      <div class="stat-card"><span class="k">가격 차이 회수 기간</span><span class="v" id="payback">–</span></div>
+      <div class="stat-card"><span class="k">A 절감률</span><span class="v" id="saveRate">0<small>%</small></span></div>
+    </div>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:700; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 절약 체크리스트 ──────────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="checkTitle">
+    <div class="panel-head">
+      <h2 id="checkTitle">가전 전기요금 줄이는 체크리스트</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+    <p class="hint" style="margin-top:0">등급 교체 전에 바로 실천할 수 있는 습관이에요. 체크하면 이 기기에 저장돼요.</p>
+    <ul class="check-list">
+      <li><label class="check-row"><input type="checkbox" data-energy-check="e1"><span class="check-text">에어컨 희망온도는 26~28℃, 선풍기와 함께 사용했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-energy-check="e2"><span class="check-text">냉장고 온도는 냉장 3~4℃ · 냉동 -18℃로 맞췄어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-energy-check="e3"><span class="check-text">냉장고 문을 자주 여닫지 않고 70% 정도만 채웠어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-energy-check="e4"><span class="check-text">TV·셋톱박스·충전기를 안 쓸 때 멀티탭에서 껐어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-energy-check="e5"><span class="check-text">세탁기·건조기는 모아서 빨래하고 시간대를 분산했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-energy-check="e6"><span class="check-text">전기밥솥 보온은 2시간 이내로만 유지했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-energy-check="e7"><span class="check-text">한전 전기요금 청구서·홈택스 앱에서 월 사용량을 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-energy-check="e8"><span class="check-text">에너지캐시백·고효율 가전 환급 제도를 확인했어요</span></label></li>
+    </ul>
+    <p class="hint" id="checkCount" style="margin-top:10px; text-align:right">0 / 8 실천</p>
+  </section>
+
+  <!-- ── 추천템 슬롯 ────────────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">전기요금 아낄 때 찾는 아이템</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="energy_multitap" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>개별 스위치 멀티탭</strong>
+        <span class="reco-desc">대기전력을 한 번에 차단하는 스위치형 멀티탭</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="energy_timer" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>콘센트형 타이머</strong>
+        <span class="reco-desc">밥솥·충전기·가습기 자동 차단 타이머</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="energy_led" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>LED 교체용 전구 · 센서등</strong>
+        <span class="reco-desc">전력은 낮추고 밝기는 그대로 보완용 LED</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="energy_curtain" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>냉방 보조 암막커튼 · 단열 필름</strong>
+        <span class="reco-desc">여름 햇빛 차단으로 냉방 부담을 줄이는 아이템</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="energy" data-coupang-title="절전 가전 추천템" data-coupang-subtitle="멀티탭·타이머·LED 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="살림·절약 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">등급별 전기요금, 이렇게 계산했어요</h2>
+    <p>가전의 연간 전기요금은 <strong>연간 소비전력량(kWh) × 적용 단가(원/kWh)</strong>으로 계산해요. 두 제품의 차이는 같은 방식으로 구한 요금을 빼면 되고, 10년 누적액은 연간 차이 × 10년이에요. 가격 차이 회수 기간은 <strong>가격 차이 ÷ 연간 절약액</strong>으로 구해요.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>품목·규격</th><th class="num">1등급</th><th class="num">3등급</th><th class="num">5등급</th></tr></thead>
+        <tbody>
+          <tr><td class="name">냉장고 830L</td><td class="num">369.8 kWh</td><td class="num">449.0 kWh</td><td class="num">588.4 kWh</td></tr>
+          <tr><td class="name">에어컨 6,500W</td><td class="num">247.6 kWh</td><td class="num">350.4 kWh</td><td class="num">653.2 kWh</td></tr>
+          <tr><td class="name">드럼세탁기 17kg</td><td class="num">119.1 kWh</td><td class="num">151.9 kWh</td><td class="num">206.3 kWh</td></tr>
+          <tr><td class="name">TV 80cm</td><td class="num">63.5 kWh</td><td class="num">122.0 kWh</td><td class="num">321.9 kWh</td></tr>
+          <tr><td class="name">전기밥솥 10인용</td><td class="num">196.3 kWh</td><td class="num">224.9 kWh</td><td class="num">270.9 kWh</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint" style="margin-top:8px">출처: 한국에너지공단 효율관리제도 「에너지절약 효과 비교」(2017년 하반기 기준). 등급 기준이 강화되면서 지금 판매 제품의 수치는 달라질 수 있어, 등급 사이의 간격을 보는 참고값으로 읽어 주세요. 2·4등급 값은 1·3·5등급 사이를 보간한 예시예요.</p>
+
+    <div class="breakdown" style="margin-top:14px">
+      <div class="bd-row"><span class="k">주택용 전력(저압) 전력량요금</span><span class="v">1단계 120.0원 · 2단계 214.6원 · 3단계 307.3원/kWh</span></div>
+      <div class="bd-row"><span class="k">기본요금</span><span class="v">1단계 910원 · 2단계 1,600원 · 3단계 7,300원</span></div>
+      <div class="bd-row"><span class="k">기타 요금</span><span class="v">기후환경요금 9원 + 연료비조정요금 5원 + 부가세 10% + 기금 3.7%</span></div>
+      <div class="bd-row total"><span class="k">체감 단가 예시</span><span class="v">200kWh 157.5원 · 300kWh 194.3원 · 500kWh 254.6원/kWh</span></div>
+    </div>
+    <ul style="margin-top:12px">
+      <li><strong>등급보다 kWh를 비교하세요:</strong> 등급은 용량을 감안한 효율 지표라, 용량이 큰 1등급 제품이 작은 3등급 제품보다 전기를 더 쓸 수 있어요.</li>
+      <li><strong>누진 구간이 높을수록 절약액이 커요:</strong> 같은 kWh를 아껴도 3단계 가정에서는 1단계 가정보다 약 두 배 이상 요금이 줄어요.</li>
+      <li><strong>하계(7~8월)는 구간이 완화돼요:</strong> 주택용 누진 1단계가 300kWh, 2단계가 450kWh까지 넓어져 여름 에어컨 요금이 달라질 수 있어요.</li>
+      <li><strong>교체 전 확인:</strong> 고효율 가전 환급·에너지캐시백 등 지자체·정부 제도와 실제 라벨의 연간 소비전력량을 함께 확인하세요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>에너지효율 1등급과 5등급은 전기요금이 얼마나 차이 나나요?</summary>
+        <p>품목과 용량에 따라 다릅니다. 한국에너지공단 공개 자료(2017년 하반기 기준)에서 830L 냉장고는 1등급 연 369.8kWh, 5등급 연 588.4kWh로 1년에 218.6kWh 차이였고, 6,500W 에어컨은 1등급 247.6kWh, 5등급 653.2kWh로 405.6kWh 차이였습니다. kWh당 194원 기준이면 냉장고는 연 약 4만 2천 원, 에어컨은 연 약 7만 9천 원 차이예요.</p>
+      </details>
+      <details>
+        <summary>에너지효율 등급이 높으면 무조건 전기를 덜 쓰나요?</summary>
+        <p>아니요. 등급은 용량을 감안한 효율 지표라서, 용량이 큰 1등급 제품이 작은 3등급 제품보다 전기를 더 쓸 수 있습니다. 제품을 비교할 때는 등급과 함께 라벨의 월간·연간 소비전력량(kWh) 숫자를 나란히 확인하는 것이 정확합니다.</p>
+      </details>
+      <details>
+        <summary>라벨의 연간 에너지비용과 실제 전기요금은 같은가요?</summary>
+        <p>라벨의 연간 에너지비용은 연간 소비전력량에 표준 단가(예: kWh당 160원, 에어컨 221원)를 곱한 참고값입니다. 실제 요금은 가정의 누진 구간, 계절(하계 완화 구간), 기후환경요금·연료비조정요금 등에 따라 달라질 수 있어요.</p>
+      </details>
+      <details>
+        <summary>고효율 가전으로 바꾸면 가격 차이를 몇 년 만에 회수하나요?</summary>
+        <p>가격 차이 ÷ 연간 전기요금 절약액으로 계산합니다. 계산기에서 1등급 제품이 더 비싼 금액을 입력하면 회수 기간(년)을 보여 드려요. 매일 오래 쓰는 제품(냉장고·에어컨)일수록, 누진 구간이 높은 가정일수록 회수 기간이 짧아집니다.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 계산기는 한국에너지공단 공개 예시와 한국전력 주택용 전력(저압) 요금 구조를 바탕으로 한 참고용 추정 도구이며, 실제 청구액·제품 라벨을 보장하지 않습니다. 전기요금 단가·누진 구간은 정부·한전 결정에 따라 바뀌며, 계절·복지할인·계약 종류(고압 등)에 따라 달라질 수 있어요.<br>
+    참고: 한국에너지공단 효율관리제도(energy.or.kr), 한국전력공사 주택용 전력 요금표(2025.1.1 시행)</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 라이프 도구</strong>
+        <span>HOME ENERGY · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./used-car-cost.html">중고차 유지비 계산기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_appliance_energy_v1';
+  var CHECK_KEY = 'oroo_energy_check_v1';
+
+  var APPLIANCES = {
+    fridge: { label: '냉장고 830L', kwh: { 1: 369.8, 2: 409.4, 3: 449, 4: 518.7, 5: 588.4 } },
+    aircon: { label: '에어컨 6,500W', kwh: { 1: 247.6, 2: 299.0, 3: 350.4, 4: 501.8, 5: 653.2 } },
+    washer: { label: '드럼세탁기 17kg', kwh: { 1: 119.1, 2: 135.5, 3: 151.9, 4: 179.1, 5: 206.3 } },
+    tv:     { label: 'TV 80cm', kwh: { 1: 63.5, 2: 92.8, 3: 122.0, 4: 222.0, 5: 321.9 } },
+    rice:   { label: '전기밥솥 10인용', kwh: { 1: 196.3, 2: 210.6, 3: 224.9, 4: 247.9, 5: 270.9 } },
+    custom: { label: '직접 입력', kwh: null }
+  };
+
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var state = Object.assign({
+    appliance: 'fridge', gradeA: '1', gradeB: '5',
+    kwhA: 369.8, kwhB: 588.4, rate: 194.3, priceDiff: 300000
+  }, saved);
+
+  $('#appliance').value = state.appliance;
+  $('#gradeA').value = state.gradeA;
+  $('#gradeB').value = state.gradeB;
+  $('#kwhA').value = state.kwhA;
+  $('#kwhB').value = state.kwhB;
+  $('#rate').value = state.rate;
+  $('#priceDiff').value = state.priceDiff;
+  var matchedRate = ['157.5', '194.3', '254.6'].indexOf(String(state.rate));
+  $('#rateSel').value = matchedRate !== -1 ? String(state.rate) : 'custom';
+
+  function fillPreset() {
+    var app = APPLIANCES[state.appliance];
+    if (!app || !app.kwh) return;
+    var a = app.kwh[parseInt(state.gradeA, 10)] || app.kwh[1];
+    var b = app.kwh[parseInt(state.gradeB, 10)] || app.kwh[5];
+    $('#kwhA').value = a;
+    $('#kwhB').value = b;
+  }
+
+  var lastShareSig = '';
+  function calc() {
+    state.appliance = $('#appliance').value;
+    state.gradeA = $('#gradeA').value;
+    state.gradeB = $('#gradeB').value;
+    state.kwhA = Math.max(0, parseFloat($('#kwhA').value) || 0);
+    state.kwhB = Math.max(0, parseFloat($('#kwhB').value) || 0);
+    state.rate = Math.max(0, parseFloat($('#rate').value) || 0);
+    state.priceDiff = Math.max(0, parseFloat($('#priceDiff').value) || 0);
+    A.storeSet(STORE_KEY, state);
+
+    var app = APPLIANCES[state.appliance] || APPLIANCES.custom;
+    var gA = parseInt(state.gradeA, 10), gB = parseInt(state.gradeB, 10);
+    var costA = state.kwhA * state.rate;
+    var costB = state.kwhB * state.rate;
+    var diff = costB - costA;
+    var absDiff = Math.abs(diff);
+    var kwhDiff = Math.abs(state.kwhB - state.kwhA);
+    var baseForSave = state.kwhB > 0 ? state.kwhA / state.kwhB * 100 : 0;
+    var saveRate = state.kwhB > 0 ? (1 - state.kwhA / state.kwhB) * 100 : 0;
+    var payback = (diff > 0 && state.priceDiff > 0) ? state.priceDiff / diff : null;
+
+    $('#appTag').textContent = app.label + ' · ' + gA + '등급 vs ' + gB + '등급';
+    $('#gradeATxt').textContent = gA + '등급';
+    $('#gradeBTxt').textContent = gB + '등급';
+    $('#kwhATxt').textContent = state.kwhA.toFixed(1) + ' kWh';
+    $('#kwhBTxt').textContent = state.kwhB.toFixed(1) + ' kWh';
+    $('#monthlyKwhA').textContent = (state.kwhA / 12).toFixed(1);
+    $('#monthlyKwhB').textContent = (state.kwhB / 12).toFixed(1);
+    $('#costA').textContent = A.num(Math.round(costA)) + '원';
+    $('#costB').textContent = A.num(Math.round(costB)) + '원';
+
+    $('#annualDiff').textContent = A.num(Math.round(absDiff));
+    var msg = '';
+    if (diff > 0) {
+      msg = 'A(' + gA + '등급)가 B(' + gB + '등급)보다 1년에 ' + A.num(Math.round(diff)) + '원, 월 약 ' + A.num(Math.round(diff / 12)) + '원 적게 나와요.';
+    } else if (diff < 0) {
+      msg = 'B(' + gB + '등급)가 A(' + gA + '등급)보다 1년에 ' + A.num(Math.round(absDiff)) + '원 적게 나와요. 등급을 바꿔 비교해 보세요.';
+    } else {
+      msg = '두 제품의 예상 연간 전기요금이 같아요. 등급이나 소비전력량을 바꿔 비교해 보세요.';
+    }
+    $('#resultMsg').textContent = msg;
+
+    var maxCost = Math.max(costA, costB, 1);
+    $('#barA').style.width = (costA / maxCost * 100).toFixed(1) + '%';
+    $('#barB').style.width = (costB / maxCost * 100).toFixed(1) + '%';
+    $('#barValA').textContent = A.num(Math.round(costA)) + '원';
+    $('#barValB').textContent = A.num(Math.round(costB)) + '원';
+
+    $('#kwhDiff').innerHTML = kwhDiff.toFixed(1) + '<small>kWh</small>';
+    $('#monthlyDiff').innerHTML = A.num(Math.round(absDiff / 12)) + '<small>원</small>';
+    $('#tenYearDiff').innerHTML = A.num(Math.round(absDiff * 10)) + '<small>원</small>';
+    $('#co2').innerHTML = (kwhDiff * 0.46).toFixed(1) + '<small>kg</small>';
+    $('#saveRate').innerHTML = Math.abs(saveRate).toFixed(1) + '<small>%</small>';
+    $('#payback').textContent = payback == null ? '–' : (payback >= 100 ? '100년+' : payback.toFixed(1) + '년');
+
+    var warn = '';
+    if (payback != null && payback <= 10) {
+      warn = '<div class="ok-box"><span aria-hidden="true">💡</span><span><b>가격 차이 ' + A.num(state.priceDiff) + '원은 약 ' + payback.toFixed(1) + '년이면 회수돼요.</b> 그 뒤로는 매년 ' + A.num(Math.round(diff)) + '원씩 아끼는 셈이에요.</span></div>';
+    } else if (payback != null) {
+      warn = '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>회수 기간이 ' + (payback >= 100 ? '100년 이상' : payback.toFixed(1) + '년') + '으로 길어요.</b> 가격 차이가 크거나 사용량이 적을 때는 비용이 낮은 등급도 충분히 합리적이에요.</span></div>';
+    } else if (diff < 0) {
+      warn = '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>A 제품의 전기요금이 더 비싸요.</b> A와 B 등급을 서로 바꿔서 계산해 보세요.</span></div>';
+    }
+    $('#warnArea').innerHTML = warn;
+
+    var sig = Math.round(absDiff) + '|' + state.kwhA + '|' + state.kwhB + '|' + state.rate + '|' + state.appliance;
+    if (sig !== lastShareSig) {
+      lastShareSig = sig;
+      var text = '⚡ ' + app.label + ' ' + gA + '등급 vs ' + gB + '등급 전기요금 차이 연 ' + A.num(Math.round(absDiff)) + '원! (10년 누적 ' + A.num(Math.round(absDiff * 10)) + '원 · 절감률 ' + Math.abs(saveRate).toFixed(0) + '%)';
+      A.buildShareRow($('#shareRow'), { text: text, url: A.pageUrl() });
+    }
+  }
+
+  $('#appliance').addEventListener('change', function () {
+    state.appliance = this.value;
+    if (state.appliance !== 'custom') fillPreset();
+    calc();
+  });
+  ['#gradeA', '#gradeB'].forEach(function (id) {
+    $(id).addEventListener('change', function () {
+      state.gradeA = $('#gradeA').value;
+      state.gradeB = $('#gradeB').value;
+      if (state.appliance !== 'custom') fillPreset();
+      calc();
+    });
+  });
+  $('#rateSel').addEventListener('change', function () {
+    if (this.value !== 'custom') $('#rate').value = this.value;
+    calc();
+  });
+  ['#kwhA', '#kwhB', '#rate', '#priceDiff'].forEach(function (id) {
+    $(id).addEventListener('input', function () {
+      if (id === '#rate') $('#rateSel').value = 'custom';
+      calc();
+    });
+  });
+
+  /* ── 체크리스트 ─────────────────────────────────────────────────── */
+  var checkState = A.storeGet(CHECK_KEY, {}) || {};
+  A.$$('[data-energy-check]').forEach(function (cb) {
+    var id = cb.getAttribute('data-energy-check');
+    cb.checked = !!checkState[id];
+    cb.addEventListener('change', function () {
+      checkState[id] = cb.checked;
+      A.storeSet(CHECK_KEY, checkState);
+      updateCheck();
+    });
+  });
+  function updateCheck() {
+    var n = A.$$('[data-energy-check]').filter(function (cb) { return cb.checked; }).length;
+    $('#checkCount').textContent = n + ' / 8 실천' + (n === 8 ? ' 🌿 절전 습관 완성!' : '');
+  }
+  updateCheck();
+
+  calc();
+})();
+</script>
+</body>
+</html>

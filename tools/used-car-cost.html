@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF9F6">
+<title>중고차 시세·감가율·연간 유지비 계산기 — 5년 총소유비용 | 오루 아케이드</title>
+<meta name="description" content="신차 가격과 차령·주행거리만 넣으면 중고차 예상 시세, 감가율, 유류비·자동차세·보험·정비를 합친 연간 유지비와 월 유지비, 5년 총소유비용(TCO)을 한 번에 계산해 드려요. 무료 중고차 비용 계산기.">
+<meta name="keywords" content="중고차 시세 계산기, 중고차 감가율, 중고차 유지비 계산기, 자동차 유지비, 자동차 감가상각, 5년 총소유비용, TCO 계산기, 중고차 시세, 연간 유지비, 자동차세 계산">
+<meta property="og:type" content="website">
+<meta property="og:title" content="중고차 시세·감가율·연간 유지비 계산기">
+<meta property="og:description" content="차령·주행거리별 잔존가치와 유류비·세금·보험·정비를 합친 연간 유지비·5년 총소유비용을 바로 계산!">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/used-car-cost.html">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="중고차 시세·감가율·연간 유지비 계산기">
+<meta name="twitter:description" content="내 차의 예상 중고 시세와 월 유지비, 5년 총소유비용을 무료로 계산해 보세요.">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/used-car-cost.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .vchart{margin-top:12px; border:1px solid var(--line); border-radius:16px; background:#FCFBF8; padding:10px 12px; max-height:420px; overflow:auto}
+  .vc-row{display:grid; grid-template-columns:52px 1fr 92px 58px; gap:8px; align-items:center; padding:5px 0; font-size:12px}
+  .vc-year{font-family:var(--font-mono); font-weight:700; color:var(--ink-dim); white-space:nowrap}
+  .vc-track{height:12px; border-radius:999px; background:#EFECE6; overflow:hidden}
+  .vc-fill{height:100%; border-radius:999px; background:linear-gradient(90deg, #A9C5A5, #C8DCC4)}
+  .vc-fill.is-now{background:linear-gradient(90deg, #E8846B, #F0A68F)}
+  .vc-val{font-family:var(--font-mono); font-weight:700; text-align:right; color:var(--ink); white-space:nowrap}
+  .vc-pct{font-family:var(--font-mono); font-weight:700; text-align:right; color:var(--ink-faint); white-space:nowrap}
+  .vc-row.is-now{background:var(--coral-soft); border-radius:8px; padding-inline:6px; margin-inline:-6px}
+  .vc-row.is-now .vc-year{color:var(--coral-deep); font-weight:800}
+  .rate-row{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+  @media (max-width:560px){ .vc-row{grid-template-columns:46px 1fr 84px} .vc-pct{display:none} }
+  .fuel-tag{display:inline-flex; align-items:center; gap:5px; padding:4px 10px; border-radius:999px; background:var(--sand); color:var(--ink-dim); border:1px solid var(--line); font:600 11px/1.2 var(--font-body)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "중고차 시세·감가율·연간 유지비 계산기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/used-car-cost.html",
+  "description": "차량 가격·차령·주행거리·연료 종류를 입력하면 중고차 예상 시세, 감가율, 유류비·자동차세·보험료·정비비를 합친 연간·월 유지비와 5년 총소유비용을 계산하는 무료 도구.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "중고차 감가율은 보통 몇 퍼센트인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "차종과 인기·시기에 따라 크게 다르지만, 통상 신차 출고 첫해에 15~25%, 이후 매년 7~12% 정도 가치가 줄어드는 흐름이 참고됩니다. 국산 인기 세단·SUV는 상대적으로 완만하고, 수입차·전기차는 감가 폭이 큰 편으로 알려져 있어요. 이 계산기는 차종별 기본값을 넣고 직접 수정할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "자동차세는 어떻게 계산됐나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "비영업용 승용차는 1,000cc 이하 cc당 80원, 1,000~1,600cc 140원, 1,600cc 초과 200원의 자동차세율에 지방교육세 30%를 더해 계산합니다. 3년차부터 매년 5%씩(최대 50%) 경감되고, 전기차는 연 13만 원(지방교육세 포함)으로 계산했습니다. 실제 고지액은 차량 용도·지역에 따라 다를 수 있어요." }
+    },
+    {
+      "@type": "Question",
+      "name": "연간 유지비에는 무엇이 포함되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "유류비(주행거리÷연비×연료 단가), 자동차세, 자동차 보험료, 정비·소모품비(엔진오일·타이어·소모품·수리), 기타(주차·세차·검사 등)를 합산합니다. 감가상각은 별도로 보여 주고, 5년 총소유비용에는 잔존가치 감소분과 유지비를 함께 더합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과가 실제 시세와 다른 이유는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "중고차 시세는 사고 이력, 색상, 옵션, 정비 이력, 주행거리, 지역과 시장 수급에 따라 크게 달라집니다. 이 계산기는 신차 가격에 차종별 평균 감가율을 적용한 참고용 추정치이므로, 실제 매입·판매 전에는 엔카·KB차차차 같은 시세 조회와 실제 딜러·직거래 시세를 확인하세요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">계산기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 아케이드 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 아케이드</span> <span class="brand-sub">AUTO TOOL · 중고차</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">USED CAR VALUE · TCO</p>
+    <h1>중고차 시세·감가율<br><span class="hl">연간 유지비 계산기</span></h1>
+    <p class="lead">신차 가격과 차령, 연간 주행거리만 넣으면 <strong>지금 팔면 받을 수 있는 예상 시세</strong>와 <strong>감가율</strong>, 유류비·자동차세·보험·정비를 합친 <strong>월 유지비</strong>, 앞으로 5년 <strong>총소유비용(TCO)</strong>까지 한 번에 계산해 드려요.</p>
+    <ul class="chips">
+      <li>🚗 차종별 감가율 7종</li>
+      <li>⛽ 유류비·세금·보험·정비 합산</li>
+      <li>📉 연도별 잔존가치 그래프</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="calcPanel" aria-labelledby="calcTitle">
+    <div class="panel-head">
+      <h2 id="calcTitle">차량 정보 입력</h2>
+      <span class="panel-tag">자동 계산</span>
+    </div>
+
+    <div class="input-row2">
+      <div class="field">
+        <label class="field-label" for="carClass">차종 <small>감가율 기본값</small></label>
+        <select id="carClass">
+          <option value="sedanDomestic" selected>국산 세단·해치백</option>
+          <option value="suvDomestic">국산 SUV</option>
+          <option value="largeDomestic">국산 대형차·승합</option>
+          <option value="sedanImport">수입 세단</option>
+          <option value="suvImport">수입 SUV</option>
+          <option value="hybrid">하이브리드</option>
+          <option value="ev">전기차</option>
+          <option value="custom">직접 설정</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="fuelType">연료 <small>유류비 기본값</small></label>
+        <select id="fuelType">
+          <option value="gasoline" selected>가솔린</option>
+          <option value="diesel">디젤</option>
+          <option value="lpg">LPG</option>
+          <option value="hybrid">하이브리드</option>
+          <option value="ev">전기 (EV)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field-row3" style="margin-top:2px">
+      <div class="field">
+        <label class="field-label" for="price">신차 가격 <small>만원</small></label>
+        <div class="input-unit"><input id="price" type="number" inputmode="numeric" min="100" max="50000" step="50" value="3200"><span class="unit">만원</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="age">현재 차령 <small>년</small></label>
+        <div class="input-unit"><input id="age" type="number" inputmode="numeric" min="0" max="15" step="1" value="3"><span class="unit">년</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="km">연간 주행거리 <small>km</small></label>
+        <div class="input-unit"><input id="km" type="number" inputmode="numeric" min="1000" max="100000" step="1000" value="15000"><span class="unit">km</span></div>
+      </div>
+    </div>
+
+    <div class="field-row3" style="margin-top:2px">
+      <div class="field">
+        <label class="field-label" for="fuelPrice" id="fuelPriceLabel">연료 단가 <small>원/L</small></label>
+        <div class="input-unit"><input id="fuelPrice" type="number" inputmode="numeric" min="0" max="5000" step="10" value="1650"><span class="unit" id="fuelPriceUnit">원/L</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="efficiency" id="effLabel">연비 <small>km/L</small></label>
+        <div class="input-unit"><input id="efficiency" type="number" inputmode="decimal" min="1" max="60" step="0.1" value="12"><span class="unit" id="effUnit">km/L</span></div>
+      </div>
+      <div class="field" id="ccField">
+        <label class="field-label" for="cc">배기량 <small>cc</small></label>
+        <div class="input-unit"><input id="cc" type="number" inputmode="numeric" min="600" max="6000" step="100" value="2000"><span class="unit">cc</span></div>
+      </div>
+    </div>
+
+    <div class="rate-row" style="margin-top:2px">
+      <div class="field">
+        <label class="field-label" for="dep1">첫해 감가율 <small>%</small></label>
+        <div class="input-unit"><input id="dep1" type="number" inputmode="decimal" min="0" max="60" step="0.5" value="15"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="depY">이후 연 감가율 <small>%</small></label>
+        <div class="input-unit"><input id="depY" type="number" inputmode="decimal" min="0" max="40" step="0.5" value="8"><span class="unit">%</span></div>
+      </div>
+    </div>
+
+    <div class="field-row3" style="margin-top:2px">
+      <div class="field">
+        <label class="field-label" for="insurance">보험료 <small>연 · 원</small></label>
+        <div class="input-unit"><input id="insurance" type="number" inputmode="numeric" min="0" max="20000000" step="10000" value="850000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="maint">정비·소모품 <small>연 · 원</small></label>
+        <div class="input-unit"><input id="maint" type="number" inputmode="numeric" min="0" max="20000000" step="10000" value="700000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="other">기타 <small>주차·세차·검사</small></label>
+        <div class="input-unit"><input id="other" type="number" inputmode="numeric" min="0" max="20000000" step="10000" value="200000"><span class="unit">원</span></div>
+      </div>
+    </div>
+    <p class="hint" style="text-align:center; margin-top:8px">입력하는 즉시 결과가 자동 계산되며, 값은 이 브라우저에만 저장돼요. 보험료·정비비는 실제 견적에 맞게 수정해 보세요.</p>
+  </section>
+
+  <!-- ── 결과 ──────────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultLabel">
+    <div class="result-top">
+      <span class="result-badge" id="resultLabel">현재 추정 중고차 시세</span>
+      <span class="fuel-tag" id="classTag">국산 세단</span>
+    </div>
+    <div class="result-amount"><span id="resale">0</span><small>만원</small></div>
+    <p class="result-sub" id="resultMsg"></p>
+    <div id="warnArea"></div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">총 감가액</span><span class="v" id="totalDep">0<small>만원</small></span></div>
+      <div class="stat-card"><span class="k">감가율 (신차가 대비)</span><span class="v" id="depRate">0<small>%</small></span></div>
+      <div class="stat-card"><span class="k">월 유지비</span><span class="v" id="monthly">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">1km 주행 원가</span><span class="v" id="perKm">0<small>원</small></span></div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">연간 유지비 합계</span><span class="v" id="annualTotal">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">앞으로 5년 총소유비용 (감가+유지비)</span><span class="v" id="tco5">0<small>만원</small></span></div>
+      <div class="stat-card"><span class="k">5년 뒤 예상 잔존가치</span><span class="v" id="value5">0<small>만원</small></span></div>
+    </div>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:900">연간 유지비 구성</h3>
+    <div class="breakdown" id="breakdown"></div>
+    <p class="hint" id="fuelNote" style="margin-top:6px"></p>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:900">연도별 잔존가치 추이</h3>
+    <p class="hint" style="margin-top:0">노란 줄이 지금 차령이에요. 신차 가격 대비 예상 잔존가치를 보여 드려요.</p>
+    <div class="vchart" id="vchart" aria-label="연도별 잔존가치 그래프"></div>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:800; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 중고차 구매 체크리스트 ────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="checkTitle">
+    <div class="panel-head">
+      <h2 id="checkTitle">중고차 계약 전 체크리스트</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+    <p class="hint" style="margin-top:0">시세를 확인했다면 계약 전에 꼭 챙겨야 할 항목이에요. 체크한 내용은 이 기기에 저장돼요.</p>
+    <ul class="check-list">
+      <li><label class="check-row"><input type="checkbox" data-car-check="c1"><span class="check-text">성능·상태 기록부와 보험 이력으로 사고·침수 이력을 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-car-check="c2"><span class="check-text">자동차등록원부로 압류·저당·소유자 변경 이력을 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-car-check="c3"><span class="check-text">주행거리와 계기판이 기록부·정비 이력과 일치하는지 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-car-check="c4"><span class="check-text">시승과 전문 점검(카센터·진단기)으로 엔진·변속기·하체를 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-car-check="c5"><span class="check-text">보험 갱신 예상료와 연간 유지비를 예산에 넣었어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-car-check="c6"><span class="check-text">잔여 자동차세·과태료·범칙금 등 미납금이 없는지 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-car-check="c7"><span class="check-text">매도인 신분과 차량 명의가 일치하고 매매계약서 사본을 받았어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-car-check="c8"><span class="check-text">이전 등록 기한(15일 이내)과 이전비용 부담자를 정했어요</span></label></li>
+    </ul>
+    <p class="hint" id="checkCount" style="margin-top:10px; text-align:right">0 / 8 확인</p>
+  </section>
+
+  <!-- ── 추천템 슬롯 ────────────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">내 차 관리에 쓰는 아이템</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="car_oil" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>엔진오일 · 오일필터 세트</strong>
+        <span class="reco-desc">정비 주기에 맞춰 챙기는 오일·필터 소모품</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="car_wash" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>셀프 세차 · 워셔액 용품</strong>
+        <span class="reco-desc">세차·유리막 관리에 필요한 기본 용품</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="car_dashcam" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>블랙박스 · 거치대</strong>
+        <span class="reco-desc">주행·주차 녹화용 블랙박스와 액세서리</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="car_clean" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>차량용 청소기 · 미세먼지 필터</strong>
+        <span class="reco-desc">실내 청소와 에어컨 필터 교체용 아이템</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="car" data-coupang-title="자동차 용품 추천템" data-coupang-subtitle="엔진오일·워셔액·블랙박스 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="자동차·절약 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">감가율·유지비, 이렇게 계산했어요</h2>
+    <p>차량 잔존가치는 <strong>첫해 감가율</strong>을 한 번 적용한 뒤, 이듬해부터 <strong>연 감가율</strong>을 복리로 곱해 계산해요. 예를 들어 첫해 15%, 이후 연 8%면 3년 차 잔존율은 0.85 × 0.92 × 0.92 ≈ 72%예요. 유지비는 유류비·자동차세·보험료·정비·기타를 더해 월·연간·1km당 원가로 나눠 보여 드려요.</p>
+    <div class="breakdown">
+      <div class="bd-row"><span class="k">자동차세 (비영업용 승용)</span><span class="v">1,000cc 이하 80원/cc · 1,600cc 이하 140원/cc · 초과 200원/cc + 지방교육세 30%</span></div>
+      <div class="bd-row"><span class="k">자동차세 경감</span><span class="v">3년 차부터 매년 5%씩, 최대 50%</span></div>
+      <div class="bd-row"><span class="k">전기차 자동차세</span><span class="v">연 13만 원 (지방교육세 포함)</span></div>
+      <div class="bd-row"><span class="k">유류비</span><span class="v">연간 주행거리 ÷ 연비 × 연료 단가</span></div>
+      <div class="bd-row total"><span class="k">5년 총소유비용(TCO)</span><span class="v">향후 5년 잔존가치 감소분 + 5년치 유지비</span></div>
+    </div>
+    <ul style="margin-top:12px">
+      <li><strong>차종별 감가율은 참고값이에요:</strong> 실제 시세는 사고 이력·옵션·색상·지역·수급에 따라 달라요. 감가율 입력값을 내 차의 실제 시세에 맞게 조정해 보세요.</li>
+      <li><strong>보험료는 개인차가 가장 큰 항목이에요:</strong> 운전자 연령·경력·차량가·자차 포함 여부에 따라 크게 달라지므로, 보험사 견적을 넣어주세요.</li>
+      <li><strong>정비비는 차령이 올라갈수록 커져요:</strong> 소모품 교체 주기(엔진오일·타이어·브레이크)와 수리 이력을 반영해 조정해 보세요.</li>
+      <li><strong>중고차 구매 시:</strong> 신차 대비 싸게 사는 만큼 남은 감가폭과 정비비를 함께 비교하는 것이 좋아요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>중고차 감가율은 보통 몇 퍼센트인가요?</summary>
+        <p>차종과 인기·시기에 따라 크게 다르지만, 통상 신차 출고 첫해에 15~25%, 이후 매년 7~12% 정도 가치가 줄어드는 흐름이 참고됩니다. 국산 인기 세단·SUV는 상대적으로 완만하고, 수입차·전기차는 감가 폭이 큰 편으로 알려져 있어요. 이 계산기는 차종별 기본값을 넣고 직접 수정할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>자동차세는 어떻게 계산됐나요?</summary>
+        <p>비영업용 승용차는 1,000cc 이하 cc당 80원, 1,000~1,600cc 140원, 1,600cc 초과 200원의 자동차세율에 지방교육세 30%를 더해 계산합니다. 3년차부터 매년 5%씩(최대 50%) 경감되고, 전기차는 연 13만 원(지방교육세 포함)으로 계산했습니다. 실제 고지액은 차량 용도·지역에 따라 다를 수 있어요.</p>
+      </details>
+      <details>
+        <summary>연간 유지비에는 무엇이 포함되나요?</summary>
+        <p>유류비(주행거리÷연비×연료 단가), 자동차세, 자동차 보험료, 정비·소모품비(엔진오일·타이어·소모품·수리), 기타(주차·세차·검사 등)를 합산합니다. 감가상각은 별도로 보여 주고, 5년 총소유비용에는 잔존가치 감소분과 유지비를 함께 더합니다.</p>
+      </details>
+      <details>
+        <summary>계산 결과가 실제 시세와 다른 이유는 무엇인가요?</summary>
+        <p>중고차 시세는 사고 이력, 색상, 옵션, 정비 이력, 주행거리, 지역과 시장 수급에 따라 크게 달라집니다. 이 계산기는 신차 가격에 차종별 평균 감가율을 적용한 참고용 추정치이므로, 실제 매입·판매 전에는 엔카·KB차차차 같은 시세 조회와 실제 딜러·직거래 시세를 확인하세요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 계산기는 차종별 평균 감가율과 입력값을 이용한 참고용 추정 도구이며, 실제 시세·고지 세액·보험료를 보장하지 않습니다. 자동차세율·감경 기준은 지방세법에 따라 바뀔 수 있고, 지역·차량 용도(영업용·비영업용)에 따라 달라요.<br>
+    참고: 지방세법 자동차세 규정, 엔카·KB차차차 중고차 시세 조회 서비스</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 아케이드</strong>
+        <span>AUTO TOOL · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">아케이드 홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./tax-calculator.html">연말정산 계산기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_used_car_cost_v1';
+  var CHECK_KEY = 'oroo_used_car_check_v1';
+
+  var CLASSES = {
+    sedanDomestic: { label: '국산 세단·해치백', d1: 15, dy: 8 },
+    suvDomestic:   { label: '국산 SUV', d1: 13, dy: 7 },
+    largeDomestic: { label: '국산 대형차·승합', d1: 18, dy: 9 },
+    sedanImport:   { label: '수입 세단', d1: 22, dy: 11 },
+    suvImport:     { label: '수입 SUV', d1: 20, dy: 10 },
+    hybrid:        { label: '하이브리드', d1: 14, dy: 8 },
+    ev:            { label: '전기차', d1: 28, dy: 14 },
+    custom:        { label: '직접 설정', d1: 15, dy: 8 }
+  };
+  var FUELS = {
+    gasoline: { label: '가솔린', price: 1650, eff: 12, unit: '원/L', effUnit: 'km/L' },
+    diesel:   { label: '디젤', price: 1550, eff: 15, unit: '원/L', effUnit: 'km/L' },
+    lpg:      { label: 'LPG', price: 1050, eff: 10, unit: '원/L', effUnit: 'km/L' },
+    hybrid:   { label: '하이브리드', price: 1680, eff: 18, unit: '원/L', effUnit: 'km/L' },
+    ev:       { label: '전기', price: 320, eff: 5.5, unit: '원/kWh', effUnit: 'km/kWh' }
+  };
+
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var state = Object.assign({
+    carClass: 'sedanDomestic', fuelType: 'gasoline',
+    price: 3200, age: 3, km: 15000,
+    fuelPrice: 1650, efficiency: 12, cc: 2000,
+    dep1: 15, depY: 8,
+    insurance: 850000, maint: 700000, other: 200000
+  }, saved);
+
+  function setVal(id, v) { var el = $(id); if (el) el.value = v; }
+
+  $('#carClass').value = state.carClass;
+  $('#fuelType').value = state.fuelType;
+  setVal('#price', state.price); setVal('#age', state.age); setVal('#km', state.km);
+  setVal('#fuelPrice', state.fuelPrice); setVal('#efficiency', state.efficiency); setVal('#cc', state.cc);
+  setVal('#dep1', state.dep1); setVal('#depY', state.depY);
+  setVal('#insurance', state.insurance); setVal('#maint', state.maint); setVal('#other', state.other);
+
+  function applyFuelLabels() {
+    var f = FUELS[state.fuelType] || FUELS.gasoline;
+    $('#fuelPriceUnit').textContent = f.unit;
+    $('#effUnit').textContent = f.effUnit;
+    $('#fuelPriceLabel').innerHTML = '연료 단가 <small>' + A.esc(f.unit) + '</small>';
+    $('#effLabel').innerHTML = '연비 <small>' + A.esc(f.effUnit) + '</small>';
+    var isEv = state.fuelType === 'ev';
+    $('#ccField').style.opacity = isEv ? '.45' : '1';
+    $('#cc').disabled = isEv;
+    $('#fuelNote').textContent = isEv
+      ? '전기차는 충전 단가(원/kWh)와 전비(km/kWh)로 계산해요. 완속·급속 충전 요금에 따라 단가를 조정해 보세요.'
+      : '유류비 = 연간 주행거리 ÷ 연비 × 연료 단가. 실제 연비는 운전 습관·계절에 따라 달라질 수 있어요.';
+  }
+
+  function applyClassRates() {
+    var c = CLASSES[state.carClass] || CLASSES.custom;
+    $('#dep1').value = c.d1;
+    $('#depY').value = c.dy;
+    if (state.fuelType !== 'ev' && state.carClass === 'ev') { /* no-op */ }
+  }
+
+  function valueAt(price, d1, dy, years) {
+    if (years <= 0) return price;
+    var v = price * (1 - d1 / 100);
+    for (var i = 1; i < years; i++) v *= (1 - dy / 100);
+    return Math.max(0, v);
+  }
+
+  function carTax(cc, age, isEv) {
+    if (isEv) return 130000;
+    var base;
+    if (cc <= 1000) base = 80;
+    else if (cc <= 1600) base = 140;
+    else base = 200;
+    var tax = cc * base * 1.3;
+    var yearsOld = Math.max(0, age);
+    var discount = Math.min(0.5, Math.max(0, (yearsOld - 2)) * 0.05);
+    return Math.round(tax * (1 - discount) / 10) * 10;
+  }
+
+  var lastShareSig = '';
+  function calc() {
+    state.carClass = $('#carClass').value;
+    state.fuelType = $('#fuelType').value;
+    state.price = Math.max(100, parseFloat($('#price').value) || 0);
+    state.age = Math.max(0, Math.min(20, Math.round(parseFloat($('#age').value) || 0)));
+    state.km = Math.max(0, parseFloat($('#km').value) || 0);
+    state.fuelPrice = Math.max(0, parseFloat($('#fuelPrice').value) || 0);
+    state.efficiency = Math.max(0.1, parseFloat($('#efficiency').value) || 0.1);
+    state.cc = Math.max(600, parseFloat($('#cc').value) || 600);
+    state.dep1 = Math.max(0, Math.min(80, parseFloat($('#dep1').value) || 0));
+    state.depY = Math.max(0, Math.min(60, parseFloat($('#depY').value) || 0));
+    state.insurance = Math.max(0, parseFloat($('#insurance').value) || 0);
+    state.maint = Math.max(0, parseFloat($('#maint').value) || 0);
+    state.other = Math.max(0, parseFloat($('#other').value) || 0);
+    A.storeSet(STORE_KEY, state);
+
+    var cls = CLASSES[state.carClass] || CLASSES.custom;
+    var isEv = state.fuelType === 'ev';
+    $('#classTag').textContent = cls.label + ' · ' + FUELS[state.fuelType].label;
+
+    var resaleMan = valueAt(state.price, state.dep1, state.depY, state.age);
+    var resaleWon = resaleMan * 10000;
+    var totalDepMan = state.price - resaleMan;
+    var depRate = state.price > 0 ? totalDepMan / state.price * 100 : 0;
+
+    var fuel = state.km / state.efficiency * state.fuelPrice;
+    var tax = carTax(state.cc, state.age, isEv);
+    var annual = fuel + tax + state.insurance + state.maint + state.other;
+    var monthly = annual / 12;
+    var perKm = state.km > 0 ? annual / state.km : 0;
+
+    var ageAfter5 = Math.min(20, state.age + 5);
+    var value5Man = valueAt(state.price, state.dep1, state.depY, ageAfter5);
+    var tco5Man = (resaleMan - value5Man) + annual * 5 / 10000;
+
+    /* ── 결과 표시 ─────────────────────────────────────────────────── */
+    $('#resale').textContent = A.num(Math.round(resaleMan));
+    $('#totalDep').innerHTML = A.num(Math.round(totalDepMan)) + '<small>만원</small>';
+    $('#depRate').innerHTML = depRate.toFixed(1) + '<small>%</small>';
+    $('#monthly').innerHTML = A.num(Math.round(monthly)) + '<small>원</small>';
+    $('#perKm').innerHTML = A.num(Math.round(perKm)) + '<small>원</small>';
+    $('#annualTotal').innerHTML = A.num(Math.round(annual)) + '<small>원</small>';
+    $('#tco5').innerHTML = A.num(Math.round(tco5Man)) + '<small>만원</small>';
+    $('#value5').innerHTML = A.num(Math.round(value5Man)) + '<small>만원</small>';
+
+    var msg, clsCard;
+    if (state.age === 0) {
+      msg = '신차 가격 기준이에요. 차령을 1년 이상으로 넣으면 감가된 중고 시세를 계산해 드려요.';
+      clsCard = '';
+    } else if (depRate < 30) {
+      msg = '신차 대비 ' + depRate.toFixed(1) + '% 감가된 상태예요. 아직 잔존가치가 높은 편이에요.';
+      clsCard = 'is-good';
+    } else if (depRate < 55) {
+      msg = '신차 대비 ' + depRate.toFixed(1) + '% 감가됐어요. 중고차 매수 가성비가 나오는 구간이에요.';
+      clsCard = 'is-warn';
+    } else {
+      msg = '신차 대비 ' + depRate.toFixed(1) + '% 감가된 상태예요. 낮은 가격 대신 정비·보험 부담을 함께 따져 보세요.';
+      clsCard = 'is-bad';
+    }
+    $('#resultMsg').textContent = msg;
+
+    var perMonthRatio = resaleMan > 0 ? (monthly / (resaleMan * 10000) * 100) : 0;
+    var warn = '';
+    if (annual > 0) {
+      warn = '<div class="ok-box"><span aria-hidden="true">💡</span><span><b>연간 유지비 ' + A.num(Math.round(annual)) + '원</b> — 지금 차량 시세의 월 ' + perMonthRatio.toFixed(1) + '% 수준이에요. 유류비 비중은 ' + Math.round(annual > 0 ? fuel / annual * 100 : 0) + '%예요.</span></div>';
+    }
+    $('#warnArea').innerHTML = warn;
+
+    /* ── 유지비 구성 ──────────────────────────────────────────────── */
+    var rows = [
+      { k: '⛽ 유류·충전비', v: fuel, pct: annual > 0 ? fuel / annual * 100 : 0 },
+      { k: '🛣 자동차세', v: tax, pct: annual > 0 ? tax / annual * 100 : 0 },
+      { k: '🛡 자동차 보험료', v: state.insurance, pct: annual > 0 ? state.insurance / annual * 100 : 0 },
+      { k: '🔧 정비·소모품비', v: state.maint, pct: annual > 0 ? state.maint / annual * 100 : 0 },
+      { k: '🅿 기타(주차·세차·검사)', v: state.other, pct: annual > 0 ? state.other / annual * 100 : 0 }
+    ];
+    var bd = '';
+    rows.forEach(function (r) {
+      bd += '<div class="bd-row"><span class="k">' + r.k + '</span><span class="v">' + A.num(Math.round(r.v)) + '원 · ' + r.pct.toFixed(0) + '%</span></div>';
+    });
+    bd += '<div class="bd-row total"><span class="k">연간 합계 (월 환산)</span><span class="v">' + A.num(Math.round(annual)) + '원 · 월 ' + A.num(Math.round(monthly)) + '원</span></div>';
+    $('#breakdown').innerHTML = bd;
+
+    /* ── 잔존가치 그래프 ──────────────────────────────────────────── */
+    var maxYear = Math.max(10, Math.min(15, state.age + 5));
+    var chart = '';
+    for (var y = 0; y <= maxYear; y++) {
+      var val = valueAt(state.price, state.dep1, state.depY, y);
+      var pct = state.price > 0 ? val / state.price * 100 : 0;
+      var now = y === state.age;
+      chart += '<div class="vc-row' + (now ? ' is-now' : '') + '">' +
+        '<span class="vc-year">' + (y === 0 ? '신차' : y + '년차') + '</span>' +
+        '<span class="vc-track"><span class="vc-fill' + (now ? ' is-now' : '') + '" style="width:' + Math.max(0, Math.min(100, pct)).toFixed(1) + '%"></span></span>' +
+        '<span class="vc-val">' + A.num(Math.round(val)) + '만원</span>' +
+        '<span class="vc-pct">' + pct.toFixed(0) + '%</span>' +
+      '</div>';
+    }
+    $('#vchart').innerHTML = chart;
+
+    /* ── 공유 ─────────────────────────────────────────────────────── */
+    var sig = Math.round(resaleMan) + '|' + Math.round(annual) + '|' + state.age + '|' + state.carClass + '|' + state.fuelType;
+    if (sig !== lastShareSig) {
+      lastShareSig = sig;
+      var text = '🚗 ' + cls.label + ' ' + state.age + '년차 예상 시세 ' + A.num(Math.round(resaleMan)) + '만원! (감가율 ' + depRate.toFixed(0) + '% · 연 유지비 ' + A.num(Math.round(annual / 10000)) + '만원 · 월 ' + A.num(Math.round(monthly / 10000)) + '만원)';
+      A.buildShareRow($('#shareRow'), { text: text, url: A.pageUrl() });
+    }
+  }
+
+  $('#carClass').addEventListener('change', function () {
+    state.carClass = this.value;
+    var c = CLASSES[state.carClass] || CLASSES.custom;
+    if (state.carClass !== 'custom') { $('#dep1').value = c.d1; $('#depY').value = c.dy; }
+    calc();
+  });
+  $('#fuelType').addEventListener('change', function () {
+    state.fuelType = this.value;
+    var f = FUELS[state.fuelType] || FUELS.gasoline;
+    $('#fuelPrice').value = f.price;
+    $('#efficiency').value = f.eff;
+    applyFuelLabels();
+    calc();
+  });
+  ['#price', '#age', '#km', '#fuelPrice', '#efficiency', '#cc', '#dep1', '#depY', '#insurance', '#maint', '#other'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+
+  /* ── 체크리스트 ─────────────────────────────────────────────────── */
+  var checkState = A.storeGet(CHECK_KEY, {}) || {};
+  A.$$('[data-car-check]').forEach(function (cb) {
+    var id = cb.getAttribute('data-car-check');
+    cb.checked = !!checkState[id];
+    cb.addEventListener('change', function () {
+      checkState[id] = cb.checked;
+      A.storeSet(CHECK_KEY, checkState);
+      updateCheck();
+    });
+  });
+  function updateCheck() {
+    var n = A.$$('[data-car-check]').filter(function (cb) { return cb.checked; }).length;
+    $('#checkCount').textContent = n + ' / 8 확인' + (n === 8 ? ' ✅ 안전하게 계약 준비 완료!' : '');
+  }
+  updateCheck();
+
+  applyFuelLabels();
+  calc();
+})();
+</script>
+</body>
+</html>

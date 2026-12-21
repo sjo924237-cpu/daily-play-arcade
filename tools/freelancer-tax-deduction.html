@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF9F6">
+<title>프리랜서·1인 사업자 부가세·종소세 공제 자가점검 계산기 | 오루 라이프 도구</title>
+<meta name="description" content="프리랜서·개인사업자의 연 매출과 필요경비, 노란우산·연금저축 납입액을 넣으면 예상 종합소득세(지방소득세 포함)와 부가세 납부세액을 계산해 드려요. 부가세 매입세액 공제·종소세 필요경비 자가점검 체크리스트와 신고 일정까지 한 번에.">
+<meta name="keywords" content="프리랜서 종합소득세 계산기, 1인 사업자 종소세, 부가세 계산기, 매입세액 공제 체크리스트, 노란우산공제 소득공제, 연금저축 세액공제, 종합소득세 세율 2026, 부가세 신고 일정, 프리랜서 3.3% 원천징수, 개인사업자 절세">
+<meta property="og:type" content="website">
+<meta property="og:title" content="프리랜서·1인 사업자 부가세·종소세 공제 자가점검 계산기">
+<meta property="og:description" content="예상 종합소득세와 부가세를 계산하고, 놓치기 쉬운 공제 항목을 체크리스트로 점검해 보세요.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/freelancer-tax-deduction.html">
+<meta property="og:site_name" content="오루 라이프 도구">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="프리랜서·1인 사업자 부가세·종소세 공제 자가점검 계산기">
+<meta name="twitter:description" content="종합소득세·부가세 예상 세액과 공제 항목 자가점검 체크리스트를 무료로 확인해 보세요.">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/freelancer-tax-deduction.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .check-group{margin-top:18px}
+  .check-group .check-list{gap:7px}
+  .two-col{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  @media (max-width:560px){ .two-col{grid-template-columns:1fr} }
+  .timeline-table td:first-child{font-weight:700; color:var(--ink)}
+  .tip-list{margin:12px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:8px}
+  .tip-list li{display:flex; gap:9px; align-items:flex-start; padding:11px 13px; border-radius:14px; border:1px solid var(--line); background:#FCFBF8; font-size:12.8px; line-height:1.6; color:var(--ink-dim)}
+  .tip-list li b{color:var(--ink); font-weight:700}
+  .tip-ico{flex:none; font-size:15px; line-height:1.2}
+  .vat-box{margin-top:14px; padding:14px 15px; border-radius:16px; border:1px solid var(--line); background:#FCFBF8}
+  .vat-box h3{margin:0 0 8px; font-size:14px; font-weight:700; color:var(--ink)}
+  .vat-row{display:flex; justify-content:space-between; gap:10px; padding:6px 0; font-size:13px; color:var(--ink-dim); border-bottom:1px solid #F1EEE8}
+  .vat-row:last-child{border-bottom:0}
+  .vat-row b{font-family:var(--font-mono); color:var(--ink); font-weight:700}
+  .vat-row.total b{color:var(--coral-deep); font-size:15px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "프리랜서·1인 사업자 부가세·종소세 공제 자가점검 계산기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/freelancer-tax-deduction.html",
+  "description": "프리랜서·개인사업자의 연 매출·필요경비·노란우산·연금계좌 납입액으로 예상 종합소득세와 부가세를 계산하고, 종소세·부가세 공제 항목을 체크리스트로 점검하는 무료 도구.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "프리랜서 종합소득세는 언제 신고하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "사업소득이 있는 프리랜서·개인사업자는 다음 해 5월 1일부터 5월 31일까지 종합소득세를 신고·납부합니다. 기한이 주말·공휴일이면 다음 영업일로 연장돼요. 3.3% 원천징수된 세금은 이미 낸 세액으로 정산됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "노란우산공제와 연금저축은 얼마까지 공제되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "노란우산공제는 사업소득금액에 따라 연 200만~600만원(4,000만원 이하 600만, 4,000~6,000만 500만, 6,000만~1억 400만, 1억 초과 200만)까지 소득공제됩니다. 연금저축·IRP는 합산 연 900만원까지 납입액의 12%(종합소득금액 4,500만원 이하 15%)를 세액공제받을 수 있어요. 2025년 납입분부터 적용된 한도입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "부가세 신고는 언제 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "개인 일반과세자는 1기(1~6월)를 7월 25일, 2기(7~12월)를 다음 해 1월 25일까지 신고·납부해요. 4월·10월에는 직전 과세기간 납부세액의 절반이 예정고지되며, 50만원 미만이면 고지되지 않아요. 간이과세자는 다음 해 1월 25일까지 연 1회 신고하고, 연 매출 4,800만원 미만이면 납부는 면제됩니다(신고는 필요)." }
+    },
+    {
+      "@type": "Question",
+      "name": "부가세 매입세액이 공제되지 않는 경우는요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "거래처 접대비(기업업무추진비), 비영업용 일반 승용차의 구입·임차·유지비(경차·화물차·9인승 이상 예외), 면세사업 관련 매입, 사업과 무관한 개인 지출, 세금계산서를 받지 않았거나 간이과세자에게 받은 영수증 등은 매입세액 공제를 받을 수 없어요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">계산기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 라이프 도구 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 라이프 도구</span> <span class="brand-sub">TAX · FREELANCER</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">FREELANCER TAX · VAT · DEDUCTION</p>
+    <h1>프리랜서·1인 사업자<br><span class="hl">부가세·종소세 공제 자가점검</span></h1>
+    <p class="lead">연 매출과 필요경비, 노란우산·연금저축 납입액만 넣으면 <strong>예상 종합소득세(지방소득세 포함)</strong>와 <strong>부가세 납부세액</strong>을 계산해 드려요. 놓치기 쉬운 <strong>종소세 필요경비·부가세 매입세액 공제</strong>는 체크리스트로 하나씩 점검해 보세요.</p>
+    <ul class="chips">
+      <li>🧾 종합소득세 8단계 세율</li>
+      <li>🛒 부가세 매입세액 계산</li>
+      <li>✅ 공제 항목 26개 자가점검</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="calcPanel" aria-labelledby="calcTitle">
+    <div class="panel-head">
+      <h2 id="calcTitle">사업 정보 입력</h2>
+      <span class="panel-tag">자동 계산</span>
+    </div>
+
+    <div class="field">
+      <label class="field-label" for="bizType">사업 유형</label>
+      <select id="bizType">
+        <option value="general" selected>개인 일반과세자 (부가세 신고 연 2회)</option>
+        <option value="simple">간이과세자 (부가세 연 1회 신고)</option>
+        <option value="freelance">프리랜서 · 3.3% 원천징수 (인적용역)</option>
+      </select>
+    </div>
+
+    <div class="two-col">
+      <div class="field">
+        <label class="field-label" for="revenue">연 매출(수입금액) <small>원</small></label>
+        <div class="input-unit"><input id="revenue" type="number" inputmode="numeric" min="0" max="5000000000" step="100000" value="40000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="expense">연 필요경비 <small>사업 경비 합계</small></label>
+        <div class="input-unit"><input id="expense" type="number" inputmode="numeric" min="0" max="5000000000" step="100000" value="12000000"><span class="unit">원</span></div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="field">
+        <label class="field-label" for="persons">인적공제 대상 인원 <small>본인 포함</small></label>
+        <div class="input-unit"><input id="persons" type="number" inputmode="numeric" min="1" max="10" step="1" value="1"><span class="unit">명</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="prepaid">기납부 세액 <small>예정고지·원천징수 등</small></label>
+        <div class="input-unit"><input id="prepaid" type="number" inputmode="numeric" min="0" max="1000000000" step="10000" value="0"><span class="unit">원</span></div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="field">
+        <label class="field-label" for="yellow">노란우산공제 연 납입액 <small>소득공제</small></label>
+        <div class="input-unit"><input id="yellow" type="number" inputmode="numeric" min="0" max="18000000" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="pension">연금저축·IRP 연 납입액 <small>세액공제 · 한도 900만</small></label>
+        <div class="input-unit"><input id="pension" type="number" inputmode="numeric" min="0" max="18000000" step="100000" value="3000000"><span class="unit">원</span></div>
+      </div>
+    </div>
+    <p class="hint" style="margin-top:-6px">인적공제는 1인당 150만원(기본공제)으로 계산해요. 노란우산·연금계좌는 12월 31일까지 납입한 금액만 해당 연도 공제에 들어가요.</p>
+
+    <div id="vatInputs" style="margin-top:6px">
+      <h3 style="margin:12px 0 8px; font-size:14px; font-weight:700; color:var(--ink)">부가세 신고용 금액 <small style="font-weight:500; font-size:12px; color:var(--ink-faint); margin-left:4px">공급가액 기준 · 부가세 제외</small></h3>
+      <div class="two-col">
+        <div class="field" style="margin-bottom:0">
+          <label class="field-label" for="vatSales">과세 매출 공급가액 <small>원</small></label>
+          <div class="input-unit"><input id="vatSales" type="number" inputmode="numeric" min="0" max="5000000000" step="100000" value="30000000"><span class="unit">원</span></div>
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label class="field-label" for="vatPurchase">매입세액 공제 대상 매입 <small>공급가액</small></label>
+          <div class="input-unit"><input id="vatPurchase" type="number" inputmode="numeric" min="0" max="5000000000" step="100000" value="8000000"><span class="unit">원</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="hint" id="vatModeNote" style="margin-top:8px"></p>
+    <p class="hint" style="text-align:center; margin-top:8px">입력하는 즉시 결과가 자동 계산되며, 값은 이 브라우저에만 저장돼요.</p>
+  </section>
+
+  <!-- ── 결과 ──────────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultLabel">
+    <div class="result-top">
+      <span class="result-badge" id="resultLabel">예상 종합소득세 (지방소득세 포함)</span>
+      <span class="result-badge" id="typeTag" style="background:var(--sand);border-color:var(--line);color:var(--ink-dim)">개인 일반과세자</span>
+    </div>
+    <div class="result-amount"><span id="totalTax">0</span><small>원</small></div>
+    <p class="result-sub" id="resultMsg"></p>
+    <div id="warnArea"></div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><span class="k">사업소득금액</span><span class="v" id="bizIncome">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">소득공제 합계</span><span class="v" id="incomeDed">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">과세표준</span><span class="v" id="taxBase">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">산출세액</span><span class="v" id="calcTax">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">세액공제 (연금계좌)</span><span class="v" id="pensionCredit">0<small>원</small></span></div>
+      <div class="stat-card"><span class="k">실효세율 (소득 대비)</span><span class="v" id="effectiveRate">0<small>%</small></span></div>
+      <div class="stat-card"><span class="k">기납부 세액</span><span class="v" id="prepaidShow">0<small>원</small></span></div>
+      <div class="stat-card" id="dueCard"><span class="k" id="dueLabel">추가 납부액</span><span class="v" id="dueAmount">0<small>원</small></span></div>
+    </div>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:700">계산 내역</h3>
+    <div class="breakdown" id="taxBreakdown"></div>
+
+    <div class="vat-box" id="vatBox">
+      <h3>🛒 부가가치세 예상 납부세액</h3>
+      <div id="vatDetail"></div>
+    </div>
+
+    <h3 style="margin:18px 0 4px; font-size:14.5px; font-weight:700">💡 절세 포인트</h3>
+    <ul class="tip-list" id="tipList"></ul>
+
+    <p class="result-sub" style="margin:14px 0 0; font-weight:700; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+    <div class="share-row" id="shareRow"></div>
+  </section>
+
+  <!-- ── 자가점검 체크리스트 ──────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="checkTitle">
+    <div class="panel-head">
+      <h2 id="checkTitle">공제 항목 자가점검 체크리스트</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+    <p class="hint" style="margin-top:0">해당하는 항목을 체크해 보세요. 체크 상태는 이 기기에 저장돼요. 항목마다 증빙·요건이 있으니 신고 전에 꼭 확인하세요.</p>
+
+    <div class="progress-wrap" style="margin-top:14px">
+      <div class="progress-label"><span>🧾 종합소득세 필요경비 · 공제</span><b id="taxProgTxt">0 / 16</b></div>
+      <div class="progress-track"><div class="progress-fill" id="taxProgFill"></div></div>
+    </div>
+    <div class="check-group">
+      <ul class="check-list">
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t1"><span class="check-text">사업용 계좌·사업용 신용카드로 지출을 분리했어요<span class="check-tip">필요경비 인정의 기본이에요</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t2"><span class="check-text">사무실·작업실 임차료·관리비 증빙(세금계산서·계약서·이체기록)을 모았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t3"><span class="check-text">사업용 통신비·인터넷 요금 증빙을 챙겼어요<span class="check-tip">사업 사용분만 경비로 인정</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t4"><span class="check-text">컴퓨터·카메라·가구 등 100만원 이상 장비는 감가상각 또는 즉시 비용 처리 여부를 확인했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t5"><span class="check-text">디자인·AI·클라우드 등 소프트웨어 구독료 영수증을 모았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t6"><span class="check-text">도서·교육·세미나·자격증 비용 증빙을 챙겼어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t7"><span class="check-text">블로그·스마트스토어 광고비, 협찬·홍보비 증빙을 모았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t8"><span class="check-text">외주·원고료 지급 시 3.3% 원천징수와 지급명세서 신고를 확인했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t9"><span class="check-text">재료비·상품 매입비·택배비·포장비 증빙을 모았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t10"><span class="check-text">업무 관련 출장·교통·주차비 증빙을 챙겼어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t11"><span class="check-text">업무용 차량 비용을 확인했어요<span class="check-tip">일반 승용차는 부가세 매입세액 불공제</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t12"><span class="check-text">사업용 대출이자·카드결제 수수료 등 금융 비용을 정리했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t13"><span class="check-text">노란우산공제에 납입했어요<span class="check-tip">사업소득금액 따라 연 200~600만원 소득공제</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t14"><span class="check-text">연금저축·IRP에 납입했어요<span class="check-tip">합산 연 900만원 한도, 12~15% 세액공제</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t15"><span class="check-text">부양가족 인적공제 요건(배우자·자녀·부모)을 확인했어요<span class="check-tip">1인당 150만원 기본공제</span></span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-tax-check="t16"><span class="check-text">기부금 영수증·건강보험료·특별세액공제(의료비·교육비) 해당 여부를 확인했어요</span></label></li>
+      </ul>
+    </div>
+
+    <div class="progress-wrap" style="margin-top:22px">
+      <div class="progress-label"><span>🛒 부가가치세 매입세액 공제</span><b id="vatProgTxt">0 / 10</b></div>
+      <div class="progress-track"><div class="progress-fill is-mid" id="vatProgFill"></div></div>
+    </div>
+    <div class="check-group">
+      <ul class="check-list">
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v1"><span class="check-text">사업용 임차료·관리비 세금계산서를 받았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v2"><span class="check-text">소프트웨어·구독료 세금계산서·사업자 카드전표를 받았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v3"><span class="check-text">사무용품·소모품 구입 증빙을 챙겼어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v4"><span class="check-text">광고·마케팅 비용 세금계산서를 받았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v5"><span class="check-text">사업용 통신비·전기·수도 요금 증빙을 확인했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v6"><span class="check-text">외주용역비 세금계산서를 받았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v7"><span class="check-text">사업용 장비·컴퓨터 구입 세금계산서를 받았어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v8"><span class="check-text">사업 관련 교통·택시·주차비 증빙을 정리했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v9"><span class="check-text">사업용 신용카드를 홈택스에 등록해 매입세액 공제 여부를 확인했어요</span></label></li>
+        <li><label class="check-row"><input type="checkbox" data-vat-check="v10"><span class="check-text">전자세금계산서를 신고 기한 전까지 받았어요</span></label></li>
+      </ul>
+    </div>
+
+    <div class="note-box" style="margin-top:14px">
+      <b>⚠️ 부가세 매입세액 불공제 주의</b><br>
+      · 거래처 접대비(기업업무추진비) · 비영업용 일반 승용차의 구입·임차·유지비(경차·화물차·9인승 이상 예외)<br>
+      · 면세사업 관련 매입 · 사업과 무관한 개인 지출 · 세금계산서를 받지 않았거나 간이과세자에게 받은 영수증
+    </div>
+  </section>
+
+  <!-- ── 신고 일정 ────────────────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="schedTitle">
+    <div class="panel-head">
+      <h2 id="schedTitle">신고·납부 일정 한눈에 보기</h2>
+      <span class="panel-tag">2026 기준</span>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table timeline-table">
+        <thead><tr><th>구분</th><th>대상 기간</th><th>신고·납부 기한</th></tr></thead>
+        <tbody>
+          <tr><td>종합소득세</td><td>1~12월 사업소득</td><td>다음 해 5월 1일 ~ 5월 31일</td></tr>
+          <tr><td>부가세 · 개인 일반과세자</td><td>1기 (1~6월)</td><td>7월 25일까지</td></tr>
+          <tr><td>부가세 · 개인 일반과세자</td><td>2기 (7~12월)</td><td>다음 해 1월 25일까지</td></tr>
+          <tr><td>부가세 예정고지 (개인 일반)</td><td>1~3월 / 7~9월</td><td>4월 / 10월 (직전 세액의 50%, 50만원 미만은 고지 안 함)</td></tr>
+          <tr><td>부가세 · 간이과세자</td><td>1~12월</td><td>다음 해 1월 25일까지 (매출 4,800만원 미만 납부 면제)</td></tr>
+          <tr><td>부가세 · 법인</td><td>분기별</td><td>4월 / 7월 / 10월 / 다음 해 1월 25일</td></tr>
+          <tr><td>폐업 시</td><td>과세기간 시작일 ~ 폐업일</td><td>폐업한 달의 다음 달 25일까지</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint" style="margin-top:8px">기한이 토·일·공휴일이면 다음 영업일로 연장돼요. 정확한 기한은 홈택스 안내·고지서를 확인하세요.</p>
+  </section>
+
+  <!-- ── 추천템 슬롯 ────────────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">1인 사업자 장부·절세에 필요한 것</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어·Gumroad로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="tax_book" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>사업용 장부 · 영수증 바인더</strong>
+        <span class="reco-desc">증빙을 월별로 정리해 두면 신고가 쉬워져요</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="tax_file" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>파일철 · 서류함 · 라벨</strong>
+        <span class="reco-desc">세금계산서·계약서 보관용 정리 용품</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="tax_sheet" href="https://oruarcade.gumroad.com" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">GUMROAD</span>
+        <strong>1인 사업자 가계부 · 매출 시트</strong>
+        <span class="reco-desc">매출·경비·부가세를 한 시트에 정리하는 템플릿</span>
+        <span class="reco-cta">Gumroad에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="tax_ltv" href="./ltv-cac.html">
+        <span class="reco-badge">FREE TOOL</span>
+        <strong>LTV·CAC·손익분기 계산기</strong>
+        <span class="reco-desc">매출은 이렇게, 비용은 이렇게 — 남는 장사인지 먼저 점검해 보세요</span>
+        <span class="reco-cta">무료로 계산하기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="tax" data-coupang-title="사무·장부 정리 추천템" data-coupang-subtitle="바인더·파일철·라벨 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="절세·돈 관리 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">종합소득세·부가세, 이렇게 계산했어요</h2>
+    <p>사업소득금액은 <strong>연 매출 − 필요경비</strong>로 구하고, 여기에서 <strong>인적공제(1인당 150만원)</strong>와 <strong>노란우산 공제(사업소득금액 기준 한도)</strong>를 뺀 금액이 과세표준이에요. 과세표준에 6~45% 8단계 누진세율을 적용해 산출세액을 구한 뒤, <strong>연금계좌 세액공제</strong>를 빼고 지방소득세 10%를 더합니다.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>과세표준</th><th class="num">세율</th><th class="num">누진공제</th></tr></thead>
+        <tbody>
+          <tr><td class="name">1,400만원 이하</td><td class="num">6%</td><td class="num">–</td></tr>
+          <tr><td class="name">1,400만 ~ 5,000만원</td><td class="num">15%</td><td class="num">126만원</td></tr>
+          <tr><td class="name">5,000만 ~ 8,800만원</td><td class="num">24%</td><td class="num">576만원</td></tr>
+          <tr><td class="name">8,800만 ~ 1억 5,000만원</td><td class="num">35%</td><td class="num">1,544만원</td></tr>
+          <tr><td class="name">1억 5,000만 ~ 3억원</td><td class="num">38%</td><td class="num">1,994만원</td></tr>
+          <tr><td class="name">3억 ~ 5억원</td><td class="num">40%</td><td class="num">2,594만원</td></tr>
+          <tr><td class="name">5억 ~ 10억원</td><td class="num">42%</td><td class="num">3,594만원</td></tr>
+          <tr><td class="name">10억원 초과</td><td class="num">45%</td><td class="num">6,594만원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint" style="margin-top:8px">산출세액 = 과세표준 × 세율 − 누진공제. 여기에 지방소득세 10%가 별도로 붙어요.</p>
+
+    <div class="breakdown" style="margin-top:14px">
+      <div class="bd-row"><span class="k">노란우산공제 소득공제 한도</span><span class="v">4천만원 이하 600만 · 6천만원 이하 500만 · 1억 이하 400만 · 1억 초과 200만원</span></div>
+      <div class="bd-row"><span class="k">연금계좌 세액공제</span><span class="v">연금저축 600만 + IRP 합산 900만원 한도 · 12% (종합소득금액 4,500만원 이하 15%)</span></div>
+      <div class="bd-row"><span class="k">프리랜서 원천징수</span><span class="v">지급액의 3.3% (사업소득세 3% + 지방소득세 0.3%) — 종소세 신고 때 기납부로 정산</span></div>
+      <div class="bd-row"><span class="k">부가세 일반과세자</span><span class="v">매출세액(공급가액×10%) − 매입세액(공급가액×10%) = 납부세액</span></div>
+      <div class="bd-row total"><span class="k">간이과세자</span><span class="v">연 매출 4,800만원 미만은 납부 면제 (신고는 필요)</span></div>
+    </div>
+    <ul style="margin-top:12px">
+      <li><strong>이 계산기는 단순화한 추정치예요:</strong> 단순·기준경비율, 감가상각, 기장세액공제, 다른 소득(근로·금융소득 등), 각종 세액감면은 반영하지 않았어요.</li>
+      <li><strong>증빙이 핵심이에요:</strong> 필요경비도 적격증빙(세금계산서·계산서·카드전표·현금영수증)이 있어야 인정돼요. 사업용 계좌·카드로 분리해 두는 것이 가장 좋아요.</li>
+      <li><strong>노란우산·연금은 12월 31일까지:</strong> 해당 연도 안에 실제 납입된 금액만 공제에 들어가요. 한도가 남았다면 연말 전에 확인하세요.</li>
+      <li><strong>부가세 예정고지:</strong> 개인 일반과세자는 4월·10월에 직전 납부세액의 50%를 고지받고, 50만원 미만이면 고지되지 않아요. 고지받은 세액은 확정신고 때 빼 줍니다.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>프리랜서 종합소득세는 언제 신고하나요?</summary>
+        <p>사업소득이 있는 프리랜서·개인사업자는 다음 해 5월 1일부터 5월 31일까지 종합소득세를 신고·납부합니다. 기한이 주말·공휴일이면 다음 영업일로 연장돼요. 3.3% 원천징수된 세금은 이미 낸 세액으로 정산됩니다.</p>
+      </details>
+      <details>
+        <summary>노란우산공제와 연금저축은 얼마까지 공제되나요?</summary>
+        <p>노란우산공제는 사업소득금액에 따라 연 200만~600만원(4,000만원 이하 600만, 4,000~6,000만 500만, 6,000만~1억 400만, 1억 초과 200만)까지 소득공제됩니다. 연금저축·IRP는 합산 연 900만원까지 납입액의 12%(종합소득금액 4,500만원 이하 15%)를 세액공제받을 수 있어요. 2025년 납입분부터 적용된 한도입니다.</p>
+      </details>
+      <details>
+        <summary>부가세 신고는 언제 하나요?</summary>
+        <p>개인 일반과세자는 1기(1~6월)를 7월 25일, 2기(7~12월)를 다음 해 1월 25일까지 신고·납부해요. 4월·10월에는 직전 과세기간 납부세액의 절반이 예정고지되며, 50만원 미만이면 고지되지 않아요. 간이과세자는 다음 해 1월 25일까지 연 1회 신고하고, 연 매출 4,800만원 미만이면 납부는 면제됩니다(신고는 필요).</p>
+      </details>
+      <details>
+        <summary>부가세 매입세액이 공제되지 않는 경우는요?</summary>
+        <p>거래처 접대비(기업업무추진비), 비영업용 일반 승용차의 구입·임차·유지비(경차·화물차·9인승 이상 예외), 면세사업 관련 매입, 사업과 무관한 개인 지출, 세금계산서를 받지 않았거나 간이과세자에게 받은 영수증 등은 매입세액 공제를 받을 수 없어요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 계산기는 2026년 귀속 기준 세율·공제 한도를 바탕으로 단순화한 참고용 추정 도구이며, 실제 세액을 보장하지 않습니다. 세법·공제 한도·신고 기한은 매년 바뀔 수 있고, 개인의 소득 구성·업종·장부 방식에 따라 결과가 달라질 수 있으니 신고 전 홈택스 안내와 세무사 상담을 권해 드려요.<br>
+    참고: 국세청 종합소득세 기본세율표(소득세법 제55조), 조세특례제한법 제86조의3(노란우산공제), 소득세법 제59조의3(연금계좌 세액공제), 부가가치세법 제39조·제48조·제49조</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 라이프 도구</strong>
+        <span>TAX · FREELANCER · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./tax-calculator.html">연말정산 계산기</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_freelancer_tax_v1';
+  var CHECK_KEY = 'oroo_tax_check_v1';
+
+  var TYPES = {
+    general: { label: '개인 일반과세자' },
+    simple: { label: '간이과세자' },
+    freelance: { label: '프리랜서 · 3.3% 원천징수' }
+  };
+  var BRACKETS = [
+    { up: 14000000, rate: 0.06, ded: 0 },
+    { up: 50000000, rate: 0.15, ded: 1260000 },
+    { up: 88000000, rate: 0.24, ded: 5760000 },
+    { up: 150000000, rate: 0.35, ded: 15440000 },
+    { up: 300000000, rate: 0.38, ded: 19940000 },
+    { up: 500000000, rate: 0.40, ded: 25940000 },
+    { up: 1000000000, rate: 0.42, ded: 35940000 },
+    { up: Infinity, rate: 0.45, ded: 65940000 }
+  ];
+
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var state = Object.assign({
+    bizType: 'general', revenue: 40000000, expense: 12000000, persons: 1,
+    prepaid: 0, yellow: 3000000, pension: 3000000, vatSales: 30000000, vatPurchase: 8000000
+  }, saved);
+
+  $('#bizType').value = state.bizType;
+  ['revenue', 'expense', 'persons', 'prepaid', 'yellow', 'pension', 'vatSales', 'vatPurchase'].forEach(function (id) {
+    if (state[id] != null) $('#' + id).value = state[id];
+  });
+
+  function yellowLimit(bizIncome) {
+    if (bizIncome <= 40000000) return 6000000;
+    if (bizIncome <= 60000000) return 5000000;
+    if (bizIncome <= 100000000) return 4000000;
+    return 2000000;
+  }
+  function calcIncomeTax(taxBase) {
+    if (taxBase <= 0) return { tax: 0, rate: 0, ded: 0 };
+    for (var i = 0; i < BRACKETS.length; i++) {
+      if (taxBase <= BRACKETS[i].up) {
+        return { tax: Math.max(0, taxBase * BRACKETS[i].rate - BRACKETS[i].ded), rate: BRACKETS[i].rate, ded: BRACKETS[i].ded };
+      }
+    }
+    return { tax: 0, rate: 0, ded: 0 };
+  }
+  function fmtWon(n) { return A.num(Math.round(n)) + '원'; }
+
+  var lastShareSig = '';
+  var lastTips = [];
+  function calc() {
+    state.bizType = $('#bizType').value;
+    state.revenue = Math.max(0, parseFloat($('#revenue').value) || 0);
+    state.expense = Math.max(0, parseFloat($('#expense').value) || 0);
+    state.persons = Math.max(1, Math.min(10, parseInt($('#persons').value, 10) || 1));
+    state.prepaid = Math.max(0, parseFloat($('#prepaid').value) || 0);
+    state.yellow = Math.max(0, parseFloat($('#yellow').value) || 0);
+    state.pension = Math.max(0, parseFloat($('#pension').value) || 0);
+    state.vatSales = Math.max(0, parseFloat($('#vatSales').value) || 0);
+    state.vatPurchase = Math.max(0, parseFloat($('#vatPurchase').value) || 0);
+    A.storeSet(STORE_KEY, state);
+
+    var type = TYPES[state.bizType] || TYPES.general;
+    $('#typeTag').textContent = type.label;
+
+    var bizIncome = Math.max(0, state.revenue - Math.min(state.expense, state.revenue));
+    var personalDed = 1500000 * state.persons;
+    var yLimit = yellowLimit(bizIncome);
+    var yDed = Math.min(state.yellow, yLimit);
+    var incomeDed = personalDed + yDed;
+    var taxBase = Math.max(0, bizIncome - incomeDed);
+    var it = calcIncomeTax(taxBase);
+    var pensionBase = Math.min(state.pension, 9000000);
+    var pensionRate = bizIncome <= 45000000 ? 0.15 : 0.12;
+    var pensionCredit = Math.min(it.tax, pensionBase * pensionRate);
+    var incomeTax = Math.max(0, it.tax - pensionCredit);
+    var localTax = incomeTax * 0.10;
+    var totalTax = incomeTax + localTax;
+
+    var prepaid = state.bizType === 'freelance' ? state.revenue * 0.033 : state.prepaid;
+    var due = totalTax - prepaid;
+    var effectiveRate = bizIncome > 0 ? totalTax / bizIncome * 100 : 0;
+
+    /* VAT */
+    var vatOut = state.vatSales * 0.10;
+    var vatIn = state.vatPurchase * 0.10;
+    var vatDue = vatOut - vatIn;
+    var vatHtml = '';
+    if (state.bizType === 'general') {
+      vatHtml = '<div class="vat-row"><span>매출세액 (과세 매출 공급가액 × 10%)</span><b>' + fmtWon(vatOut) + '</b></div>' +
+        '<div class="vat-row"><span>매입세액 (공제 대상 매입 공급가액 × 10%)</span><b>− ' + fmtWon(vatIn) + '</b></div>' +
+        '<div class="vat-row total"><span>' + (vatDue >= 0 ? '예상 납부 부가세' : '예상 환급 부가세') + '</span><b>' + fmtWon(Math.abs(vatDue)) + '</b></div>' +
+        '<p class="hint" style="margin:6px 0 0">신용카드 매출 세액공제(1.3%, 연 1,000만원 한도), 전자신고 세액공제(5,000원), 예정고지 납부액은 반영하지 않았어요.</p>';
+      $('#vatModeNote').textContent = '일반과세자는 1기(7/25)·2기(다음 해 1/25) 신고해요. 접대비·일반 승용차 유지비 등은 매입세액 공제에서 빼야 해요.';
+    } else if (state.bizType === 'simple') {
+      vatHtml = '<div class="vat-row"><span>과세 유형</span><b>간이과세자</b></div>' +
+        '<div class="vat-row"><span>연 매출 기준</span><b>' + (state.revenue < 48000000 ? '4,800만원 미만 → 납부 면제 가능' : '4,800만원 이상 → 납부 대상') + '</b></div>' +
+        '<div class="vat-row"><span>부가세 계산</span><b>매출 × 업종별 부가가치율 × 10% − 매입 공제</b></div>' +
+        '<p class="hint" style="margin:6px 0 0">간이과세자는 업종별 부가가치율(소매·음식점 15%, 제조·농림어업 20%, 서비스 30% 등)이 달라 단순 공식 대신 홈택스 신고 도움 자료로 계산하세요. 다음 해 1월 25일까지 연 1회 신고해요.</p>';
+      $('#vatModeNote').textContent = '간이과세자는 연 1회(다음 해 1/25) 신고해요. 연 매출 4,800만원 미만이면 납부는 면제되지만 신고는 해야 해요.';
+    } else {
+      var wh = state.revenue * 0.033;
+      vatHtml = '<div class="vat-row"><span>3.3% 원천징수 (사업소득세 3% + 지방소득세 0.3%)</span><b>' + fmtWon(wh) + '</b></div>' +
+        '<div class="vat-row total"><span>종합소득세 신고 때 기납부 세액</span><b>' + fmtWon(wh) + '</b></div>' +
+        '<p class="hint" style="margin:6px 0 0">프리랜서 인적용역은 부가세 신고 대상 여부가 용역 종류·사업자 등록 형태에 따라 달라요. 원천징수된 3.3%는 종소세 신고 때 기납부 세액으로 정산돼요.</p>';
+      $('#vatModeNote').textContent = '프리랜서(3.3% 원천징수)는 연 매출의 3.3%가 자동으로 기납부 세액에 반영돼요(위 기납부 세액보다 우선 적용).';
+    }
+    $('#vatDetail').innerHTML = vatHtml;
+
+    /* 표시 */
+    $('#totalTax').textContent = A.num(Math.round(totalTax));
+    $('#bizIncome').innerHTML = A.num(Math.round(bizIncome)) + '<small>원</small>';
+    $('#incomeDed').innerHTML = A.num(Math.round(incomeDed)) + '<small>원</small>';
+    $('#taxBase').innerHTML = A.num(Math.round(taxBase)) + '<small>원</small>';
+    $('#calcTax').innerHTML = A.num(Math.round(it.tax)) + '<small>원</small>';
+    $('#pensionCredit').innerHTML = A.num(Math.round(pensionCredit)) + '<small>원</small>';
+    $('#effectiveRate').innerHTML = effectiveRate.toFixed(1) + '<small>%</small>';
+    $('#prepaidShow').innerHTML = A.num(Math.round(prepaid)) + '<small>원</small>';
+    $('#dueLabel').textContent = due >= 0 ? '추가 납부액' : '환급 예상액';
+    $('#dueAmount').innerHTML = A.num(Math.round(Math.abs(due))) + '<small>원</small>';
+    $('#dueCard').className = 'stat-card ' + (due > 0 ? 'is-warn' : 'is-good');
+
+    var msg = '연 매출 ' + fmtWon(state.revenue) + ' · 필요경비 ' + fmtWon(Math.min(state.expense, state.revenue)) + ' 기준 사업소득금액은 ' + fmtWon(bizIncome) + ', 예상 종합소득세(지방소득세 포함)는 ' + fmtWon(totalTax) + '이에요.';
+    $('#resultMsg').textContent = msg;
+
+    var warn = '';
+    if (state.expense > state.revenue) {
+      warn = '<div class="warn-box"><span aria-hidden="true">⚠️</span><span><b>필요경비가 매출보다 커요.</b> 계산에서는 필요경비를 매출까지만 반영했어요. 실제로는 결손금 이월공제 등 세무 처리 확인이 필요해요.</span></div>';
+    } else if (bizIncome > 0 && state.expense / state.revenue < 0.2) {
+      warn = '<div class="warn-box"><span aria-hidden="true">💡</span><span><b>필요경비 비율이 ' + (state.expense / state.revenue * 100).toFixed(0) + '%로 낮아요.</b> 사업용 증빙(카드·세금계산서)을 더 챙길 수 없는지 아래 체크리스트로 꼭 확인해 보세요.</span></div>';
+    } else if (totalTax === 0) {
+      warn = '<div class="ok-box"><span aria-hidden="true">🌿</span><span><b>예상 종합소득세가 0원이에요.</b> 과세표준이 소득공제 이하이거나 산출세액이 세액공제로 모두 줄었어요. 그래도 신고 의무는 확인하세요.</span></div>';
+    } else {
+      warn = '<div class="ok-box"><span aria-hidden="true">💡</span><span><b>실효세율은 사업소득금액의 ' + effectiveRate.toFixed(1) + '%예요.</b> 노란우산·연금계좌 한도가 남아 있다면 아래 절세 포인트를 확인해 보세요.</span></div>';
+    }
+    $('#warnArea').innerHTML = warn;
+
+    var bd = [
+      ['연 매출', fmtWon(state.revenue)],
+      ['− 필요경비', fmtWon(Math.min(state.expense, state.revenue))],
+      ['= 사업소득금액', fmtWon(bizIncome)],
+      ['− 인적공제 (' + state.persons + '명 × 150만원)', fmtWon(personalDed)],
+      ['− 노란우산공제 (한도 ' + A.num(yLimit) + '원)', fmtWon(yDed)],
+      ['= 과세표준', fmtWon(taxBase)],
+      ['× 세율 ' + (it.rate * 100).toFixed(0) + '% − 누진공제 ' + A.num(it.ded) + '원 = 산출세액', fmtWon(it.tax)],
+      ['− 연금계좌 세액공제 (' + (pensionRate * 100).toFixed(0) + '% × ' + A.num(pensionBase) + '원)', fmtWon(pensionCredit)],
+      ['= 소득세', fmtWon(incomeTax)],
+      ['+ 지방소득세 10%', fmtWon(localTax)]
+    ];
+    var bdHtml = bd.map(function (r) { return '<div class="bd-row"><span class="k">' + A.esc(r[0]) + '</span><span class="v">' + A.esc(r[1]) + '</span></div>'; }).join('');
+    bdHtml += '<div class="bd-row total"><span class="k">= 예상 종합소득세 합계 (지방소득세 포함)</span><span class="v">' + fmtWon(totalTax) + '</span></div>';
+    bdHtml += '<div class="bd-row"><span class="k">− 기납부 세액' + (state.bizType === 'freelance' ? ' (원천징수 3.3%)' : '') + '</span><span class="v">' + fmtWon(prepaid) + '</span></div>';
+    bdHtml += '<div class="bd-row total"><span class="k">= ' + (due >= 0 ? '추가 납부액' : '환급 예상액') + '</span><span class="v">' + fmtWon(Math.abs(due)) + '</span></div>';
+    $('#taxBreakdown').innerHTML = bdHtml;
+
+    /* 절세 포인트 */
+    var tips = [];
+    if (state.yellow < yLimit) {
+      tips.push({ ico: '🟡', text: '<b>노란우산공제 여유 한도 ' + fmtWon(yLimit - state.yellow) + '</b> — 한도까지 추가 납입하면 소득공제로 과세표준이 줄어요. (중도해지 시 세금 불이익 확인)' });
+    } else if (state.yellow > yLimit) {
+      tips.push({ ico: '🟡', text: '<b>노란우산공제 납입액이 한도(' + fmtWon(yLimit) + ')를 초과했어요.</b> 초과분은 소득공제되지 않아요.' });
+    } else if (state.yellow > 0) {
+      tips.push({ ico: '🟡', text: '<b>노란우산공제 한도를 모두 채웠어요.</b> 사업소득금액 구간이 바뀌면 한도가 달라지니 확인하세요.' });
+    }
+    if (pensionBase < 9000000) {
+      var extraCredit = (9000000 - pensionBase) * pensionRate;
+      tips.push({ ico: '🏦', text: '<b>연금계좌 한도 여유 ' + fmtWon(9000000 - pensionBase) + '</b> — 한도까지 납입하면 세액공제가 최대 ' + fmtWon(extraCredit) + ' 늘어나요. (연금저축 600만 + IRP 합산 900만원)' });
+    } else if (pensionBase > 0) {
+      tips.push({ ico: '🏦', text: '<b>연금계좌 세액공제 한도(900만원)를 모두 채웠어요.</b> 공제율은 ' + (pensionRate * 100).toFixed(0) + '%예요.' });
+    }
+    if (state.expense / Math.max(state.revenue, 1) < 0.3 && state.revenue > 0) {
+      tips.push({ ico: '🧾', text: '<b>필요경비 증빙을 더 챙겨 보세요.</b> 사업용 카드·세금계산서·통신비·구독료 영수증이 빠져 있지 않은지 체크리스트로 확인해 보세요.' });
+    }
+    if (state.revenue < 48000000 && state.bizType === 'simple') {
+      tips.push({ ico: '🛒', text: '<b>연 매출이 4,800만원 미만이에요.</b> 간이과세자는 부가세 납부가 면제될 수 있어요(신고는 필요).' });
+    }
+    if (state.bizType === 'freelance') {
+      tips.push({ ico: '💸', text: '<b>원천징수 3.3%(' + fmtWon(state.revenue * 0.033) + ')가 기납부 세액에 반영됐어요.</b> 예상 세액보다 많이 냈다면 5월 종소세 신고 때 환급받을 수 있어요.' });
+    }
+    if (!tips.length) tips.push({ ico: '✅', text: '<b>현재 입력값 기준으로 챙길 수 있는 절세 항목을 모두 반영했어요.</b> 다른 소득·특별세액공제(의료비·교육비·기부금)가 있다면 추가로 확인해 보세요.' });
+    lastTips = tips;
+    $('#tipList').innerHTML = tips.map(function (t) { return '<li><span class="tip-ico" aria-hidden="true">' + t.ico + '</span><span>' + t.text + '</span></li>'; }).join('');
+
+    var sig = Math.round(totalTax) + '|' + Math.round(bizIncome) + '|' + Math.round(prepaid) + '|' + state.bizType + '|' + Math.round(vatDue);
+    if (sig !== lastShareSig) {
+      lastShareSig = sig;
+      var shareText = '🧾 ' + type.label + ' 예상 종합소득세 ' + fmtWon(totalTax) + ' (사업소득금액 ' + fmtWon(bizIncome) + ' · 실효세율 ' + effectiveRate.toFixed(1) + '%)' + (state.bizType === 'general' ? ' · 예상 부가세 ' + fmtWon(Math.max(0, vatDue)) : '');
+      A.buildShareRow($('#shareRow'), { text: shareText, url: A.pageUrl() });
+    }
+  }
+
+  ['#revenue', '#expense', '#persons', '#prepaid', '#yellow', '#pension', '#vatSales', '#vatPurchase'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  $('#bizType').addEventListener('change', function () {
+    var v = this.value;
+    $('#vatInputs').style.display = v === 'general' ? '' : 'none';
+    $('#vatBox').style.display = v === 'freelance' ? '' : '';
+    calc();
+  });
+
+  /* ── 체크리스트 ─────────────────────────────────────────────────── */
+  var checkState = A.storeGet(CHECK_KEY, {}) || {};
+  A.$$('[data-tax-check]').forEach(function (cb) {
+    var id = cb.getAttribute('data-tax-check');
+    cb.checked = !!checkState[id];
+    cb.addEventListener('change', function () {
+      checkState[id] = cb.checked;
+      A.storeSet(CHECK_KEY, checkState);
+      updateCheck();
+    });
+  });
+  A.$$('[data-vat-check]').forEach(function (cb) {
+    var id = cb.getAttribute('data-vat-check');
+    cb.checked = !!checkState[id];
+    cb.addEventListener('change', function () {
+      checkState[id] = cb.checked;
+      A.storeSet(CHECK_KEY, checkState);
+      updateCheck();
+    });
+  });
+  function updateCheck() {
+    var t = A.$$('[data-tax-check]').filter(function (cb) { return cb.checked; }).length;
+    var v = A.$$('[data-vat-check]').filter(function (cb) { return cb.checked; }).length;
+    $('#taxProgTxt').textContent = t + ' / 16' + (t === 16 ? ' 🎉' : '');
+    $('#taxProgFill').style.width = (t / 16 * 100) + '%';
+    $('#taxProgFill').className = 'progress-fill' + (t / 16 < 0.4 ? ' is-low' : (t / 16 < 0.75 ? ' is-mid' : ''));
+    $('#vatProgTxt').textContent = v + ' / 10' + (v === 10 ? ' 🎉' : '');
+    $('#vatProgFill').style.width = (v / 10 * 100) + '%';
+    $('#vatProgFill').className = 'progress-fill is-mid';
+  }
+  updateCheck();
+
+  /* 초기 표시 */
+  $('#vatInputs').style.display = state.bizType === 'general' ? '' : 'none';
+  calc();
+})();
+</script>
+</body>
+</html>

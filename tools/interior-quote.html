@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF9F6">
+<title>도배·장판·타일 소요량 &amp; 인테리어 견적 계산기 — 평당 자재·시공비 | 오루 라이프 도구</title>
+<meta name="description" content="방 가로·세로·높이만 넣으면 도배 롤 수, 장판 필요 길이, 타일 장수·박스 수와 자재비·시공비·평당 견적을 바로 계산해 드려요. 이사·입주·셀프 인테리어 예산 잡기에 좋은 무료 견적 계산기.">
+<meta name="keywords" content="도배 견적 계산기, 장판 견적 계산기, 타일 소요량 계산기, 인테리어 견적 계산기, 도배 롤 계산, 장판 평수 계산, 타일 박스 계산, 평당 인테리어 비용, 원룸 도배 비용, 셀프 인테리어 자재량">
+<meta property="og:type" content="website">
+<meta property="og:title" content="도배·장판·타일 소요량 &amp; 인테리어 견적 계산기">
+<meta property="og:description" content="방 크기만 넣으면 도배 롤·장판 길이·타일 박스 수와 자재비·시공비 총 견적이 바로 나와요!">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/tools/interior-quote.html">
+<meta property="og:site_name" content="오루 라이프 도구">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="도배·장판·타일 소요량 &amp; 인테리어 견적 계산기">
+<meta name="twitter:description" content="도배 롤 수, 장판 필요 길이, 타일 박스 수와 총 견적을 무료로 계산해 보세요.">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/tools/interior-quote.html">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="./assets/tools.css">
+<link rel="stylesheet" href="./assets/seo-tools.css">
+<style>
+  .tab-note{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px}
+  .calc-steps{margin:12px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:8px}
+  .calc-steps li{display:flex; gap:10px; align-items:flex-start; padding:11px 13px; border-radius:14px; background:#FCFBF8; border:1px solid var(--line); font-size:13px; color:var(--ink-dim); line-height:1.6}
+  .calc-steps b{color:var(--ink); font-weight:700}
+  .step-no{flex:none; width:22px; height:22px; border-radius:50%; background:var(--coral-soft); color:var(--coral-deep); font:700 11px/22px var(--font-mono); text-align:center}
+  .inline-check{display:flex; align-items:center; gap:8px; min-height:50px; padding:0 14px; border-radius:14px; border:1px solid var(--line-2); background:#FCFBF8; font-size:13.5px; font-weight:600; color:var(--ink-dim); cursor:pointer}
+  .inline-check input{width:19px; height:19px; accent-color:var(--coral); margin:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "도배·장판·타일 소요량 & 인테리어 견적 계산기",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/tools/interior-quote.html",
+  "description": "방 가로·세로·높이와 자재 규격을 입력하면 도배 롤 수, 장판 필요 길이, 타일 장수·박스 수와 자재비·시공비·평당 견적을 계산하는 무료 도구.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "도배 롤은 한 롤에 몇 제곱미터인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "국내 도배지 규격은 광폭 1.06m × 15.6m(약 16.5㎡)가 가장 흔하고, 소폭은 0.53m × 15m(약 7.95㎡)입니다. 실제 소요량은 벽 면적에 로스율(보통 10% 내외)을 더한 뒤 롤 면적으로 나눠 올림 계산합니다. 재단 낭비·무늬 맞춤이 있는 실크·패턴 벽지는 로스율을 15% 안팎으로 잡는 것이 안전해요." }
+    },
+    {
+      "@type": "Question",
+      "name": "장판 필요 길이는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "장판 폭(1.8m·2.0m·2.2m 등)으로 방의 짧은 변을 덮는 데 필요한 줄 수를 구한 뒤, 줄 수 × 방의 긴 변 × (1+로스율)로 필요 길이를 계산합니다. 예를 들어 4m × 3m 방을 폭 1.8m 장판으로 시공하면 2줄이 필요해 4m × 2줄 = 8m가 기본이고, 로스를 더해 약 8.4m가 됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "타일은 몇 박스나 사야 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "시공 면적에 로스율(절단·예비분, 보통 10%)을 더한 면적을 1박스 면적으로 나눠 올림합니다. 300×300mm 타일은 보통 1박스 1.44㎡(16장), 300×600mm는 1.26㎡(7장), 600×600mm는 1.08㎡(3장)로 포장돼요. 브랜드·제품마다 다르므로 구매 전 박스 표시 면적을 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "평당 인테리어 비용은 얼마 정도인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "지역·자재·시공사에 따라 차이가 큽니다. 이 계산기의 기본값(합지 도배 자재 2만 원/롤·시공 2.2만 원/평, 장판 자재 2.6만 원/m·시공 0.9만 원/평, 타일 자재 2만 원/박스·시공 3.8만 원/평)은 참고용 평균치예요. 실제 견적서를 받으면 자재·시공비를 그대로 넣어 우리 집 기준으로 계산해 보세요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calcPanel">계산기로 건너뛰기</a>
+
+<header class="tool-top">
+  <div class="tool-top-in">
+    <a class="back-link" href="./index.html">← 도구 모음</a>
+    <a class="brand-link" href="../index.html" aria-label="오루 라이프 도구 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span><span class="brand-name" data-site-name>오루 라이프 도구</span> <span class="brand-sub">HOME · INTERIOR</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <p class="kicker">INTERIOR ESTIMATE · WALLPAPER · FLOOR · TILE</p>
+    <h1>도배·장판·타일 소요량<br><span class="hl">인테리어 견적 계산기</span></h1>
+    <p class="lead">이사·입주·셀프 인테리어 전에 꼭 필요한 <strong>도배 롤 수</strong>, <strong>장판 필요 길이</strong>, <strong>타일 장수·박스 수</strong>를 방 크기만으로 계산해 드려요. 자재비와 시공비를 더해 <strong>총 견적과 평당 단가</strong>까지 한눈에 확인하세요.</p>
+    <ul class="chips">
+      <li>🧱 도배 · 장판 · 타일 3종</li>
+      <li>📐 로스율 반영 소요량</li>
+      <li>💰 자재비 + 시공비 견적</li>
+      <li>🔒 기기 안에서만 계산</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="calcPanel" aria-labelledby="calcTitle">
+    <div class="panel-head">
+      <h2 id="calcTitle">시공할 공간 입력</h2>
+      <span class="panel-tag">자동 계산</span>
+    </div>
+
+    <div class="seg-row" role="group" aria-label="시공 종류 선택">
+      <button class="seg-btn" type="button" data-tab="wall" aria-pressed="true">🎨 도배</button>
+      <button class="seg-btn" type="button" data-tab="floor" aria-pressed="false">🪵 장판</button>
+      <button class="seg-btn" type="button" data-tab="tile" aria-pressed="false">🧱 타일</button>
+    </div>
+
+    <!-- ── 도배 입력 ── -->
+    <div class="tab-block" data-panel="wall">
+      <div class="field-row3">
+        <div class="field">
+          <label class="field-label" for="wW">방 가로 <small>m</small></label>
+          <div class="input-unit"><input id="wW" type="number" inputmode="decimal" min="0.5" max="30" step="0.1" value="4"><span class="unit">m</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="wD">방 세로 <small>m</small></label>
+          <div class="input-unit"><input id="wD" type="number" inputmode="decimal" min="0.5" max="30" step="0.1" value="3"><span class="unit">m</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="wH">천장 높이 <small>m</small></label>
+          <div class="input-unit"><input id="wH" type="number" inputmode="decimal" min="1.8" max="6" step="0.1" value="2.4"><span class="unit">m</span></div>
+        </div>
+      </div>
+      <div class="input-row2">
+        <div class="field">
+          <label class="field-label" for="wOpen">문·창문 제외 면적 <small>㎡</small></label>
+          <div class="input-unit"><input id="wOpen" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="4"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label">천장 도배 포함</label>
+          <label class="inline-check"><input id="wCeil" type="checkbox"> 천장 면적(가로×세로)도 계산에 넣기</label>
+        </div>
+      </div>
+      <div class="input-row2">
+        <div class="field">
+          <label class="field-label" for="wType">벽지 종류 · 규격</label>
+          <select id="wType">
+            <option value="wide_paper" selected>광폭 합지 · 1.06m×15.6m (16.5㎡/롤)</option>
+            <option value="wide_silk">광폭 실크 · 1.06m×15.6m (16.5㎡/롤)</option>
+            <option value="narrow_paper">소폭 합지 · 0.53m×15m (7.95㎡/롤)</option>
+            <option value="narrow_silk">소폭 실크 · 0.53m×15m (7.95㎡/롤)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="wLoss">로스율 <small>재단·무늬 맞춤 여유</small></label>
+          <select id="wLoss">
+            <option value="5">5% · 단색·무늬 없음</option>
+            <option value="10" selected>10% · 일반적</option>
+            <option value="15">15% · 패턴·실크</option>
+            <option value="20">20% · 큰 무늬·복잡한 구조</option>
+          </select>
+        </div>
+      </div>
+      <div class="input-row2">
+        <div class="field">
+          <label class="field-label" for="wMat">벽지 자재 단가 <small>원/롤</small></label>
+          <div class="input-unit"><input id="wMat" type="number" inputmode="numeric" min="0" max="500000" step="1000" value="20000"><span class="unit">원/롤</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="wLabor">도배 시공비 <small>원/평</small></label>
+          <div class="input-unit"><input id="wLabor" type="number" inputmode="numeric" min="0" max="200000" step="1000" value="22000"><span class="unit">원/평</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 장판 입력 ── -->
+    <div class="tab-block" data-panel="floor" hidden>
+      <div class="field-row3">
+        <div class="field">
+          <label class="field-label" for="fW">방 가로 <small>m</small></label>
+          <div class="input-unit"><input id="fW" type="number" inputmode="decimal" min="0.5" max="30" step="0.1" value="4"><span class="unit">m</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="fD">방 세로 <small>m</small></label>
+          <div class="input-unit"><input id="fD" type="number" inputmode="decimal" min="0.5" max="30" step="0.1" value="3"><span class="unit">m</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="fWidth">장판 폭 <small>m</small></label>
+          <select id="fWidth">
+            <option value="1.8" selected>1.8m (일반)</option>
+            <option value="2.0">2.0m (넓은 폭)</option>
+            <option value="2.2">2.2m (광폭)</option>
+          </select>
+        </div>
+      </div>
+      <div class="input-row2">
+        <div class="field">
+          <label class="field-label" for="fLoss">로스율 <small>재단 여유</small></label>
+          <select id="fLoss">
+            <option value="5" selected>5% · 일반적</option>
+            <option value="8">8% · 무늬·대각선</option>
+            <option value="10">10% · 복잡한 구조</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="fMat">장판 자재 단가 <small>원/m</small></label>
+          <div class="input-unit"><input id="fMat" type="number" inputmode="numeric" min="0" max="500000" step="1000" value="26000"><span class="unit">원/m</span></div>
+        </div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="fLabor">장판 시공비 <small>원/평</small></label>
+        <div class="input-unit"><input id="fLabor" type="number" inputmode="numeric" min="0" max="200000" step="1000" value="9000"><span class="unit">원/평</span></div>
+      </div>
+    </div>
+
+    <!-- ── 타일 입력 ── -->
+    <div class="tab-block" data-panel="tile" hidden>
+      <div class="input-row2">
+        <div class="field">
+          <label class="field-label" for="tW">시공 면적 가로 <small>m</small></label>
+          <div class="input-unit"><input id="tW" type="number" inputmode="decimal" min="0.1" max="50" step="0.1" value="3"><span class="unit">m</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="tH">시공 면적 세로·높이 <small>m</small></label>
+          <div class="input-unit"><input id="tH" type="number" inputmode="decimal" min="0.1" max="50" step="0.1" value="2.7"><span class="unit">m</span></div>
+        </div>
+      </div>
+      <div class="input-row2">
+        <div class="field">
+          <label class="field-label" for="tSpec">타일 규격</label>
+          <select id="tSpec">
+            <option value="100x100">100×100mm · 100장/박스</option>
+            <option value="200x100">200×100mm · 50장/박스</option>
+            <option value="300x300" selected>300×300mm · 16장/박스</option>
+            <option value="300x600">300×600mm · 7장/박스</option>
+            <option value="400x400">400×400mm · 11장/박스</option>
+            <option value="600x600">600×600mm · 3장/박스</option>
+            <option value="custom">직접 입력</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="tLoss">로스율 <small>절단·예비분</small></label>
+          <select id="tLoss">
+            <option value="5">5% · 단순 바닥</option>
+            <option value="10" selected>10% · 일반적</option>
+            <option value="15">15% · 벽면·복잡한 절단</option>
+          </select>
+        </div>
+      </div>
+      <div class="input-row2">
+        <div class="field">
+          <label class="field-label" for="tBoxArea">1박스 면적 <small>㎡</small></label>
+          <div class="input-unit"><input id="tBoxArea" type="number" inputmode="decimal" min="0.01" max="20" step="0.01" value="1.44"><span class="unit">㎡</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="tBoxPrice">타일 자재 단가 <small>원/박스</small></label>
+          <div class="input-unit"><input id="tBoxPrice" type="number" inputmode="numeric" min="0" max="500000" step="1000" value="20000"><span class="unit">원/박스</span></div>
+        </div>
+      </div>
+      <div class="input-row2">
+        <div class="field">
+          <label class="field-label" for="tLabor">타일 시공비 <small>원/평</small></label>
+          <div class="input-unit"><input id="tLabor" type="number" inputmode="numeric" min="0" max="300000" step="1000" value="38000"><span class="unit">원/평</span></div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="tAcc">부자재비율 <small>접착제·줄눈 등</small></label>
+          <div class="input-unit"><input id="tAcc" type="number" inputmode="decimal" min="0" max="50" step="1" value="12"><span class="unit">%</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="hint" style="text-align:center; margin-top:10px">입력하는 즉시 결과가 자동 계산되며, 값은 이 브라우저에만 저장돼요.</p>
+  </section>
+
+  <!-- ── 결과 ──────────────────────────────────────────────────────────── -->
+  <section class="panel result-panel" id="result" aria-live="polite" aria-labelledby="resultLabel">
+    <div class="result-top">
+      <span class="result-badge" id="resultLabel">예상 총 견적</span>
+      <span class="result-badge" id="typeTag" style="background:var(--sand);border-color:var(--line);color:var(--ink-dim)">도배</span>
+    </div>
+
+    <!-- 도배 결과 -->
+    <div class="tab-block" data-result="wall">
+      <div class="result-amount"><span id="wTotal">0</span><small>원</small></div>
+      <p class="result-sub" id="wMsg"></p>
+      <div class="stat-grid">
+        <div class="stat-card"><span class="k">도배 면적</span><span class="v" id="wArea">0<small>㎡</small></span></div>
+        <div class="stat-card"><span class="k">평수</span><span class="v" id="wPyung">0<small>평</small></span></div>
+        <div class="stat-card"><span class="k">필요 벽지</span><span class="v" id="wRolls">0<small>롤</small></span></div>
+        <div class="stat-card"><span class="k">평당 견적</span><span class="v" id="wPerPyung">0<small>원</small></span></div>
+      </div>
+      <div class="breakdown" id="wBreakdown"></div>
+      <p class="result-sub" style="margin:14px 0 0; font-weight:700; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+      <div class="share-row" id="wShare"></div>
+    </div>
+
+    <!-- 장판 결과 -->
+    <div class="tab-block" data-result="floor" hidden>
+      <div class="result-amount"><span id="fTotal">0</span><small>원</small></div>
+      <p class="result-sub" id="fMsg"></p>
+      <div class="stat-grid">
+        <div class="stat-card"><span class="k">바닥 면적</span><span class="v" id="fArea">0<small>㎡</small></span></div>
+        <div class="stat-card"><span class="k">평수</span><span class="v" id="fPyung">0<small>평</small></span></div>
+        <div class="stat-card"><span class="k">필요 장판 길이</span><span class="v" id="fLength">0<small>m</small></span></div>
+        <div class="stat-card"><span class="k">평당 견적</span><span class="v" id="fPerPyung">0<small>원</small></span></div>
+      </div>
+      <div class="breakdown" id="fBreakdown"></div>
+      <p class="result-sub" style="margin:14px 0 0; font-weight:700; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+      <div class="share-row" id="fShare"></div>
+    </div>
+
+    <!-- 타일 결과 -->
+    <div class="tab-block" data-result="tile" hidden>
+      <div class="result-amount"><span id="tTotal">0</span><small>원</small></div>
+      <p class="result-sub" id="tMsg"></p>
+      <div class="stat-grid">
+        <div class="stat-card"><span class="k">시공 면적</span><span class="v" id="tArea">0<small>㎡</small></span></div>
+        <div class="stat-card"><span class="k">평수</span><span class="v" id="tPyung">0<small>평</small></span></div>
+        <div class="stat-card"><span class="k">필요 타일</span><span class="v" id="tBoxes">0<small>박스</small></span></div>
+        <div class="stat-card"><span class="k">평당 견적</span><span class="v" id="tPerPyung">0<small>원</small></span></div>
+      </div>
+      <div class="breakdown" id="tBreakdown"></div>
+      <p class="result-sub" style="margin:14px 0 0; font-weight:700; color:var(--ink)">결과가 나왔다면 친구에게 공유해 보세요 👇</p>
+      <div class="share-row" id="tShare"></div>
+    </div>
+  </section>
+
+  <!-- ── 현장 체크리스트 ──────────────────────────────────────────────── -->
+  <section class="panel" aria-labelledby="checkTitle">
+    <div class="panel-head">
+      <h2 id="checkTitle">인테리어 견적 전 체크리스트</h2>
+      <span class="panel-tag">AUTO SAVE</span>
+    </div>
+    <p class="hint" style="margin-top:0">견적서를 받기 전에 확인하면 추가요금·재시공을 줄일 수 있어요. 체크한 내용은 이 기기에 저장돼요.</p>
+    <ul class="check-list">
+      <li><label class="check-row"><input type="checkbox" data-int-check="i1"><span class="check-text">줄자로 직접 가로·세로·천장 높이를 재서 입력했어요 (출입문·창문 크기 포함)</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-int-check="i2"><span class="check-text">기존 벽지·장판·타일 철거 비용이 견적에 포함인지 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-int-check="i3"><span class="check-text">집 상태(곰팡이·누수·벽 균열)에 따른 보수·방수 비용을 따로 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-int-check="i4"><span class="check-text">가구·붙박이장·문틀 이동 또는 해체 비용을 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-int-check="i5"><span class="check-text">자재·시공비·부자재·폐기물 처리비가 모두 견적서에 적혀 있는지 확인했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-int-check="i6"><span class="check-text">로스율·추가분(여분 자재) 환불·반품 조건을 미리 물어봤어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-int-check="i7"><span class="check-text">시공 일정·기간과 자재 입고일을 서면으로 약속했어요</span></label></li>
+      <li><label class="check-row"><input type="checkbox" data-int-check="i8"><span class="check-text">계약금·잔금 지급 비율과 하자 보수 기간을 확인했어요</span></label></li>
+    </ul>
+    <p class="hint" id="checkCount" style="margin-top:10px; text-align:right">0 / 8 확인</p>
+  </section>
+
+  <!-- ── 추천템 슬롯 ────────────────────────────────────────────────────── -->
+  <section class="panel reco-section" aria-labelledby="recoTitle">
+    <div class="panel-head">
+      <h2 id="recoTitle">셀프 인테리어에 필요한 것</h2>
+      <span class="panel-tag">추천 슬롯</span>
+    </div>
+    <p class="hint" style="margin-top:0">지금은 스마트스토어로 연결되고, <code>config.js</code>의 <code>coupang.items</code>에 쿠팡 파트너스 링크를 넣으면 자동으로 교체돼요.</p>
+    <div class="reco-grid">
+      <a class="reco-card" data-reco-key="int_tool" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>줄자 · 수평계 · 인테리어 공구</strong>
+        <span class="reco-desc">실측과 셀프 시공에 필요한 기본 공구 세트</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="int_tape" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>마스킹 테이프 · 헤라 · 풀</strong>
+        <span class="reco-desc">도배·타일 시공에 쓰는 소모품 모음</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="int_light" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>LED 조명 · 간접등</strong>
+        <span class="reco-desc">인테리어 분위기를 바꾸는 조명 아이템</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+      <a class="reco-card" data-reco-key="int_curtain" href="https://smartstore.naver.com/senmeta" target="_blank" rel="noopener noreferrer">
+        <span class="reco-badge">SMARTSTORE</span>
+        <strong>커튼 · 블라인드 · 시트지</strong>
+        <span class="reco-desc">큰 비용 없이 분위기를 바꾸는 포인트 아이템</span>
+        <span class="reco-cta">스토어에서 보기 →</span>
+      </a>
+    </div>
+    <div data-coupang-slot="interior" data-coupang-title="셀프 인테리어 추천템" data-coupang-subtitle="공구·소모품·조명 모아보기"></div>
+    <p class="reco-note">※ 가격·재고는 판매처 기준이며, 위 링크는 제휴 링크가 될 수 있습니다.</p>
+  </section>
+
+  <section class="shop-promo" data-shop-promo data-shop-title="집꾸미기 꿀팁 · 생활 아이템 · 디지털 상품" aria-label="오루의 다른 채널"></section>
+
+  <div class="ad-slot" aria-label="하단 광고 영역">
+    <div class="ad-box" data-ad-box="bottom" data-ad-key="bottomSlot">
+      <span class="ad-chip">AD</span>
+      <div class="ad-note">
+        <strong>하단 배너 광고 자리</strong>
+        <span><code>config.js</code>의 <code>adsense.client</code>와 <code>adsense.bottomSlot</code>을 넣으면 여기에 광고가 표시돼요</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 안내 · FAQ ────────────────────────────────────────────────────── -->
+  <section class="panel info-panel" aria-labelledby="guideTitle">
+    <h2 id="guideTitle">소요량·견적, 이렇게 계산했어요</h2>
+    <ul class="calc-steps">
+      <li><span class="step-no">1</span><span><b>도배</b> — 둘레(가로+세로)×2 × 천장 높이 − 문·창문 면적(+천장 포함 시 가로×세로)으로 벽 면적을 구하고, 로스율을 더한 뒤 벽지 1롤 면적으로 나눠 올림합니다.</span></li>
+      <li><span class="step-no">2</span><span><b>장판</b> — 방의 짧은 변 ÷ 장판 폭 → 필요한 줄 수(올림)를 구한 뒤, 줄 수 × 긴 변 × (1+로스율)로 필요 길이를 계산합니다. 예: 4m×3m 방, 폭 1.8m → 2줄 × 4m = 8m(+로스).</span></li>
+      <li><span class="step-no">3</span><span><b>타일</b> — 시공 면적 × (1+로스율) ÷ 1박스 면적으로 필요 박스 수를 올림 계산합니다. 부자재비(접착제·줄눈·실리콘)는 자재비의 일정 비율로 추정합니다.</span></li>
+      <li><span class="step-no">4</span><span><b>견적</b> — 자재비 + 시공비(평수 × 평당 단가) + 부자재비를 더해 총 견적과 평당 견적을 계산합니다. 1평 = 3.3058㎡예요.</span></li>
+    </ul>
+    <div class="breakdown" style="margin-top:14px">
+      <div class="bd-row"><span class="k">도배 기본값 (참고)</span><span class="v">광폭 합지 2만 원/롤 · 시공 2.2만 원/평</span></div>
+      <div class="bd-row"><span class="k">장판 기본값 (참고)</span><span class="v">2.6만 원/m · 시공 0.9만 원/평</span></div>
+      <div class="bd-row"><span class="k">타일 기본값 (참고)</span><span class="v">300×300 2만 원/박스 · 시공 3.8만 원/평 · 부자재 12%</span></div>
+      <div class="bd-row total"><span class="k">1평</span><span class="v">3.3058㎡</span></div>
+    </div>
+    <ul style="margin-top:12px">
+      <li><strong>철거·폐기물 처리비는 별도예요:</strong> 기존 벽지·장판·타일 철거, 폐기물 처리, 가구 이동 비용은 견적서에서 따로 청구되는 경우가 많아요.</li>
+      <li><strong>실측이 가장 정확해요:</strong> 문·창문·붙박이장·기둥은 면적에서 빼거나 더해 실제와 맞춰 보세요. 로스율은 자재 종류와 무늬에 맞게 조정하세요.</li>
+      <li><strong>자재 여분은 반품 조건 확인:</strong> 타일·장판은 1박스·1롤 단위로 사야 하므로 남는 자재의 반품·환불 조건을 미리 확인하는 것이 좋아요.</li>
+      <li><strong>이사·입주 전이라면:</strong> 자취·원룸 계약 체크리스트와 함께 보면 예산 계획이 쉬워요.</li>
+    </ul>
+
+    <h2 style="margin-top:22px">자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>도배 롤은 한 롤에 몇 제곱미터인가요?</summary>
+        <p>국내 도배지 규격은 광폭 1.06m × 15.6m(약 16.5㎡)가 가장 흔하고, 소폭은 0.53m × 15m(약 7.95㎡)입니다. 실제 소요량은 벽 면적에 로스율(보통 10% 내외)을 더한 뒤 롤 면적으로 나눠 올림 계산합니다. 재단 낭비·무늬 맞춤이 있는 실크·패턴 벽지는 로스율을 15% 안팎으로 잡는 것이 안전해요.</p>
+      </details>
+      <details>
+        <summary>장판 필요 길이는 어떻게 계산하나요?</summary>
+        <p>장판 폭(1.8m·2.0m·2.2m 등)으로 방의 짧은 변을 덮는 데 필요한 줄 수를 구한 뒤, 줄 수 × 방의 긴 변 × (1+로스율)로 필요 길이를 계산합니다. 예를 들어 4m × 3m 방을 폭 1.8m 장판으로 시공하면 2줄이 필요해 4m × 2줄 = 8m가 기본이고, 로스를 더해 약 8.4m가 됩니다.</p>
+      </details>
+      <details>
+        <summary>타일은 몇 박스나 사야 하나요?</summary>
+        <p>시공 면적에 로스율(절단·예비분, 보통 10%)을 더한 면적을 1박스 면적으로 나눠 올림합니다. 300×300mm 타일은 보통 1박스 1.44㎡(16장), 300×600mm는 1.26㎡(7장), 600×600mm는 1.08㎡(3장)로 포장돼요. 브랜드·제품마다 다르므로 구매 전 박스 표시 면적을 확인하세요.</p>
+      </details>
+      <details>
+        <summary>평당 인테리어 비용은 얼마 정도인가요?</summary>
+        <p>지역·자재·시공사에 따라 차이가 큽니다. 이 계산기의 기본값(합지 도배 자재 2만 원/롤·시공 2.2만 원/평, 장판 자재 2.6만 원/m·시공 0.9만 원/평, 타일 자재 2만 원/박스·시공 3.8만 원/평)은 참고용 평균치예요. 실제 견적서를 받으면 자재·시공비를 그대로 넣어 우리 집 기준으로 계산해 보세요.</p>
+      </details>
+    </div>
+
+    <p class="disclaimer">※ 이 계산기는 입력한 치수와 참고 단가로 계산한 예상 견적이며, 실제 자재비·시공비를 보장하지 않습니다. 지역·시공사·자재 브랜드·주택 상태(철거·보수·누수)에 따라 견적은 크게 달라질 수 있으니 최소 2곳 이상 실측 견적을 비교해 보세요.<br>
+    참고: 국내 도배지·장판·타일 표준 규격 및 일반 시공 단가(2026년 참고값)</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <div>
+        <strong data-site-name>오루 라이프 도구</strong>
+        <span>HOME INTERIOR · FREE · © 2026</span>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="하단 링크">
+      <a href="../index.html">홈</a>
+      <a href="./index.html">도구 모음</a>
+      <a href="./studio-checklist.html">자취 체크리스트</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-note">이 계산기는 참고용 정보 제공 도구입니다. 광고·제휴 링크에는 사업자 고지가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="./assets/tools.js"></script>
+<script src="./assets/seo-tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Arcade;
+  var $ = A.$;
+  var STORE_KEY = 'oroo_interior_quote_v1';
+  var CHECK_KEY = 'oroo_interior_check_v1';
+
+  var WALL_TYPES = {
+    wide_paper: { label: '광폭 합지', area: 16.54, price: 20000 },
+    wide_silk: { label: '광폭 실크', area: 16.54, price: 32000 },
+    narrow_paper: { label: '소폭 합지', area: 7.95, price: 12000 },
+    narrow_silk: { label: '소폭 실크', area: 7.95, price: 18000 }
+  };
+  var TILE_SPECS = {
+    '100x100': { area: 1.0, price: 15000 },
+    '200x100': { area: 1.0, price: 16000 },
+    '300x300': { area: 1.44, price: 20000 },
+    '300x600': { area: 1.26, price: 26000 },
+    '400x400': { area: 1.76, price: 27000 },
+    '600x600': { area: 1.08, price: 30000 }
+  };
+
+  var saved = A.storeGet(STORE_KEY, null) || {};
+  var state = Object.assign({ tab: 'wall' }, saved);
+
+  function getNum(id, def) { var v = parseFloat($(id).value); return isFinite(v) ? v : def; }
+  function setVal(id, v) { var el = $(id); if (el && v != null) el.value = v; }
+
+  /* 저장값 복원 */
+  ['wW', 'wD', 'wH', 'wOpen', 'wType', 'wLoss', 'wMat', 'wLabor',
+   'fW', 'fD', 'fWidth', 'fLoss', 'fMat', 'fLabor',
+   'tW', 'tH', 'tSpec', 'tLoss', 'tBoxArea', 'tBoxPrice', 'tLabor', 'tAcc'].forEach(function (id) {
+    if (state[id] != null && $(id)) $(id).value = state[id];
+  });
+  if (state.wCeil != null) $('#wCeil').checked = !!state.wCeil;
+
+  var tab = state.tab || 'wall';
+  function applyTab() {
+    A.$$('[data-tab]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-tab') === tab ? 'true' : 'false'); });
+    A.$$('[data-panel]').forEach(function (el) { el.hidden = el.getAttribute('data-panel') !== tab; });
+    A.$$('[data-result]').forEach(function (el) { el.hidden = el.getAttribute('data-result') !== tab; });
+    var labels = { wall: '도배', floor: '장판', tile: '타일' };
+    $('#typeTag').textContent = labels[tab];
+  }
+  A.$$('[data-tab]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      tab = b.getAttribute('data-tab');
+      applyTab(); calc();
+    });
+  });
+
+  function saveState() {
+    state.tab = tab;
+    state.wW = $('#wW').value; state.wD = $('#wD').value; state.wH = $('#wH').value; state.wOpen = $('#wOpen').value;
+    state.wType = $('#wType').value; state.wLoss = $('#wLoss').value; state.wMat = $('#wMat').value; state.wLabor = $('#wLabor').value;
+    state.wCeil = $('#wCeil').checked;
+    state.fW = $('#fW').value; state.fD = $('#fD').value; state.fWidth = $('#fWidth').value; state.fLoss = $('#fLoss').value;
+    state.fMat = $('#fMat').value; state.fLabor = $('#fLabor').value;
+    state.tW = $('#tW').value; state.tH = $('#tH').value; state.tSpec = $('#tSpec').value; state.tLoss = $('#tLoss').value;
+    state.tBoxArea = $('#tBoxArea').value; state.tBoxPrice = $('#tBoxPrice').value; state.tLabor = $('#tLabor').value; state.tAcc = $('#tAcc').value;
+    A.storeSet(STORE_KEY, state);
+  }
+
+  var shareCache = {};
+  function setShare(name, text) {
+    if (shareCache[name] === text) return;
+    shareCache[name] = text;
+    A.buildShareRow($('#' + name), { text: text, url: A.pageUrl() });
+  }
+
+  /* ── 도배 ─────────────────────────────────────────────────────────── */
+  function calcWall() {
+    var w = Math.max(0.1, getNum('#wW', 4)), d = Math.max(0.1, getNum('#wD', 3)), h = Math.max(1, getNum('#wH', 2.4));
+    var open = Math.max(0, getNum('#wOpen', 0));
+    var loss = getNum('#wLoss', 10) / 100;
+    var mat = Math.max(0, getNum('#wMat', 20000));
+    var laborRate = Math.max(0, getNum('#wLabor', 22000));
+    var type = WALL_TYPES[$('#wType').value] || WALL_TYPES.wide_paper;
+    var perimeter = 2 * (w + d);
+    var wallArea = Math.max(0, perimeter * h - open);
+    var ceilArea = $('#wCeil').checked ? w * d : 0;
+    var area = wallArea + ceilArea;
+    var areaWithLoss = area * (1 + loss);
+    var rolls = area > 0 ? Math.ceil(areaWithLoss / type.area) : 0;
+    var pyung = area / 3.3058;
+    var matCost = rolls * mat;
+    var laborCost = pyung * laborRate;
+    var total = matCost + laborCost;
+
+    $('#wTotal').textContent = A.num(Math.round(total));
+    $('#wArea').innerHTML = area.toFixed(1) + '<small>㎡</small>';
+    $('#wPyung').innerHTML = pyung.toFixed(1) + '<small>평</small>';
+    $('#wRolls').innerHTML = rolls + '<small>롤</small>';
+    $('#wPerPyung').innerHTML = pyung > 0 ? A.num(Math.round(total / pyung)) + '<small>원</small>' : '–';
+    $('#wMsg').textContent = type.label + ' 기준 ' + rolls + '롤이 필요해요. 자재비 ' + A.num(Math.round(matCost)) + '원 + 시공비 ' + A.num(Math.round(laborCost)) + '원이에요.';
+
+    var rows = [
+      ['벽 면적', perimeter.toFixed(1) + 'm 둘레 × ' + h + 'm − 제외 ' + open + '㎡ = ' + wallArea.toFixed(1) + '㎡'],
+      ['천장 포함', ceilArea > 0 ? '+ ' + ceilArea.toFixed(1) + '㎡' : '미포함'],
+      ['로스 반영 면적', area.toFixed(1) + '㎡ × ' + (1 + loss).toFixed(2) + ' = ' + areaWithLoss.toFixed(1) + '㎡'],
+      ['필요 벽지', type.label + ' ' + type.area + '㎡/롤 → ' + rolls + '롤'],
+      ['자재비', rolls + '롤 × ' + A.num(mat) + '원 = ' + A.num(Math.round(matCost)) + '원'],
+      ['시공비', pyung.toFixed(1) + '평 × ' + A.num(laborRate) + '원 = ' + A.num(Math.round(laborCost)) + '원']
+    ];
+    var html = rows.map(function (r) { return '<div class="bd-row"><span class="k">' + r[0] + '</span><span class="v">' + A.esc(r[1]) + '</span></div>'; }).join('');
+    html += '<div class="bd-row total"><span class="k">총 견적 (평당 ' + (pyung > 0 ? A.num(Math.round(total / pyung)) : 0) + '원)</span><span class="v">' + A.num(Math.round(total)) + '원</span></div>';
+    $('#wBreakdown').innerHTML = html;
+    setShare('wShare', '🎨 도배 견적: ' + area.toFixed(1) + '㎡(' + pyung.toFixed(1) + '평) · ' + type.label + ' ' + rolls + '롤 · 총 ' + A.num(Math.round(total)) + '원 (평당 ' + (pyung > 0 ? A.num(Math.round(total / pyung)) : 0) + '원)');
+  }
+
+  /* ── 장판 ─────────────────────────────────────────────────────────── */
+  function calcFloor() {
+    var w = Math.max(0.1, getNum('#fW', 4)), d = Math.max(0.1, getNum('#fD', 3));
+    var width = Math.max(0.5, getNum('#fWidth', 1.8));
+    var loss = getNum('#fLoss', 5) / 100;
+    var mat = Math.max(0, getNum('#fMat', 26000));
+    var laborRate = Math.max(0, getNum('#fLabor', 9000));
+    var longSide = Math.max(w, d), shortSide = Math.min(w, d);
+    var strips = Math.max(1, Math.ceil(shortSide / width));
+    var length = strips * longSide * (1 + loss);
+    var area = w * d;
+    var pyung = area / 3.3058;
+    var matCost = length * mat;
+    var laborCost = pyung * laborRate;
+    var total = matCost + laborCost;
+
+    $('#fTotal').textContent = A.num(Math.round(total));
+    $('#fArea').innerHTML = area.toFixed(1) + '<small>㎡</small>';
+    $('#fPyung').innerHTML = pyung.toFixed(1) + '<small>평</small>';
+    $('#fLength').innerHTML = length.toFixed(1) + '<small>m</small>';
+    $('#fPerPyung').innerHTML = pyung > 0 ? A.num(Math.round(total / pyung)) + '<small>원</small>' : '–';
+    $('#fMsg').textContent = '폭 ' + width + 'm 장판 ' + strips + '줄 · ' + length.toFixed(1) + 'm가 필요해요. 자재비 ' + A.num(Math.round(matCost)) + '원 + 시공비 ' + A.num(Math.round(laborCost)) + '원이에요.';
+
+    var rows = [
+      ['바닥 면적', w + 'm × ' + d + 'm = ' + area.toFixed(2) + '㎡ (' + pyung.toFixed(1) + '평)'],
+      ['장판 줄 수', '짧은 변 ' + shortSide + 'm ÷ 폭 ' + width + 'm → ' + strips + '줄'],
+      ['기본 필요 길이', strips + '줄 × 긴 변 ' + longSide + 'm = ' + (strips * longSide).toFixed(1) + 'm'],
+      ['로스 반영 길이', (strips * longSide).toFixed(1) + 'm × ' + (1 + loss).toFixed(2) + ' = ' + length.toFixed(1) + 'm'],
+      ['자재비', length.toFixed(1) + 'm × ' + A.num(mat) + '원 = ' + A.num(Math.round(matCost)) + '원'],
+      ['시공비', pyung.toFixed(1) + '평 × ' + A.num(laborRate) + '원 = ' + A.num(Math.round(laborCost)) + '원']
+    ];
+    var html = rows.map(function (r) { return '<div class="bd-row"><span class="k">' + r[0] + '</span><span class="v">' + A.esc(r[1]) + '</span></div>'; }).join('');
+    html += '<div class="bd-row total"><span class="k">총 견적 (평당 ' + (pyung > 0 ? A.num(Math.round(total / pyung)) : 0) + '원)</span><span class="v">' + A.num(Math.round(total)) + '원</span></div>';
+    $('#fBreakdown').innerHTML = html;
+    setShare('fShare', '🪵 장판 견적: ' + area.toFixed(1) + '㎡(' + pyung.toFixed(1) + '평) · 폭 ' + width + 'm ' + length.toFixed(1) + 'm · 총 ' + A.num(Math.round(total)) + '원');
+  }
+
+  /* ── 타일 ─────────────────────────────────────────────────────────── */
+  function calcTile() {
+    var w = Math.max(0.1, getNum('#tW', 3)), h = Math.max(0.1, getNum('#tH', 2.7));
+    var loss = getNum('#tLoss', 10) / 100;
+    var boxArea = Math.max(0.01, getNum('#tBoxArea', 1.44));
+    var boxPrice = Math.max(0, getNum('#tBoxPrice', 20000));
+    var laborRate = Math.max(0, getNum('#tLabor', 38000));
+    var accRate = Math.max(0, getNum('#tAcc', 12)) / 100;
+    var area = w * h;
+    var areaWithLoss = area * (1 + loss);
+    var boxes = area > 0 ? Math.ceil(areaWithLoss / boxArea) : 0;
+    var pyung = area / 3.3058;
+    var matCost = boxes * boxPrice;
+    var accCost = matCost * accRate;
+    var laborCost = pyung * laborRate;
+    var total = matCost + accCost + laborCost;
+
+    $('#tTotal').textContent = A.num(Math.round(total));
+    $('#tArea').innerHTML = area.toFixed(1) + '<small>㎡</small>';
+    $('#tPyung').innerHTML = pyung.toFixed(1) + '<small>평</small>';
+    $('#tBoxes').innerHTML = boxes + '<small>박스</small>';
+    $('#tPerPyung').innerHTML = pyung > 0 ? A.num(Math.round(total / pyung)) + '<small>원</small>' : '–';
+    $('#tMsg').textContent = '시공 면적 ' + area.toFixed(1) + '㎡에 타일 ' + boxes + '박스가 필요해요. 자재·부자재·시공비를 합쳐 ' + A.num(Math.round(total)) + '원이에요.';
+
+    var rows = [
+      ['시공 면적', w + 'm × ' + h + 'm = ' + area.toFixed(2) + '㎡ (' + pyung.toFixed(1) + '평)'],
+      ['로스 반영 면적', area.toFixed(2) + '㎡ × ' + (1 + loss).toFixed(2) + ' = ' + areaWithLoss.toFixed(2) + '㎡'],
+      ['필요 박스', areaWithLoss.toFixed(2) + '㎡ ÷ ' + boxArea + '㎡/박스 → ' + boxes + '박스'],
+      ['타일 자재비', boxes + '박스 × ' + A.num(boxPrice) + '원 = ' + A.num(Math.round(matCost)) + '원'],
+      ['부자재비', '자재비의 ' + A.num(Math.round(accRate * 100)) + '% = ' + A.num(Math.round(accCost)) + '원'],
+      ['시공비', pyung.toFixed(1) + '평 × ' + A.num(laborRate) + '원 = ' + A.num(Math.round(laborCost)) + '원']
+    ];
+    var html = rows.map(function (r) { return '<div class="bd-row"><span class="k">' + r[0] + '</span><span class="v">' + A.esc(r[1]) + '</span></div>'; }).join('');
+    html += '<div class="bd-row total"><span class="k">총 견적 (평당 ' + (pyung > 0 ? A.num(Math.round(total / pyung)) : 0) + '원)</span><span class="v">' + A.num(Math.round(total)) + '원</span></div>';
+    $('#tBreakdown').innerHTML = html;
+    setShare('tShare', '🧱 타일 견적: ' + area.toFixed(1) + '㎡(' + pyung.toFixed(1) + '평) · ' + boxes + '박스 · 총 ' + A.num(Math.round(total)) + '원 (평당 ' + (pyung > 0 ? A.num(Math.round(total / pyung)) : 0) + '원)');
+  }
+
+  function calc() { saveState(); calcWall(); calcFloor(); calcTile(); }
+
+  ['#wW', '#wD', '#wH', '#wOpen', '#wMat', '#wLabor'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  ['#wType', '#wLoss'].forEach(function (id) {
+    $(id).addEventListener('change', function () {
+      if (id === '#wType') {
+        var t = WALL_TYPES[$('#wType').value];
+        if (t) $('#wMat').value = t.price;
+      }
+      calc();
+    });
+  });
+  $('#wCeil').addEventListener('change', calc);
+
+  ['#fW', '#fD', '#fMat', '#fLabor'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  ['#fWidth', '#fLoss'].forEach(function (id) { $(id).addEventListener('change', calc); });
+
+  ['#tW', '#tH', '#tBoxArea', '#tBoxPrice', '#tLabor', '#tAcc'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  $('#tSpec').addEventListener('change', function () {
+    var spec = TILE_SPECS[this.value];
+    if (spec) { $('#tBoxArea').value = spec.area; $('#tBoxPrice').value = spec.price; }
+    calc();
+  });
+  $('#tLoss').addEventListener('change', calc);
+
+  /* ── 체크리스트 ─────────────────────────────────────────────────── */
+  var checkState = A.storeGet(CHECK_KEY, {}) || {};
+  A.$$('[data-int-check]').forEach(function (cb) {
+    var id = cb.getAttribute('data-int-check');
+    cb.checked = !!checkState[id];
+    cb.addEventListener('change', function () {
+      checkState[id] = cb.checked;
+      A.storeSet(CHECK_KEY, checkState);
+      updateCheck();
+    });
+  });
+  function updateCheck() {
+    var n = A.$$('[data-int-check]').filter(function (cb) { return cb.checked; }).length;
+    $('#checkCount').textContent = n + ' / 8 확인' + (n === 8 ? ' ✅ 견적 준비 완료!' : '');
+  }
+  updateCheck();
+
+  applyTab();
+  calc();
+})();
+</script>
+</body>
+</html>
