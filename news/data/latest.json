@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-21T19:37:50Z",
-  "generated_at_kst": "2026-12-22 04:37",
+  "generated_at": "2026-12-21T20:30:40Z",
+  "generated_at_kst": "2026-12-22 05:30",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 44761.0,
-        "krw": 59687709,
-        "change_24h": -4.44
+        "usd": 44567.0,
+        "krw": 59443453,
+        "change_24h": -4.81
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1476.17,
-        "krw": 1968424,
-        "change_24h": -4.85
+        "usd": 1463.71,
+        "krw": 1951817,
+        "change_24h": -5.55
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 57.16,
-        "krw": 76221,
-        "change_24h": -5.18
+        "usd": 56.84,
+        "krw": 75790,
+        "change_24h": -5.75
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 997,
-        "change_24h": -5.16
+        "krw": 994,
+        "change_24h": -5.37
       }
     ],
     "fx": {
-      "usd_krw": 1333.64,
-      "change_pct": -0.77
+      "usd_krw": 1332.99,
+      "change_pct": -0.82
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7334.15,
-        "change_pct": 0.45
+        "value": 7343.6,
+        "change_pct": 0.58
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24930.78,
-        "change_pct": 0.17
+        "value": 24981.8,
+        "change_pct": 0.38
       }
     ],
-    "updated_at": "2026-12-21T19:38:14Z"
+    "updated_at": "2026-12-21T20:31:07Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,66 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "81c1a76f0468",
+          "cat": "coin",
+          "title": "성탄절 앞둔 미 지표 ‘빅위크’⋯비트코인, 1월 금리 주목",
+          "link": "https://www.blockmedia.co.kr/archives/1182044?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 성탄절을 앞두고 미국의 12월 소비자신뢰지수와 3분기 국내총생산(GDP) 확정치, 11월 개인소비지출(PCE) 물가지수가 잇따라 나온다. 시장의 관심은 미 연방준비제도(Fed·연준)가 선호하는 물가 지표인 PCE에 쏠린다. 물가가 예상보다 높으면 내년 1월 금리 인상 전망에 힘이 실릴 수 있다.…",
+          "published": "2026-12-21T20:24:18Z",
+          "published_kst": "2026-12-22 05:24",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "9e3e9bf8251a",
+          "cat": "coin",
+          "title": "Decentralized AI takes aim at Big Tech’s computing advantage with DeepSeek experiment",
+          "link": "https://cryptoslate.com/decentralized-ai-takes-aim-at-big-techs-computing-advantage-with-deepseek-experiment/",
+          "source": "CryptoSlate",
+          "summary": "Pluralis Research served DeepSeek V4 Pro over the public internet, with one slow link dragging out the wait for longer prompts. Read the full story on CryptoSlate Understand the c…",
+          "published": "2026-12-21T20:20:11Z",
+          "published_kst": "2026-12-22 05:20",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "4d7bbb0433e5",
+          "cat": "coin",
+          "title": "앤트로픽, 클로드 5.6 두 종 공개⋯가격 유지·사전학습 제한",
+          "link": "https://www.blockmedia.co.kr/archives/1182036?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 앤트로픽(앤스로픽)이 인공지능(AI) 모델 ‘클로드 오퍼스 5.6’과 ‘클로드 소넷 5.6’을 공개했다. 복잡한 기업 업무를 처리하는 성능을 높이면서 가격은 이전 버전과 같은 수준으로 유지했다. 오퍼스 5.6을 새 AI 모델의 사전학습에 사용하는 데는 제한을 뒀다. 앤트로픽은 안전을 이유로 들었…",
+          "published": "2026-12-21T20:08:52Z",
+          "published_kst": "2026-12-22 05:08",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "c68120f9bf93",
+          "cat": "coin",
+          "title": "[모닝 시세브리핑] 암호화폐 시장 하락세… 비트코인 44,781달러, 이더리움 1,476달러",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WnVkcGpydDhtcXo3YnVwVVFDeGIyNkgtZjI3b3hVVjFZNTNvQ1FwZTdvbERKajJDbmdNQUpLRi1TekVLMlA2TXZqUjNUdGxzbzk5MXZ3UFfSAV5BVV95cUxOR2NiekpXNElIczNnNGZjQXRjUV9iRUJJSDRLY2YyMzdSZGhBUkFEbkhwTjQ0THBxU0VKcllldC0yUFBpd0p4SElYWlFIRW0yRDFrOHcyeWdSNm9jTGVB?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-21T20:03:07Z",
+          "published_kst": "2026-12-22 05:03",
+          "score": 15.0,
+          "sent": true
+        },
+        {
+          "id": "4ee4680d3022",
+          "cat": "coin",
+          "title": "솔라나 토큰화 펀드 3종 AAA⋯블랙록·반에크 포함",
+          "link": "https://www.blockmedia.co.kr/archives/1182033?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 솔라나(SOL)에서 발행된 토큰화 펀드 12종이 위험평가업체 파티큘라(Particula)의 평가에서 모두 BBB+ 이상을 받았다. 블랙록의 비들(BUIDL), 반에크의 빌(VBILL), 웰링턴매니지먼트의 울트라(ULTRA)는 최고 등급인 AAA를 받았다. 세 상품은 단기금융시장 또는 미국 국채…",
+          "published": "2026-12-21T19:47:08Z",
+          "published_kst": "2026-12-22 04:47",
+          "score": 10.5,
+          "sent": false
+        },
         {
           "id": "99bb0c12ad6d",
           "cat": "coin",
@@ -92,7 +152,7 @@
           "summary": "[멕시코=심영재 특파원] 젠슨 황 엔비디아 최고경영자(CEO)가 직원들에게 보낸 연말 메모에서 최근 수주간 회사가 겪은 혼란에 대해 사과했다. 황 CEO는 복귀를 당연하게 여기지 않는다며 직원들의 신뢰를 되찾겠다고 밝혔다. 엔비디아 기술을 보호하기 위해 이사회 감독 체계를 정비하고 규정 준수·보안·정보 부문에 새 책임진…",
           "published": "2026-12-21T19:30:36Z",
           "published_kst": "2026-12-22 04:30",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
           "published": "2026-12-21T19:25:26Z",
           "published_kst": "2026-12-22 04:25",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -116,7 +176,7 @@
           "summary": "",
           "published": "2026-12-21T19:21:32Z",
           "published_kst": "2026-12-22 04:21",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +188,7 @@
           "summary": "[멕시코=심영재 특파원] 미국 의회에서 디지털자산(가상자산) 시장구조 법안을 다루는 상·하원 상임위원회 네 곳을 내년 1월부터 업계에 비판적인 민주당 의원들이 이끌 전망이다. 디지털자산 시장의 감독 체계를 정하는 법안이 새 의회의 우선순위에서 밀릴 수 있다는 관측이 나온다. 셰러드 브라운, 상원 농업위 수장으로⋯CFTC…",
           "published": "2026-12-21T19:20:47Z",
           "published_kst": "2026-12-22 04:20",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -140,7 +200,7 @@
           "summary": "[멕시코=심영재 특파원] 미국 상품선물거래위원회(CFTC)가 거래자 포지션 보고를 주 2회로 늘린 뒤 첫 두 집계에서 시카고상품거래소(CME)의 표준 비트코인(BTC) 선물 미결제약정이 이틀 새 9.2% 늘었다. 레버리지 펀드의 순매도와 자산운용사의 순매수가 함께 늘었다. 전체 미결제약정에서 레버리지 펀드의 순매도가 차…",
           "published": "2026-12-21T19:20:28Z",
           "published_kst": "2026-12-22 04:20",
-          "score": 14.5,
+          "score": 13.0,
           "sent": true
         },
         {
@@ -152,7 +212,7 @@
           "summary": "[멕시코=심영재 특파원] 핀테크 기업 문페이(MoonPay)가 내년 1월 출시를 목표로 기업용 스테이블코인 연동 비자 직불카드 프로그램 ‘문페이 카드’를 준비하고 있다. 지갑 운영사와 핀테크·송금·급여 지급 업체가 고객에게 실물과 가상 카드를 제공할 수 있도록 하는 서비스다. 초기 파트너로 플러터웨이브, 메시페이먼츠,…",
           "published": "2026-12-21T19:17:53Z",
           "published_kst": "2026-12-22 04:17",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -164,7 +224,7 @@
           "summary": "[멕시코=심영재 특파원] 홍콩 증권선물위원회(SFC)가 인가받은 디지털자산(가상자산) 중개업체에 출금 보안을 강화하고, 필요한 통제 장치를 갖추기 어렵다면 출금 서비스를 중단하라고 요구했다. 지난 1년간 고객 승인 없이 디지털자산이 빠져나가 손실이 발생한 사건이 잇따른 데 따른 조치다. 21일(현지시각) 더블록에 따르면…",
           "published": "2026-12-21T19:15:37Z",
           "published_kst": "2026-12-22 04:15",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -176,67 +236,7 @@
           "summary": "",
           "published": "2026-12-21T19:13:55Z",
           "published_kst": "2026-12-22 04:13",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "bfbaf34822a1",
-          "cat": "coin",
-          "title": "아담 백 \"양자 위협 현실화되면 사토시, 비트코인 옮길 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KQ3hWY0F2VTFuRlZrT18wMWMyZVpEZ0NENDNjNzhRdHhmNHBsMFA3eHE2aEpzVFM2VWlmUGoyQ3RlbjI4TzBMWGxrRGF5bFhD?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-21T19:13:11Z",
-          "published_kst": "2026-12-22 04:13",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "5cec9a614aa2",
-          "cat": "coin",
-          "title": "테더, 테조스·카바서 USDT 신규 발행 중단⋯잔여 물량 5500만달러",
-          "link": "https://www.blockmedia.co.kr/archives/1181994?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 테더가 테조스와 카바에서 스테이블코인 테더(USDT) 신규 발행을 중단했다. 두 블록체인에 남은 USDT는 약 5500만달러다. 테조스에서는 기존 유동성 풀을 통해 자체 스테이블코인 uUSD를 1달러에 가까운 값으로 바꿀 수 있다. 카바의 자체 스테이블코인 USDX는 교환 규모가 커질수록 토큰…",
-          "published": "2026-12-21T19:12:23Z",
-          "published_kst": "2026-12-22 04:12",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "fda49eb7e45e",
-          "cat": "coin",
-          "title": "인터폴, 사기자금 1억4200만달러 추적⋯93% 법정화폐",
-          "link": "https://www.blockmedia.co.kr/archives/1181992?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 국제형사경찰기구(인터폴)가 한국의 자금 지원을 받아 진행한 국제 온라인 사기 단속에서 약 1억4200만달러 규모의 불법 자산을 추적했다. 이 가운데 법정화폐가 1억3200만달러로 약 93%를 차지했다. 디지털자산(가상자산)은 800만달러, 부동산·차량 등 실물자산은 200만달러였다. 48개 관할…",
-          "published": "2026-12-21T19:10:35Z",
-          "published_kst": "2026-12-22 04:10",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "9aef9b016d28",
-          "cat": "coin",
-          "title": "Equiniti’s stock tokenization plan could cut share transfers from days to hours",
-          "link": "https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/",
-          "source": "CryptoSlate",
-          "summary": "A Dec. 18 SEC staff letter addresses a proposed two-way conversion that would let eligible investors keep the same shares, voting rights and rights to distributions. Read the full…",
-          "published": "2026-12-21T19:10:00Z",
-          "published_kst": "2026-12-22 04:10",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "00a85424dc3c",
-          "cat": "coin",
-          "title": "비트겟, 오스트리아 미카 인가 획득⋯바이낸스, EU 4개국 계정 종료 임박",
-          "link": "https://www.blockmedia.co.kr/archives/1181990?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 비트겟 유럽 법인(Bitget EU GmbH)이 오스트리아 금융시장청(FMA)에서 유럽연합(EU) 디지털자산(가상자산)시장규제법(미카·MiCA)에 따른 인가를 받았다. 비트겟은 오스트리아 빈에 유럽 본부를 두고 유럽경제지역(EEA) 전용 거래 플랫폼을 출시할 계획이다. 바이낸스는 프랑스·스페인·…",
-          "published": "2026-12-21T19:07:41Z",
-          "published_kst": "2026-12-22 04:07",
-          "score": 12.5,
+          "score": 11.5,
           "sent": false
         }
       ]
@@ -272,6 +272,18 @@
           "sent": false
         },
         {
+          "id": "5cf288c7172e",
+          "cat": "kr",
+          "title": "[기고]'주가 누르기 방지법' 시장은 2만원·세법은 4만8천원… '누른 주가' 과세의 딜레마",
+          "link": "https://www.mt.co.kr/society/2026/12/22/2026122008092737951",
+          "source": "머니투데이",
+          "summary": "[편집자주] [the L]화우 자산관리센터 전문가들이 말해주는 '상속·증여의 기술' 이른바 '주가 누르기 방지법'이 지난 2일 국회 본회의를 통과했다. 개정된 상속세 및 증여세법(이하 상증세법)의 골자는 주가순자산비율(PBR)이 0.8 미만인 상장 주식에 대해 의도적으로 주가를 낮게 유지한 경우로 보고 일정한 요건을 충…",
+          "published": "2026-12-21T20:01:00Z",
+          "published_kst": "2026-12-22 05:01",
+          "score": 12.5,
+          "sent": true
+        },
+        {
           "id": "45a1356a6108",
           "cat": "kr",
           "title": "'공급망 TF' 띄운 현대차, 원가 다이어트",
@@ -280,7 +292,7 @@
           "summary": "매출원가율 3년새 4.4P%↑… 가격경쟁 여력↓ 구매본부 산하 신설…원자재·부품 등 조달 관리 中 저가공세·美 관세 '이중압박' 대응 드라이브 현대자동차그룹이 구매본부 산하에 글로벌 공급망 관리를 전담하는 TF(태스크포스)를 두고 가동에 들어갔다. 중국 업체의 저가 공세와 미국 관세 부담이 겹치면서 구매 단계부터 원가…",
           "published": "2026-12-21T18:45:00Z",
           "published_kst": "2026-12-22 03:45",
-          "score": 8.5,
+          "score": 7.0,
           "sent": true
         },
         {
@@ -305,18 +317,6 @@
           "published": "2026-12-21T17:43:59Z",
           "published_kst": "2026-12-22 02:43",
           "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "87b826a078ce",
-          "cat": "kr",
-          "title": "삼성그룹 아니네 … 개미들이 가장 많이 산 건 현대차그룹 ETF",
-          "link": "https://www.mk.co.kr/news/stock/12239580",
-          "source": "매일경제",
-          "summary": "올해 주식시장에서 개미들이 가장 많이 순매수한 '그룹주 상장지수펀드(ETF)'는 현대자동차그룹과 관련된 상품인 것으로 나타났다. 로봇산업의 성장 기대감에 현대차그룹에 투자한 개인..",
-          "published": "2026-12-21T17:43:48Z",
-          "published_kst": "2026-12-22 02:43",
-          "score": 15.0,
           "sent": false
         },
         {
@@ -424,16 +424,52 @@
       "count": 14,
       "items": [
         {
-          "id": "3dc7a181c20d",
+          "id": "1ce121917190",
           "cat": "us",
-          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-          "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-          "source": "CNBC Top News",
-          "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-          "published": "2026-12-21T19:17:13Z",
-          "published_kst": "2026-12-22 04:17",
-          "score": 9.0,
-          "sent": true
+          "title": "Why is Oscar Health stock rallying today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-oscar-health-stock-rallying-today-93CH-5098790",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-21T20:23:21Z",
+          "published_kst": "2026-12-22 05:23",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "087104c17fa7",
+          "cat": "us",
+          "title": "Why is MARA Holdings stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-sliding-today-93CH-5098789",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-21T20:22:50Z",
+          "published_kst": "2026-12-22 05:22",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "6c42227f28ed",
+          "cat": "us",
+          "title": "Why is Bitdeer Technologies stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-bitdeer-technologies-stock-sliding-today-93CH-5098788",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-21T20:22:40Z",
+          "published_kst": "2026-12-22 05:22",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "acdbf6f6a4d3",
+          "cat": "us",
+          "title": "Why is WhiteFiber stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-whitefiber-stock-sliding-today-93CH-5098787",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-21T20:22:31Z",
+          "published_kst": "2026-12-22 05:22",
+          "score": 8.5,
+          "sent": false
         },
         {
           "id": "05b01a502cd3",
@@ -442,10 +478,46 @@
           "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
           "source": "CNBC Top News",
           "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-          "published": "2026-12-21T19:15:23Z",
-          "published_kst": "2026-12-22 04:15",
+          "published": "2026-12-21T19:56:26Z",
+          "published_kst": "2026-12-22 04:56",
           "score": 7.0,
           "sent": false
+        },
+        {
+          "id": "206a0db1cee0",
+          "cat": "us",
+          "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+          "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+          "source": "CNBC Top News",
+          "summary": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+          "published": "2026-12-21T19:52:12Z",
+          "published_kst": "2026-12-22 04:52",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "a1a2e99b8297",
+          "cat": "us",
+          "title": "앤트로픽 나스닥 상장 뒤 주가 등락 이어져",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43Vk9qU1FYbzZEamhpWE51UlhWUFZzQWowaTRGM3M0Q3NQanIxVTZNLXRnX3BFbWd3SGZkSndzeWtObWZsMEtlYnJXb2V1dFNVTV9ZX3Jkbk9hd0RfZDlvSnZjUnFKdGVKSzI4NWtydlg0cG10bDBz?oc=5",
+          "source": "AMEET MEDIA",
+          "summary": "",
+          "published": "2026-12-21T19:22:00Z",
+          "published_kst": "2026-12-22 04:22",
+          "score": 5.5,
+          "sent": false
+        },
+        {
+          "id": "3dc7a181c20d",
+          "cat": "us",
+          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+          "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+          "source": "CNBC Top News",
+          "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+          "published": "2026-12-21T19:17:13Z",
+          "published_kst": "2026-12-22 04:17",
+          "score": 7.5,
+          "sent": true
         },
         {
           "id": "2c3a6826a2ee",
@@ -456,7 +528,7 @@
           "summary": "Shopify is benefiting from AI-driven shopping and strong revenue growth as its stock approaches a potential technical breakout.",
           "published": "2026-12-21T19:12:51Z",
           "published_kst": "2026-12-22 04:12",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -468,43 +540,7 @@
           "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
           "published": "2026-12-21T19:09:18Z",
           "published_kst": "2026-12-22 04:09",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "d7fcc5f28032",
-          "cat": "us",
-          "title": "AMD, Roblox among market cap stock movers on Monday",
-          "link": "https://www.investing.com/news/stock-market-news/amd-roblox-among-market-cap-stock-movers-on-monday-93CH-5098741",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-21T19:07:35Z",
-          "published_kst": "2026-12-22 04:07",
-          "score": 10.5,
-          "sent": true
-        },
-        {
-          "id": "345ac7dcbed7",
-          "cat": "us",
-          "title": "Wall Street holds gains, kicking off penultimate week of 2026 on positive note",
-          "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-21T18:58:27Z",
-          "published_kst": "2026-12-22 03:58",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "0083c610452f",
-          "cat": "us",
-          "title": "Huang apologizes to Nvidia staff, says he’s \"all in\"",
-          "link": "https://www.investing.com/news/stock-market-news/huang-apologizes-to-nvidia-staff-says-hes-all-in-5098730",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-21T18:55:50Z",
-          "published_kst": "2026-12-22 03:55",
-          "score": 8.5,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -554,42 +590,6 @@
           "published_kst": "2026-12-22 03:02",
           "score": 9.0,
           "sent": true
-        },
-        {
-          "id": "e1852c98a313",
-          "cat": "us",
-          "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-          "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
-          "published": "2026-12-21T17:39:00Z",
-          "published_kst": "2026-12-22 02:39",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "1634f0f633db",
-          "cat": "us",
-          "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
-          "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
-          "published": "2026-12-21T17:32:00Z",
-          "published_kst": "2026-12-22 02:32",
-          "score": 9.0,
-          "sent": true
-        },
-        {
-          "id": "982e1c62b637",
-          "cat": "us",
-          "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
-          "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
-          "source": "CNBC Top News",
-          "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-          "published": "2026-12-21T16:41:33Z",
-          "published_kst": "2026-12-22 01:41",
-          "score": 7.5,
-          "sent": false
         }
       ]
     }
@@ -620,6 +620,150 @@
       "sent": false
     },
     {
+      "id": "81c1a76f0468",
+      "cat": "coin",
+      "title": "성탄절 앞둔 미 지표 ‘빅위크’⋯비트코인, 1월 금리 주목",
+      "link": "https://www.blockmedia.co.kr/archives/1182044?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 성탄절을 앞두고 미국의 12월 소비자신뢰지수와 3분기 국내총생산(GDP) 확정치, 11월 개인소비지출(PCE) 물가지수가 잇따라 나온다. 시장의 관심은 미 연방준비제도(Fed·연준)가 선호하는 물가 지표인 PCE에 쏠린다. 물가가 예상보다 높으면 내년 1월 금리 인상 전망에 힘이 실릴 수 있다.…",
+      "published": "2026-12-21T20:24:18Z",
+      "published_kst": "2026-12-22 05:24",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "1ce121917190",
+      "cat": "us",
+      "title": "Why is Oscar Health stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-oscar-health-stock-rallying-today-93CH-5098790",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-21T20:23:21Z",
+      "published_kst": "2026-12-22 05:23",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "087104c17fa7",
+      "cat": "us",
+      "title": "Why is MARA Holdings stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-sliding-today-93CH-5098789",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-21T20:22:50Z",
+      "published_kst": "2026-12-22 05:22",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "6c42227f28ed",
+      "cat": "us",
+      "title": "Why is Bitdeer Technologies stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-bitdeer-technologies-stock-sliding-today-93CH-5098788",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-21T20:22:40Z",
+      "published_kst": "2026-12-22 05:22",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "acdbf6f6a4d3",
+      "cat": "us",
+      "title": "Why is WhiteFiber stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-whitefiber-stock-sliding-today-93CH-5098787",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-21T20:22:31Z",
+      "published_kst": "2026-12-22 05:22",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "9e3e9bf8251a",
+      "cat": "coin",
+      "title": "Decentralized AI takes aim at Big Tech’s computing advantage with DeepSeek experiment",
+      "link": "https://cryptoslate.com/decentralized-ai-takes-aim-at-big-techs-computing-advantage-with-deepseek-experiment/",
+      "source": "CryptoSlate",
+      "summary": "Pluralis Research served DeepSeek V4 Pro over the public internet, with one slow link dragging out the wait for longer prompts. Read the full story on CryptoSlate Understand the c…",
+      "published": "2026-12-21T20:20:11Z",
+      "published_kst": "2026-12-22 05:20",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "4d7bbb0433e5",
+      "cat": "coin",
+      "title": "앤트로픽, 클로드 5.6 두 종 공개⋯가격 유지·사전학습 제한",
+      "link": "https://www.blockmedia.co.kr/archives/1182036?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 앤트로픽(앤스로픽)이 인공지능(AI) 모델 ‘클로드 오퍼스 5.6’과 ‘클로드 소넷 5.6’을 공개했다. 복잡한 기업 업무를 처리하는 성능을 높이면서 가격은 이전 버전과 같은 수준으로 유지했다. 오퍼스 5.6을 새 AI 모델의 사전학습에 사용하는 데는 제한을 뒀다. 앤트로픽은 안전을 이유로 들었…",
+      "published": "2026-12-21T20:08:52Z",
+      "published_kst": "2026-12-22 05:08",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "c68120f9bf93",
+      "cat": "coin",
+      "title": "[모닝 시세브리핑] 암호화폐 시장 하락세… 비트코인 44,781달러, 이더리움 1,476달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WnVkcGpydDhtcXo3YnVwVVFDeGIyNkgtZjI3b3hVVjFZNTNvQ1FwZTdvbERKajJDbmdNQUpLRi1TekVLMlA2TXZqUjNUdGxzbzk5MXZ3UFfSAV5BVV95cUxOR2NiekpXNElIczNnNGZjQXRjUV9iRUJJSDRLY2YyMzdSZGhBUkFEbkhwTjQ0THBxU0VKcllldC0yUFBpd0p4SElYWlFIRW0yRDFrOHcyeWdSNm9jTGVB?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-21T20:03:07Z",
+      "published_kst": "2026-12-22 05:03",
+      "score": 15.0,
+      "sent": true
+    },
+    {
+      "id": "5cf288c7172e",
+      "cat": "kr",
+      "title": "[기고]'주가 누르기 방지법' 시장은 2만원·세법은 4만8천원… '누른 주가' 과세의 딜레마",
+      "link": "https://www.mt.co.kr/society/2026/12/22/2026122008092737951",
+      "source": "머니투데이",
+      "summary": "[편집자주] [the L]화우 자산관리센터 전문가들이 말해주는 '상속·증여의 기술' 이른바 '주가 누르기 방지법'이 지난 2일 국회 본회의를 통과했다. 개정된 상속세 및 증여세법(이하 상증세법)의 골자는 주가순자산비율(PBR)이 0.8 미만인 상장 주식에 대해 의도적으로 주가를 낮게 유지한 경우로 보고 일정한 요건을 충…",
+      "published": "2026-12-21T20:01:00Z",
+      "published_kst": "2026-12-22 05:01",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "05b01a502cd3",
+      "cat": "us",
+      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "source": "CNBC Top News",
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+      "published": "2026-12-21T19:56:26Z",
+      "published_kst": "2026-12-22 04:56",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "206a0db1cee0",
+      "cat": "us",
+      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "source": "CNBC Top News",
+      "summary": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+      "published": "2026-12-21T19:52:12Z",
+      "published_kst": "2026-12-22 04:52",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "4ee4680d3022",
+      "cat": "coin",
+      "title": "솔라나 토큰화 펀드 3종 AAA⋯블랙록·반에크 포함",
+      "link": "https://www.blockmedia.co.kr/archives/1182033?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 솔라나(SOL)에서 발행된 토큰화 펀드 12종이 위험평가업체 파티큘라(Particula)의 평가에서 모두 BBB+ 이상을 받았다. 블랙록의 비들(BUIDL), 반에크의 빌(VBILL), 웰링턴매니지먼트의 울트라(ULTRA)는 최고 등급인 AAA를 받았다. 세 상품은 단기금융시장 또는 미국 국채…",
+      "published": "2026-12-21T19:47:08Z",
+      "published_kst": "2026-12-22 04:47",
+      "score": 10.5,
+      "sent": false
+    },
+    {
       "id": "99bb0c12ad6d",
       "cat": "coin",
       "title": "비트코인 6000만원대로 추락…알트코인은 131% 폭등, 무슨 일?",
@@ -640,7 +784,7 @@
       "summary": "[멕시코=심영재 특파원] 젠슨 황 엔비디아 최고경영자(CEO)가 직원들에게 보낸 연말 메모에서 최근 수주간 회사가 겪은 혼란에 대해 사과했다. 황 CEO는 복귀를 당연하게 여기지 않는다며 직원들의 신뢰를 되찾겠다고 밝혔다. 엔비디아 기술을 보호하기 위해 이사회 감독 체계를 정비하고 규정 준수·보안·정보 부문에 새 책임진…",
       "published": "2026-12-21T19:30:36Z",
       "published_kst": "2026-12-22 04:30",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -652,7 +796,19 @@
       "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
       "published": "2026-12-21T19:25:26Z",
       "published_kst": "2026-12-22 04:25",
-      "score": 10.5,
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "a1a2e99b8297",
+      "cat": "us",
+      "title": "앤트로픽 나스닥 상장 뒤 주가 등락 이어져",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43Vk9qU1FYbzZEamhpWE51UlhWUFZzQWowaTRGM3M0Q3NQanIxVTZNLXRnX3BFbWd3SGZkSndzeWtObWZsMEtlYnJXb2V1dFNVTV9ZX3Jkbk9hd0RfZDlvSnZjUnFKdGVKSzI4NWtydlg0cG10bDBz?oc=5",
+      "source": "AMEET MEDIA",
+      "summary": "",
+      "published": "2026-12-21T19:22:00Z",
+      "published_kst": "2026-12-22 04:22",
+      "score": 5.5,
       "sent": false
     },
     {
@@ -664,7 +820,7 @@
       "summary": "",
       "published": "2026-12-21T19:21:32Z",
       "published_kst": "2026-12-22 04:21",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +832,7 @@
       "summary": "[멕시코=심영재 특파원] 미국 의회에서 디지털자산(가상자산) 시장구조 법안을 다루는 상·하원 상임위원회 네 곳을 내년 1월부터 업계에 비판적인 민주당 의원들이 이끌 전망이다. 디지털자산 시장의 감독 체계를 정하는 법안이 새 의회의 우선순위에서 밀릴 수 있다는 관측이 나온다. 셰러드 브라운, 상원 농업위 수장으로⋯CFTC…",
       "published": "2026-12-21T19:20:47Z",
       "published_kst": "2026-12-22 04:20",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -688,7 +844,7 @@
       "summary": "[멕시코=심영재 특파원] 미국 상품선물거래위원회(CFTC)가 거래자 포지션 보고를 주 2회로 늘린 뒤 첫 두 집계에서 시카고상품거래소(CME)의 표준 비트코인(BTC) 선물 미결제약정이 이틀 새 9.2% 늘었다. 레버리지 펀드의 순매도와 자산운용사의 순매수가 함께 늘었다. 전체 미결제약정에서 레버리지 펀드의 순매도가 차…",
       "published": "2026-12-21T19:20:28Z",
       "published_kst": "2026-12-22 04:20",
-      "score": 14.5,
+      "score": 13.0,
       "sent": true
     },
     {
@@ -700,7 +856,7 @@
       "summary": "[멕시코=심영재 특파원] 핀테크 기업 문페이(MoonPay)가 내년 1월 출시를 목표로 기업용 스테이블코인 연동 비자 직불카드 프로그램 ‘문페이 카드’를 준비하고 있다. 지갑 운영사와 핀테크·송금·급여 지급 업체가 고객에게 실물과 가상 카드를 제공할 수 있도록 하는 서비스다. 초기 파트너로 플러터웨이브, 메시페이먼츠,…",
       "published": "2026-12-21T19:17:53Z",
       "published_kst": "2026-12-22 04:17",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -712,7 +868,7 @@
       "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
       "published": "2026-12-21T19:17:13Z",
       "published_kst": "2026-12-22 04:17",
-      "score": 9.0,
+      "score": 7.5,
       "sent": true
     },
     {
@@ -724,19 +880,7 @@
       "summary": "[멕시코=심영재 특파원] 홍콩 증권선물위원회(SFC)가 인가받은 디지털자산(가상자산) 중개업체에 출금 보안을 강화하고, 필요한 통제 장치를 갖추기 어렵다면 출금 서비스를 중단하라고 요구했다. 지난 1년간 고객 승인 없이 디지털자산이 빠져나가 손실이 발생한 사건이 잇따른 데 따른 조치다. 21일(현지시각) 더블록에 따르면…",
       "published": "2026-12-21T19:15:37Z",
       "published_kst": "2026-12-22 04:15",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "05b01a502cd3",
-      "cat": "us",
-      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "source": "CNBC Top News",
-      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-      "published": "2026-12-21T19:15:23Z",
-      "published_kst": "2026-12-22 04:15",
-      "score": 7.0,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -748,19 +892,7 @@
       "summary": "",
       "published": "2026-12-21T19:13:55Z",
       "published_kst": "2026-12-22 04:13",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "bfbaf34822a1",
-      "cat": "coin",
-      "title": "아담 백 \"양자 위협 현실화되면 사토시, 비트코인 옮길 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KQ3hWY0F2VTFuRlZrT18wMWMyZVpEZ0NENDNjNzhRdHhmNHBsMFA3eHE2aEpzVFM2VWlmUGoyQ3RlbjI4TzBMWGxrRGF5bFhD?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-21T19:13:11Z",
-      "published_kst": "2026-12-22 04:13",
-      "score": 11.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -772,43 +904,7 @@
       "summary": "Shopify is benefiting from AI-driven shopping and strong revenue growth as its stock approaches a potential technical breakout.",
       "published": "2026-12-21T19:12:51Z",
       "published_kst": "2026-12-22 04:12",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "5cec9a614aa2",
-      "cat": "coin",
-      "title": "테더, 테조스·카바서 USDT 신규 발행 중단⋯잔여 물량 5500만달러",
-      "link": "https://www.blockmedia.co.kr/archives/1181994?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 테더가 테조스와 카바에서 스테이블코인 테더(USDT) 신규 발행을 중단했다. 두 블록체인에 남은 USDT는 약 5500만달러다. 테조스에서는 기존 유동성 풀을 통해 자체 스테이블코인 uUSD를 1달러에 가까운 값으로 바꿀 수 있다. 카바의 자체 스테이블코인 USDX는 교환 규모가 커질수록 토큰…",
-      "published": "2026-12-21T19:12:23Z",
-      "published_kst": "2026-12-22 04:12",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "fda49eb7e45e",
-      "cat": "coin",
-      "title": "인터폴, 사기자금 1억4200만달러 추적⋯93% 법정화폐",
-      "link": "https://www.blockmedia.co.kr/archives/1181992?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 국제형사경찰기구(인터폴)가 한국의 자금 지원을 받아 진행한 국제 온라인 사기 단속에서 약 1억4200만달러 규모의 불법 자산을 추적했다. 이 가운데 법정화폐가 1억3200만달러로 약 93%를 차지했다. 디지털자산(가상자산)은 800만달러, 부동산·차량 등 실물자산은 200만달러였다. 48개 관할…",
-      "published": "2026-12-21T19:10:35Z",
-      "published_kst": "2026-12-22 04:10",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "9aef9b016d28",
-      "cat": "coin",
-      "title": "Equiniti’s stock tokenization plan could cut share transfers from days to hours",
-      "link": "https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/",
-      "source": "CryptoSlate",
-      "summary": "A Dec. 18 SEC staff letter addresses a proposed two-way conversion that would let eligible investors keep the same shares, voting rights and rights to distributions. Read the full…",
-      "published": "2026-12-21T19:10:00Z",
-      "published_kst": "2026-12-22 04:10",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -820,55 +916,7 @@
       "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
       "published": "2026-12-21T19:09:18Z",
       "published_kst": "2026-12-22 04:09",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "00a85424dc3c",
-      "cat": "coin",
-      "title": "비트겟, 오스트리아 미카 인가 획득⋯바이낸스, EU 4개국 계정 종료 임박",
-      "link": "https://www.blockmedia.co.kr/archives/1181990?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 비트겟 유럽 법인(Bitget EU GmbH)이 오스트리아 금융시장청(FMA)에서 유럽연합(EU) 디지털자산(가상자산)시장규제법(미카·MiCA)에 따른 인가를 받았다. 비트겟은 오스트리아 빈에 유럽 본부를 두고 유럽경제지역(EEA) 전용 거래 플랫폼을 출시할 계획이다. 바이낸스는 프랑스·스페인·…",
-      "published": "2026-12-21T19:07:41Z",
-      "published_kst": "2026-12-22 04:07",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "d7fcc5f28032",
-      "cat": "us",
-      "title": "AMD, Roblox among market cap stock movers on Monday",
-      "link": "https://www.investing.com/news/stock-market-news/amd-roblox-among-market-cap-stock-movers-on-monday-93CH-5098741",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-21T19:07:35Z",
-      "published_kst": "2026-12-22 04:07",
-      "score": 10.5,
-      "sent": true
-    },
-    {
-      "id": "345ac7dcbed7",
-      "cat": "us",
-      "title": "Wall Street holds gains, kicking off penultimate week of 2026 on positive note",
-      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-21T18:58:27Z",
-      "published_kst": "2026-12-22 03:58",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "0083c610452f",
-      "cat": "us",
-      "title": "Huang apologizes to Nvidia staff, says he’s \"all in\"",
-      "link": "https://www.investing.com/news/stock-market-news/huang-apologizes-to-nvidia-staff-says-hes-all-in-5098730",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-21T18:55:50Z",
-      "published_kst": "2026-12-22 03:55",
-      "score": 8.5,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -880,7 +928,7 @@
       "summary": "매출원가율 3년새 4.4P%↑… 가격경쟁 여력↓ 구매본부 산하 신설…원자재·부품 등 조달 관리 中 저가공세·美 관세 '이중압박' 대응 드라이브 현대자동차그룹이 구매본부 산하에 글로벌 공급망 관리를 전담하는 TF(태스크포스)를 두고 가동에 들어갔다. 중국 업체의 저가 공세와 미국 관세 부담이 겹치면서 구매 단계부터 원가…",
       "published": "2026-12-21T18:45:00Z",
       "published_kst": "2026-12-22 03:45",
-      "score": 8.5,
+      "score": 7.0,
       "sent": true
     },
     {
@@ -953,54 +1001,6 @@
       "published": "2026-12-21T17:43:59Z",
       "published_kst": "2026-12-22 02:43",
       "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "87b826a078ce",
-      "cat": "kr",
-      "title": "삼성그룹 아니네 … 개미들이 가장 많이 산 건 현대차그룹 ETF",
-      "link": "https://www.mk.co.kr/news/stock/12239580",
-      "source": "매일경제",
-      "summary": "올해 주식시장에서 개미들이 가장 많이 순매수한 '그룹주 상장지수펀드(ETF)'는 현대자동차그룹과 관련된 상품인 것으로 나타났다. 로봇산업의 성장 기대감에 현대차그룹에 투자한 개인..",
-      "published": "2026-12-21T17:43:48Z",
-      "published_kst": "2026-12-22 02:43",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "e1852c98a313",
-      "cat": "us",
-      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
-      "published": "2026-12-21T17:39:00Z",
-      "published_kst": "2026-12-22 02:39",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "1634f0f633db",
-      "cat": "us",
-      "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
-      "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
-      "published": "2026-12-21T17:32:00Z",
-      "published_kst": "2026-12-22 02:32",
-      "score": 9.0,
-      "sent": true
-    },
-    {
-      "id": "982e1c62b637",
-      "cat": "us",
-      "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
-      "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
-      "source": "CNBC Top News",
-      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "published": "2026-12-21T16:41:33Z",
-      "published_kst": "2026-12-22 01:41",
-      "score": 7.5,
       "sent": false
     },
     {
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 5,
-    "candidates": 5,
+    "sent_this_run": 2,
+    "candidates": 2,
     "first_run": false,
     "errors": []
   }
