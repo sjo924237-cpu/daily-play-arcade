@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14">
+<title>실시간 코인 차트 · 급등·RSI·박스권 스캐너 (무료) | 오루 아케이드</title>
+<meta name="description" content="비트코인·이더리움·솔라나 등 주요 코인의 실시간 캔들 차트와 EMA(20/50/200), RSI(14), 거래량, 급등락·과매수·과매도·박스권(ADX) 스캐너를 무료로 제공하는 한/영 코인 차트 웹앱. 서버 없이 Binance·Bitget 공개 시세로 실시간 업데이트.">
+<meta name="keywords" content="실시간 코인 차트, 비트코인 차트, 무료 차트, 코인 스캐너, 급등 코인, RSI 스캐너, 박스권 스캐너, ADX, EMA, 비트겟, 바이낸스, crypto chart, free realtime crypto chart, crypto scanner, RSI screener, breakout scanner">
+<meta property="og:type" content="website">
+<meta property="og:title" content="실시간 코인 차트 & 급등·RSI·박스권 스캐너 (무료)">
+<meta property="og:description" content="실시간 캔들 차트 + EMA 20/50/200 + RSI(14) + 거래량 + 급등락·과매수·과매도·박스권(ADX) 스캐너. KO/EN 지원, 무료.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://sjo924237-cpu.github.io/daily-play-arcade/chart/">
+<meta property="og:site_name" content="오루 아케이드">
+<meta property="og:image" content="https://sjo924237-cpu.github.io/daily-play-arcade/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="실시간 코인 차트 & 스캐너 (무료)">
+<meta name="twitter:description" content="실시간 캔들 차트, EMA 20/50/200, RSI 14, 급등락·과매수·과매도·박스권(ADX) 스캐너 — 무료, KO/EN">
+<link rel="canonical" href="https://sjo924237-cpu.github.io/daily-play-arcade/chart/">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "실시간 코인 차트 · 스캐너",
+  "url": "https://sjo924237-cpu.github.io/daily-play-arcade/chart/",
+  "description": "무료 실시간 코인 캔들 차트와 EMA·RSI·ADX 기반 급등락·과매수·과매도·박스권 스캐너 (한국어/영어)",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": ["ko", "en"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "이 코인 차트는 정말 무료인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. 실시간 캔들 차트, EMA(20/50/200), RSI(14), 거래량, 급등락·과매수·과매도·박스권(ADX) 스캐너, AI 보조 브리핑은 모두 무료입니다. 서버를 두지 않고 Binance·Bitget 공개 API를 브라우저에서 직접 연결하기 때문에 가입도 필요 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "어떤 코인과 타임프레임을 볼 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "BTC/USDT, ETH/USDT, SOL/USDT, XRP/USDT, DOGE/USDT 등 Binance·Bitget에 상장된 USDT 마켓 종목을 검색해 볼 수 있고, 1분(1m)·5분(5m)·15분(15m)·1시간(1h)·4시간(4h)·1일(1d) 타임프레임을 지원합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "스캐너의 과매수·과매도·박스권은 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "거래대금 상위 40개 종목의 1시간봉 120개를 불러와 RSI(14)와 ADX(14)를 계산합니다. RSI가 70 이상이면 과매수, 30 이하이면 과매도로 분류하고, 최근 24봉 고가-저가 범위가 5% 이하이면서 ADX가 20 미만이면 박스권으로 표시합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "차트 데이터는 어디에서 오나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Binance 공개 시세 API와 WebSocket(data-api.binance.vision, data-stream.binance.vision)을 우선 사용하고, 연결이 어려운 지역이나 네트워크에서는 Bitget 공개 API(wss://ws.bitget.com)로 자동 전환합니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#chartStage" data-i18n="skip">차트로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="tb-left">
+    <a class="brand" href="../tools/index.html" aria-label="도구 모음으로 이동" data-i18n-aria="backAria">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect x="18" y="9" width="28" height="46" rx="5" fill="#ffb838"/><path d="M22 9h20a4 4 0 0 1 4 4v5H18v-5a4 4 0 0 1 4-4z" fill="#ff4d9d"/><rect x="22" y="22" width="20" height="15" rx="2.5" fill="#0b1233"/><rect x="26" y="25" width="12" height="2.6" fill="#35e0ff"/><rect x="26" y="29" width="2.6" height="2.6" fill="#35e0ff"/><rect x="26" y="31.6" width="12" height="2.6" fill="#35e0ff"/><circle cx="27" cy="43" r="3" fill="#ff3d7f"/><circle cx="38" cy="43" r="2.6" fill="#35e0ff"/></svg>
+      </span>
+      <span class="brand-txt"><strong>ORU ARCADE</strong><small data-i18n="brandSub">COIN CHART · 실시간</small></span>
+    </a>
+
+    <button id="symbolBtn" class="symbol-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="symbolModal" aria-label="종목 검색 열기" data-i18n-aria="symBtnAria">
+      <span class="sym-avatar" id="symAvatar" aria-hidden="true">₿</span>
+      <span class="sym-id">
+        <strong id="symTitle">BTC/USDT</strong>
+        <small id="symSub">비트코인</small>
+      </span>
+      <span class="sym-quote">
+        <strong id="livePrice">—</strong>
+        <small id="liveChange">—</small>
+      </span>
+      <svg class="sym-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="stats" role="group" aria-label="24h stats">
+      <div><span data-i18n="statHigh">24h 고가</span><strong id="statHigh">—</strong></div>
+      <div><span data-i18n="statLow">24h 저가</span><strong id="statLow">—</strong></div>
+      <div><span data-i18n="statVol">24h 거래대금</span><strong id="statVol">—</strong></div>
+    </div>
+  </div>
+
+  <div class="tb-right">
+    <span id="sourceBadge" class="src-badge" data-state="loading" title="데이터 소스"><i aria-hidden="true"></i><span id="sourceTxt" data-i18n="sourceConnecting">연결 중…</span></span>
+    <div class="lang" role="group" aria-label="Language / 언어" data-i18n-aria="langAria">
+      <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button id="proBtn" class="pro-btn" type="button" data-open-pro>
+      <span class="pro-bolt" aria-hidden="true">⚡</span>
+      <span data-i18n="proUpgrade">Pro 업그레이드</span>
+      <em id="proPriceBadge">$4.90</em>
+    </button>
+  </div>
+</header>
+
+<main class="workspace">
+  <section class="chart-col" aria-label="차트">
+    <div class="chart-card">
+      <div class="chart-toolbar">
+        <div class="tf-group" role="group" aria-label="Timeframe / 타임프레임" data-i18n-aria="tfAria">
+          <button type="button" data-tf="1m">1m</button>
+          <button type="button" data-tf="5m">5m</button>
+          <button type="button" data-tf="15m" class="on" aria-pressed="true">15m</button>
+          <button type="button" data-tf="1h">1h</button>
+          <button type="button" data-tf="4h">4h</button>
+          <button type="button" data-tf="1d">1d</button>
+        </div>
+        <div class="ind-group" role="group" aria-label="Indicators / 보조지표" data-i18n-aria="indAria">
+          <button type="button" class="ind on" data-ind="ema20" aria-pressed="true"><i class="dot" style="background:#f5c542"></i>EMA 20</button>
+          <button type="button" class="ind on" data-ind="ema50" aria-pressed="true"><i class="dot" style="background:#35e0ff"></i>EMA 50</button>
+          <button type="button" class="ind on" data-ind="ema200" aria-pressed="true"><i class="dot" style="background:#b388ff"></i>EMA 200</button>
+          <span class="tb-sep" aria-hidden="true"></span>
+          <button type="button" class="ind on" data-ind="vol" aria-pressed="true">VOL</button>
+          <button type="button" class="ind on" data-ind="rsi" aria-pressed="true">RSI 14</button>
+        </div>
+      </div>
+
+      <div class="chart-stage" id="chartStage">
+        <div class="legend" id="chartLegend" aria-live="off">
+          <span class="lg-sym" id="lgSym">BTC/USDT · 15m</span>
+          <span class="lg-ohlc" id="lgOhlc">O — H — L — C —</span>
+        </div>
+        <div id="mainChart" class="chart-main" role="img" aria-label="실시간 캔들 차트"></div>
+        <div class="rsi-label" id="rsiLabel"><span>RSI(14)</span><strong id="rsiVal">—</strong></div>
+        <div id="rsiChart" class="chart-rsi" role="img" aria-label="RSI 14 지표"></div>
+        <div id="chartOverlay" class="chart-overlay" hidden>
+          <div class="spinner" aria-hidden="true"></div>
+          <span id="overlayTxt" data-i18n="loadingChart">차트 불러오는 중…</span>
+          <button type="button" id="retryBtn" class="btn-ghost sm" hidden data-i18n="retry">다시 시도</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="ai-brief" aria-labelledby="aiTitle">
+      <div class="ai-head">
+        <h2 id="aiTitle">🤖 <span data-i18n="aiTitle">무료 AI 보조 브리핑</span></h2>
+        <span class="ai-note" data-i18n="aiNote">기술적 지표 요약 · 투자 조언 아님</span>
+      </div>
+      <div class="ai-badges" id="aiBadges" aria-live="polite"></div>
+      <p class="ai-summary" id="aiSummary" data-i18n="aiAnalyzing">지표 계산 중…</p>
+
+      <div class="ai-pro" id="aiPro">
+        <div class="ai-pro-head">
+          <span class="lock-ic" id="proLockIcon" aria-hidden="true">🔒</span>
+          <strong data-i18n="proSignalTitle">Pro AI 시그널</strong>
+          <span id="trialPill" class="trial-pill" hidden></span>
+        </div>
+        <div id="proBody" class="ai-pro-body">
+          <p class="pro-locked-title" data-i18n="proSignalLocked">Pro AI 시그널은 잠겨 있어요</p>
+          <p class="pro-locked-desc" data-i18n="proSignalLockedDesc">종합 시그널 점수, 예시 진입가·손절·목표가, 멀티 타임프레임 추세, 알림 조건을 확인하세요. 지금 30일 무료 체험을 시작할 수 있어요.</p>
+        </div>
+        <button type="button" class="btn-pro" data-open-pro id="proCtaMain" data-i18n="proSeeBtn">Pro 시그널 잠금 해제 · $4.90</button>
+      </div>
+    </section>
+  </section>
+
+  <aside class="scanner" aria-labelledby="scTitle">
+    <div class="sc-head">
+      <h2 id="scTitle">📡 <span data-i18n="scTitle">실시간 스캐너</span></h2>
+      <button type="button" id="scRefresh" class="sc-refresh" title="Refresh / 새로고침" aria-label="스캐너 지표 새로고침" data-i18n-aria="scRefreshAria">↻</button>
+    </div>
+    <div class="sc-tabs" role="tablist" aria-label="Scanner filters">
+      <button type="button" role="tab" data-tab="gainers" aria-selected="true">🚀 <span data-i18n="tabGainers">급등</span><em id="cnt-gainers">0</em></button>
+      <button type="button" role="tab" data-tab="losers" aria-selected="false">📉 <span data-i18n="tabLosers">급락</span><em id="cnt-losers">0</em></button>
+      <button type="button" role="tab" data-tab="overbought" aria-selected="false"><span data-i18n="tabOverbought">과매수</span><em id="cnt-overbought">0</em></button>
+      <button type="button" role="tab" data-tab="oversold" aria-selected="false"><span data-i18n="tabOversold">과매도</span><em id="cnt-oversold">0</em></button>
+      <button type="button" role="tab" data-tab="box" aria-selected="false"><span data-i18n="tabBox">박스권</span><em id="cnt-box">0</em></button>
+      <button type="button" role="tab" data-tab="all" aria-selected="false"><span data-i18n="tabAll">전체</span><em id="cnt-all">0</em></button>
+    </div>
+    <div class="sc-meta" id="scMeta" aria-live="polite">—</div>
+    <div id="scList" class="sc-list" role="tabpanel" aria-live="off"></div>
+    <div class="sc-foot">
+      <span id="scUpdated">—</span>
+      <span class="sc-note" data-i18n="scFootNote">1시간봉 기준 RSI(14) · ADX(14) · 24시간 박스 범위</span>
+    </div>
+    <div class="sc-pro">
+      <strong data-i18n="scProTitle">실시간 알림이 필요하신가요?</strong>
+      <p data-i18n="scProDesc">Pro 팩에는 n8n 텔레그램·웹훅 알림 워크플로와 자동매매 연동 가이드가 포함됩니다.</p>
+      <button type="button" class="btn-pro sm" data-open-pro data-i18n="proBuyShort">Pro 패키지 보기</button>
+    </div>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="foot-in">
+    <p class="foot-disclaimer" data-i18n="footerDisclaimer">실시간 시세는 Binance·Bitget 공개 API 기준이며 지연·오류가 있을 수 있습니다. 본 서비스는 투자 자문·권유가 아니며, 투자 판단과 책임은 이용자 본인에게 있습니다.</p>
+    <div class="foot-bottom">
+      <span data-i18n="footerCopy">© 2026 오루 아케이드 · 무료 실시간 코인 차트</span>
+      <nav class="foot-links" aria-label="Footer links">
+        <a href="../index.html" data-i18n="footerArcade">아케이드 홈</a>
+        <a href="../tools/index.html" data-i18n="footerHome">도구 모음</a>
+        <a href="../privacy.html" data-i18n="footerPrivacy">개인정보처리방침</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- 종목 검색 모달 -->
+<div id="symbolModal" class="modal" hidden>
+  <div class="modal-card sym-card" role="dialog" aria-modal="true" aria-labelledby="symDlgTitle">
+    <div class="modal-head">
+      <h2 id="symDlgTitle" data-i18n="symDlgTitle">종목 검색</h2>
+      <button type="button" class="x-btn" data-close="symbolModal" aria-label="닫기" data-i18n-aria="closeAria">✕</button>
+    </div>
+    <div class="search-wrap">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="symSearch" type="search" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="코인 이름 또는 심볼 검색 (예: BTC, 이더리움, SOL)" data-i18n-placeholder="searchPh" aria-label="종목 검색">
+    </div>
+    <div class="quick-row">
+      <span class="quick-label" data-i18n="quickPicks">인기</span>
+      <div id="quickChips" class="quick-chips"></div>
+    </div>
+    <div id="symList" class="sym-list" role="listbox" aria-label="종목 목록">
+      <div class="list-msg" data-i18n="listLoading">종목 불러오는 중…</div>
+    </div>
+  </div>
+</div>
+
+<!-- Pro 업그레이드 모달 -->
+<div id="proModal" class="modal" hidden>
+  <div class="modal-card pro-card" role="dialog" aria-modal="true" aria-labelledby="proDlgTitle">
+    <button type="button" class="x-btn" data-close="proModal" aria-label="닫기" data-i18n-aria="closeAria">✕</button>
+    <span class="pro-kicker">⚡ ORU ARCADE · PRO</span>
+    <h2 id="proDlgTitle">Coin Chart Pro <em id="proPriceModal">$4.90</em></h2>
+    <p class="pro-price-note" id="proPriceNote">1회 결제 · 평생 이용</p>
+    <p class="pro-lead" data-i18n="proLead">차트에서 바로 확인한 무료 지표를, 놓치지 않는 시그널과 자동 알림으로 바꿔 드립니다.</p>
+    <ul class="pro-list">
+      <li data-i18n="proFeature1">Pro AI 시그널 규칙 가이드 — EMA·RSI·ADX·박스권 돌파·거래량 확인 매매 규칙</li>
+      <li data-i18n="proFeature2">n8n 텔레그램 · 웹훅 알림 워크플로 (JSON 3종, 바로 가져오기)</li>
+      <li data-i18n="proFeature3">Bitget 자동매매 봇 연동 가이드 + 웹훅 브리지 예제 코드</li>
+      <li data-i18n="proFeature4">30일 무료 체험 — 이 브라우저에서 Pro 시그널 프리뷰 먼저 써보기</li>
+    </ul>
+    <div class="trial-box">
+      <div class="trial-txt">
+        <strong data-i18n="trialTitle">무료 30일 체험</strong>
+        <p id="trialDesc" data-i18n="trialDesc">이 브라우저에서 Pro 시그널 프리뷰(점수·예시 진입/손절/목표·멀티 타임프레임)를 30일간 먼저 체험해 보세요. 가입은 필요 없어요.</p>
+      </div>
+      <button type="button" id="trialBtn" class="btn-ghost" data-i18n="trialBtnStart">30일 체험 시작</button>
+    </div>
+    <a id="proBuyLink" class="btn-buy" href="https://oruarcade.gumroad.com" target="_blank" rel="noopener">
+      <span data-i18n="proBuyBtn">Pro 패키지 구매하기</span>&nbsp;<em id="proPriceBtn">$4.90</em>&nbsp;→
+    </a>
+    <a id="storeLink" class="store-link" href="https://oruarcade.gumroad.com" target="_blank" rel="noopener" data-i18n="storeLink">Gumroad 스토어 전체 보기 →</a>
+    <p class="fineprint" data-i18n="proFine">결제·환불은 Gumroad 정책을 따릅니다. 이 사이트의 차트와 브리핑은 정보 제공용이며 투자 조언이 아닙니다.</p>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="../config.js" onerror="void 0"></script>
+<script src="./config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
+<script>
+/* CDN 1차(jsDelivr) 실패 시 unpkg로 자동 폴백 */
+if (!window.LightweightCharts) {
+  document.write('<script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"><\/script>');
+}
+</script>
+<script src="./app.js"></script>
+</body>
+</html>
