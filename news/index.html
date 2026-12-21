@@ -201,6 +201,15 @@
 (function () {
   'use strict';
 
+  // 런타임 JS 에러 수집(진단용, 화면엔 표시하지 않음)
+  window.__oruNewsErrors = [];
+  window.addEventListener('error', function (e) {
+    window.__oruNewsErrors.push(String((e && (e.message || e.error)) || 'error'));
+  });
+  window.addEventListener('unhandledrejection', function (e) {
+    window.__oruNewsErrors.push('unhandledrejection: ' + String((e && e.reason) || ''));
+  });
+
   var DATA_URL = './data/latest.json';
   var CAT_ORDER = ['coin', 'kr', 'us'];
   var CAT_COLOR = { coin: '#D9A35F', kr: '#8FAE8B', us: '#7FA8A0' };

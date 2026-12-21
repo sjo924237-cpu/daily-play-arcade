@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-21T05:19:54Z",
-  "generated_at_kst": "2026-12-21 14:19",
+  "generated_at": "2026-12-21T05:21:29Z",
+  "generated_at_kst": "2026-12-21 14:21",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 45557.0,
-        "krw": 60709697,
-        "change_24h": -1.71
+        "usd": 45556.0,
+        "krw": 60724296,
+        "change_24h": -1.67
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1504.93,
-        "krw": 2005461,
-        "change_24h": -2.39
+        "usd": 1506.0,
+        "krw": 2007450,
+        "change_24h": -2.22
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
         "usd": 59.04,
-        "krw": 78677,
-        "change_24h": -0.18
+        "krw": 78693,
+        "change_24h": -0.09
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.77,
         "krw": 1022,
-        "change_24h": -1.75
+        "change_24h": -1.65
       }
     ],
     "fx": {
@@ -40,14 +40,14 @@
       {
         "symbol": "KOSPI",
         "name": "코스피",
-        "value": 5284.92,
-        "change_pct": 2.61
+        "value": 5284.31,
+        "change_pct": 2.6
       },
       {
         "symbol": "KOSDAQ",
         "name": "코스닥",
-        "value": 757.14,
-        "change_pct": 1.37
+        "value": 757.65,
+        "change_pct": 1.44
       },
       {
         "symbol": "SPX",
@@ -62,7 +62,7 @@
         "change_pct": 1.92
       }
     ],
-    "updated_at": "2026-12-21T05:20:15Z"
+    "updated_at": "2026-12-21T05:21:51Z"
   },
   "categories": {
     "coin": {
@@ -260,18 +260,6 @@
           "sent": false
         },
         {
-          "id": "9a1872c23f3e",
-          "cat": "kr",
-          "title": "반도체 연구 맡겼더니...\"AI끼리 결혼식 열고 딸 만들어\" 황당 사고",
-          "link": "https://www.mt.co.kr/world/2026/12/21/2026122110023773384",
-          "source": "머니투데이",
-          "summary": "오픈AI 실험용 모델 'EIM1' 사흘 만에 전면 중단 '외부 인터넷 허용' 뒤늦게 파악해 차단 챗GPT 개발사 오픈AI가 사내 실험용 AI(인공지능) 모델 가동을 적격 중단했다. 반도체 일을 맡긴 AI들이 일보다 시와 '결혼식'에 몰두하며 스스로 정한 목표를 좇기 시작하면서다. 20일(현지시간) 오픈AI가 공개한 사고…",
-          "published": "2026-12-21T04:28:27Z",
-          "published_kst": "2026-12-21 13:28",
-          "score": 8.5,
-          "sent": false
-        },
-        {
           "id": "0deb769740e8",
           "cat": "kr",
           "title": "[뉴스프레소] 뉴욕증시 이틀째 상승… 시간외 마이크론 실적, 산타랠리 논하긴 이르다?",
@@ -282,54 +270,6 @@
           "published_kst": "2026-12-21 12:58",
           "score": 15.0,
           "sent": true
-        },
-        {
-          "id": "fc0e4211cb00",
-          "cat": "kr",
-          "title": "드디어 빛 보는 엔비디아 물타기…반도체 하락 베팅은 하루만에 -27%[서학픽]",
-          "link": "https://www.mt.co.kr/world/2026/12/21/2026122019561363232",
-          "source": "머니투데이",
-          "summary": "[서학개미 탑픽] 역시 \"중요한 것은 꺾이지 않는 마음\"(중꺾마)이었다. 서학개미들의 포기하지 않는 엔비디아 저가 매수가 드디어 빛을 보기 시작했다. 앤트로픽과 나스닥100지수 레버리지에 대한 꾸준한 투자도 수익으로 이어지는 양상이다. 반면 반도체주 추가 약세를 예상한 3배 인버스 투자는 단기 손실을 초래했다. 서학개미…",
-          "published": "2026-12-21T03:28:04Z",
-          "published_kst": "2026-12-21 12:28",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "9d450f9c01a4",
-          "cat": "kr",
-          "title": "외국인 취업자 118만명…임금근로자 절반 월 200만∼300만원",
-          "link": "https://www.yna.co.kr/view/AKR20261221074800004",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 이승연 기자 = 올해 국내에서 일하는 외국인 취업자 수가 118만명을 기록했다.",
-          "published": "2026-12-21T03:00:01Z",
-          "published_kst": "2026-12-21 12:00",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "06f73534f782",
-          "cat": "kr",
-          "title": "15세 이상 상주 외국인 첫 180만명 돌파…취업자도 118만명 '역대 최다'",
-          "link": "https://www.mt.co.kr/society/2026/12/21/2026122109205696056",
-          "source": "머니투데이",
-          "summary": "국내에 상주하는 15세 이상 외국인이 처음으로 180만명을 넘어섰다. 국내에서 일하는 외국인도 118만명으로 2017년 조사 시작 이후 가장 많았다. 법무부와 국가데이터처가 21일 발표한 '2026년 이민자 체류실태 및 고용조사' 결과에 따르면 지난 5월15일 기준 국내에 91일 이상 계속 거주한 15세 이상 외국인은…",
-          "published": "2026-12-21T03:00:00Z",
-          "published_kst": "2026-12-21 12:00",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "12e349aa53c0",
-          "cat": "kr",
-          "title": "한국서 일하는 외국인 얼마나 벌까?…37%가 \"월 300만원 이상\"",
-          "link": "https://www.mt.co.kr/economy/2026/12/21/2026122110444087860",
-          "source": "머니투데이",
-          "summary": "국내에 상주하는 외국인이 처음으로 180만명을 넘어섰다. 외국인 유학생은 1년 만에 약 20% 늘었다. 월급을 300만원 이상 받는 외국인 근로자의 비율은 1년 전보다 소폭 증가한 37%로 집계됐다. 국가데이터처가 21일 발표한 '2026년 이민자 체류 실태 및 고용조사 결과'에 따르면 올해 5월 기준 15세 이상 국내…",
-          "published": "2026-12-21T03:00:00Z",
-          "published_kst": "2026-12-21 12:00",
-          "score": 7.0,
-          "sent": false
         },
         {
           "id": "813431e1ff3c",
@@ -356,18 +296,6 @@
           "sent": false
         },
         {
-          "id": "65c921b4bc18",
-          "cat": "kr",
-          "title": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
-          "link": "https://www.mt.co.kr/stock/2026/12/21/2026122110514330232",
-          "source": "머니투데이",
-          "summary": "[오늘의포인트] 현대차그룹주가 21일 오전 장중 나란히 강세를 보이며 코스피 지수 상승을 주도하고 있다. 잇따른 로보틱스 시장 진출 예고에 힘입어 매수세가 유입되면서 반도체주 혼조에 따른 지수 하방 압력을 상쇄하는 모습이다. 이날 오전 11시 한국거래소에서 현대차는 전 거래일 대비 2만8000원(10.28%) 오른 30…",
-          "published": "2026-12-21T02:30:16Z",
-          "published_kst": "2026-12-21 11:30",
-          "score": 15.0,
-          "sent": true
-        },
-        {
           "id": "31caceef29a6",
           "cat": "kr",
           "title": "미래운용, '글로벌 메모리 완제품 제조사 10곳 투자' 첫 ETF 상장",
@@ -377,18 +305,6 @@
           "published": "2026-12-21T01:55:21Z",
           "published_kst": "2026-12-21 10:55",
           "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "d5b5b20bde58",
-          "cat": "kr",
-          "title": "한국상장회사협의회, 창립 53주년 맞아 새 CI 공개",
-          "link": "https://www.yna.co.kr/view/AKR20261221051100008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 조현영 기자 = 한국상장회사협의회가 창립 53주년을 맞아 21일 새로운 기관 상징물(CI)을 공개했다.",
-          "published": "2026-12-21T01:21:19Z",
-          "published_kst": "2026-12-21 10:21",
-          "score": 6.0,
           "sent": false
         },
         {
@@ -413,6 +329,90 @@
           "published": "2026-12-21T01:04:55Z",
           "published_kst": "2026-12-21 10:04",
           "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "b41bc1c45fe6",
+          "cat": "kr",
+          "title": "[서울데이터랩]코스피, 장 초반 5200.40으로 0.97% 상승…개인·기관 순매수",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SenNNVDBuMWNBTkZpMlhneGxVNVhUem5BbngtaXlnUlR2X3RpQ0NESDIxUlJERVoxM1Q3UV8zQnMwM1BZT08zUlZlV01iSW9XT2F2WkFhZ2UzakJweEFvMlYwRTdPaVRIQkdZ?oc=5",
+          "source": "서울신문",
+          "summary": "",
+          "published": "2026-12-21T00:58:00Z",
+          "published_kst": "2026-12-21 09:58",
+          "score": 10.0,
+          "sent": false
+        },
+        {
+          "id": "16ad31da455e",
+          "cat": "kr",
+          "title": "코스피, 5200선 출발 후 상승폭 축소…현대차 7%대 급등",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZU9zQUJZcVVCT2oxRXNYdGVSZWo1dTg5akRpMEZ1eFFWeWUtaUFpU1JSN2ZwaHRGSFQya19oTEFGVVVyaFRIZ205UWZWY2NCWVpWTWtTWE5WS1MzanhRaG1SVTJLVmk3UjRaNg?oc=5",
+          "source": "뉴시안",
+          "summary": "",
+          "published": "2026-12-21T00:40:52Z",
+          "published_kst": "2026-12-21 09:40",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "c275d4306bdf",
+          "cat": "kr",
+          "title": "[경제스냅] 카카오뱅크, 소상공인·개인사업자 자녀 150명에 멘토링 지원",
+          "link": "https://www.yna.co.kr/view/AKR20261221037600002",
+          "source": "연합뉴스 경제",
+          "summary": "▲ 카카오뱅크[323410]는 지난 18일 소상공인과 개인사업자 가정의 자녀를 위한 성장 지원 프로그램 '모두의 멘토링'의 수료식을 열었다고 2...",
+          "published": "2026-12-21T00:39:54Z",
+          "published_kst": "2026-12-21 09:39",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "2eecdac413fa",
+          "cat": "kr",
+          "title": "[특징주] 삼성전자, 장 초반 0.6% 상승…SK하이닉스는 보합",
+          "link": "https://www.yna.co.kr/view/AKR20261221031900008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 21일 장 초반 소폭 상승하거나 보합권에서 방향성을 탐색...",
+          "published": "2026-12-21T00:29:55Z",
+          "published_kst": "2026-12-21 09:29",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "b00e430dab08",
+          "cat": "kr",
+          "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
+          "link": "https://www.yna.co.kr/view/AKR20261221033100008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 조현영 기자 = 인공지능 전환(AX) 솔루션 업체 인터엑스[480200]가 코스닥 시장 상장 첫날인 21일 장 초반 160% ...",
+          "published": "2026-12-21T00:28:21Z",
+          "published_kst": "2026-12-21 09:28",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "ffe694168ba8",
+          "cat": "kr",
+          "title": "미국발 훈풍에 국내 증시 '활짝'…코스피·코스닥 동반 상승",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WN2JPVjE4TEdwX3VuZVczUlFERk1TMThfNGVkcXQwbWRIWEdSTWIyWHFkRVJ2MUdoZWVqM0VZM3BweE5oNXlMWVB3NW1BaHM3R1dRbFRSdmZCMUw0YnpRdWJIR0MyT0lYaUE?oc=5",
+          "source": "nbn 시사경제",
+          "summary": "",
+          "published": "2026-12-21T00:18:52Z",
+          "published_kst": "2026-12-21 09:18",
+          "score": 8.0,
+          "sent": false
+        },
+        {
+          "id": "7be242bfab7b",
+          "cat": "kr",
+          "title": "삼성전자·SK하이닉스 자사주 매입에 코스피 수급 재편",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OVE1ZQ0dTbmM0SEFsZ2NDbGw2VDVWc1FKbDRYVktrWUJnQTdTTkJVZXBYTU1meG9BY1lGMDhEeDRXaldTVmhqN2ZmWXZXbGZXWkp2RXhJVHVtbVJNVl8zRzk3cnpWZlVLTTVwUg?oc=5",
+          "source": "스페셜경제",
+          "summary": "",
+          "published": "2026-12-20T23:54:13Z",
+          "published_kst": "2026-12-21 08:54",
+          "score": 10.0,
           "sent": false
         }
       ]
@@ -716,18 +716,6 @@
       "sent": false
     },
     {
-      "id": "9a1872c23f3e",
-      "cat": "kr",
-      "title": "반도체 연구 맡겼더니...\"AI끼리 결혼식 열고 딸 만들어\" 황당 사고",
-      "link": "https://www.mt.co.kr/world/2026/12/21/2026122110023773384",
-      "source": "머니투데이",
-      "summary": "오픈AI 실험용 모델 'EIM1' 사흘 만에 전면 중단 '외부 인터넷 허용' 뒤늦게 파악해 차단 챗GPT 개발사 오픈AI가 사내 실험용 AI(인공지능) 모델 가동을 적격 중단했다. 반도체 일을 맡긴 AI들이 일보다 시와 '결혼식'에 몰두하며 스스로 정한 목표를 좇기 시작하면서다. 20일(현지시간) 오픈AI가 공개한 사고…",
-      "published": "2026-12-21T04:28:27Z",
-      "published_kst": "2026-12-21 13:28",
-      "score": 8.5,
-      "sent": false
-    },
-    {
       "id": "a9992e00af5d",
       "cat": "coin",
       "title": "스테이블코인 시총, 12월 저점 대비 14억달러 회복…자금 유출세 둔화",
@@ -836,18 +824,6 @@
       "sent": false
     },
     {
-      "id": "fc0e4211cb00",
-      "cat": "kr",
-      "title": "드디어 빛 보는 엔비디아 물타기…반도체 하락 베팅은 하루만에 -27%[서학픽]",
-      "link": "https://www.mt.co.kr/world/2026/12/21/2026122019561363232",
-      "source": "머니투데이",
-      "summary": "[서학개미 탑픽] 역시 \"중요한 것은 꺾이지 않는 마음\"(중꺾마)이었다. 서학개미들의 포기하지 않는 엔비디아 저가 매수가 드디어 빛을 보기 시작했다. 앤트로픽과 나스닥100지수 레버리지에 대한 꾸준한 투자도 수익으로 이어지는 양상이다. 반면 반도체주 추가 약세를 예상한 3배 인버스 투자는 단기 손실을 초래했다. 서학개미…",
-      "published": "2026-12-21T03:28:04Z",
-      "published_kst": "2026-12-21 12:28",
-      "score": 11.0,
-      "sent": false
-    },
-    {
       "id": "502c124fa8c4",
       "cat": "us",
       "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
@@ -870,42 +846,6 @@
       "published_kst": "2026-12-21 12:08",
       "score": 9.5,
       "sent": true
-    },
-    {
-      "id": "9d450f9c01a4",
-      "cat": "kr",
-      "title": "외국인 취업자 118만명…임금근로자 절반 월 200만∼300만원",
-      "link": "https://www.yna.co.kr/view/AKR20261221074800004",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 이승연 기자 = 올해 국내에서 일하는 외국인 취업자 수가 118만명을 기록했다.",
-      "published": "2026-12-21T03:00:01Z",
-      "published_kst": "2026-12-21 12:00",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "06f73534f782",
-      "cat": "kr",
-      "title": "15세 이상 상주 외국인 첫 180만명 돌파…취업자도 118만명 '역대 최다'",
-      "link": "https://www.mt.co.kr/society/2026/12/21/2026122109205696056",
-      "source": "머니투데이",
-      "summary": "국내에 상주하는 15세 이상 외국인이 처음으로 180만명을 넘어섰다. 국내에서 일하는 외국인도 118만명으로 2017년 조사 시작 이후 가장 많았다. 법무부와 국가데이터처가 21일 발표한 '2026년 이민자 체류실태 및 고용조사' 결과에 따르면 지난 5월15일 기준 국내에 91일 이상 계속 거주한 15세 이상 외국인은…",
-      "published": "2026-12-21T03:00:00Z",
-      "published_kst": "2026-12-21 12:00",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "12e349aa53c0",
-      "cat": "kr",
-      "title": "한국서 일하는 외국인 얼마나 벌까?…37%가 \"월 300만원 이상\"",
-      "link": "https://www.mt.co.kr/economy/2026/12/21/2026122110444087860",
-      "source": "머니투데이",
-      "summary": "국내에 상주하는 외국인이 처음으로 180만명을 넘어섰다. 외국인 유학생은 1년 만에 약 20% 늘었다. 월급을 300만원 이상 받는 외국인 근로자의 비율은 1년 전보다 소폭 증가한 37%로 집계됐다. 국가데이터처가 21일 발표한 '2026년 이민자 체류 실태 및 고용조사 결과'에 따르면 올해 5월 기준 15세 이상 국내…",
-      "published": "2026-12-21T03:00:00Z",
-      "published_kst": "2026-12-21 12:00",
-      "score": 7.0,
-      "sent": false
     },
     {
       "id": "813431e1ff3c",
@@ -944,18 +884,6 @@
       "sent": false
     },
     {
-      "id": "65c921b4bc18",
-      "cat": "kr",
-      "title": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
-      "link": "https://www.mt.co.kr/stock/2026/12/21/2026122110514330232",
-      "source": "머니투데이",
-      "summary": "[오늘의포인트] 현대차그룹주가 21일 오전 장중 나란히 강세를 보이며 코스피 지수 상승을 주도하고 있다. 잇따른 로보틱스 시장 진출 예고에 힘입어 매수세가 유입되면서 반도체주 혼조에 따른 지수 하방 압력을 상쇄하는 모습이다. 이날 오전 11시 한국거래소에서 현대차는 전 거래일 대비 2만8000원(10.28%) 오른 30…",
-      "published": "2026-12-21T02:30:16Z",
-      "published_kst": "2026-12-21 11:30",
-      "score": 15.0,
-      "sent": true
-    },
-    {
       "id": "31caceef29a6",
       "cat": "kr",
       "title": "미래운용, '글로벌 메모리 완제품 제조사 10곳 투자' 첫 ETF 상장",
@@ -976,18 +904,6 @@
       "summary": "",
       "published": "2026-12-21T01:43:20Z",
       "published_kst": "2026-12-21 10:43",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "d5b5b20bde58",
-      "cat": "kr",
-      "title": "한국상장회사협의회, 창립 53주년 맞아 새 CI 공개",
-      "link": "https://www.yna.co.kr/view/AKR20261221051100008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 조현영 기자 = 한국상장회사협의회가 창립 53주년을 맞아 21일 새로운 기관 상징물(CI)을 공개했다.",
-      "published": "2026-12-21T01:21:19Z",
-      "published_kst": "2026-12-21 10:21",
       "score": 6.0,
       "sent": false
     },
@@ -1016,6 +932,18 @@
       "sent": false
     },
     {
+      "id": "b41bc1c45fe6",
+      "cat": "kr",
+      "title": "[서울데이터랩]코스피, 장 초반 5200.40으로 0.97% 상승…개인·기관 순매수",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SenNNVDBuMWNBTkZpMlhneGxVNVhUem5BbngtaXlnUlR2X3RpQ0NESDIxUlJERVoxM1Q3UV8zQnMwM1BZT08zUlZlV01iSW9XT2F2WkFhZ2UzakJweEFvMlYwRTdPaVRIQkdZ?oc=5",
+      "source": "서울신문",
+      "summary": "",
+      "published": "2026-12-21T00:58:00Z",
+      "published_kst": "2026-12-21 09:58",
+      "score": 10.0,
+      "sent": false
+    },
+    {
       "id": "16d7c411fca9",
       "cat": "us",
       "title": "후계자 없이 다시 앉힌 젠슨 황…엔비디아 주가에 남은 '1인 리스크'",
@@ -1028,6 +956,54 @@
       "sent": false
     },
     {
+      "id": "16ad31da455e",
+      "cat": "kr",
+      "title": "코스피, 5200선 출발 후 상승폭 축소…현대차 7%대 급등",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZU9zQUJZcVVCT2oxRXNYdGVSZWo1dTg5akRpMEZ1eFFWeWUtaUFpU1JSN2ZwaHRGSFQya19oTEFGVVVyaFRIZ205UWZWY2NCWVpWTWtTWE5WS1MzanhRaG1SVTJLVmk3UjRaNg?oc=5",
+      "source": "뉴시안",
+      "summary": "",
+      "published": "2026-12-21T00:40:52Z",
+      "published_kst": "2026-12-21 09:40",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "c275d4306bdf",
+      "cat": "kr",
+      "title": "[경제스냅] 카카오뱅크, 소상공인·개인사업자 자녀 150명에 멘토링 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261221037600002",
+      "source": "연합뉴스 경제",
+      "summary": "▲ 카카오뱅크[323410]는 지난 18일 소상공인과 개인사업자 가정의 자녀를 위한 성장 지원 프로그램 '모두의 멘토링'의 수료식을 열었다고 2...",
+      "published": "2026-12-21T00:39:54Z",
+      "published_kst": "2026-12-21 09:39",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "2eecdac413fa",
+      "cat": "kr",
+      "title": "[특징주] 삼성전자, 장 초반 0.6% 상승…SK하이닉스는 보합",
+      "link": "https://www.yna.co.kr/view/AKR20261221031900008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 21일 장 초반 소폭 상승하거나 보합권에서 방향성을 탐색...",
+      "published": "2026-12-21T00:29:55Z",
+      "published_kst": "2026-12-21 09:29",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "b00e430dab08",
+      "cat": "kr",
+      "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261221033100008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 조현영 기자 = 인공지능 전환(AX) 솔루션 업체 인터엑스[480200]가 코스닥 시장 상장 첫날인 21일 장 초반 160% ...",
+      "published": "2026-12-21T00:28:21Z",
+      "published_kst": "2026-12-21 09:28",
+      "score": 6.0,
+      "sent": false
+    },
+    {
       "id": "4a059a4c1746",
       "cat": "us",
       "title": "지난주 화제의 주식: 앤트로픽, 마이크론, 오라클, 엔비디아 및 테슬라",
@@ -1037,6 +1013,30 @@
       "published": "2026-12-21T00:27:26Z",
       "published_kst": "2026-12-21 09:27",
       "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "ffe694168ba8",
+      "cat": "kr",
+      "title": "미국발 훈풍에 국내 증시 '활짝'…코스피·코스닥 동반 상승",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WN2JPVjE4TEdwX3VuZVczUlFERk1TMThfNGVkcXQwbWRIWEdSTWIyWHFkRVJ2MUdoZWVqM0VZM3BweE5oNXlMWVB3NW1BaHM3R1dRbFRSdmZCMUw0YnpRdWJIR0MyT0lYaUE?oc=5",
+      "source": "nbn 시사경제",
+      "summary": "",
+      "published": "2026-12-21T00:18:52Z",
+      "published_kst": "2026-12-21 09:18",
+      "score": 8.0,
+      "sent": false
+    },
+    {
+      "id": "7be242bfab7b",
+      "cat": "kr",
+      "title": "삼성전자·SK하이닉스 자사주 매입에 코스피 수급 재편",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OVE1ZQ0dTbmM0SEFsZ2NDbGw2VDVWc1FKbDRYVktrWUJnQTdTTkJVZXBYTU1meG9BY1lGMDhEeDRXaldTVmhqN2ZmWXZXbGZXWkp2RXhJVHVtbVJNVl8zRzk3cnpWZlVLTTVwUg?oc=5",
+      "source": "스페셜경제",
+      "summary": "",
+      "published": "2026-12-20T23:54:13Z",
+      "published_kst": "2026-12-21 08:54",
+      "score": 10.0,
       "sent": false
     },
     {
@@ -1133,9 +1133,9 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 6,
-    "candidates": 6,
-    "first_run": true,
+    "sent_this_run": 0,
+    "candidates": 0,
+    "first_run": false,
     "errors": []
   }
 }
