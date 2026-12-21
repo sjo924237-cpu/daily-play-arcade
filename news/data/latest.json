@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-21T17:34:35Z",
-  "generated_at_kst": "2026-12-22 02:34",
+  "generated_at": "2026-12-21T18:37:23Z",
+  "generated_at_kst": "2026-12-22 03:37",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 44995.0,
-        "krw": 60041130,
-        "change_24h": -3.81
+        "usd": 44805.0,
+        "krw": 59788408,
+        "change_24h": -4.15
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1480.03,
-        "krw": 1974930,
-        "change_24h": -4.48
+        "usd": 1478.37,
+        "krw": 1972739,
+        "change_24h": -4.18
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 57.29,
-        "krw": 76451,
-        "change_24h": -4.93
+        "usd": 57.37,
+        "krw": 76556,
+        "change_24h": -4.24
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
         "krw": 1002,
-        "change_24h": -4.59
+        "change_24h": -4.29
       }
     ],
     "fx": {
-      "usd_krw": 1333.78,
-      "change_pct": -0.76
+      "usd_krw": 1333.25,
+      "change_pct": -0.8
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7328.44,
-        "change_pct": 0.37
+        "value": 7335.74,
+        "change_pct": 0.47
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24928.73,
-        "change_pct": 0.16
+        "value": 24961.18,
+        "change_pct": 0.29
       }
     ],
-    "updated_at": "2026-12-21T17:35:04Z"
+    "updated_at": "2026-12-21T18:37:50Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,78 @@
       "count": 14,
       "items": [
         {
+          "id": "e763e1395f27",
+          "cat": "coin",
+          "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+          "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+          "published": "2026-12-21T18:26:41Z",
+          "published_kst": "2026-12-22 03:26",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "71bb7a687ae8",
+          "cat": "coin",
+          "title": "CFTC gives Bitcoin traders a new window into Wall Street’s futures positions",
+          "link": "https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/",
+          "source": "CryptoSlate",
+          "summary": "The first Monday-to-Wednesday comparison showed 1,738 more open contracts, with leveraged funds’ net short near 14.2% of open interest on both dates. Read the full story on Crypto…",
+          "published": "2026-12-21T18:10:41Z",
+          "published_kst": "2026-12-22 03:10",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "7c2a1ebd3561",
+          "cat": "coin",
+          "title": "비트고 CEO, “해커가 사토시 비트코인 탈취해도 충격 제한적”",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NmxkSFlEaDJHWk9xX3ZSd1gtN0l5Ul9nRTVFcTFaOW92SWxpVW1laTZPcm1RLXRvWHVZVGtpMWpxSzdDUGJxNTlOakM3WW9yeW1WYXBrQW95eEluUElWM3lpNkRMUDkyaEp6MA?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-21T17:55:10Z",
+          "published_kst": "2026-12-22 02:55",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "1732d22dfa51",
+          "cat": "coin",
+          "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+          "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
+          "source": "Bitcoin Magazine",
+          "summary": "Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo said it plans automated migration in the first quarter of 2027 to he…",
+          "published": "2026-12-21T17:51:41Z",
+          "published_kst": "2026-12-22 02:51",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "1244782964ef",
+          "cat": "coin",
+          "title": "크립토퀀트 최고경영자가 본 최악의 비트코인 시나리오는",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rZHc5Tkw4M0pXVXp6UU9WRExpZ0VyMXlfaWpRM2UySkNzS09wSjNSeVJxMm9TNWpOems1M0E2MzlKWXZhY21oNEo1b3c0dmR1RHlJXzhDLUFtNTF4N3l1VklUMVlvckRrX1U4aQ?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-21T17:50:34Z",
+          "published_kst": "2026-12-22 02:50",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "d4e3056705af",
+          "cat": "coin",
+          "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+          "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+          "published": "2026-12-21T17:42:56Z",
+          "published_kst": "2026-12-22 02:42",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "52576a176a4b",
           "cat": "coin",
           "title": "비트코인, 4만5000달러 재차 반납…글래스노드 \"연말 반등세 취약\"",
@@ -80,7 +152,7 @@
           "summary": "",
           "published": "2026-12-21T17:21:16Z",
           "published_kst": "2026-12-22 02:21",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +164,7 @@
           "summary": "",
           "published": "2026-12-21T17:10:41Z",
           "published_kst": "2026-12-22 02:10",
-          "score": 13.0,
+          "score": 11.5,
           "sent": true
         },
         {
@@ -104,7 +176,7 @@
           "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
           "published": "2026-12-21T17:05:02Z",
           "published_kst": "2026-12-22 02:05",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -116,7 +188,7 @@
           "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a l…",
           "published": "2026-12-21T17:01:03Z",
           "published_kst": "2026-12-22 02:01",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -128,7 +200,7 @@
           "summary": "I went back to check what happened to 50 BTC mined in 2009 that moved earlier this month. Sixteen days later, the new output was still unspent. Read the full story on CryptoSlate…",
           "published": "2026-12-21T17:00:10Z",
           "published_kst": "2026-12-22 02:00",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -140,20 +212,8 @@
           "summary": "",
           "published": "2026-12-21T17:00:00Z",
           "published_kst": "2026-12-22 02:00",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "f0048af2c0c4",
-          "cat": "coin",
-          "title": "비트코인부터 XRP까지 주요 블록체인 양자내성 경쟁 본격화",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUN3hKckQxNmVjVkFVZE9xaFhuWHRVcnNuMFg4dlpvcTJXblpTcDR6dlhPbGJud2drOEZObjVGZmJBMWVaclNZbTRzR1J3clFtb0JETzE5R1MxQkkxbzNJeUxBYzkzanZ5RkRoMA?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-21T16:58:23Z",
-          "published_kst": "2026-12-22 01:58",
-          "score": 15.0,
-          "sent": true
         },
         {
           "id": "87cb03472ab0",
@@ -164,7 +224,7 @@
           "summary": "",
           "published": "2026-12-21T16:56:52Z",
           "published_kst": "2026-12-22 01:56",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -176,67 +236,7 @@
           "summary": "",
           "published": "2026-12-21T16:54:22Z",
           "published_kst": "2026-12-22 01:54",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "c65b32073c96",
-          "cat": "coin",
-          "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-          "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
-          "published": "2026-12-21T16:48:15Z",
-          "published_kst": "2026-12-22 01:48",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "8b02f92ffe46",
-          "cat": "coin",
-          "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-          "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-          "source": "The Block",
-          "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
-          "published": "2026-12-21T16:30:54Z",
-          "published_kst": "2026-12-22 01:30",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "7bc770b153fe",
-          "cat": "coin",
-          "title": "세일러 \"비트코인 개인키 해독에 4000조년…양자 보안 의무화 반대\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DRmxHTXBXeHNIWC0yMFlURF85WXRzVGZ5QzJnbUtDN0l5OFVOWEE4V0ZhaDg2RThiU0YzYlZLWDFZYTM5dVlhb2JMd1VyMmhT?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-21T16:26:08Z",
-          "published_kst": "2026-12-22 01:26",
           "score": 9.5,
-          "sent": true
-        },
-        {
-          "id": "fb1365c478cd",
-          "cat": "coin",
-          "title": "비트코인, 사상 처음으로 연간 하락 연속 기록 위기",
-          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOYm1hX01sQzFrektUdTdWSlZLdWQtWmc0Vmx1VGRIMXpadGVFUjctMll1a3NWak5Vejlvd0Z0Rko0MGdpWklCbEpKWU1HemJKUjVNMGRWTzg3TU1UejNieDJxMWtkcnc1T2t3S01EVHl1VS0wMndOU00yZ0xuVVFFV1ZYQ1pkbmpzUllwc0xDN3M0SXlBUVpLUjNGZTBrNklWX1JvanVrREcxYjFUUFVnLVJDRTBhaWpxb1hkeVRnLXN5MVlwbFd1NWhwdlhGbXlpVnpCS1ZwaXRtRmFqTnVFUngwMzUwejZReHUwYnVRMDBuSXZDbEFFeHk2Y2kxRGFTamtvdi1COVJ3N0lBZnc2cldNN0dkM1ZOZXRja2N3dE9ZVGJEZTNOUG5VcnVld21kcmw0QmtfaXoxYVpic0NMT0tsZ21MUjJqa2RzaVRGMkZGRzE1LXgwMmx3SFk?oc=5",
-          "source": "IDNFinancials",
-          "summary": "",
-          "published": "2026-12-21T16:20:00Z",
-          "published_kst": "2026-12-22 01:20",
-          "score": 9.5,
-          "sent": true
-        },
-        {
-          "id": "2a2f3f0f61ea",
-          "cat": "coin",
-          "title": "앤트로픽, 나스닥100 편입 첫날 장중 10%대 하락",
-          "link": "https://www.blockmedia.co.kr/archives/1181982?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 앤트로픽(앤스로픽)이 나스닥100지수 편입 첫날 장중 10% 넘게 하락했다. 차세대 인공지능(AI) 모델 기대에 6거래일 연속 상승한 뒤 하락세로 돌아섰다. 블룸버그는 편입과 급락이 같은 날 일어났다고 보도했다. 6거래일간 30% 넘게 상승⋯장중 한때 11.78% 하락 21일(현지시각) 앤트로픽…",
-          "published": "2026-12-21T16:11:44Z",
-          "published_kst": "2026-12-22 01:11",
-          "score": 5.0,
           "sent": false
         }
       ]
@@ -340,7 +340,7 @@
           "summary": "",
           "published": "2026-12-21T11:48:56Z",
           "published_kst": "2026-12-21 20:48",
-          "score": 12.0,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -424,6 +424,66 @@
       "count": 14,
       "items": [
         {
+          "id": "0488db33ddb4",
+          "cat": "us",
+          "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+          "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+          "source": "CNBC Markets",
+          "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+          "published": "2026-12-21T18:27:13Z",
+          "published_kst": "2026-12-22 03:27",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "f6f8b87a416f",
+          "cat": "us",
+          "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+          "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
+          "published": "2026-12-21T18:16:00Z",
+          "published_kst": "2026-12-22 03:16",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "a32904f2d244",
+          "cat": "us",
+          "title": "[美특징주]엔비디아, 美 상원 반도체 수출규제 강화 법안 통과에도 주가 강보합",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblpyZFl4ZFJKVXkyUGNlMUtIX2dJZjF5a0JEVlJSbzJTNU0tdmNPajBXUV95WVdWQVU2VUpTazNERFY3ZGlkWW5xVWhBblM1U3NVQ2JDZ05ldDhlNTg4OVRUdTV4dlo2Y2hBRDhhZ0JVanpKVk5ZMDdEOUtkMzNMMA?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-21T18:03:02Z",
+          "published_kst": "2026-12-22 03:03",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "25dc286b5833",
+          "cat": "us",
+          "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+          "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+          "published": "2026-12-21T18:02:00Z",
+          "published_kst": "2026-12-22 03:02",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "e1852c98a313",
+          "cat": "us",
+          "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+          "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+          "published": "2026-12-21T17:39:00Z",
+          "published_kst": "2026-12-22 02:39",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "1634f0f633db",
           "cat": "us",
           "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
@@ -432,7 +492,7 @@
           "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
           "published": "2026-12-21T17:32:00Z",
           "published_kst": "2026-12-22 02:32",
-          "score": 10.5,
+          "score": 9.0,
           "sent": true
         },
         {
@@ -444,7 +504,7 @@
           "summary": "",
           "published": "2026-12-21T17:14:10Z",
           "published_kst": "2026-12-22 02:14",
-          "score": 16.5,
+          "score": 15.0,
           "sent": true
         },
         {
@@ -456,7 +516,7 @@
           "summary": "",
           "published": "2026-12-21T17:09:45Z",
           "published_kst": "2026-12-22 02:09",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -468,7 +528,7 @@
           "summary": "",
           "published": "2026-12-21T17:09:15Z",
           "published_kst": "2026-12-22 02:09",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -480,43 +540,7 @@
           "summary": "",
           "published": "2026-12-21T17:08:48Z",
           "published_kst": "2026-12-22 02:08",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "a16019efcfe5",
-          "cat": "us",
-          "title": "Portugal stocks higher at close of trade; PSI up 0.69%",
-          "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-069-5098677",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-21T17:08:23Z",
-          "published_kst": "2026-12-22 02:08",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "f55d0af626cd",
-          "cat": "us",
-          "title": "Netherlands stocks higher at close of trade; AEX up 0.36%",
-          "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-036-5098676",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-21T17:07:49Z",
-          "published_kst": "2026-12-22 02:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "e606d7a1aa37",
-          "cat": "us",
-          "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 1.19%",
-          "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-119-5098675",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-21T17:07:20Z",
-          "published_kst": "2026-12-22 02:07",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -528,20 +552,8 @@
           "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
           "published": "2026-12-21T17:05:01Z",
           "published_kst": "2026-12-22 02:05",
-          "score": 9.0,
+          "score": 7.5,
           "sent": true
-        },
-        {
-          "id": "e1852c98a313",
-          "cat": "us",
-          "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-          "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
-          "published": "2026-12-21T16:35:00Z",
-          "published_kst": "2026-12-22 01:35",
-          "score": 8.5,
-          "sent": false
         },
         {
           "id": "5f4836075b57",
@@ -553,18 +565,6 @@
           "published": "2026-12-21T16:15:14Z",
           "published_kst": "2026-12-22 01:15",
           "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "9b454903970e",
-          "cat": "us",
-          "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-          "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The House is voting on an export-controls package after the Senate gave its OK over the weekend.",
-          "published": "2026-12-21T16:10:00Z",
-          "published_kst": "2026-12-22 01:10",
-          "score": 7.0,
           "sent": false
         },
         {
@@ -620,6 +620,78 @@
       "sent": false
     },
     {
+      "id": "0488db33ddb4",
+      "cat": "us",
+      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "source": "CNBC Markets",
+      "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+      "published": "2026-12-21T18:27:13Z",
+      "published_kst": "2026-12-22 03:27",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "e763e1395f27",
+      "cat": "coin",
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+      "published": "2026-12-21T18:26:41Z",
+      "published_kst": "2026-12-22 03:26",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "f6f8b87a416f",
+      "cat": "us",
+      "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+      "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
+      "published": "2026-12-21T18:16:00Z",
+      "published_kst": "2026-12-22 03:16",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "71bb7a687ae8",
+      "cat": "coin",
+      "title": "CFTC gives Bitcoin traders a new window into Wall Street’s futures positions",
+      "link": "https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/",
+      "source": "CryptoSlate",
+      "summary": "The first Monday-to-Wednesday comparison showed 1,738 more open contracts, with leveraged funds’ net short near 14.2% of open interest on both dates. Read the full story on Crypto…",
+      "published": "2026-12-21T18:10:41Z",
+      "published_kst": "2026-12-22 03:10",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "a32904f2d244",
+      "cat": "us",
+      "title": "[美특징주]엔비디아, 美 상원 반도체 수출규제 강화 법안 통과에도 주가 강보합",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblpyZFl4ZFJKVXkyUGNlMUtIX2dJZjF5a0JEVlJSbzJTNU0tdmNPajBXUV95WVdWQVU2VUpTazNERFY3ZGlkWW5xVWhBblM1U3NVQ2JDZ05ldDhlNTg4OVRUdTV4dlo2Y2hBRDhhZ0JVanpKVk5ZMDdEOUtkMzNMMA?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-21T18:03:02Z",
+      "published_kst": "2026-12-22 03:03",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "25dc286b5833",
+      "cat": "us",
+      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+      "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+      "published": "2026-12-21T18:02:00Z",
+      "published_kst": "2026-12-22 03:02",
+      "score": 10.5,
+      "sent": true
+    },
+    {
       "id": "ec3b2bc36976",
       "cat": "kr",
       "title": "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
@@ -629,6 +701,42 @@
       "published": "2026-12-21T17:57:08Z",
       "published_kst": "2026-12-22 02:57",
       "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "7c2a1ebd3561",
+      "cat": "coin",
+      "title": "비트고 CEO, “해커가 사토시 비트코인 탈취해도 충격 제한적”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NmxkSFlEaDJHWk9xX3ZSd1gtN0l5Ul9nRTVFcTFaOW92SWxpVW1laTZPcm1RLXRvWHVZVGtpMWpxSzdDUGJxNTlOakM3WW9yeW1WYXBrQW95eEluUElWM3lpNkRMUDkyaEp6MA?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-21T17:55:10Z",
+      "published_kst": "2026-12-22 02:55",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "1732d22dfa51",
+      "cat": "coin",
+      "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+      "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
+      "source": "Bitcoin Magazine",
+      "summary": "Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo said it plans automated migration in the first quarter of 2027 to he…",
+      "published": "2026-12-21T17:51:41Z",
+      "published_kst": "2026-12-22 02:51",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "1244782964ef",
+      "cat": "coin",
+      "title": "크립토퀀트 최고경영자가 본 최악의 비트코인 시나리오는",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rZHc5Tkw4M0pXVXp6UU9WRExpZ0VyMXlfaWpRM2UySkNzS09wSjNSeVJxMm9TNWpOems1M0E2MzlKWXZhY21oNEo1b3c0dmR1RHlJXzhDLUFtNTF4N3l1VklUMVlvckRrX1U4aQ?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-21T17:50:34Z",
+      "published_kst": "2026-12-22 02:50",
+      "score": 11.0,
       "sent": false
     },
     {
@@ -656,6 +764,30 @@
       "sent": false
     },
     {
+      "id": "d4e3056705af",
+      "cat": "coin",
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+      "published": "2026-12-21T17:42:56Z",
+      "published_kst": "2026-12-22 02:42",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "e1852c98a313",
+      "cat": "us",
+      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+      "published": "2026-12-21T17:39:00Z",
+      "published_kst": "2026-12-22 02:39",
+      "score": 8.5,
+      "sent": false
+    },
+    {
       "id": "1634f0f633db",
       "cat": "us",
       "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
@@ -664,7 +796,7 @@
       "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
       "published": "2026-12-21T17:32:00Z",
       "published_kst": "2026-12-22 02:32",
-      "score": 10.5,
+      "score": 9.0,
       "sent": true
     },
     {
@@ -676,7 +808,7 @@
       "summary": "",
       "published": "2026-12-21T17:21:16Z",
       "published_kst": "2026-12-22 02:21",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,7 +820,7 @@
       "summary": "",
       "published": "2026-12-21T17:14:10Z",
       "published_kst": "2026-12-22 02:14",
-      "score": 16.5,
+      "score": 15.0,
       "sent": true
     },
     {
@@ -700,7 +832,7 @@
       "summary": "",
       "published": "2026-12-21T17:10:41Z",
       "published_kst": "2026-12-22 02:10",
-      "score": 13.0,
+      "score": 11.5,
       "sent": true
     },
     {
@@ -712,7 +844,7 @@
       "summary": "",
       "published": "2026-12-21T17:09:45Z",
       "published_kst": "2026-12-22 02:09",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -724,7 +856,7 @@
       "summary": "",
       "published": "2026-12-21T17:09:15Z",
       "published_kst": "2026-12-22 02:09",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -736,43 +868,7 @@
       "summary": "",
       "published": "2026-12-21T17:08:48Z",
       "published_kst": "2026-12-22 02:08",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "a16019efcfe5",
-      "cat": "us",
-      "title": "Portugal stocks higher at close of trade; PSI up 0.69%",
-      "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-069-5098677",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-21T17:08:23Z",
-      "published_kst": "2026-12-22 02:08",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "f55d0af626cd",
-      "cat": "us",
-      "title": "Netherlands stocks higher at close of trade; AEX up 0.36%",
-      "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-036-5098676",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-21T17:07:49Z",
-      "published_kst": "2026-12-22 02:07",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "e606d7a1aa37",
-      "cat": "us",
-      "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 1.19%",
-      "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-119-5098675",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-21T17:07:20Z",
-      "published_kst": "2026-12-22 02:07",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -784,7 +880,7 @@
       "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
       "published": "2026-12-21T17:05:02Z",
       "published_kst": "2026-12-22 02:05",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -796,7 +892,7 @@
       "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
       "published": "2026-12-21T17:05:01Z",
       "published_kst": "2026-12-22 02:05",
-      "score": 9.0,
+      "score": 7.5,
       "sent": true
     },
     {
@@ -808,7 +904,7 @@
       "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a l…",
       "published": "2026-12-21T17:01:03Z",
       "published_kst": "2026-12-22 02:01",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -820,7 +916,7 @@
       "summary": "I went back to check what happened to 50 BTC mined in 2009 that moved earlier this month. Sixteen days later, the new output was still unspent. Read the full story on CryptoSlate…",
       "published": "2026-12-21T17:00:10Z",
       "published_kst": "2026-12-22 02:00",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -832,20 +928,8 @@
       "summary": "",
       "published": "2026-12-21T17:00:00Z",
       "published_kst": "2026-12-22 02:00",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
-    },
-    {
-      "id": "f0048af2c0c4",
-      "cat": "coin",
-      "title": "비트코인부터 XRP까지 주요 블록체인 양자내성 경쟁 본격화",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUN3hKckQxNmVjVkFVZE9xaFhuWHRVcnNuMFg4dlpvcTJXblpTcDR6dlhPbGJud2drOEZObjVGZmJBMWVaclNZbTRzR1J3clFtb0JETzE5R1MxQkkxbzNJeUxBYzkzanZ5RkRoMA?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-21T16:58:23Z",
-      "published_kst": "2026-12-22 01:58",
-      "score": 15.0,
-      "sent": true
     },
     {
       "id": "87cb03472ab0",
@@ -856,7 +940,7 @@
       "summary": "",
       "published": "2026-12-21T16:56:52Z",
       "published_kst": "2026-12-22 01:56",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -868,68 +952,8 @@
       "summary": "",
       "published": "2026-12-21T16:54:22Z",
       "published_kst": "2026-12-22 01:54",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "c65b32073c96",
-      "cat": "coin",
-      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
-      "published": "2026-12-21T16:48:15Z",
-      "published_kst": "2026-12-22 01:48",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "e1852c98a313",
-      "cat": "us",
-      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
-      "published": "2026-12-21T16:35:00Z",
-      "published_kst": "2026-12-22 01:35",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "8b02f92ffe46",
-      "cat": "coin",
-      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-      "source": "The Block",
-      "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
-      "published": "2026-12-21T16:30:54Z",
-      "published_kst": "2026-12-22 01:30",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "7bc770b153fe",
-      "cat": "coin",
-      "title": "세일러 \"비트코인 개인키 해독에 4000조년…양자 보안 의무화 반대\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DRmxHTXBXeHNIWC0yMFlURF85WXRzVGZ5QzJnbUtDN0l5OFVOWEE4V0ZhaDg2RThiU0YzYlZLWDFZYTM5dVlhb2JMd1VyMmhT?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-21T16:26:08Z",
-      "published_kst": "2026-12-22 01:26",
       "score": 9.5,
-      "sent": true
-    },
-    {
-      "id": "fb1365c478cd",
-      "cat": "coin",
-      "title": "비트코인, 사상 처음으로 연간 하락 연속 기록 위기",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOYm1hX01sQzFrektUdTdWSlZLdWQtWmc0Vmx1VGRIMXpadGVFUjctMll1a3NWak5Vejlvd0Z0Rko0MGdpWklCbEpKWU1HemJKUjVNMGRWTzg3TU1UejNieDJxMWtkcnc1T2t3S01EVHl1VS0wMndOU00yZ0xuVVFFV1ZYQ1pkbmpzUllwc0xDN3M0SXlBUVpLUjNGZTBrNklWX1JvanVrREcxYjFUUFVnLVJDRTBhaWpxb1hkeVRnLXN5MVlwbFd1NWhwdlhGbXlpVnpCS1ZwaXRtRmFqTnVFUngwMzUwejZReHUwYnVRMDBuSXZDbEFFeHk2Y2kxRGFTamtvdi1COVJ3N0lBZnc2cldNN0dkM1ZOZXRja2N3dE9ZVGJEZTNOUG5VcnVld21kcmw0QmtfaXoxYVpic0NMT0tsZ21MUjJqa2RzaVRGMkZGRzE1LXgwMmx3SFk?oc=5",
-      "source": "IDNFinancials",
-      "summary": "",
-      "published": "2026-12-21T16:20:00Z",
-      "published_kst": "2026-12-22 01:20",
-      "score": 9.5,
-      "sent": true
+      "sent": false
     },
     {
       "id": "5f4836075b57",
@@ -941,30 +965,6 @@
       "published": "2026-12-21T16:15:14Z",
       "published_kst": "2026-12-22 01:15",
       "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "2a2f3f0f61ea",
-      "cat": "coin",
-      "title": "앤트로픽, 나스닥100 편입 첫날 장중 10%대 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1181982?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 앤트로픽(앤스로픽)이 나스닥100지수 편입 첫날 장중 10% 넘게 하락했다. 차세대 인공지능(AI) 모델 기대에 6거래일 연속 상승한 뒤 하락세로 돌아섰다. 블룸버그는 편입과 급락이 같은 날 일어났다고 보도했다. 6거래일간 30% 넘게 상승⋯장중 한때 11.78% 하락 21일(현지시각) 앤트로픽…",
-      "published": "2026-12-21T16:11:44Z",
-      "published_kst": "2026-12-22 01:11",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "9b454903970e",
-      "cat": "us",
-      "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "The House is voting on an export-controls package after the Senate gave its OK over the weekend.",
-      "published": "2026-12-21T16:10:00Z",
-      "published_kst": "2026-12-22 01:10",
-      "score": 7.0,
       "sent": false
     },
     {
@@ -1024,7 +1024,7 @@
       "summary": "",
       "published": "2026-12-21T11:48:56Z",
       "published_kst": "2026-12-21 20:48",
-      "score": 12.0,
+      "score": 11.0,
       "sent": false
     },
     {
