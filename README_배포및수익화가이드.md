@@ -1,6 +1,6 @@
 # 🕹️ 오루 아케이드 — 배포 & 수익화 가이드
 
-무료 미니게임 **9종** + 미니툴 **6종**을 한곳에 모은 **모바일 웹 아케이드 + PWA(홈 화면에 추가)** 완성본입니다.
+무료 미니게임 **11종** + 미니툴 **6종**을 한곳에 모은 **모바일 웹 아케이드 + PWA(홈 화면에 추가)** 완성본입니다.
 이 폴더(`arcade_portal/`)를 통째로 GitHub Pages / Netlify / Cloudflare Pages에 올리면 즉시 동작합니다.
 
 - 권장 공개 주소: `https://sjo924237-cpu.github.io/daily-play-arcade/`
@@ -11,7 +11,7 @@
 
 ```
 arcade_portal/
-├── index.html                      ← 아케이드 포털 (게임 9종 + 미니툴 6종 + 광고·제휴 슬롯 + 방문자 카운터 + 설치 버튼 + 소개/FAQ)
+├── index.html                      ← 아케이드 포털 (게임 11종 + 미니툴 6종 + 광고·제휴 슬롯 + 방문자 카운터 + 설치 버튼 + 소개/FAQ)
 ├── config.js                       ← ★ 운영 설정(AdSense ca-pub, 배너 슬롯 ID, 쿠팡 파트너스 링크, 제휴 채널, 연락처)
 ├── manifest.webmanifest            ← PWA 앱 정보 (이름·아이콘·테마색·바로가기)
 ├── sw.js                           ← Service Worker (오프라인 캐시 → 한 번 방문 후 비행기 모드에서도 실행)
@@ -32,6 +32,7 @@ arcade_portal/
 │   ├── duel-battle.html            ← 08 「1초 컷! 친구 대전 & 도전장 배틀」 (같은 폰 2P 5라운드 · 카톡 도전장 1:1 · 결과 카드 PNG)
 │   ├── idol-producer.html          ← 09 「30일 아이돌 데뷔 프로듀싱」 (연습생 3인 육성 · 랜덤 이벤트 · 엔딩 도감 5종 · 공유 보상)
 │   ├── bull-flip.html              ← 10 「불 플립 — 60초 차트 질주 (BULL FLIP)」 (원터치 리듬 · 60초 세션 · 한/영 · Web Audio · itch.io 동시 배포)
+│   ├── candle-dodge.html           ← 11 「캔들 닷지 — 60초 캔들 피하기 (CANDLE DODGE)」 (좌우 드래그 회피·수집 · 보호막 · 60초 세션 · 한/영 · Web Audio · itch.io 동시 배포)
 │   └── share-reward.js             ← 게임 1~9호 공통 「친구에게 공유하고 부활권/보너스 받기」 모듈 (판당 1회)
 └── tools/
     ├── assets/tools.css            ← 미니툴 공용 스타일 (포털과 같은 네온 톤)

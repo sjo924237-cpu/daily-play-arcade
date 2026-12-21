@@ -1,12 +1,12 @@
 /* ============================================================================
    오루 아케이드 · Service Worker (오프라인 + 홈 화면 추가(PWA) 지원)
    ----------------------------------------------------------------------------
-   · 포털(index.html), 게임 10종, 미니툴 6종(가상 스타 월드컵·랜덤 추첨기 포함)을 모두 캐시에 저장해, 한 번 방문한 뒤에는
+   · 포털(index.html), 게임 11종, 미니툴 6종(가상 스타 월드컵·랜덤 추첨기 포함)을 모두 캐시에 저장해, 한 번 방문한 뒤에는
      비행기 모드에서도 바로 실행됩니다.
    · 광고 스크립트(AdSense 등 외부 도메인) 요청은 절대 가로채지 않습니다.
    · 파일을 수정해 다시 배포할 때는 아래 VERSION 문자열을 올려 주세요.
    ============================================================================ */
-const VERSION = 'oroo-arcade-v2.7.4';
+const VERSION = 'oroo-arcade-v2.7.5';
 const BASE = new URL('./', self.location.href);
 const url = (p) => new URL(p, BASE).href;
 
@@ -34,6 +34,7 @@ const SHELL = [
   './games/duel-battle.html',
   './games/idol-producer.html',
   './games/bull-flip.html',
+  './games/candle-dodge.html',
   './games/share-reward.js',
   './tools/assets/tools.css',
   './tools/assets/tools.js',
