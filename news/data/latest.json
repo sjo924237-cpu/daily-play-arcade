@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-22T08:52:10Z",
-  "generated_at_kst": "2026-12-22 17:52",
+  "generated_at": "2026-12-22T09:43:36Z",
+  "generated_at_kst": "2026-12-22 18:43",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 45433.0,
-        "krw": 60913173,
-        "change_24h": -0.26
+        "usd": 45326.0,
+        "krw": 60688136,
+        "change_24h": -0.21
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1467.45,
-        "krw": 1967455,
-        "change_24h": -2.16
+        "usd": 1463.62,
+        "krw": 1959686,
+        "change_24h": -2.3
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 57.34,
-        "krw": 76883,
-        "change_24h": -1.38
+        "usd": 57.33,
+        "krw": 76767,
+        "change_24h": -1.34
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 1001,
-        "change_24h": -2.19
+        "krw": 1000,
+        "change_24h": -2.12
       }
     ],
     "fx": {
-      "usd_krw": 1340.58,
-      "change_pct": 0.62
+      "usd_krw": 1339.08,
+      "change_pct": 0.51
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": 0.52
       }
     ],
-    "updated_at": "2026-12-22T08:52:32Z"
+    "updated_at": "2026-12-22T09:44:03Z"
   },
   "categories": {
     "coin": {
@@ -72,15 +72,51 @@
       "count": 14,
       "items": [
         {
+          "id": "9b150485edaf",
+          "cat": "coin",
+          "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+          "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+          "published": "2026-12-22T09:27:56Z",
+          "published_kst": "2026-12-22 18:27",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "fae223316b3d",
+          "cat": "coin",
+          "title": "\"이더리움 12% 반등했지만 현물 매도세 여전…선물 미결제약정만 20% 증가\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HV2p1ZE41UnpXczlpMm1qYWtQX0hoTm9LTWZ2TjNhSThaUDAzMXFIakJEbU55UzJVZEZuZ0x4allZUzcydE05cnlfZUNZc1pY?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-22T09:19:26Z",
+          "published_kst": "2026-12-22 18:19",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "9c17faf732b6",
+          "cat": "coin",
+          "title": "비트코인 점유율 2024년 7월 수준…알트코인 보유자 왜 계속 손실?",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OUkY1ejZYUjVMX1FFSEo4UWdvM3Utb21LNjF2V3l2T3otWi1DVGg4RDhwN2NTVHVwMGlvSXpkTFBVaHJSdUtfSnpGaUU1c2hFbFNCY2U5UUg0MEZBTkhRcm02bldQNFM1QWRjd3E4a2piTmxSc1NWRg?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2026-12-22T08:51:40Z",
+          "published_kst": "2026-12-22 17:51",
+          "score": 13.0,
+          "sent": false
+        },
+        {
           "id": "16f8e75af9ca",
           "cat": "coin",
           "title": "[퇴근길시황] 코스피, 美 반도체 수출규제에 2.2% 하락⋯비트코인 4만5000달러 버티기",
-          "link": "https://www.blockmedia.co.kr/archives/1182273?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84bFVoMUQ5aHZCLXphWkd5eGJaU3NZZ2pYRmMyb2xYMThFT3NEREswSTlRMkM2bTdQQkc3VlU2YXdoUW5jdGtLUXdCQ2JnWk45UTlfOFBpUXU?oc=5",
           "source": "블록미디어",
-          "summary": "22일 코스피는 미국의 대중국 반도체 수출규제 강화와 외국인·기관의 매도세에 2% 넘게 하락했다. 전날 대규모 순매수에 나섰던 기관마저 장 초반 매도 우위로 돌아서면서 지수 하방 압력이 커졌다. 디지털자산 시장에서는 비트코인이 4만5000달러선에서 등락을 거듭하고 있다. 이더리움도 3% 넘게 하락했다. 파생상품 시장에서…",
+          "summary": "",
           "published": "2026-12-22T08:33:08Z",
           "published_kst": "2026-12-22 17:33",
-          "score": 16.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -92,7 +128,7 @@
           "summary": "The DAO and app integrators will have 40% of the vote at full membership as the cooperative shifts work toward AI disputes. Read the full story on CryptoSlate Understand the crypt…",
           "published": "2026-12-22T08:30:33Z",
           "published_kst": "2026-12-22 17:30",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -104,7 +140,7 @@
           "summary": "",
           "published": "2026-12-22T08:27:23Z",
           "published_kst": "2026-12-22 17:27",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +152,31 @@
           "summary": "",
           "published": "2026-12-22T08:14:34Z",
           "published_kst": "2026-12-22 17:14",
-          "score": 11.0,
+          "score": 9.5,
+          "sent": false
+        },
+        {
+          "id": "99c3b3c6bdbd",
+          "cat": "coin",
+          "title": "비트맥스, 비트코인(BTC) 551.5개 전량 테더(USDT)로…주가 30% 상한가",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YRWpiT2ZabzdHT0ZuSU80V0ZrN1RleXpCSWdFb3pfU1VqdElBVElOUDNkU0R0XzhiM09uT2xFRzdVM0tCZW4ycFBnRS0tVnQtLTVpaktfMUZaRHR4SGUxdjlJY3pJNGM?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-22T08:09:57Z",
+          "published_kst": "2026-12-22 17:09",
+          "score": 11.5,
+          "sent": false
+        },
+        {
+          "id": "8495d95899e9",
+          "cat": "coin",
+          "title": "한국 최대 비트코인 보유사, BTC 매도…주가 급등",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rZ1VTWGg1YjdLWUZ1R1huTm1RQnVRV0tPTld6aFZKTTZVa3BkQzMzbVdlU2I3UGNGY1FBUDh3M2VoNDBOWll0UkwwRlQxd2Z0RFkxWktSam1XcVN5Nk9qdVlWOHZhWms4cFlnTFlSbGM2dVlHam53?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2026-12-22T08:01:59Z",
+          "published_kst": "2026-12-22 17:01",
+          "score": 11.5,
           "sent": false
         },
         {
@@ -128,7 +188,7 @@
           "summary": "지난 10월 알트코인 보유 물량을 대거 처분했던 아서 헤이즈 비트멕스 공동창업자가 다시 강세론으로 돌아섰다. 미국 연방준비제도(Fed·연준)의 단기 국채 매입 재개와 내년 초 미국 정부의 부채한도 도달에 따른 유동성 확대를 근거로 내년 2월 말에서 3월 초까지 위험자산의 가격 상승에 베팅할 만한 환경이 조성됐다는 판단이…",
           "published": "2026-12-22T08:00:48Z",
           "published_kst": "2026-12-22 17:00",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -140,7 +200,7 @@
           "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
           "published": "2026-12-22T07:55:40Z",
           "published_kst": "2026-12-22 16:55",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -152,7 +212,7 @@
           "summary": "",
           "published": "2026-12-22T07:53:31Z",
           "published_kst": "2026-12-22 16:53",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -177,66 +237,6 @@
           "published": "2026-12-22T07:43:21Z",
           "published_kst": "2026-12-22 16:43",
           "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "c8b40ffa5910",
-          "cat": "coin",
-          "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-          "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-          "source": "The Block",
-          "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
-          "published": "2026-12-22T07:43:19Z",
-          "published_kst": "2026-12-22 16:43",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "53883d5b0395",
-          "cat": "coin",
-          "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
-          "link": "https://cryptoslate.com/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-deposits-uncredited/",
-          "source": "CryptoSlate",
-          "summary": "Eligible Mint customers can move Circle-issued USDC directly, with separate rules for crediting deposits and approving withdrawals. Read the full story on CryptoSlate Understand t…",
-          "published": "2026-12-22T07:10:33Z",
-          "published_kst": "2026-12-22 16:10",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "6aaa2630a33f",
-          "cat": "coin",
-          "title": "비트코인 이틀째 하락에도 매집 신호…우리기술투자 반전할까",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yR2FOcFZZZXJkdFpDNjJHRlN5V1ZkZ0ozYjRMeGZJUXJ4STR6Mi1sY3FhclFxNUU0NUliNjVKNDdmZ1lxWU9LakRwYjJ5UUJsSmFEbnF2aHZQMUw2a3Bha2MyOGVkODhrWmw4ZS16d2YyMTDSAXdBVV95cUxOLUxVRDJTSjFpZy1RVjdQZzFKamM1dDAtT3JvSjBYeW1SQ0dZUnZqa3FJOVVqQm5nd2FyNGtSeDA1MnBpaHViMXU3elloall0QXlqNmxTQzFLaDBudmk4TWNjS051ZjhHY3JTc3A5b1BCclZ4YURkTQ?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-22T07:04:48Z",
-          "published_kst": "2026-12-22 16:04",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "96312edd60d5",
-          "cat": "coin",
-          "title": "코인베이스 \"수탁 비트코인 92% 양자 공격 방어 가능\"…내년 1월 전환 완료",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JQkRRRDlxVVBlR0swYmxRN2tiYUtxcll1d3loQUJxcVJtUjFzc3RHOEJ4NFB6d0pCa0NhdnN4MEliaDZKWXpTTk5yMXJwaTNTaFQyaWQyb3M?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-22T07:00:27Z",
-          "published_kst": "2026-12-22 16:00",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "8c3b675e9148",
-          "cat": "coin",
-          "title": "[ETF 특징주] 비트코인 2년 연속 하락에 펀드 상승분 모두 반납",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9feUxwU05PMWdJRVBIZGZtcDZnaHc2RVdXNTA1RUExMEtGdnZlZUpiTXFidWJxTXZhRFRGMzY4cU5XZHhUMXk1N1pxc0JvLWF5ajN5U1BUM3VNXzA1?oc=5",
-          "source": "뉴스핌",
-          "summary": "",
-          "published": "2026-12-22T06:50:00Z",
-          "published_kst": "2026-12-22 15:50",
-          "score": 9.5,
           "sent": false
         }
       ]
@@ -268,19 +268,7 @@
           "summary": "(서울=연합뉴스) 코스닥 상장사 제이에스링크[127120]는 운영자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 22일 공시...",
           "published": "2026-12-22T08:40:27Z",
           "published_kst": "2026-12-22 17:40",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "485a9582a7c5",
-          "cat": "kr",
-          "title": "시너지이노베이션, CB 45억 추가 소각·말소… \"주주가치 제고\"",
-          "link": "https://www.mt.co.kr/thebio/2026/12/22/2026122217021279334",
-          "source": "머니투데이",
-          "summary": "미생물 배양배지 제조 전문기업 시너지이노베이션이 제14회차 전환사채(CB) 가운데 사채권자의 조기상환청구권(풋옵션) 행사분 38억원을 취득해 말소하고, 회사 보유분 7억원을 소각하기로 했다고 22일 밝혔다. CB의 보통주 전환이 신규 주식 발행을 수반하는 구조상 기존 주주의 지분 가치가 희석될 수 있다는 점을 고려한 조…",
-          "published": "2026-12-22T08:06:18Z",
-          "published_kst": "2026-12-22 17:06",
-          "score": 16.5,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -414,6 +402,18 @@
           "published_kst": "2026-12-22 15:47",
           "score": 7.5,
           "sent": false
+        },
+        {
+          "id": "60b90fb28509",
+          "cat": "kr",
+          "title": "[외환] 원/달러 환율 6.9원 오른 1,339.3원(15:30 기준가)",
+          "link": "https://www.yna.co.kr/view/AKR20261222136500002",
+          "source": "연합뉴스 경제",
+          "summary": "(",
+          "published": "2026-12-22T06:34:54Z",
+          "published_kst": "2026-12-22 15:34",
+          "score": 4.0,
+          "sent": false
         }
       ]
     },
@@ -424,6 +424,114 @@
       "count": 14,
       "items": [
         {
+          "id": "c7de0db75402",
+          "cat": "us",
+          "title": "Why is BKW stock plunging today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-bkw-stock-plunging-today-93CH-5099770",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T09:27:59Z",
+          "published_kst": "2026-12-22 18:27",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "5f1d1f4e9593",
+          "cat": "us",
+          "title": "Anthropic extends losses after Nasdaq 100 debut drop; ‘DeClaude’ calls spread",
+          "link": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T09:26:58Z",
+          "published_kst": "2026-12-22 18:26",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "99322ee69f72",
+          "cat": "us",
+          "title": "Chip stocks fall after House passes bill tightening AI export controls",
+          "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "source": "CNBC Top News",
+          "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+          "published": "2026-12-22T09:26:33Z",
+          "published_kst": "2026-12-22 18:26",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "86cdc8d8c4f2",
+          "cat": "us",
+          "title": "Why is Soitec stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-soitec-stock-sliding-today-93CH-5099765",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T09:19:12Z",
+          "published_kst": "2026-12-22 18:19",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "dfe34eb50cc9",
+          "cat": "us",
+          "title": "Why is BE Semiconductor Industries stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-be-semiconductor-industries-stock-sliding-today-93CH-5099762",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T09:18:30Z",
+          "published_kst": "2026-12-22 18:18",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "372d20cb714b",
+          "cat": "us",
+          "title": "Why is ASM International stock declining today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-asm-international-stock-declining-today-93CH-5099761",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T09:18:04Z",
+          "published_kst": "2026-12-22 18:18",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "5f77c01edecf",
+          "cat": "us",
+          "title": "Why is Roblox stock slipping today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-roblox-stock-slipping-today-93CH-5099760",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T09:17:07Z",
+          "published_kst": "2026-12-22 18:17",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "32264a8e8e4a",
+          "cat": "us",
+          "title": "Why is ASML stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-asml-stock-sliding-today-93CH-5099759",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T09:16:47Z",
+          "published_kst": "2026-12-22 18:16",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "5833884e7ec2",
+          "cat": "us",
+          "title": "Why is Infineon Technologies stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-infineon-technologies-stock-sliding-today-93CH-5099749",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T09:14:59Z",
+          "published_kst": "2026-12-22 18:14",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "7a397f730015",
           "cat": "us",
           "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
@@ -432,43 +540,7 @@
           "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
           "published": "2026-12-22T08:42:47Z",
           "published_kst": "2026-12-22 17:42",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "bb9fb5abc2bf",
-          "cat": "us",
-          "title": "European shares rise as banks, defence stocks gain; tech lags",
-          "link": "https://www.investing.com/news/stock-market-news/european-shares-rise-as-banks-defence-stocks-gain-tech-lags-5099675",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T08:24:27Z",
-          "published_kst": "2026-12-22 17:24",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "43b17ffc01be",
-          "cat": "us",
-          "title": "FTSE 100 today: Stocks advance as global rally outweighs slower GDP growth",
-          "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-advance-as-global-rally-outweighs-slower-gdp-growth-5099665",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T08:22:08Z",
-          "published_kst": "2026-12-22 17:22",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "3909f1be488f",
-          "cat": "us",
-          "title": "Why is Reckitt Benckiser stock tumbling today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-reckitt-benckiser-stock-tumbling-today-93CH-5099659",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T08:15:46Z",
-          "published_kst": "2026-12-22 17:15",
-          "score": 8.5,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -480,19 +552,7 @@
           "summary": "",
           "published": "2026-12-22T07:53:43Z",
           "published_kst": "2026-12-22 16:53",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "5f6b51757ff2",
-          "cat": "us",
-          "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-          "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T07:48:15Z",
-          "published_kst": "2026-12-22 16:48",
-          "score": 7.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -516,7 +576,7 @@
           "summary": "Number of takeovers worth at least $1bn jumped 58% this year, with 19 such deals of London-listed firms, Dealogic says The UK will no longer have a “meaningful” stock market if an…",
           "published": "2026-12-22T06:00:58Z",
           "published_kst": "2026-12-22 15:00",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -530,71 +590,155 @@
           "published_kst": "2026-12-22 14:17",
           "score": 6.0,
           "sent": false
-        },
-        {
-          "id": "91888ebec480",
-          "cat": "us",
-          "title": "앤트로픽, 나스닥100 입성…주가 날개 달까? [직설]",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAySVNXSHRZRjI5blpaN01haWJQd1VwMDlwWlpfVzNfc2tYUHlGQ1FqZTRNQXlRcjBpVFpxeHFqQWtSQ0h5X2tDRmN5eGJmY2dUeFZN0gFYQVVfeXFMUHVLMEdma0V5emtJdERsc0Z2cXlrdm9PbW02SXdhVnYzSXZfZ0RkRTA2OTdBLS1YQ0twdC12T0k5anlSWnVKNnluOTZYOVNjOUpYNjdueVlhUQ?oc=5",
-          "source": "SBS Biz",
-          "summary": "",
-          "published": "2026-12-22T01:50:00Z",
-          "published_kst": "2026-12-22 10:50",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "2bc96017e490",
-          "cat": "us",
-          "title": "GM 주가 7% 급등···골드만삭스의 자동차 업계 이익 20% 증가 전망·나스닥100 편입 호재",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPTHZCS2pjc21WTGxKTC1KcGt5c0FzbTJkVW5RNnE0SkVtMC0ydXhjNGFaMUdoellKYjlNN1ZMVFNXbGthOGZFY3FiZ0dRWG1NZk1GelA3TUNyekZ4VDlLeU0zcFBGZlZodHI3YzJIb0xmclF1U24tc2o2bDRiQXlsUEUzM1hINUtuOXgtY0xYeURTdVE3TFdQQVVRU2pWdnJJUkpnRTNBWl9HeVNtT05ZNjJWdk1RQkpMWFpsNjB3NzFpWDZhdGpRRXJ1eDNTMnF0QnZmbXVqQW1aRUFJV3F4dlp2UF9iczVmSDgwUzlwamNpWWxoU3UtcXVtQWFENENNZjlqX3lnV0xxVTNtWnFUYWVXc0hNS0l4allFVVVWY042SUdrTkJRN2RYamJUTU9UZlFFZ3JYSlVXMWlEVHc?oc=5",
-          "source": "Benzinga",
-          "summary": "",
-          "published": "2026-12-22T00:27:29Z",
-          "published_kst": "2026-12-22 09:27",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "9e288a9b55e8",
-          "cat": "us",
-          "title": "[서학개미 레이더] 앤트로픽 주가 9.58% 털렸다…나스닥100 편입 첫날",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fUlJMMEhqQXlXSXZqdzlIYk9zV1dWa3lXSElnb05odDRJZWgxVVdmRjhfcGtNV0d3VlBReHpjVjNta04yMzBBU0d3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-22T00:03:08Z",
-          "published_kst": "2026-12-22 09:03",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "14c5d9601802",
-          "cat": "us",
-          "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-          "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-          "source": "CNBC Markets",
-          "summary": "The S&P 500 closed higher for a fourth straight session on Monday as the tech sector extended its winning run.",
-          "published": "2026-12-21T23:33:10Z",
-          "published_kst": "2026-12-22 08:33",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "ec0bc418e745",
-          "cat": "us",
-          "title": "미국증시 다우지수 '상승'..보잉·알파벳·아마존·애플·MSFT '활짝'",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHc3E5TmlNdkxoRzBOVUY0V2k4MHZwT0szaUN1YmZYWndpYktybGw3cjZCTXBnNE5rMXBzaFVfa012VmVQdlNNV1RvZUFWTW5GMTFUY0NtWWpxTWJmekZ2ZE9hdDl6emtTcGlMX05pYnHSAXNBVV95cUxPMDR6eVZkblNwQjhsS1ZicUxWY1BLREJuejNhWDdWWnAyeTVpaEc2TDFhUU41UzZmc2Q3RnhnWHFienMtQ1JJdkVRMjZJcjNBeDFSWi1jQkNTcEM5OWQyVHZoSk1BUVFFTVdIUWlLQ2RwSHJv?oc=5",
-          "source": "초이스경제",
-          "summary": "",
-          "published": "2026-12-21T23:29:43Z",
-          "published_kst": "2026-12-22 08:29",
-          "score": 11.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "c7de0db75402",
+      "cat": "us",
+      "title": "Why is BKW stock plunging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-bkw-stock-plunging-today-93CH-5099770",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T09:27:59Z",
+      "published_kst": "2026-12-22 18:27",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "9b150485edaf",
+      "cat": "coin",
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+      "published": "2026-12-22T09:27:56Z",
+      "published_kst": "2026-12-22 18:27",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "5f1d1f4e9593",
+      "cat": "us",
+      "title": "Anthropic extends losses after Nasdaq 100 debut drop; ‘DeClaude’ calls spread",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T09:26:58Z",
+      "published_kst": "2026-12-22 18:26",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "99322ee69f72",
+      "cat": "us",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "source": "CNBC Top News",
+      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "published": "2026-12-22T09:26:33Z",
+      "published_kst": "2026-12-22 18:26",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "fae223316b3d",
+      "cat": "coin",
+      "title": "\"이더리움 12% 반등했지만 현물 매도세 여전…선물 미결제약정만 20% 증가\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HV2p1ZE41UnpXczlpMm1qYWtQX0hoTm9LTWZ2TjNhSThaUDAzMXFIakJEbU55UzJVZEZuZ0x4allZUzcydE05cnlfZUNZc1pY?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-22T09:19:26Z",
+      "published_kst": "2026-12-22 18:19",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "86cdc8d8c4f2",
+      "cat": "us",
+      "title": "Why is Soitec stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-soitec-stock-sliding-today-93CH-5099765",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T09:19:12Z",
+      "published_kst": "2026-12-22 18:19",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "dfe34eb50cc9",
+      "cat": "us",
+      "title": "Why is BE Semiconductor Industries stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-be-semiconductor-industries-stock-sliding-today-93CH-5099762",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T09:18:30Z",
+      "published_kst": "2026-12-22 18:18",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "372d20cb714b",
+      "cat": "us",
+      "title": "Why is ASM International stock declining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-asm-international-stock-declining-today-93CH-5099761",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T09:18:04Z",
+      "published_kst": "2026-12-22 18:18",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "5f77c01edecf",
+      "cat": "us",
+      "title": "Why is Roblox stock slipping today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-roblox-stock-slipping-today-93CH-5099760",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T09:17:07Z",
+      "published_kst": "2026-12-22 18:17",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "32264a8e8e4a",
+      "cat": "us",
+      "title": "Why is ASML stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-asml-stock-sliding-today-93CH-5099759",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T09:16:47Z",
+      "published_kst": "2026-12-22 18:16",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "5833884e7ec2",
+      "cat": "us",
+      "title": "Why is Infineon Technologies stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-infineon-technologies-stock-sliding-today-93CH-5099749",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T09:14:59Z",
+      "published_kst": "2026-12-22 18:14",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "9c17faf732b6",
+      "cat": "coin",
+      "title": "비트코인 점유율 2024년 7월 수준…알트코인 보유자 왜 계속 손실?",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OUkY1ejZYUjVMX1FFSEo4UWdvM3Utb21LNjF2V3l2T3otWi1DVGg4RDhwN2NTVHVwMGlvSXpkTFBVaHJSdUtfSnpGaUU1c2hFbFNCY2U5UUg0MEZBTkhRcm02bldQNFM1QWRjd3E4a2piTmxSc1NWRg?oc=5",
+      "source": "BeInCrypto",
+      "summary": "",
+      "published": "2026-12-22T08:51:40Z",
+      "published_kst": "2026-12-22 17:51",
+      "score": 13.0,
+      "sent": false
+    },
     {
       "id": "fa735f61d075",
       "cat": "kr",
@@ -616,7 +760,7 @@
       "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
       "published": "2026-12-22T08:42:47Z",
       "published_kst": "2026-12-22 17:42",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -628,19 +772,19 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 제이에스링크[127120]는 운영자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 22일 공시...",
       "published": "2026-12-22T08:40:27Z",
       "published_kst": "2026-12-22 17:40",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
       "id": "16f8e75af9ca",
       "cat": "coin",
       "title": "[퇴근길시황] 코스피, 美 반도체 수출규제에 2.2% 하락⋯비트코인 4만5000달러 버티기",
-      "link": "https://www.blockmedia.co.kr/archives/1182273?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84bFVoMUQ5aHZCLXphWkd5eGJaU3NZZ2pYRmMyb2xYMThFT3NEREswSTlRMkM2bTdQQkc3VlU2YXdoUW5jdGtLUXdCQ2JnWk45UTlfOFBpUXU?oc=5",
       "source": "블록미디어",
-      "summary": "22일 코스피는 미국의 대중국 반도체 수출규제 강화와 외국인·기관의 매도세에 2% 넘게 하락했다. 전날 대규모 순매수에 나섰던 기관마저 장 초반 매도 우위로 돌아서면서 지수 하방 압력이 커졌다. 디지털자산 시장에서는 비트코인이 4만5000달러선에서 등락을 거듭하고 있다. 이더리움도 3% 넘게 하락했다. 파생상품 시장에서…",
+      "summary": "",
       "published": "2026-12-22T08:33:08Z",
       "published_kst": "2026-12-22 17:33",
-      "score": 16.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -652,7 +796,7 @@
       "summary": "The DAO and app integrators will have 40% of the vote at full membership as the cooperative shifts work toward AI disputes. Read the full story on CryptoSlate Understand the crypt…",
       "published": "2026-12-22T08:30:33Z",
       "published_kst": "2026-12-22 17:30",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -664,43 +808,7 @@
       "summary": "",
       "published": "2026-12-22T08:27:23Z",
       "published_kst": "2026-12-22 17:27",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "bb9fb5abc2bf",
-      "cat": "us",
-      "title": "European shares rise as banks, defence stocks gain; tech lags",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-rise-as-banks-defence-stocks-gain-tech-lags-5099675",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T08:24:27Z",
-      "published_kst": "2026-12-22 17:24",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "43b17ffc01be",
-      "cat": "us",
-      "title": "FTSE 100 today: Stocks advance as global rally outweighs slower GDP growth",
-      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-advance-as-global-rally-outweighs-slower-gdp-growth-5099665",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T08:22:08Z",
-      "published_kst": "2026-12-22 17:22",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "3909f1be488f",
-      "cat": "us",
-      "title": "Why is Reckitt Benckiser stock tumbling today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-reckitt-benckiser-stock-tumbling-today-93CH-5099659",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T08:15:46Z",
-      "published_kst": "2026-12-22 17:15",
-      "score": 8.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -712,19 +820,31 @@
       "summary": "",
       "published": "2026-12-22T08:14:34Z",
       "published_kst": "2026-12-22 17:14",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
-      "id": "485a9582a7c5",
-      "cat": "kr",
-      "title": "시너지이노베이션, CB 45억 추가 소각·말소… \"주주가치 제고\"",
-      "link": "https://www.mt.co.kr/thebio/2026/12/22/2026122217021279334",
-      "source": "머니투데이",
-      "summary": "미생물 배양배지 제조 전문기업 시너지이노베이션이 제14회차 전환사채(CB) 가운데 사채권자의 조기상환청구권(풋옵션) 행사분 38억원을 취득해 말소하고, 회사 보유분 7억원을 소각하기로 했다고 22일 밝혔다. CB의 보통주 전환이 신규 주식 발행을 수반하는 구조상 기존 주주의 지분 가치가 희석될 수 있다는 점을 고려한 조…",
-      "published": "2026-12-22T08:06:18Z",
-      "published_kst": "2026-12-22 17:06",
-      "score": 16.5,
+      "id": "99c3b3c6bdbd",
+      "cat": "coin",
+      "title": "비트맥스, 비트코인(BTC) 551.5개 전량 테더(USDT)로…주가 30% 상한가",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YRWpiT2ZabzdHT0ZuSU80V0ZrN1RleXpCSWdFb3pfU1VqdElBVElOUDNkU0R0XzhiM09uT2xFRzdVM0tCZW4ycFBnRS0tVnQtLTVpaktfMUZaRHR4SGUxdjlJY3pJNGM?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-22T08:09:57Z",
+      "published_kst": "2026-12-22 17:09",
+      "score": 11.5,
+      "sent": false
+    },
+    {
+      "id": "8495d95899e9",
+      "cat": "coin",
+      "title": "한국 최대 비트코인 보유사, BTC 매도…주가 급등",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rZ1VTWGg1YjdLWUZ1R1huTm1RQnVRV0tPTld6aFZKTTZVa3BkQzMzbVdlU2I3UGNGY1FBUDh3M2VoNDBOWll0UkwwRlQxd2Z0RFkxWktSam1XcVN5Nk9qdVlWOHZhWms4cFlnTFlSbGM2dVlHam53?oc=5",
+      "source": "BeInCrypto",
+      "summary": "",
+      "published": "2026-12-22T08:01:59Z",
+      "published_kst": "2026-12-22 17:01",
+      "score": 11.5,
       "sent": false
     },
     {
@@ -736,7 +856,7 @@
       "summary": "지난 10월 알트코인 보유 물량을 대거 처분했던 아서 헤이즈 비트멕스 공동창업자가 다시 강세론으로 돌아섰다. 미국 연방준비제도(Fed·연준)의 단기 국채 매입 재개와 내년 초 미국 정부의 부채한도 도달에 따른 유동성 확대를 근거로 내년 2월 말에서 3월 초까지 위험자산의 가격 상승에 베팅할 만한 환경이 조성됐다는 판단이…",
       "published": "2026-12-22T08:00:48Z",
       "published_kst": "2026-12-22 17:00",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -748,7 +868,7 @@
       "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
       "published": "2026-12-22T07:55:40Z",
       "published_kst": "2026-12-22 16:55",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -760,7 +880,7 @@
       "summary": "",
       "published": "2026-12-22T07:53:43Z",
       "published_kst": "2026-12-22 16:53",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -772,7 +892,7 @@
       "summary": "",
       "published": "2026-12-22T07:53:31Z",
       "published_kst": "2026-12-22 16:53",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -797,18 +917,6 @@
       "published": "2026-12-22T07:48:33Z",
       "published_kst": "2026-12-22 16:48",
       "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "5f6b51757ff2",
-      "cat": "us",
-      "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-      "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T07:48:15Z",
-      "published_kst": "2026-12-22 16:48",
-      "score": 7.0,
       "sent": false
     },
     {
@@ -848,18 +956,6 @@
       "sent": false
     },
     {
-      "id": "c8b40ffa5910",
-      "cat": "coin",
-      "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-      "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-      "source": "The Block",
-      "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
-      "published": "2026-12-22T07:43:19Z",
-      "published_kst": "2026-12-22 16:43",
-      "score": 5.0,
-      "sent": false
-    },
-    {
       "id": "1a0ffe79421d",
       "cat": "kr",
       "title": "상상인, 보유 자사주 전량 소각…\"발행주식 총수의 7.3%\"",
@@ -880,30 +976,6 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 아이씨에이치[368600]는 채무상환자금 등 약 50억원을 조달하고자 제3자배정 유상증자를 결정했다고 22일 공...",
       "published": "2026-12-22T07:27:31Z",
       "published_kst": "2026-12-22 16:27",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "53883d5b0395",
-      "cat": "coin",
-      "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
-      "link": "https://cryptoslate.com/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-deposits-uncredited/",
-      "source": "CryptoSlate",
-      "summary": "Eligible Mint customers can move Circle-issued USDC directly, with separate rules for crediting deposits and approving withdrawals. Read the full story on CryptoSlate Understand t…",
-      "published": "2026-12-22T07:10:33Z",
-      "published_kst": "2026-12-22 16:10",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "6aaa2630a33f",
-      "cat": "coin",
-      "title": "비트코인 이틀째 하락에도 매집 신호…우리기술투자 반전할까",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yR2FOcFZZZXJkdFpDNjJHRlN5V1ZkZ0ozYjRMeGZJUXJ4STR6Mi1sY3FhclFxNUU0NUliNjVKNDdmZ1lxWU9LakRwYjJ5UUJsSmFEbnF2aHZQMUw2a3Bha2MyOGVkODhrWmw4ZS16d2YyMTDSAXdBVV95cUxOLUxVRDJTSjFpZy1RVjdQZzFKamM1dDAtT3JvSjBYeW1SQ0dZUnZqa3FJOVVqQm5nd2FyNGtSeDA1MnBpaHViMXU3elloall0QXlqNmxTQzFLaDBudmk4TWNjS051ZjhHY3JTc3A5b1BCclZ4YURkTQ?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-22T07:04:48Z",
-      "published_kst": "2026-12-22 16:04",
       "score": 9.5,
       "sent": false
     },
@@ -932,18 +1004,6 @@
       "sent": false
     },
     {
-      "id": "96312edd60d5",
-      "cat": "coin",
-      "title": "코인베이스 \"수탁 비트코인 92% 양자 공격 방어 가능\"…내년 1월 전환 완료",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JQkRRRDlxVVBlR0swYmxRN2tiYUtxcll1d3loQUJxcVJtUjFzc3RHOEJ4NFB6d0pCa0NhdnN4MEliaDZKWXpTTk5yMXJwaTNTaFQyaWQyb3M?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-22T07:00:27Z",
-      "published_kst": "2026-12-22 16:00",
-      "score": 11.0,
-      "sent": false
-    },
-    {
       "id": "d711dcb1ef3f",
       "cat": "kr",
       "title": "[거래소 외국인] 삼성전자·SK하이닉스 팔고 셀트리온·바이오주 집중 매수",
@@ -965,18 +1025,6 @@
       "published": "2026-12-22T06:54:51Z",
       "published_kst": "2026-12-22 15:54",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "8c3b675e9148",
-      "cat": "coin",
-      "title": "[ETF 특징주] 비트코인 2년 연속 하락에 펀드 상승분 모두 반납",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9feUxwU05PMWdJRVBIZGZtcDZnaHc2RVdXNTA1RUExMEtGdnZlZUpiTXFidWJxTXZhRFRGMzY4cU5XZHhUMXk1N1pxc0JvLWF5ajN5U1BUM3VNXzA1?oc=5",
-      "source": "뉴스핌",
-      "summary": "",
-      "published": "2026-12-22T06:50:00Z",
-      "published_kst": "2026-12-22 15:50",
-      "score": 9.5,
       "sent": false
     },
     {
@@ -1016,6 +1064,18 @@
       "sent": false
     },
     {
+      "id": "60b90fb28509",
+      "cat": "kr",
+      "title": "[외환] 원/달러 환율 6.9원 오른 1,339.3원(15:30 기준가)",
+      "link": "https://www.yna.co.kr/view/AKR20261222136500002",
+      "source": "연합뉴스 경제",
+      "summary": "(",
+      "published": "2026-12-22T06:34:54Z",
+      "published_kst": "2026-12-22 15:34",
+      "score": 4.0,
+      "sent": false
+    },
+    {
       "id": "a1031169ef55",
       "cat": "us",
       "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
@@ -1024,7 +1084,7 @@
       "summary": "Number of takeovers worth at least $1bn jumped 58% this year, with 19 such deals of London-listed firms, Dealogic says The UK will no longer have a “meaningful” stock market if an…",
       "published": "2026-12-22T06:00:58Z",
       "published_kst": "2026-12-22 15:00",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1037,66 +1097,6 @@
       "published": "2026-12-22T05:17:59Z",
       "published_kst": "2026-12-22 14:17",
       "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "91888ebec480",
-      "cat": "us",
-      "title": "앤트로픽, 나스닥100 입성…주가 날개 달까? [직설]",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAySVNXSHRZRjI5blpaN01haWJQd1VwMDlwWlpfVzNfc2tYUHlGQ1FqZTRNQXlRcjBpVFpxeHFqQWtSQ0h5X2tDRmN5eGJmY2dUeFZN0gFYQVVfeXFMUHVLMEdma0V5emtJdERsc0Z2cXlrdm9PbW02SXdhVnYzSXZfZ0RkRTA2OTdBLS1YQ0twdC12T0k5anlSWnVKNnluOTZYOVNjOUpYNjdueVlhUQ?oc=5",
-      "source": "SBS Biz",
-      "summary": "",
-      "published": "2026-12-22T01:50:00Z",
-      "published_kst": "2026-12-22 10:50",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "2bc96017e490",
-      "cat": "us",
-      "title": "GM 주가 7% 급등···골드만삭스의 자동차 업계 이익 20% 증가 전망·나스닥100 편입 호재",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPTHZCS2pjc21WTGxKTC1KcGt5c0FzbTJkVW5RNnE0SkVtMC0ydXhjNGFaMUdoellKYjlNN1ZMVFNXbGthOGZFY3FiZ0dRWG1NZk1GelA3TUNyekZ4VDlLeU0zcFBGZlZodHI3YzJIb0xmclF1U24tc2o2bDRiQXlsUEUzM1hINUtuOXgtY0xYeURTdVE3TFdQQVVRU2pWdnJJUkpnRTNBWl9HeVNtT05ZNjJWdk1RQkpMWFpsNjB3NzFpWDZhdGpRRXJ1eDNTMnF0QnZmbXVqQW1aRUFJV3F4dlp2UF9iczVmSDgwUzlwamNpWWxoU3UtcXVtQWFENENNZjlqX3lnV0xxVTNtWnFUYWVXc0hNS0l4allFVVVWY042SUdrTkJRN2RYamJUTU9UZlFFZ3JYSlVXMWlEVHc?oc=5",
-      "source": "Benzinga",
-      "summary": "",
-      "published": "2026-12-22T00:27:29Z",
-      "published_kst": "2026-12-22 09:27",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "9e288a9b55e8",
-      "cat": "us",
-      "title": "[서학개미 레이더] 앤트로픽 주가 9.58% 털렸다…나스닥100 편입 첫날",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fUlJMMEhqQXlXSXZqdzlIYk9zV1dWa3lXSElnb05odDRJZWgxVVdmRjhfcGtNV0d3VlBReHpjVjNta04yMzBBU0d3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-22T00:03:08Z",
-      "published_kst": "2026-12-22 09:03",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "14c5d9601802",
-      "cat": "us",
-      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-      "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "source": "CNBC Markets",
-      "summary": "The S&P 500 closed higher for a fourth straight session on Monday as the tech sector extended its winning run.",
-      "published": "2026-12-21T23:33:10Z",
-      "published_kst": "2026-12-22 08:33",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "ec0bc418e745",
-      "cat": "us",
-      "title": "미국증시 다우지수 '상승'..보잉·알파벳·아마존·애플·MSFT '활짝'",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHc3E5TmlNdkxoRzBOVUY0V2k4MHZwT0szaUN1YmZYWndpYktybGw3cjZCTXBnNE5rMXBzaFVfa012VmVQdlNNV1RvZUFWTW5GMTFUY0NtWWpxTWJmekZ2ZE9hdDl6emtTcGlMX05pYnHSAXNBVV95cUxPMDR6eVZkblNwQjhsS1ZicUxWY1BLREJuejNhWDdWWnAyeTVpaEc2TDFhUU41UzZmc2Q3RnhnWHFienMtQ1JJdkVRMjZJcjNBeDFSWi1jQkNTcEM5OWQyVHZoSk1BUVFFTVdIUWlLQ2RwSHJv?oc=5",
-      "source": "초이스경제",
-      "summary": "",
-      "published": "2026-12-21T23:29:43Z",
-      "published_kst": "2026-12-22 08:29",
-      "score": 11.0,
       "sent": false
     }
   ],
