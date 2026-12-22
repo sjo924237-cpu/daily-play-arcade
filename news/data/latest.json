@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-22T14:43:08Z",
-  "generated_at_kst": "2026-12-22 23:43",
+  "generated_at": "2026-12-22T15:40:05Z",
+  "generated_at_kst": "2026-12-23 00:40",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 45331.0,
-        "krw": 60656046,
-        "change_24h": 1.38
+        "usd": 45543.0,
+        "krw": 60917736,
+        "change_24h": 1.06
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1472.65,
-        "krw": 1970524,
-        "change_24h": 0.07
+        "usd": 1474.13,
+        "krw": 1971792,
+        "change_24h": -0.21
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 57.47,
-        "krw": 76900,
-        "change_24h": 0.23
+        "usd": 57.41,
+        "krw": 76787,
+        "change_24h": -0.29
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.74,
         "krw": 993,
-        "change_24h": -0.64
+        "change_24h": -0.56
       }
     ],
     "fx": {
-      "usd_krw": 1337.85,
-      "change_pct": 0.42
+      "usd_krw": 1336.84,
+      "change_pct": 0.34
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7306.04,
-        "change_pct": -0.59
+        "value": 7309.69,
+        "change_pct": -0.54
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24682.87,
-        "change_pct": -1.34
+        "value": 24722.16,
+        "change_pct": -1.18
       }
     ],
-    "updated_at": "2026-12-22T14:43:33Z"
+    "updated_at": "2026-12-22T15:40:33Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,102 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "2a59893508d2",
+          "cat": "coin",
+          "title": "비트코인 ETF, 12월 20억 달러 유출로 2억 1,700만 달러 손실",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk52S0xiOUNCTEFHUnctT0Q1SGRiTDloS3NEQ09IeHd6RVQ3N1Y3dDI5c2NIZDgyaXJnSTZuVUlBX1BJdGhHb0drTExFbERCamtON1QtVWJvSFB3cFNkR2JoNDRsRzQ0ZGZRd184ak1PM2NScHQ1SjMzdjcwYmpDOGlzZmNSRHN0WlFySlhDZ3F5SGwtNjJGX2lyRDFpMnhsbWhIOEhHbVdmNWlTUktz?oc=5",
+          "source": "Bitcoin News",
+          "summary": "",
+          "published": "2026-12-22T15:30:29Z",
+          "published_kst": "2026-12-23 00:30",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "7091b290f92b",
+          "cat": "coin",
+          "title": "비트코인, 반감기 974일째 사상 첫 마이너스⋯28.6% 하락",
+          "link": "https://www.blockmedia.co.kr/archives/1182415?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 2024년 4월 반감기 이후 974일째에 4만6404달러로 마감했다. 반감기 당일 종가인 6만4979달러보다 28.6% 낮다. 앞선 세 차례 반감기 주기에는 같은 시점에 모두 100% 넘게 올랐다. 크립토포테이토는 새 고점을 기록한 뒤 반감기 당일 종가 아래로 내려간 첫 주기…",
+          "published": "2026-12-22T15:23:54Z",
+          "published_kst": "2026-12-23 00:23",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "fa1d3a73f66c",
+          "cat": "coin",
+          "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+          "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+          "source": "Decrypt",
+          "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+          "published": "2026-12-22T15:18:13Z",
+          "published_kst": "2026-12-23 00:18",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "250d61f1e418",
+          "cat": "coin",
+          "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
+          "link": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
+          "source": "Bitcoin Magazine",
+          "summary": "Bitcoin Magazine BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger A Delaware court ruled that Galaxy breached its agreement when it ended…",
+          "published": "2026-12-22T15:15:00Z",
+          "published_kst": "2026-12-23 00:15",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "b962eaae413c",
+          "cat": "coin",
+          "title": "美 비트코인 현물 ETF, 이달 순유출 20억달러 육박…이더리움은 3일째 유입",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UTzd4U1FvdEw3Zm5qYVo5THV5UnlGVTVSTkpuMXBETHF1WHZWMGpFcDNwcGFpeEtsOHItd1lsMXVfY2ZYRTZBaWl2M3pWZEtX?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-22T15:08:36Z",
+          "published_kst": "2026-12-23 00:08",
+          "score": 15.0,
+          "sent": true
+        },
+        {
+          "id": "f02d40fbb6a3",
+          "cat": "coin",
+          "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+          "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+          "source": "The Block",
+          "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
+          "published": "2026-12-22T15:07:29Z",
+          "published_kst": "2026-12-23 00:07",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "f9fb30e6c4dc",
+          "cat": "coin",
+          "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 45,429달러, 이더리움 1,471달러",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wdlJvOS1Sd01ldF9hXzJGNlQwOUh4UmdZSjk5VHlsUDczczdzU3g2WWJpWVR5Z0pzZXFYNmMySmNRLUMwZzItSmNQajNmYTFnYmtrbHhlbFfSAV5BVV95cUxObHZaR1g5SW42c0VRUHpTc3RoU1VPeFZLWGpubTBULWtFdjFDYXk0SHRRaFp6SnUwS0QwZFdmWEsxZEwwc1VFUERqTU1CUUZiY3U1dFhNb1VodTBSeERn?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-22T15:03:54Z",
+          "published_kst": "2026-12-23 00:03",
+          "score": 15.0,
+          "sent": true
+        },
+        {
+          "id": "c0f9e7ae535d",
+          "cat": "coin",
+          "title": "코인베이스, AI발 보안 위협에 비트코인 하락 지속...투자의견 '하향'-KBW",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzVZa1lVMHNjRVZkZjd0b3c1TE1ZMUdUUFhzbXkxTW5TVGIxMDRBNTJHOU9Damh3UVBXODdwdjhWX0dmS2pYWmZSUmtmd2FjSnJJU0ZodWJIT0tDaDY0elktMXNIRHBtQ1Y0ZV9KdF9CcDRhX28xX1FaS0RudlhGbQ?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-22T15:02:24Z",
+          "published_kst": "2026-12-23 00:02",
+          "score": 11.0,
+          "sent": false
+        },
         {
           "id": "3c3d39be1d94",
           "cat": "coin",
@@ -92,7 +188,7 @@
           "summary": "Bitcoin Magazine Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a…",
           "published": "2026-12-22T14:32:59Z",
           "published_kst": "2026-12-22 23:32",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "",
           "published": "2026-12-22T14:22:38Z",
           "published_kst": "2026-12-22 23:22",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +212,19 @@
           "summary": "",
           "published": "2026-12-22T14:17:26Z",
           "published_kst": "2026-12-22 23:17",
-          "score": 11.0,
+          "score": 9.5,
+          "sent": false
+        },
+        {
+          "id": "995fc1382975",
+          "cat": "coin",
+          "title": "비트코인(BTC) 양자 취약 코인 동결 논쟁…파이어블록스 CEO \"결국 포크로 갈라질 수도\"",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tT1daeVZrRzdKcmt0R0FjaDdBa0RlVy13UG5HZ2Z2bDgyQlBIem04cVg1dWo0VVlfZko0eW5qSHNnNGdXUU9xeHRfWGo0LW02eDU0WUN0VEUxVjExNVFpemlHN1RhcG8?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-22T14:09:54Z",
+          "published_kst": "2026-12-22 23:09",
+          "score": 11.5,
           "sent": false
         },
         {
@@ -128,115 +236,7 @@
           "summary": "",
           "published": "2026-12-22T14:09:29Z",
           "published_kst": "2026-12-22 23:09",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "39600964947c",
-          "cat": "coin",
-          "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-          "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
-          "published": "2026-12-22T14:04:58Z",
-          "published_kst": "2026-12-22 23:04",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "a0befdce5881",
-          "cat": "coin",
-          "title": "비트마인, 코인베이스·BNY 등과 이더리움 양자내성 전환 연합 출범",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wR3NHc2NQVXRFNC1DNU5LcHRubWhBVWdvM0p3STVMZWJWWEVIUk9HVEJKc2tramM5djctSE1NLWVqUHdRU2dKTUVmYnVKX0VV?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-22T14:04:53Z",
-          "published_kst": "2026-12-22 23:04",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "3cdf6729dc31",
-          "cat": "coin",
-          "title": "취약 비트코인 동결하는 체인에 투자자 몰릴 것…샤울로프 “보유 코인 가치 오르기 때문”",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBySm92OVBReHRRV29YcThTV3RvN2lCZ1lROHVURlB4S3NDOV9Vdk9HZlV0NWVVYXhZeFJ0REozWUZtTUdnQWJNY3NVS2RWWVZwc1h2ZzV3?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2026-12-22T14:03:00Z",
-          "published_kst": "2026-12-22 23:03",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "33a08e26df1d",
-          "cat": "coin",
-          "title": "미 법무부, 디지털자산 투자 사기 도메인 48개 압수",
-          "link": "https://www.blockmedia.co.kr/archives/1182369?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 미국 법무부가 미국인을 상대로 수년간 디지털자산(가상자산) 투자 사기를 벌인 혐의를 받는 조직의 웹 도메인 48개를 압수했다. 미 검찰은 해외 운영자들이 ‘PO 웰스 셰어링(PO Wealth Sharing)’과 ‘밴타피크(Vantapeak)’라는 이름으로 투자자를 모집했다고 밝혔다. 전체 피해액…",
-          "published": "2026-12-22T13:50:39Z",
-          "published_kst": "2026-12-22 22:50",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "53be00d3708a",
-          "cat": "coin",
-          "title": "올해 53% 폭락한 이더리움…2027년에는 살아남을 수 있을까",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CT2o4Tk50X2M1cDd1eVROVXdqUWFxN3FPdnpPLUF1dUJUel9TdjJzU19RSmVoOHNQQkFmMnRMSEpHUVJHWVljYW1R?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-22T13:45:00Z",
-          "published_kst": "2026-12-22 22:45",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "e9105abda6ff",
-          "cat": "coin",
-          "title": "AI에 밀리고 공매도는 역대 최대…비트코인 반등 동력 약화",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxUU5GdzRVVmJtanBBVHFxejN0bHByWWQxU29lYmJxa3YwZ0FsV2laVHA2U25aV3RUZklZbjVqUm1oZVM1NUF2LTFR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-22T13:41:00Z",
-          "published_kst": "2026-12-22 22:41",
           "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "0c6bcc8fdfd4",
-          "cat": "coin",
-          "title": "비트코인 고래, 한 달간 3914개 이더리움으로 교환",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJa05pZTRtdnY1TGRRRk1laVNSYUhjV2x1SVR5ekRXYnI3bHFBcXZFMEd1NnRBRTlBUjJ5WXo0bFBJWjUzOXFDMDNmQ2RCenliVWtEbTQ3S1ZpVDZvaUlqNNIBZkFVX3lxTE9zc09TWDJhU2dmQzY2aGFfM09lZl9YYzNOSGNBTWpTQ0o3RC11TnJiM0gyQUNPUG1jVlFpTGtkLVFhU25aOVU5MjkyTktGTmdFREFSbDFlVUQxMVZYNlJsNUQySkZZQQ?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-22T13:40:16Z",
-          "published_kst": "2026-12-22 22:40",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "82be068ac9e2",
-          "cat": "coin",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "published": "2026-12-22T13:37:09Z",
-          "published_kst": "2026-12-22 22:37",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "f2c8e4b0e298",
-          "cat": "coin",
-          "title": "Bitmine, 주요 기업들과 양자컴퓨터 공격 대비 이더리움 연합 결성",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HSkM0RVViT0lTTnp3R0FDZ05KTFlnejJ5YXV6TEp5MUtjZlhiZkFfaWY1eG9lYUZ4WXBiX21GeVJlTVg2Y0tzQ1NQQjhDVUlWWGdYM3JfdUlWQTlpOUIxdnR5ZjQzYWtjLTBLUTg1OEk?oc=5",
-          "source": "Investing.com 한국어",
-          "summary": "",
-          "published": "2026-12-22T13:37:00Z",
-          "published_kst": "2026-12-22 22:37",
-          "score": 7.5,
           "sent": false
         }
       ]
@@ -344,6 +344,18 @@
           "sent": false
         },
         {
+          "id": "29ee044e8f15",
+          "cat": "kr",
+          "title": "미국 반도체 규제에 외국인 1조 투매! 외국인이 삼성전자·SK하이닉스에 9,702억 매도 (12.22)",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRDdSdkhJaUxtR0tJNDdSMzN3U1IycnF6NnNlc1BDMWh2SHRMeGstbEtDbTRuOF9mY3hqNEMwS1hXTkQxM2lKTC1tTGNjWl9GVWphUEtlcGpDUFhkT2JWZG9kNEplWS1BejEtcWE2bUUxQXdMNmRxTkEwcmt6WEw4cWRISTRmLXpaR2c?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "summary": "",
+          "published": "2026-12-22T09:09:53Z",
+          "published_kst": "2026-12-22 18:09",
+          "score": 11.0,
+          "sent": true
+        },
+        {
           "id": "fa735f61d075",
           "cat": "kr",
           "title": "최고 실적 이마트, 권고사직 추진...노조 \"고액 연봉 임원진 먼저 책임\"",
@@ -352,7 +364,7 @@
           "summary": "현장 점포 대리·사원급 임금피크제 대상 시행 사측 \"개인 선택사항, 강제 아냐\"... 2년 치 급여와 2500만원 지원금 지급 올해 3분기 별도 기준 총매출 5조원을 처음으로 돌파하며 최고 실적을 낸 대형마트 업계 1위 이마트가 임금피크제를 앞둔 직원을 대상으로 권고사직을 시행했다. 사측은 개인 선택사항으로 강제 구조조…",
           "published": "2026-12-22T08:46:45Z",
           "published_kst": "2026-12-22 17:46",
-          "score": 7.5,
+          "score": 6.5,
           "sent": false
         },
         {
@@ -402,18 +414,6 @@
           "published_kst": "2026-12-22 16:47",
           "score": 8.5,
           "sent": false
-        },
-        {
-          "id": "1a0ffe79421d",
-          "cat": "kr",
-          "title": "상상인, 보유 자사주 전량 소각…\"발행주식 총수의 7.3%\"",
-          "link": "https://www.yna.co.kr/view/AKR20261222152900008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 황철환 기자 = 상상인증권[001290]의 모회사인 상상인[038540]은 보유 중인 자기주식 401만8천938주를 전량 소각...",
-          "published": "2026-12-22T07:30:40Z",
-          "published_kst": "2026-12-22 16:30",
-          "score": 5.0,
-          "sent": false
         }
       ]
     },
@@ -424,63 +424,111 @@
       "count": 14,
       "items": [
         {
-          "id": "99322ee69f72",
-          "cat": "us",
-          "title": "Chip stocks fall after House passes bill tightening AI export controls",
-          "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-          "source": "CNBC Top News",
-          "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-          "published": "2026-12-22T14:38:33Z",
-          "published_kst": "2026-12-22 23:38",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "d14d3b7672b0",
-          "cat": "us",
-          "title": "Mizuho TMT specialist favors these 3 chip stocks over Nvidia",
-          "link": "https://www.investing.com/news/stock-market-news/mizuho-tmt-specialist-favors-these-3-chip-stocks-over-nvidia-5100468",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T14:23:00Z",
-          "published_kst": "2026-12-22 23:23",
-          "score": 14.5,
-          "sent": false
-        },
-        {
-          "id": "d9b14734efcd",
-          "cat": "us",
-          "title": "6 Top Life Science Tools & Diagnostics Stocks for 2027, According to BofA",
-          "link": "https://www.investing.com/news/stock-market-news/6-top-life-science-tools--diagnostics-stocks-for-2027-according-to-bofa-5100447",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T14:15:43Z",
-          "published_kst": "2026-12-22 23:15",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "776678f5390d",
-          "cat": "us",
-          "title": "Why is Flowers Foods stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-flowers-foods-stock-surging-today-93CH-5100431",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T14:11:50Z",
-          "published_kst": "2026-12-22 23:11",
-          "score": 8.5,
-          "sent": false
-        },
-        {
           "id": "7a397f730015",
           "cat": "us",
           "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
           "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
           "source": "CNBC Top News",
           "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-          "published": "2026-12-22T14:08:55Z",
-          "published_kst": "2026-12-22 23:08",
+          "published": "2026-12-22T15:37:27Z",
+          "published_kst": "2026-12-23 00:37",
           "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "e9137550b686",
+          "cat": "us",
+          "title": "Morocco stocks lower at close of trade; Moroccan All Shares down 0.10%",
+          "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-lower-at-close-of-trade-moroccan-all-shares-down-010-5100564",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T15:10:03Z",
+          "published_kst": "2026-12-23 00:10",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "cbdadebc1f72",
+          "cat": "us",
+          "title": "Why is Cullinan Therapeutics stock tumbling today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-cullinan-therapeutics-stock-tumbling-today-93CH-5100563",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T15:09:25Z",
+          "published_kst": "2026-12-23 00:09",
+          "score": 8.5,
+          "sent": true
+        },
+        {
+          "id": "cef5c551f37b",
+          "cat": "us",
+          "title": "Why is SIFCO Industries stock surging today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-sifco-industries-stock-surging-today-93CH-5100562",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T15:09:12Z",
+          "published_kst": "2026-12-23 00:09",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "28c5d7b4d5ea",
+          "cat": "us",
+          "title": "Why is WidePoint stock surging today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-widepoint-stock-surging-today-93CH-5100561",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T15:09:07Z",
+          "published_kst": "2026-12-23 00:09",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "99322ee69f72",
+          "cat": "us",
+          "title": "Chip stocks fall after House passes bill tightening AI export controls",
+          "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "source": "CNBC Top News",
+          "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+          "published": "2026-12-22T15:04:08Z",
+          "published_kst": "2026-12-23 00:04",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "bc2c03842c4c",
+          "cat": "us",
+          "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
+          "link": "https://www.cnbc.com/2026/12/22/piper-sandler-says-buy-reits-in-2027-to-ride-out-the-bumpy-economy.html",
+          "source": "CNBC Markets",
+          "summary": "REITs including Curbline Properties and EastGroup Properties may help investors ride out any bumpy economic conditions in 2027, Piper Sandler says.",
+          "published": "2026-12-22T14:57:13Z",
+          "published_kst": "2026-12-22 23:57",
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "63bef2d29996",
+          "cat": "us",
+          "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+          "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+          "source": "The Guardian Business",
+          "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by…",
+          "published": "2026-12-22T14:55:11Z",
+          "published_kst": "2026-12-22 23:55",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "5b12123955ca",
+          "cat": "us",
+          "title": "Jensen Huang은 “전력을 다하겠다”고 했다…Nvidia 주가는 이미 정점일까?",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rcGxSOTlXSUNpTHR4MkRFbkZmQjJIYTluaEFWRmZfM3FtMWJHajVXdVhXeG1BWlFiOURiYzIzV3JfOE5NOWFoR21MZ2l5cmhEdFFYYmFnRXlrWHFscktYdmlkYXM0WTRXQWQ5elYzNmI?oc=5",
+          "source": "Investing.com 한국어",
+          "summary": "",
+          "published": "2026-12-22T14:35:00Z",
+          "published_kst": "2026-12-22 23:35",
+          "score": 5.5,
           "sent": false
         },
         {
@@ -492,7 +540,7 @@
           "summary": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
           "published": "2026-12-22T14:08:12Z",
           "published_kst": "2026-12-22 23:08",
-          "score": 5.0,
+          "score": 3.5,
           "sent": false
         },
         {
@@ -504,7 +552,7 @@
           "summary": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
           "published": "2026-12-22T14:06:24Z",
           "published_kst": "2026-12-22 23:06",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -516,19 +564,7 @@
           "summary": "",
           "published": "2026-12-22T14:03:50Z",
           "published_kst": "2026-12-22 23:03",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "f905548d8d5c",
-          "cat": "us",
-          "title": "Monday insider buys and sells: key moves across US stocks",
-          "link": "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-key-moves-across-us-stocks-93CH-5100383",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T14:01:44Z",
-          "published_kst": "2026-12-22 23:01",
-          "score": 10.5,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -540,7 +576,7 @@
           "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
           "published": "2026-12-22T14:00:00Z",
           "published_kst": "2026-12-22 23:00",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -553,42 +589,6 @@
           "published": "2026-12-22T13:37:40Z",
           "published_kst": "2026-12-22 22:37",
           "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "6df8724586e3",
-          "cat": "us",
-          "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-          "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait b…",
-          "published": "2026-12-22T13:11:00Z",
-          "published_kst": "2026-12-22 22:11",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "3e62c1780564",
-          "cat": "us",
-          "title": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
-          "link": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
-          "source": "The Guardian Business",
-          "summary": "US investor Elliott Advisors is reported to have sought financial advisers to explore potential sale or stock market flotation Elliott Advisors, the investor behind Waterstones, i…",
-          "published": "2026-12-22T13:08:12Z",
-          "published_kst": "2026-12-22 22:08",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "ad029094a21c",
-          "cat": "us",
-          "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
-          "link": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Recent history shows investors often diversify their fund flows to international markets in January, before rediscovering a predilection for U.S stocks thereafter.",
-          "published": "2026-12-22T13:03:00Z",
-          "published_kst": "2026-12-22 22:03",
-          "score": 15.0,
           "sent": false
         }
       ]
@@ -644,6 +644,198 @@
       "sent": false
     },
     {
+      "id": "7a397f730015",
+      "cat": "us",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "source": "CNBC Top News",
+      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "published": "2026-12-22T15:37:27Z",
+      "published_kst": "2026-12-23 00:37",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "2a59893508d2",
+      "cat": "coin",
+      "title": "비트코인 ETF, 12월 20억 달러 유출로 2억 1,700만 달러 손실",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk52S0xiOUNCTEFHUnctT0Q1SGRiTDloS3NEQ09IeHd6RVQ3N1Y3dDI5c2NIZDgyaXJnSTZuVUlBX1BJdGhHb0drTExFbERCamtON1QtVWJvSFB3cFNkR2JoNDRsRzQ0ZGZRd184ak1PM2NScHQ1SjMzdjcwYmpDOGlzZmNSRHN0WlFySlhDZ3F5SGwtNjJGX2lyRDFpMnhsbWhIOEhHbVdmNWlTUktz?oc=5",
+      "source": "Bitcoin News",
+      "summary": "",
+      "published": "2026-12-22T15:30:29Z",
+      "published_kst": "2026-12-23 00:30",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7091b290f92b",
+      "cat": "coin",
+      "title": "비트코인, 반감기 974일째 사상 첫 마이너스⋯28.6% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1182415?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 2024년 4월 반감기 이후 974일째에 4만6404달러로 마감했다. 반감기 당일 종가인 6만4979달러보다 28.6% 낮다. 앞선 세 차례 반감기 주기에는 같은 시점에 모두 100% 넘게 올랐다. 크립토포테이토는 새 고점을 기록한 뒤 반감기 당일 종가 아래로 내려간 첫 주기…",
+      "published": "2026-12-22T15:23:54Z",
+      "published_kst": "2026-12-23 00:23",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "fa1d3a73f66c",
+      "cat": "coin",
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+      "source": "Decrypt",
+      "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+      "published": "2026-12-22T15:18:13Z",
+      "published_kst": "2026-12-23 00:18",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "250d61f1e418",
+      "cat": "coin",
+      "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
+      "link": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
+      "source": "Bitcoin Magazine",
+      "summary": "Bitcoin Magazine BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger A Delaware court ruled that Galaxy breached its agreement when it ended…",
+      "published": "2026-12-22T15:15:00Z",
+      "published_kst": "2026-12-23 00:15",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "e9137550b686",
+      "cat": "us",
+      "title": "Morocco stocks lower at close of trade; Moroccan All Shares down 0.10%",
+      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-lower-at-close-of-trade-moroccan-all-shares-down-010-5100564",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T15:10:03Z",
+      "published_kst": "2026-12-23 00:10",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "cbdadebc1f72",
+      "cat": "us",
+      "title": "Why is Cullinan Therapeutics stock tumbling today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-cullinan-therapeutics-stock-tumbling-today-93CH-5100563",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T15:09:25Z",
+      "published_kst": "2026-12-23 00:09",
+      "score": 8.5,
+      "sent": true
+    },
+    {
+      "id": "cef5c551f37b",
+      "cat": "us",
+      "title": "Why is SIFCO Industries stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-sifco-industries-stock-surging-today-93CH-5100562",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T15:09:12Z",
+      "published_kst": "2026-12-23 00:09",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "28c5d7b4d5ea",
+      "cat": "us",
+      "title": "Why is WidePoint stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-widepoint-stock-surging-today-93CH-5100561",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T15:09:07Z",
+      "published_kst": "2026-12-23 00:09",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "b962eaae413c",
+      "cat": "coin",
+      "title": "美 비트코인 현물 ETF, 이달 순유출 20억달러 육박…이더리움은 3일째 유입",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UTzd4U1FvdEw3Zm5qYVo5THV5UnlGVTVSTkpuMXBETHF1WHZWMGpFcDNwcGFpeEtsOHItd1lsMXVfY2ZYRTZBaWl2M3pWZEtX?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-22T15:08:36Z",
+      "published_kst": "2026-12-23 00:08",
+      "score": 15.0,
+      "sent": true
+    },
+    {
+      "id": "f02d40fbb6a3",
+      "cat": "coin",
+      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+      "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+      "source": "The Block",
+      "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
+      "published": "2026-12-22T15:07:29Z",
+      "published_kst": "2026-12-23 00:07",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "99322ee69f72",
+      "cat": "us",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "source": "CNBC Top News",
+      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "published": "2026-12-22T15:04:08Z",
+      "published_kst": "2026-12-23 00:04",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "f9fb30e6c4dc",
+      "cat": "coin",
+      "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 45,429달러, 이더리움 1,471달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wdlJvOS1Sd01ldF9hXzJGNlQwOUh4UmdZSjk5VHlsUDczczdzU3g2WWJpWVR5Z0pzZXFYNmMySmNRLUMwZzItSmNQajNmYTFnYmtrbHhlbFfSAV5BVV95cUxObHZaR1g5SW42c0VRUHpTc3RoU1VPeFZLWGpubTBULWtFdjFDYXk0SHRRaFp6SnUwS0QwZFdmWEsxZEwwc1VFUERqTU1CUUZiY3U1dFhNb1VodTBSeERn?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-22T15:03:54Z",
+      "published_kst": "2026-12-23 00:03",
+      "score": 15.0,
+      "sent": true
+    },
+    {
+      "id": "c0f9e7ae535d",
+      "cat": "coin",
+      "title": "코인베이스, AI발 보안 위협에 비트코인 하락 지속...투자의견 '하향'-KBW",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzVZa1lVMHNjRVZkZjd0b3c1TE1ZMUdUUFhzbXkxTW5TVGIxMDRBNTJHOU9Damh3UVBXODdwdjhWX0dmS2pYWmZSUmtmd2FjSnJJU0ZodWJIT0tDaDY0elktMXNIRHBtQ1Y0ZV9KdF9CcDRhX28xX1FaS0RudlhGbQ?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-22T15:02:24Z",
+      "published_kst": "2026-12-23 00:02",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "bc2c03842c4c",
+      "cat": "us",
+      "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
+      "link": "https://www.cnbc.com/2026/12/22/piper-sandler-says-buy-reits-in-2027-to-ride-out-the-bumpy-economy.html",
+      "source": "CNBC Markets",
+      "summary": "REITs including Curbline Properties and EastGroup Properties may help investors ride out any bumpy economic conditions in 2027, Piper Sandler says.",
+      "published": "2026-12-22T14:57:13Z",
+      "published_kst": "2026-12-22 23:57",
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "63bef2d29996",
+      "cat": "us",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "source": "The Guardian Business",
+      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by…",
+      "published": "2026-12-22T14:55:11Z",
+      "published_kst": "2026-12-22 23:55",
+      "score": 7.0,
+      "sent": false
+    },
+    {
       "id": "3c3d39be1d94",
       "cat": "coin",
       "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
@@ -656,15 +848,15 @@
       "sent": false
     },
     {
-      "id": "99322ee69f72",
+      "id": "5b12123955ca",
       "cat": "us",
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "source": "CNBC Top News",
-      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "published": "2026-12-22T14:38:33Z",
-      "published_kst": "2026-12-22 23:38",
-      "score": 11.0,
+      "title": "Jensen Huang은 “전력을 다하겠다”고 했다…Nvidia 주가는 이미 정점일까?",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rcGxSOTlXSUNpTHR4MkRFbkZmQjJIYTluaEFWRmZfM3FtMWJHajVXdVhXeG1BWlFiOURiYzIzV3JfOE5NOWFoR21MZ2l5cmhEdFFYYmFnRXlrWHFscktYdmlkYXM0WTRXQWQ5elYzNmI?oc=5",
+      "source": "Investing.com 한국어",
+      "summary": "",
+      "published": "2026-12-22T14:35:00Z",
+      "published_kst": "2026-12-22 23:35",
+      "score": 5.5,
       "sent": false
     },
     {
@@ -676,19 +868,7 @@
       "summary": "Bitcoin Magazine Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a…",
       "published": "2026-12-22T14:32:59Z",
       "published_kst": "2026-12-22 23:32",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "d14d3b7672b0",
-      "cat": "us",
-      "title": "Mizuho TMT specialist favors these 3 chip stocks over Nvidia",
-      "link": "https://www.investing.com/news/stock-market-news/mizuho-tmt-specialist-favors-these-3-chip-stocks-over-nvidia-5100468",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T14:23:00Z",
-      "published_kst": "2026-12-22 23:23",
-      "score": 14.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -700,7 +880,7 @@
       "summary": "",
       "published": "2026-12-22T14:22:38Z",
       "published_kst": "2026-12-22 23:22",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -712,31 +892,19 @@
       "summary": "",
       "published": "2026-12-22T14:17:26Z",
       "published_kst": "2026-12-22 23:17",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
-      "id": "d9b14734efcd",
-      "cat": "us",
-      "title": "6 Top Life Science Tools & Diagnostics Stocks for 2027, According to BofA",
-      "link": "https://www.investing.com/news/stock-market-news/6-top-life-science-tools--diagnostics-stocks-for-2027-according-to-bofa-5100447",
-      "source": "Investing.com",
+      "id": "995fc1382975",
+      "cat": "coin",
+      "title": "비트코인(BTC) 양자 취약 코인 동결 논쟁…파이어블록스 CEO \"결국 포크로 갈라질 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tT1daeVZrRzdKcmt0R0FjaDdBa0RlVy13UG5HZ2Z2bDgyQlBIem04cVg1dWo0VVlfZko0eW5qSHNnNGdXUU9xeHRfWGo0LW02eDU0WUN0VEUxVjExNVFpemlHN1RhcG8?oc=5",
+      "source": "제민일보",
       "summary": "",
-      "published": "2026-12-22T14:15:43Z",
-      "published_kst": "2026-12-22 23:15",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "776678f5390d",
-      "cat": "us",
-      "title": "Why is Flowers Foods stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-flowers-foods-stock-surging-today-93CH-5100431",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T14:11:50Z",
-      "published_kst": "2026-12-22 23:11",
-      "score": 8.5,
+      "published": "2026-12-22T14:09:54Z",
+      "published_kst": "2026-12-22 23:09",
+      "score": 11.5,
       "sent": false
     },
     {
@@ -748,19 +916,7 @@
       "summary": "",
       "published": "2026-12-22T14:09:29Z",
       "published_kst": "2026-12-22 23:09",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "7a397f730015",
-      "cat": "us",
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "source": "CNBC Top News",
-      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-      "published": "2026-12-22T14:08:55Z",
-      "published_kst": "2026-12-22 23:08",
-      "score": 9.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -772,7 +928,7 @@
       "summary": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
       "published": "2026-12-22T14:08:12Z",
       "published_kst": "2026-12-22 23:08",
-      "score": 5.0,
+      "score": 3.5,
       "sent": false
     },
     {
@@ -784,31 +940,7 @@
       "summary": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
       "published": "2026-12-22T14:06:24Z",
       "published_kst": "2026-12-22 23:06",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "39600964947c",
-      "cat": "coin",
-      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
-      "published": "2026-12-22T14:04:58Z",
-      "published_kst": "2026-12-22 23:04",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "a0befdce5881",
-      "cat": "coin",
-      "title": "비트마인, 코인베이스·BNY 등과 이더리움 양자내성 전환 연합 출범",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wR3NHc2NQVXRFNC1DNU5LcHRubWhBVWdvM0p3STVMZWJWWEVIUk9HVEJKc2tramM5djctSE1NLWVqUHdRU2dKTUVmYnVKX0VV?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-22T14:04:53Z",
-      "published_kst": "2026-12-22 23:04",
-      "score": 13.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -820,31 +952,7 @@
       "summary": "",
       "published": "2026-12-22T14:03:50Z",
       "published_kst": "2026-12-22 23:03",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "3cdf6729dc31",
-      "cat": "coin",
-      "title": "취약 비트코인 동결하는 체인에 투자자 몰릴 것…샤울로프 “보유 코인 가치 오르기 때문”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBySm92OVBReHRRV29YcThTV3RvN2lCZ1lROHVURlB4S3NDOV9Vdk9HZlV0NWVVYXhZeFJ0REozWUZtTUdnQWJNY3NVS2RWWVZwc1h2ZzV3?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2026-12-22T14:03:00Z",
-      "published_kst": "2026-12-22 23:03",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "f905548d8d5c",
-      "cat": "us",
-      "title": "Monday insider buys and sells: key moves across US stocks",
-      "link": "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-key-moves-across-us-stocks-93CH-5100383",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T14:01:44Z",
-      "published_kst": "2026-12-22 23:01",
-      "score": 10.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -856,55 +964,7 @@
       "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
       "published": "2026-12-22T14:00:00Z",
       "published_kst": "2026-12-22 23:00",
-      "score": 14.5,
-      "sent": false
-    },
-    {
-      "id": "33a08e26df1d",
-      "cat": "coin",
-      "title": "미 법무부, 디지털자산 투자 사기 도메인 48개 압수",
-      "link": "https://www.blockmedia.co.kr/archives/1182369?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 미국 법무부가 미국인을 상대로 수년간 디지털자산(가상자산) 투자 사기를 벌인 혐의를 받는 조직의 웹 도메인 48개를 압수했다. 미 검찰은 해외 운영자들이 ‘PO 웰스 셰어링(PO Wealth Sharing)’과 ‘밴타피크(Vantapeak)’라는 이름으로 투자자를 모집했다고 밝혔다. 전체 피해액…",
-      "published": "2026-12-22T13:50:39Z",
-      "published_kst": "2026-12-22 22:50",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "53be00d3708a",
-      "cat": "coin",
-      "title": "올해 53% 폭락한 이더리움…2027년에는 살아남을 수 있을까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CT2o4Tk50X2M1cDd1eVROVXdqUWFxN3FPdnpPLUF1dUJUel9TdjJzU19RSmVoOHNQQkFmMnRMSEpHUVJHWVljYW1R?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-22T13:45:00Z",
-      "published_kst": "2026-12-22 22:45",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "e9105abda6ff",
-      "cat": "coin",
-      "title": "AI에 밀리고 공매도는 역대 최대…비트코인 반등 동력 약화",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxUU5GdzRVVmJtanBBVHFxejN0bHByWWQxU29lYmJxa3YwZ0FsV2laVHA2U25aV3RUZklZbjVqUm1oZVM1NUF2LTFR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-22T13:41:00Z",
-      "published_kst": "2026-12-22 22:41",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "0c6bcc8fdfd4",
-      "cat": "coin",
-      "title": "비트코인 고래, 한 달간 3914개 이더리움으로 교환",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJa05pZTRtdnY1TGRRRk1laVNSYUhjV2x1SVR5ekRXYnI3bHFBcXZFMEd1NnRBRTlBUjJ5WXo0bFBJWjUzOXFDMDNmQ2RCenliVWtEbTQ3S1ZpVDZvaUlqNNIBZkFVX3lxTE9zc09TWDJhU2dmQzY2aGFfM09lZl9YYzNOSGNBTWpTQ0o3RC11TnJiM0gyQUNPUG1jVlFpTGtkLVFhU25aOVU5MjkyTktGTmdFREFSbDFlVUQxMVZYNlJsNUQySkZZQQ?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-22T13:40:16Z",
-      "published_kst": "2026-12-22 22:40",
-      "score": 13.5,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -917,66 +977,6 @@
       "published": "2026-12-22T13:37:40Z",
       "published_kst": "2026-12-22 22:37",
       "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "82be068ac9e2",
-      "cat": "coin",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "2026-12-22T13:37:09Z",
-      "published_kst": "2026-12-22 22:37",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "f2c8e4b0e298",
-      "cat": "coin",
-      "title": "Bitmine, 주요 기업들과 양자컴퓨터 공격 대비 이더리움 연합 결성",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HSkM0RVViT0lTTnp3R0FDZ05KTFlnejJ5YXV6TEp5MUtjZlhiZkFfaWY1eG9lYUZ4WXBiX21GeVJlTVg2Y0tzQ1NQQjhDVUlWWGdYM3JfdUlWQTlpOUIxdnR5ZjQzYWtjLTBLUTg1OEk?oc=5",
-      "source": "Investing.com 한국어",
-      "summary": "",
-      "published": "2026-12-22T13:37:00Z",
-      "published_kst": "2026-12-22 22:37",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "6df8724586e3",
-      "cat": "us",
-      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait b…",
-      "published": "2026-12-22T13:11:00Z",
-      "published_kst": "2026-12-22 22:11",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "3e62c1780564",
-      "cat": "us",
-      "title": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
-      "link": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
-      "source": "The Guardian Business",
-      "summary": "US investor Elliott Advisors is reported to have sought financial advisers to explore potential sale or stock market flotation Elliott Advisors, the investor behind Waterstones, i…",
-      "published": "2026-12-22T13:08:12Z",
-      "published_kst": "2026-12-22 22:08",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "ad029094a21c",
-      "cat": "us",
-      "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
-      "link": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Recent history shows investors often diversify their fund flows to international markets in January, before rediscovering a predilection for U.S stocks thereafter.",
-      "published": "2026-12-22T13:03:00Z",
-      "published_kst": "2026-12-22 22:03",
-      "score": 15.0,
       "sent": false
     },
     {
@@ -1028,6 +1028,18 @@
       "sent": false
     },
     {
+      "id": "29ee044e8f15",
+      "cat": "kr",
+      "title": "미국 반도체 규제에 외국인 1조 투매! 외국인이 삼성전자·SK하이닉스에 9,702억 매도 (12.22)",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRDdSdkhJaUxtR0tJNDdSMzN3U1IycnF6NnNlc1BDMWh2SHRMeGstbEtDbTRuOF9mY3hqNEMwS1hXTkQxM2lKTC1tTGNjWl9GVWphUEtlcGpDUFhkT2JWZG9kNEplWS1BejEtcWE2bUUxQXdMNmRxTkEwcmt6WEw4cWRISTRmLXpaR2c?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "summary": "",
+      "published": "2026-12-22T09:09:53Z",
+      "published_kst": "2026-12-22 18:09",
+      "score": 11.0,
+      "sent": true
+    },
+    {
       "id": "fa735f61d075",
       "cat": "kr",
       "title": "최고 실적 이마트, 권고사직 추진...노조 \"고액 연봉 임원진 먼저 책임\"",
@@ -1036,7 +1048,7 @@
       "summary": "현장 점포 대리·사원급 임금피크제 대상 시행 사측 \"개인 선택사항, 강제 아냐\"... 2년 치 급여와 2500만원 지원금 지급 올해 3분기 별도 기준 총매출 5조원을 처음으로 돌파하며 최고 실적을 낸 대형마트 업계 1위 이마트가 임금피크제를 앞둔 직원을 대상으로 권고사직을 시행했다. 사측은 개인 선택사항으로 강제 구조조…",
       "published": "2026-12-22T08:46:45Z",
       "published_kst": "2026-12-22 17:46",
-      "score": 7.5,
+      "score": 6.5,
       "sent": false
     },
     {
@@ -1086,18 +1098,6 @@
       "published_kst": "2026-12-22 16:47",
       "score": 8.5,
       "sent": false
-    },
-    {
-      "id": "1a0ffe79421d",
-      "cat": "kr",
-      "title": "상상인, 보유 자사주 전량 소각…\"발행주식 총수의 7.3%\"",
-      "link": "https://www.yna.co.kr/view/AKR20261222152900008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 황철환 기자 = 상상인증권[001290]의 모회사인 상상인[038540]은 보유 중인 자기주식 401만8천938주를 전량 소각...",
-      "published": "2026-12-22T07:30:40Z",
-      "published_kst": "2026-12-22 16:30",
-      "score": 5.0,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 0,
-    "candidates": 0,
+    "sent_this_run": 5,
+    "candidates": 5,
     "first_run": false,
     "errors": []
   }
