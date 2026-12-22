@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-22T17:37:18Z",
-  "generated_at_kst": "2026-12-23 02:37",
+  "generated_at": "2026-12-22T18:39:20Z",
+  "generated_at_kst": "2026-12-23 03:39",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 44939.0,
-        "krw": 60134563,
-        "change_24h": -0.18
+        "usd": 45202.0,
+        "krw": 60469557,
+        "change_24h": 0.91
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1459.73,
-        "krw": 1953321,
-        "change_24h": -1.36
+        "usd": 1467.56,
+        "krw": 1963267,
+        "change_24h": -0.8
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 56.96,
-        "krw": 76223,
-        "change_24h": -0.51
+        "usd": 57.24,
+        "krw": 76575,
+        "change_24h": -0.14
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.74,
-        "krw": 984,
-        "change_24h": -2.13
+        "krw": 990,
+        "change_24h": -1.44
       }
     ],
     "fx": {
-      "usd_krw": 1338.27,
-      "change_pct": 0.45
+      "usd_krw": 1336.94,
+      "change_pct": 0.35
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7285.84,
-        "change_pct": -0.86
+        "value": 7307.85,
+        "change_pct": -0.56
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24593.8,
-        "change_pct": -1.69
+        "value": 24700.09,
+        "change_pct": -1.27
       }
     ],
-    "updated_at": "2026-12-22T17:37:42Z"
+    "updated_at": "2026-12-22T18:39:49Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,66 @@
       "count": 14,
       "items": [
         {
+          "id": "69f10e9ed170",
+          "cat": "coin",
+          "title": "대중 칩 규제에 나스닥 1.58%↓…비트코인 4만5000달러대",
+          "link": "https://www.blockmedia.co.kr/archives/1182477?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 미국의 개인소비지출(PCE) 물가지수 발표를 하루 앞두고 대중 반도체 수출 규제 우려가 겹치면서 뉴욕증시가 하락했다. 비트코인은 4만5000달러대를 지켰지만 디지털자산(가상자산) 시장 전체는 약세였다. 나스닥 394.89포인트 하락…엔비디아 신용등급 강등 22일(현지시각) CNBC에 따르면 나스…",
+          "published": "2026-12-22T18:21:44Z",
+          "published_kst": "2026-12-23 03:21",
+          "score": 16.5,
+          "sent": true
+        },
+        {
+          "id": "90ac42a2e445",
+          "cat": "coin",
+          "title": "“암호 수명 줄었다” 美 경고에 급락한 비트코인, 탈중앙화가 발목 잡나",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CamowYTdGUFE3akNDRmREYUtEbGJuT3pEM2t0bkxlNmpqUXBQVjNqbWt6a2s3YW51WXFwbU5aVWVoV1Bja0U1Rm85ZFY2OW9BUXp6eVJRcUhFeUtEVGY3cUNEd2NOaFIwT0dkLVBjUGVhQQ?oc=5",
+          "source": "미래한국",
+          "summary": "",
+          "published": "2026-12-22T18:15:15Z",
+          "published_kst": "2026-12-23 03:15",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "73e011bde4a6",
+          "cat": "coin",
+          "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
+          "link": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
+          "source": "CryptoSlate",
+          "summary": "Bybit has restricted transfers to and from KuCoin on its global platform, extending the impact of European Union sanctions to customers outside the bloc. Binance, OKX, Hyperliquid…",
+          "published": "2026-12-22T18:00:14Z",
+          "published_kst": "2026-12-23 03:00",
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "3b9d3096d416",
+          "cat": "coin",
+          "title": "[12월 넷째 주] 공급량 변화에 주목할 가상화폐 정리",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qNk1ZRFhadC1JOVhybmlrV2xXc0VJbzVFV0VGenloT0plcFMxck55cU85ZWIzYzhDOWM0QlBsRkRONmJGODlkUHoyVHkwOFZnYUNTTnloZ05iUzBLZFZFQ091cm5jSVdLak5ocQ?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-22T17:46:35Z",
+          "published_kst": "2026-12-23 02:46",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "d6cf96a07871",
+          "cat": "coin",
+          "title": "비트코인, 4만5000달러 일시 반납…현물 ETF 자금 이탈 부담",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WNk94WkxqdWxWN0xnM3FyRGMwYWFSdVltTy1nOUsyT0hWX19iLWwzVGJRVjRQUGIxRTBYa2hoU1Y5R1RPR2FjdEFDNHotMlFw?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-22T17:39:10Z",
+          "published_kst": "2026-12-23 02:39",
+          "score": 9.5,
+          "sent": false
+        },
+        {
           "id": "b2a81c439655",
           "cat": "coin",
           "title": "비트코인 4만6천 달러 밑돌아, 윈터뮤트 4만 달러 붕괴 경고",
@@ -80,7 +140,7 @@
           "summary": "",
           "published": "2026-12-22T17:33:30Z",
           "published_kst": "2026-12-23 02:33",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -92,7 +152,7 @@
           "summary": "Bitcoin Magazine KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027 KBW cut Coinbase to market perform from outperform and lowered its price…",
           "published": "2026-12-22T17:23:27Z",
           "published_kst": "2026-12-23 02:23",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
           "published": "2026-12-22T17:15:35Z",
           "published_kst": "2026-12-23 02:15",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -116,19 +176,19 @@
           "summary": "",
           "published": "2026-12-22T17:08:04Z",
           "published_kst": "2026-12-23 02:08",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
-          "id": "59f211e36d8d",
+          "id": "8495d95899e9",
           "cat": "coin",
-          "title": "비트맥스, 비트코인 전량 USDT 전환 공시에 상한가…그래도 연초보다 81% 낮다",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lOVVxbGQ0UzRvR1llbnlfQjVldkp1RjZMeXFjVlZBMnU0LTdnWUFldDVUdGZ2Mm1zdFdEYWRoOE51Zi1rcm1SUU1sSUpYY1FROW5XVDdB?oc=5",
-          "source": "위키트리",
+          "title": "한국 최대 비트코인 보유사, BTC 매도…주가 급등",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rZ1VTWGg1YjdLWUZ1R1huTm1RQnVRV0tPTld6aFZKTTZVa3BkQzMzbVdlU2I3UGNGY1FBUDh3M2VoNDBOWll0UkwwRlQxd2Z0RFkxWktSam1XcVN5Nk9qdVlWOHZhWms4cFlnTFlSbGM2dVlHam53?oc=5",
+          "source": "BeInCrypto",
           "summary": "",
-          "published": "2026-12-22T17:02:00Z",
-          "published_kst": "2026-12-23 02:02",
-          "score": 11.0,
+          "published": "2026-12-22T17:07:07Z",
+          "published_kst": "2026-12-23 02:07",
+          "score": 11.5,
           "sent": false
         },
         {
@@ -140,7 +200,7 @@
           "summary": "",
           "published": "2026-12-22T17:01:05Z",
           "published_kst": "2026-12-23 02:01",
-          "score": 12.5,
+          "score": 11.0,
           "sent": true
         },
         {
@@ -152,7 +212,7 @@
           "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even…",
           "published": "2026-12-22T17:01:03Z",
           "published_kst": "2026-12-23 02:01",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -164,7 +224,7 @@
           "summary": "Some ADA holders need a new governance choice to withdraw rewards. Their decisions could also shift Mithril’s Dec. 30 funding vote. Read the full story on CryptoSlate Understand t…",
           "published": "2026-12-22T17:00:44Z",
           "published_kst": "2026-12-23 02:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -176,68 +236,8 @@
           "summary": "",
           "published": "2026-12-22T16:59:55Z",
           "published_kst": "2026-12-23 01:59",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "f7238faea315",
-          "cat": "coin",
-          "title": "비트코인 상승 전환 아직 멀었나 ‘예상 시점은’",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QM0xvbEIyd1dpUThUOFgzYUpHc2c3b3RDRTRDTlZZVzI5bjBhbl9UTFAtM2NzdHNxT0V6SUNWSWt0dzBRek1pdkktMnVJeVJNNHllTzQxYjI3bVNzbmNuZkJNMkV1S3hzWHdLZA?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-22T16:54:43Z",
-          "published_kst": "2026-12-23 01:54",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "f7b7b0b4e396",
-          "cat": "coin",
-          "title": "블룸버그 \"비트코인, 고점 대비 65% 급락에도 추가 하락론 확산\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wZUNLNTU2d0hhcS1haDNPOHY5U09CYWQzZ1Z5WU8wQnBIV0JVaUJUcC1Pbjk4TWJFVEhJUjhiOXJuRndGdTlIY1RpdjZYcGh0?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-22T16:44:17Z",
-          "published_kst": "2026-12-23 01:44",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "c63b8a5dbfb4",
-          "cat": "coin",
-          "title": "스타크넷, 비트코인 병합 채굴 기반 작업증명 도입 추진",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53WHdWYVJDUl9VLU03U3E3QkEtS0RNcTdSekJSSFBOams2Qm1tbmtvUEV5LW9oU2pGMWcyZGlCYnkzcHE3S1NrbnRzV2ZqTmJO?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-22T16:26:28Z",
-          "published_kst": "2026-12-23 01:26",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "80992d78b60d",
-          "cat": "coin",
-          "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-          "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-          "source": "The Block",
-          "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
-          "published": "2026-12-22T16:23:32Z",
-          "published_kst": "2026-12-23 01:23",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "aec3149ba68f",
-          "cat": "coin",
-          "title": "스트래티지 장중 3%대 상승⋯피터 시프 “비트코인 팔아 ETF 전환하라”",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91Z3ZZSWE3VHlVcGJMa3otMHZNaWgySE1DbE9nSUJjSGRkUS1tbC16SmlMdGl6RmRVaTFaXzh0LWhLVGNLcGhvb2FaRmRzWnVmMGxTS2pCaTg?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-22T16:04:19Z",
-          "published_kst": "2026-12-23 01:04",
-          "score": 11.0,
-          "sent": true
         }
       ]
     },
@@ -424,15 +424,51 @@
       "count": 14,
       "items": [
         {
-          "id": "99322ee69f72",
+          "id": "6ca8c15910f7",
           "cat": "us",
-          "title": "Chip stocks fall after House passes bill tightening AI export controls",
-          "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+          "link": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+          "source": "CNBC Markets",
+          "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
+          "published": "2026-12-22T18:29:41Z",
+          "published_kst": "2026-12-23 03:29",
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "1780f40983b7",
+          "cat": "us",
+          "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+          "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
           "source": "CNBC Top News",
-          "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-          "published": "2026-12-22T17:37:19Z",
-          "published_kst": "2026-12-23 02:37",
-          "score": 11.0,
+          "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+          "published": "2026-12-22T18:25:04Z",
+          "published_kst": "2026-12-23 03:25",
+          "score": 9.0,
+          "sent": true
+        },
+        {
+          "id": "a5d90ec68697",
+          "cat": "us",
+          "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+          "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
+          "published": "2026-12-22T18:21:00Z",
+          "published_kst": "2026-12-23 03:21",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "953770a8e65a",
+          "cat": "us",
+          "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+          "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+          "source": "CNBC Top News",
+          "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+          "published": "2026-12-22T18:18:48Z",
+          "published_kst": "2026-12-23 03:18",
+          "score": 7.0,
           "sent": false
         },
         {
@@ -442,57 +478,81 @@
           "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
           "source": "MarketWatch",
           "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-          "published": "2026-12-22T17:30:00Z",
-          "published_kst": "2026-12-23 02:30",
+          "published": "2026-12-22T18:10:00Z",
+          "published_kst": "2026-12-23 03:10",
           "score": 14.5,
           "sent": true
         },
         {
-          "id": "4b02939e01ec",
+          "id": "1be5ef2ae909",
           "cat": "us",
-          "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
-          "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-          "source": "CNBC Top News",
-          "summary": "\"NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said in the report.",
-          "published": "2026-12-22T17:24:14Z",
-          "published_kst": "2026-12-23 02:24",
+          "title": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyaThEMFFfRjFNMHdPU0RxSHZhVnM4OVpHU0pkUzhYYXRIaEJPWmlqRks2MzlKZFVWeE9aLWJGZmZpVEZvNDNFMjFweXA4VW80RkE?oc=5",
+          "source": "매일경제 마켓",
+          "summary": "",
+          "published": "2026-12-22T18:09:36Z",
+          "published_kst": "2026-12-23 03:09",
           "score": 9.0,
           "sent": false
         },
         {
-          "id": "1dc15ece2459",
+          "id": "b0ae83a00989",
           "cat": "us",
-          "title": "Why is Space Exploration Technologies stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5100717",
+          "title": "Nasdaq sheds over 1.5% as new U.S. chip export curbs dent year-end rally hopes",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-22T17:17:36Z",
-          "published_kst": "2026-12-23 02:17",
+          "published": "2026-12-22T18:07:28Z",
+          "published_kst": "2026-12-23 03:07",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "e8cfcf80a671",
+          "id": "b62db613f902",
           "cat": "us",
-          "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-          "link": "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T17:15:53Z",
-          "published_kst": "2026-12-23 02:15",
-          "score": 10.5,
-          "sent": true
+          "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
+          "link": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
+          "source": "CNBC Markets",
+          "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
+          "published": "2026-12-22T18:06:17Z",
+          "published_kst": "2026-12-23 03:06",
+          "score": 9.0,
+          "sent": false
         },
         {
-          "id": "c6613c410a06",
+          "id": "93006cab4d10",
           "cat": "us",
-          "title": "Why is Chubb stock climbing today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-chubb-stock-climbing-today-93CH-5100709",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T17:14:31Z",
-          "published_kst": "2026-12-23 02:14",
-          "score": 8.5,
+          "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+          "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+          "source": "The Guardian Business",
+          "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules a…",
+          "published": "2026-12-22T18:00:09Z",
+          "published_kst": "2026-12-23 03:00",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "35c149349372",
+          "cat": "us",
+          "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+          "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+          "source": "CNBC Top News",
+          "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
+          "published": "2026-12-22T17:52:32Z",
+          "published_kst": "2026-12-23 02:52",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "7a397f730015",
+          "cat": "us",
+          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+          "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+          "source": "CNBC Top News",
+          "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+          "published": "2026-12-22T17:44:30Z",
+          "published_kst": "2026-12-23 02:44",
+          "score": 9.0,
           "sent": false
         },
         {
@@ -504,79 +564,7 @@
           "summary": "The health insurer’s stock has soared 72% so far this year. Will 2027 be another banner year?",
           "published": "2026-12-22T17:12:00Z",
           "published_kst": "2026-12-23 02:12",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "efd4011af0a6",
-          "cat": "us",
-          "title": "Why is Oracle stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5100705",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T17:09:22Z",
-          "published_kst": "2026-12-23 02:09",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "6e01c6d7fb38",
-          "cat": "us",
-          "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.45%",
-          "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-045-5100704",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T17:09:16Z",
-          "published_kst": "2026-12-23 02:09",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "624e3a0b0cae",
-          "cat": "us",
-          "title": "Spain stocks higher at close of trade; IBEX 35 up 0.84%",
-          "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-084-5100703",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T17:08:49Z",
-          "published_kst": "2026-12-23 02:08",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "b25df3aa2628",
-          "cat": "us",
-          "title": "Why is Micron Technology stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-sliding-today-93CH-5100702",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T17:08:29Z",
-          "published_kst": "2026-12-23 02:08",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "953770a8e65a",
-          "cat": "us",
-          "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-          "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-          "source": "CNBC Top News",
-          "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
-          "published": "2026-12-22T17:02:55Z",
-          "published_kst": "2026-12-23 02:02",
           "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "64030e436c77",
-          "cat": "us",
-          "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-          "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-          "source": "CNBC Top News",
-          "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-          "published": "2026-12-22T16:49:31Z",
-          "published_kst": "2026-12-23 01:49",
-          "score": 9.0,
           "sent": false
         },
         {
@@ -588,7 +576,19 @@
           "summary": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts.",
           "published": "2026-12-22T16:46:50Z",
           "published_kst": "2026-12-23 01:46",
-          "score": 7.0,
+          "score": 5.5,
+          "sent": false
+        },
+        {
+          "id": "8401486a1950",
+          "cat": "us",
+          "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
+          "link": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+          "source": "CNBC Markets",
+          "summary": "Baird identifies stock opportunities for 2027 ranging rom tech and consumer, to industrials",
+          "published": "2026-12-22T16:46:18Z",
+          "published_kst": "2026-12-23 01:46",
+          "score": 7.5,
           "sent": false
         }
       ]
@@ -620,6 +620,162 @@
       "sent": false
     },
     {
+      "id": "6ca8c15910f7",
+      "cat": "us",
+      "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+      "link": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+      "source": "CNBC Markets",
+      "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
+      "published": "2026-12-22T18:29:41Z",
+      "published_kst": "2026-12-23 03:29",
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "1780f40983b7",
+      "cat": "us",
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "source": "CNBC Top News",
+      "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+      "published": "2026-12-22T18:25:04Z",
+      "published_kst": "2026-12-23 03:25",
+      "score": 9.0,
+      "sent": true
+    },
+    {
+      "id": "69f10e9ed170",
+      "cat": "coin",
+      "title": "대중 칩 규제에 나스닥 1.58%↓…비트코인 4만5000달러대",
+      "link": "https://www.blockmedia.co.kr/archives/1182477?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 미국의 개인소비지출(PCE) 물가지수 발표를 하루 앞두고 대중 반도체 수출 규제 우려가 겹치면서 뉴욕증시가 하락했다. 비트코인은 4만5000달러대를 지켰지만 디지털자산(가상자산) 시장 전체는 약세였다. 나스닥 394.89포인트 하락…엔비디아 신용등급 강등 22일(현지시각) CNBC에 따르면 나스…",
+      "published": "2026-12-22T18:21:44Z",
+      "published_kst": "2026-12-23 03:21",
+      "score": 16.5,
+      "sent": true
+    },
+    {
+      "id": "a5d90ec68697",
+      "cat": "us",
+      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+      "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
+      "published": "2026-12-22T18:21:00Z",
+      "published_kst": "2026-12-23 03:21",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "953770a8e65a",
+      "cat": "us",
+      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+      "source": "CNBC Top News",
+      "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+      "published": "2026-12-22T18:18:48Z",
+      "published_kst": "2026-12-23 03:18",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "90ac42a2e445",
+      "cat": "coin",
+      "title": "“암호 수명 줄었다” 美 경고에 급락한 비트코인, 탈중앙화가 발목 잡나",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CamowYTdGUFE3akNDRmREYUtEbGJuT3pEM2t0bkxlNmpqUXBQVjNqbWt6a2s3YW51WXFwbU5aVWVoV1Bja0U1Rm85ZFY2OW9BUXp6eVJRcUhFeUtEVGY3cUNEd2NOaFIwT0dkLVBjUGVhQQ?oc=5",
+      "source": "미래한국",
+      "summary": "",
+      "published": "2026-12-22T18:15:15Z",
+      "published_kst": "2026-12-23 03:15",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "6416253eba90",
+      "cat": "us",
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "published": "2026-12-22T18:10:00Z",
+      "published_kst": "2026-12-23 03:10",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "1be5ef2ae909",
+      "cat": "us",
+      "title": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyaThEMFFfRjFNMHdPU0RxSHZhVnM4OVpHU0pkUzhYYXRIaEJPWmlqRks2MzlKZFVWeE9aLWJGZmZpVEZvNDNFMjFweXA4VW80RkE?oc=5",
+      "source": "매일경제 마켓",
+      "summary": "",
+      "published": "2026-12-22T18:09:36Z",
+      "published_kst": "2026-12-23 03:09",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "b0ae83a00989",
+      "cat": "us",
+      "title": "Nasdaq sheds over 1.5% as new U.S. chip export curbs dent year-end rally hopes",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T18:07:28Z",
+      "published_kst": "2026-12-23 03:07",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "b62db613f902",
+      "cat": "us",
+      "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
+      "source": "CNBC Markets",
+      "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
+      "published": "2026-12-22T18:06:17Z",
+      "published_kst": "2026-12-23 03:06",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "73e011bde4a6",
+      "cat": "coin",
+      "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
+      "link": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
+      "source": "CryptoSlate",
+      "summary": "Bybit has restricted transfers to and from KuCoin on its global platform, extending the impact of European Union sanctions to customers outside the bloc. Binance, OKX, Hyperliquid…",
+      "published": "2026-12-22T18:00:14Z",
+      "published_kst": "2026-12-23 03:00",
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "93006cab4d10",
+      "cat": "us",
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "source": "The Guardian Business",
+      "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules a…",
+      "published": "2026-12-22T18:00:09Z",
+      "published_kst": "2026-12-23 03:00",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "35c149349372",
+      "cat": "us",
+      "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+      "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+      "source": "CNBC Top News",
+      "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
+      "published": "2026-12-22T17:52:32Z",
+      "published_kst": "2026-12-23 02:52",
+      "score": 7.0,
+      "sent": false
+    },
+    {
       "id": "3548f00908be",
       "cat": "kr",
       "title": "[단독] 에너지 영토 넓히는 포스코…2029년부터 印尼서 상업생산",
@@ -629,6 +785,18 @@
       "published": "2026-12-22T17:49:40Z",
       "published_kst": "2026-12-23 02:49",
       "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "3b9d3096d416",
+      "cat": "coin",
+      "title": "[12월 넷째 주] 공급량 변화에 주목할 가상화폐 정리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qNk1ZRFhadC1JOVhybmlrV2xXc0VJbzVFV0VGenloT0plcFMxck55cU85ZWIzYzhDOWM0QlBsRkRONmJGODlkUHoyVHkwOFZnYUNTTnloZ05iUzBLZFZFQ091cm5jSVdLak5ocQ?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-22T17:46:35Z",
+      "published_kst": "2026-12-23 02:46",
+      "score": 7.0,
       "sent": false
     },
     {
@@ -644,15 +812,27 @@
       "sent": false
     },
     {
-      "id": "99322ee69f72",
+      "id": "7a397f730015",
       "cat": "us",
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
       "source": "CNBC Top News",
-      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "published": "2026-12-22T17:37:19Z",
-      "published_kst": "2026-12-23 02:37",
-      "score": 11.0,
+      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "published": "2026-12-22T17:44:30Z",
+      "published_kst": "2026-12-23 02:44",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "d6cf96a07871",
+      "cat": "coin",
+      "title": "비트코인, 4만5000달러 일시 반납…현물 ETF 자금 이탈 부담",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WNk94WkxqdWxWN0xnM3FyRGMwYWFSdVltTy1nOUsyT0hWX19iLWwzVGJRVjRQUGIxRTBYa2hoU1Y5R1RPR2FjdEFDNHotMlFw?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-22T17:39:10Z",
+      "published_kst": "2026-12-23 02:39",
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,32 +844,8 @@
       "summary": "",
       "published": "2026-12-22T17:33:30Z",
       "published_kst": "2026-12-23 02:33",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
-    },
-    {
-      "id": "6416253eba90",
-      "cat": "us",
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-      "published": "2026-12-22T17:30:00Z",
-      "published_kst": "2026-12-23 02:30",
-      "score": 14.5,
-      "sent": true
-    },
-    {
-      "id": "4b02939e01ec",
-      "cat": "us",
-      "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "source": "CNBC Top News",
-      "summary": "\"NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said in the report.",
-      "published": "2026-12-22T17:24:14Z",
-      "published_kst": "2026-12-23 02:24",
-      "score": 9.0,
-      "sent": false
     },
     {
       "id": "d16bdb8c7eb4",
@@ -700,32 +856,8 @@
       "summary": "Bitcoin Magazine KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027 KBW cut Coinbase to market perform from outperform and lowered its price…",
       "published": "2026-12-22T17:23:27Z",
       "published_kst": "2026-12-23 02:23",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
-    },
-    {
-      "id": "1dc15ece2459",
-      "cat": "us",
-      "title": "Why is Space Exploration Technologies stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5100717",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T17:17:36Z",
-      "published_kst": "2026-12-23 02:17",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "e8cfcf80a671",
-      "cat": "us",
-      "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-      "link": "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T17:15:53Z",
-      "published_kst": "2026-12-23 02:15",
-      "score": 10.5,
-      "sent": true
     },
     {
       "id": "47f4daff5cea",
@@ -736,19 +868,7 @@
       "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
       "published": "2026-12-22T17:15:35Z",
       "published_kst": "2026-12-23 02:15",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "c6613c410a06",
-      "cat": "us",
-      "title": "Why is Chubb stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-chubb-stock-climbing-today-93CH-5100709",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T17:14:31Z",
-      "published_kst": "2026-12-23 02:14",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -760,55 +880,7 @@
       "summary": "The health insurer’s stock has soared 72% so far this year. Will 2027 be another banner year?",
       "published": "2026-12-22T17:12:00Z",
       "published_kst": "2026-12-23 02:12",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "efd4011af0a6",
-      "cat": "us",
-      "title": "Why is Oracle stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5100705",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T17:09:22Z",
-      "published_kst": "2026-12-23 02:09",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "6e01c6d7fb38",
-      "cat": "us",
-      "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.45%",
-      "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-045-5100704",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T17:09:16Z",
-      "published_kst": "2026-12-23 02:09",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "624e3a0b0cae",
-      "cat": "us",
-      "title": "Spain stocks higher at close of trade; IBEX 35 up 0.84%",
-      "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-084-5100703",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T17:08:49Z",
-      "published_kst": "2026-12-23 02:08",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "b25df3aa2628",
-      "cat": "us",
-      "title": "Why is Micron Technology stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-sliding-today-93CH-5100702",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T17:08:29Z",
-      "published_kst": "2026-12-23 02:08",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -820,31 +892,19 @@
       "summary": "",
       "published": "2026-12-22T17:08:04Z",
       "published_kst": "2026-12-23 02:08",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
-      "id": "953770a8e65a",
-      "cat": "us",
-      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-      "source": "CNBC Top News",
-      "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
-      "published": "2026-12-22T17:02:55Z",
-      "published_kst": "2026-12-23 02:02",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "59f211e36d8d",
+      "id": "8495d95899e9",
       "cat": "coin",
-      "title": "비트맥스, 비트코인 전량 USDT 전환 공시에 상한가…그래도 연초보다 81% 낮다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lOVVxbGQ0UzRvR1llbnlfQjVldkp1RjZMeXFjVlZBMnU0LTdnWUFldDVUdGZ2Mm1zdFdEYWRoOE51Zi1rcm1SUU1sSUpYY1FROW5XVDdB?oc=5",
-      "source": "위키트리",
+      "title": "한국 최대 비트코인 보유사, BTC 매도…주가 급등",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rZ1VTWGg1YjdLWUZ1R1huTm1RQnVRV0tPTld6aFZKTTZVa3BkQzMzbVdlU2I3UGNGY1FBUDh3M2VoNDBOWll0UkwwRlQxd2Z0RFkxWktSam1XcVN5Nk9qdVlWOHZhWms4cFlnTFlSbGM2dVlHam53?oc=5",
+      "source": "BeInCrypto",
       "summary": "",
-      "published": "2026-12-22T17:02:00Z",
-      "published_kst": "2026-12-23 02:02",
-      "score": 11.0,
+      "published": "2026-12-22T17:07:07Z",
+      "published_kst": "2026-12-23 02:07",
+      "score": 11.5,
       "sent": false
     },
     {
@@ -856,7 +916,7 @@
       "summary": "",
       "published": "2026-12-22T17:01:05Z",
       "published_kst": "2026-12-23 02:01",
-      "score": 12.5,
+      "score": 11.0,
       "sent": true
     },
     {
@@ -868,7 +928,7 @@
       "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even…",
       "published": "2026-12-22T17:01:03Z",
       "published_kst": "2026-12-23 02:01",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -880,7 +940,7 @@
       "summary": "Some ADA holders need a new governance choice to withdraw rewards. Their decisions could also shift Mithril’s Dec. 30 funding vote. Read the full story on CryptoSlate Understand t…",
       "published": "2026-12-22T17:00:44Z",
       "published_kst": "2026-12-23 02:00",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -892,31 +952,7 @@
       "summary": "",
       "published": "2026-12-22T16:59:55Z",
       "published_kst": "2026-12-23 01:59",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "f7238faea315",
-      "cat": "coin",
-      "title": "비트코인 상승 전환 아직 멀었나 ‘예상 시점은’",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QM0xvbEIyd1dpUThUOFgzYUpHc2c3b3RDRTRDTlZZVzI5bjBhbl9UTFAtM2NzdHNxT0V6SUNWSWt0dzBRek1pdkktMnVJeVJNNHllTzQxYjI3bVNzbmNuZkJNMkV1S3hzWHdLZA?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-22T16:54:43Z",
-      "published_kst": "2026-12-23 01:54",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "64030e436c77",
-      "cat": "us",
-      "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-      "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-      "source": "CNBC Top News",
-      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "published": "2026-12-22T16:49:31Z",
-      "published_kst": "2026-12-23 01:49",
-      "score": 9.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -928,56 +964,20 @@
       "summary": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts.",
       "published": "2026-12-22T16:46:50Z",
       "published_kst": "2026-12-23 01:46",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
-      "id": "f7b7b0b4e396",
-      "cat": "coin",
-      "title": "블룸버그 \"비트코인, 고점 대비 65% 급락에도 추가 하락론 확산\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wZUNLNTU2d0hhcS1haDNPOHY5U09CYWQzZ1Z5WU8wQnBIV0JVaUJUcC1Pbjk4TWJFVEhJUjhiOXJuRndGdTlIY1RpdjZYcGh0?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-22T16:44:17Z",
-      "published_kst": "2026-12-23 01:44",
-      "score": 11.0,
+      "id": "8401486a1950",
+      "cat": "us",
+      "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
+      "link": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+      "source": "CNBC Markets",
+      "summary": "Baird identifies stock opportunities for 2027 ranging rom tech and consumer, to industrials",
+      "published": "2026-12-22T16:46:18Z",
+      "published_kst": "2026-12-23 01:46",
+      "score": 7.5,
       "sent": false
-    },
-    {
-      "id": "c63b8a5dbfb4",
-      "cat": "coin",
-      "title": "스타크넷, 비트코인 병합 채굴 기반 작업증명 도입 추진",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53WHdWYVJDUl9VLU03U3E3QkEtS0RNcTdSekJSSFBOams2Qm1tbmtvUEV5LW9oU2pGMWcyZGlCYnkzcHE3S1NrbnRzV2ZqTmJO?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-22T16:26:28Z",
-      "published_kst": "2026-12-23 01:26",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "80992d78b60d",
-      "cat": "coin",
-      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-      "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-      "source": "The Block",
-      "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
-      "published": "2026-12-22T16:23:32Z",
-      "published_kst": "2026-12-23 01:23",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "aec3149ba68f",
-      "cat": "coin",
-      "title": "스트래티지 장중 3%대 상승⋯피터 시프 “비트코인 팔아 ETF 전환하라”",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91Z3ZZSWE3VHlVcGJMa3otMHZNaWgySE1DbE9nSUJjSGRkUS1tbC16SmlMdGl6RmRVaTFaXzh0LWhLVGNLcGhvb2FaRmRzWnVmMGxTS2pCaTg?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-22T16:04:19Z",
-      "published_kst": "2026-12-23 01:04",
-      "score": 11.0,
-      "sent": true
     },
     {
       "id": "746c1913574f",
