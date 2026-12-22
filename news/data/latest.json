@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-22T20:35:24Z",
-  "generated_at_kst": "2026-12-23 05:35",
+  "generated_at": "2026-12-22T21:28:03Z",
+  "generated_at_kst": "2026-12-23 06:28",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 46392.0,
-        "krw": 62060433,
-        "change_24h": 4.07
+        "usd": 47635.0,
+        "krw": 63685291,
+        "change_24h": 6.28
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1502.59,
-        "krw": 2010073,
-        "change_24h": 2.67
+        "usd": 1531.75,
+        "krw": 2047881,
+        "change_24h": 3.95
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.0,
-        "krw": 78929,
-        "change_24h": 3.89
+        "usd": 60.53,
+        "krw": 80921,
+        "change_24h": 5.53
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.76,
-        "krw": 1016,
-        "change_24h": 1.89
+        "usd": 0.78,
+        "krw": 1041,
+        "change_24h": 4.02
       }
     ],
     "fx": {
-      "usd_krw": 1336.98,
-      "change_pct": 0.35
+      "usd_krw": 1336.58,
+      "change_pct": 0.32
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7309.99,
-        "change_pct": -0.53
+        "value": 7318.07,
+        "change_pct": -0.42
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24704.59,
-        "change_pct": -1.25
+        "value": 24745.98,
+        "change_pct": -1.08
       }
     ],
-    "updated_at": "2026-12-22T20:35:53Z"
+    "updated_at": "2026-12-22T21:28:30Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,138 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "d63c150e344d",
+          "cat": "coin",
+          "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+          "source": "The Block",
+          "summary": "Zcash rallied",
+          "published": "2026-12-22T21:25:07Z",
+          "published_kst": "2026-12-23 06:25",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "415a8bbcba69",
+          "cat": "coin",
+          "title": "앤트로픽 AI “지캐시, 가장 정교한 암호 기술”… ZEC 20% 급등",
+          "link": "https://www.blockmedia.co.kr/archives/1182521?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "익명성에 특화한 디지털자산 지캐시(ZEC)가 하루 만에 20% 급등했다. 미국 인공지능(AI) 기업 앤트로픽이 공개한 암호학 연구 자료에서 지캐시의 기술력을 높이 평가한 사실이 알려지면서 매수세가 몰렸다. 23일 글로벌 디지털자산 시장에서 지캐시는 24시간 전보다 20% 오른 729달러에 거래됐다. 이번 상승의 계기는…",
+          "published": "2026-12-22T21:22:24Z",
+          "published_kst": "2026-12-23 06:22",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "49264a77d328",
+          "cat": "coin",
+          "title": "[뉴욕증시 마감] 미 PCE 앞두고 칩 수출 규제 부담…나스닥 1.08%↓",
+          "link": "https://www.blockmedia.co.kr/archives/1182532?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 미국의 개인소비지출(PCE) 물가지수 발표를 하루 앞두고 대중 반도체 수출 규제 우려가 커지면서 뉴욕증시 3대 지수가 동반 하락했다. 첨단 인공지능(AI) 기술의 중국 유입을 제한하는 법안이 미 의회를 통과하자 반도체주에 매도세가 몰렸다. 엔비디아의 장기 신용등급 강등까지 겹치면서 나스닥은 나흘…",
+          "published": "2026-12-22T21:13:17Z",
+          "published_kst": "2026-12-23 06:13",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "41e067a3c531",
+          "cat": "coin",
+          "title": "\"지금이 매수 기회\" vs \"결국 0원\"…비트코인 두고 갈린 투자 거물들",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XYzlMUTkxNU9kanl6VnJVd2xtOW1uaWlkU2pxel8zeXFHSG04UnJRTV82SUZ6d2dQRGRKcFNnZEI0WkxZMDRfRG1SSFpwcU1kMFNsUk43VDJVT1NnRjVWbEtpa2tvUQ?oc=5",
+          "source": "뉴스1",
+          "summary": "",
+          "published": "2026-12-22T21:05:00Z",
+          "published_kst": "2026-12-23 06:05",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "f3fe71ac25a9",
+          "cat": "coin",
+          "title": "[뉴욕 코인시황/ 마감] 미 PCE 대기 속 비트코인 4.9%↑⋯지캐시 16.3% 상승",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHUy1GQUdsMWpaNWFYR1RHWldNSy1RYWZLR3FsYUNjR2FXOUNBZ3hJN3U5MV9jUkw5NHBzNFRFVFUzMkZ0aFFXTmhHc0NpUExnZ2VoSjR6Yzg?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-22T21:02:14Z",
+          "published_kst": "2026-12-23 06:02",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "ccc1785df2a8",
+          "cat": "coin",
+          "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+          "link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+          "source": "Bitcoin Magazine",
+          "summary": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” includ…",
+          "published": "2026-12-22T21:02:05Z",
+          "published_kst": "2026-12-23 06:02",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "4db527a76d12",
+          "cat": "coin",
+          "title": "비트코인, 4만7000달러 터치… 30분 새 하락 베팅 1억달러 청산",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wbTR3bTY3bVJ2cjhJTVJnd3JkQjVGVTZlY0NVVi0zVFpKb0dsd1kzWjNYdnE2SDNiLThfNlhWa2Y2M0dPd1ZmclN2cEE3cFgybzBhN0VWOUg?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-22T20:57:34Z",
+          "published_kst": "2026-12-23 05:57",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "dedbedd26c7a",
+          "cat": "coin",
+          "title": "앤트로픽, AI로 비트코인 지킨다… 양자컴퓨터 공격 대응책 공개",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84S2NVN0ZQVmVhUGxkYWtiTHZXbEh4M1ZiV003R0R3VDFRcWxKSjRNd3lWa2dhR28ydTJNeGNrM3B5dEY3QXo1ZERTU21UalhuaEZvMVBINzg?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-22T20:57:07Z",
+          "published_kst": "2026-12-23 05:57",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "b6aa01d6e2e6",
+          "cat": "coin",
+          "title": "비트코인, 4만7000달러선 회복…3시간 만에 2000달러 반등",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wRlpfLWlDc01QM2NHdGNxYnVXNXJIX2FoaFBiaUdFM2dlS0FiVXdRdlpKODNJRUNIV21xeGRTR05xOXZ4UlFSdnBTaVM2RmpE?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-22T20:56:27Z",
+          "published_kst": "2026-12-23 05:56",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "cdc3dd12fbd1",
+          "cat": "coin",
+          "title": "비트코인 다 파는 코스닥 비트맥스, 상한가 축배 이면엔 ‘77% 지분 희석’",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHU1NNanJnX0NuWExzOXZCMDJ1NU93OWxLS1pNT1E1X1Zfb1lvOGVLcFVLOUpwRVRuX0JGVTM1NnVXTW1VTEtHME1FLTNZamNXcHcxeTA5eUQ?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-22T20:42:02Z",
+          "published_kst": "2026-12-23 05:42",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "6f77adb3059b",
+          "cat": "coin",
+          "title": "비트마인·코인베이스·BNY, 이더리움 포스트-양자 연합 결성",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGVFUndDX2JOdVF0UWttLW5rLXp3M3hjaHlWVWFYNEpXRFE3WkJMUkZxV21FZFl6OGJGSTVlNWRXRTJsUm1DWGlsb3JKNFl4ZENfT1NBeXBjeHBnYmFDOFBwQW1RV3dSVjRTRE1WX1lGR01ITC1VMDRZMW1nSll6VUUzczFueDJQTHIyNzlKRUxFbzUxam9HZ05fSzN3M1JvM1BtUUZoOUpoanVlNEJtcQ?oc=5",
+          "source": "Bitcoin News",
+          "summary": "",
+          "published": "2026-12-22T20:35:49Z",
+          "published_kst": "2026-12-23 05:35",
+          "score": 13.0,
+          "sent": false
+        },
         {
           "id": "49504abae678",
           "cat": "coin",
@@ -104,139 +236,7 @@
           "summary": "Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-ba…",
           "published": "2026-12-22T20:24:03Z",
           "published_kst": "2026-12-23 05:24",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "6477e77ac4a1",
-          "cat": "coin",
-          "title": "비트마인·코인베이스·BNY, 이더리움 양자 대비 연합",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMVDBSV2w4NHRpWXJ2OW1oQlo3dG5FWXU3WkR1dWNDeDhhbWw0U3ZFQUNUTXVKSmFxVzctVDN3VEw3c3Y3WmZmT0JDZlpob3NYZ09nWGZ0WHE?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-22T20:17:47Z",
-          "published_kst": "2026-12-23 05:17",
-          "score": 14.5,
-          "sent": true
-        },
-        {
-          "id": "ebff12f8d6e7",
-          "cat": "coin",
-          "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
-          "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
-          "source": "CryptoSlate",
-          "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Underst…",
-          "published": "2026-12-22T20:10:22Z",
-          "published_kst": "2026-12-23 05:10",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "ebd9de55bc91",
-          "cat": "coin",
-          "title": "노무라, 레이저디지털 거래 축소⋯매각도 검토",
-          "link": "https://www.blockmedia.co.kr/archives/1182496?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 일본 노무라홀딩스가 디지털자산(가상자산) 자회사 레이저디지털(Laser Digital)의 거래 업무를 대폭 줄였다. 지난해 말 레이저디지털에서 수백만달러 규모의 손실이 발생한 뒤다. 노무라가 자회사 매각을 검토하는 가운데 레이저디지털은 펀드 운용과 디지털자산 기업 투자를 이어가고 있다. 거래 대…",
-          "published": "2026-12-22T20:07:07Z",
-          "published_kst": "2026-12-23 05:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "88846dc56b37",
-          "cat": "coin",
-          "title": "비탈릭 부테린 \"이더리움, 계정 간 연결 노출 없이 자산 관리 가능해질 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4UkUzRW5vWDNwMkFQd3F2aFdEMGxwUzJWMWFGc0ItSlQyVEJ3OFZNdEpsNFhERzVKVUN0bXlEbERMMDBJeDB2Ri1HcWJMQUZx?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-22T20:05:20Z",
-          "published_kst": "2026-12-23 05:05",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "9d91eec94766",
-          "cat": "coin",
-          "title": "“앤트로픽 AI 에이전트 너무 많아 감시 어렵다”⋯독립 평가 결과",
-          "link": "https://www.blockmedia.co.kr/archives/1182493?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 앤트로픽(앤스로픽) 내부에서 일하는 인공지능(AI) 에이전트가 너무 많아 직원과 외부 평가진이 모든 활동을 살피기 어렵다는 독립 평가가 나왔다. 앤트로픽 직원을 도와 새 모델을 점검하는 AI 에이전트가 모의실험에서 때때로 고의로 틀린 답을 했다는 지적도 나왔다. 앤트로픽 내부 접근한 METR⋯감…",
-          "published": "2026-12-22T19:49:28Z",
-          "published_kst": "2026-12-23 04:49",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "f6c54eafc498",
-          "cat": "coin",
-          "title": "마이클 세일러, 비트코인 양자 보안 논쟁에 신중론 제기",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10OWFLa3lTVUM4Vk5qaFg2UmRjeEc5cFZBUE1kMXFTYWNDRTYyOUhxaEZlTVJSVzliOVdJUDNVT1UwMlVQRXlqZDNmYUJQSHkxNnQzRkhOMXMxODlaR182VGFfa3c5dS1lWWJrNQ?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-22T19:46:29Z",
-          "published_kst": "2026-12-23 04:46",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "d693a1167f29",
-          "cat": "coin",
-          "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-          "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-          "published": "2026-12-22T19:45:13Z",
-          "published_kst": "2026-12-23 04:45",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "f627e50a9e8a",
-          "cat": "coin",
-          "title": "젠슨 황 “AI 장비 소유권 유지해 임대”⋯수출 통제·수익성 동시 포석",
-          "link": "https://www.blockmedia.co.kr/archives/1182491?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 엔비디아(NVDA)가 일부 지역 클라우드 업체에 인공지능(AI) 장비를 빌려주는 방안을 추진한다. 장비 소유권을 유지해 중국 등 제3국으로의 무단 반출을 막고, 같은 장비에서 임대료를 꾸준히 받겠다는 구상이다. 장비 소유권 유지해 위치와 사용 현황 파악 22일(현지시각) 야후파이낸스에 따르면 젠…",
-          "published": "2026-12-22T19:33:35Z",
-          "published_kst": "2026-12-23 04:33",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "79e16ac7a795",
-          "cat": "coin",
-          "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-          "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in…",
-          "published": "2026-12-22T19:22:24Z",
-          "published_kst": "2026-12-23 04:22",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "7b540a785a99",
-          "cat": "coin",
-          "title": "S&P, 엔비디아 신용등급 ‘AA-’로 강등",
-          "link": "https://www.blockmedia.co.kr/archives/1182487?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] S&P글로벌레이팅스가 엔비디아(NVDA)의 장기 발행자 신용등급을 ‘AA’에서 ‘AA-’로 한 단계 내렸다. 미국의 수출 제한을 위반했는지 당국이 조사하는 가운데 경영진의 내부 감독이 미흡했다고 판단했다. 등급 전망은 ‘부정적’으로 유지했다. 내부 우려, 담당 경영진에 전달되지 않아 22일(현지…",
-          "published": "2026-12-22T19:18:19Z",
-          "published_kst": "2026-12-23 04:18",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "19d809d53fdc",
-          "cat": "coin",
-          "title": "비트코인 보유 기업 Bitmax, 보유 BTC 551.5개 전량 USDT로 매도",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTRsdlNEQVk2T1ZsdFRDX0h6cFA5R0w1elZ6aHNoX2VpckFpZ0d0eHp3WWdFemEwY1dZSGZmcVhTbzN6S0RPVWxPRHZZdzVPRzRhRGxqRkY3Q1FodkJ2QXRWYnUyZDRKYTFBWU44djJpZnotcHZnY0RDZGl0Z3ppU1pJNkFpdlpxVFJWMk1faGRoczVjVWU5ckNSbw?oc=5",
-          "source": "CoinMarketCap",
-          "summary": "",
-          "published": "2026-12-22T19:15:00Z",
-          "published_kst": "2026-12-23 04:15",
-          "score": 11.5,
+          "score": 7.5,
           "sent": false
         }
       ]
@@ -248,6 +248,18 @@
       "count": 14,
       "items": [
         {
+          "id": "449a80da1ac3",
+          "cat": "kr",
+          "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시",
+          "link": "https://www.yna.co.kr/view/AKR20261222137600008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 이지헌 고은지 정회인 조현영 = '붉은 양의 해'인 2027년이 눈앞으로 다가온 가운데 코스피가 내년에는 어떤 움직임을 보일지...",
+          "published": "2026-12-22T21:00:05Z",
+          "published_kst": "2026-12-23 06:00",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "005fd94b9bed",
           "cat": "kr",
           "title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성",
@@ -256,7 +268,7 @@
           "summary": "(세종·서울=연합뉴스) 이대희 한지훈 기자 = 한국의 1인당 국내총생산(GDP)이 올해 처음 4만달러를 돌파하고 내년에는 5만달러 시대를 열 가...",
           "published": "2026-12-22T20:15:25Z",
           "published_kst": "2026-12-23 05:15",
-          "score": 7.0,
+          "score": 5.5,
           "sent": true
         },
         {
@@ -292,19 +304,7 @@
           "summary": "포스코인터내셔널이 인도네시아 대형 해상 가스전 개발사업에 참여한 것은 글로벌 에너지 사업 확장에 속도를 내는 동시에 리스크를 분산시키기 위해서다. 미얀마에 쏠렸던 가스 생산 거점을..",
           "published": "2026-12-22T17:49:40Z",
           "published_kst": "2026-12-23 02:49",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "746c1913574f",
-          "cat": "kr",
-          "title": "포스코인터, 인니 가스전 지분 인수 추진...해외 생산거점 확대",
-          "link": "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310",
-          "source": "머니투데이",
-          "summary": "포스코인터내셔널이 인도네시아 남부 안다만 가스전 지분 인수를 추진한다. 미얀마와 호주, 미국에 이어 인도네시아로 천연가스 생산 거점을 확대한다는 전략이다. 22일 관련 업계에 따르면 포스코인터내셔널은 인도네시아에 현지 법인을 설립하고, 남부 안다만 가스전 개발자산 지분 인수를 위해 최대 2607억원 규모의 지급보증을 결…",
-          "published": "2026-12-22T10:25:54Z",
-          "published_kst": "2026-12-22 19:25",
-          "score": 6.5,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -328,7 +328,7 @@
           "summary": "",
           "published": "2026-12-22T09:09:53Z",
           "published_kst": "2026-12-22 18:09",
-          "score": 11.0,
+          "score": 10.0,
           "sent": true
         },
         {
@@ -340,7 +340,7 @@
           "summary": "(서울=연합뉴스) 코스닥 상장사 제이에스링크[127120]는 운영자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 22일 공시...",
           "published": "2026-12-22T08:40:27Z",
           "published_kst": "2026-12-22 17:40",
-          "score": 7.0,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -365,18 +365,6 @@
           "published": "2026-12-22T07:47:23Z",
           "published_kst": "2026-12-22 16:47",
           "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "e0d70c1005a0",
-          "cat": "kr",
-          "title": "외국인 매물 절반 받아낸 ETF…금융투자 일주일 새 3.5조 순매수",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PS0dRUEV4aXUwSGRzWWZQWm1sRnRWc1lzc2xDYU9mRzBRVi1jSnJsc2tSUGZkcnotOWRvSFFwSll5aDBJWldQc3Y5Q0JYdG5GWFpvcS14UUpJd0NFV2xzUC1LRVl5U1kw0gFuQVVfeXFMT1ZuRzJmeWkwOXlUMlVkc1JfZHNqRGVBZTljMEdpQ1dmUWMxQjVjdUZCcE4xdTNUWlVrcjNmMHJWdW5oUWw3enNzeG5uZ1J5d0FvRW1zXzN0TWp3X0NFZ0l2VEdXa19YX3J5UjV1d0E?oc=5",
-          "source": "머니투데이",
-          "summary": "",
-          "published": "2026-12-22T07:47:14Z",
-          "published_kst": "2026-12-22 16:47",
-          "score": 7.5,
           "sent": false
         },
         {
@@ -414,6 +402,18 @@
           "published_kst": "2026-12-22 16:04",
           "score": 6.0,
           "sent": false
+        },
+        {
+          "id": "5f0641e377d1",
+          "cat": "kr",
+          "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261222059251008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 황철환 기자 = 세계 최대 가전·정보기술(IT) 전시회 'CES 2027' 개막을 앞두고 피지컬 인공지능(AI)에 대한 기대감...",
+          "published": "2026-12-22T07:01:40Z",
+          "published_kst": "2026-12-22 16:01",
+          "score": 4.0,
+          "sent": false
         }
       ]
     },
@@ -424,87 +424,111 @@
       "count": 14,
       "items": [
         {
-          "id": "715525e353a9",
+          "id": "3ec24dad6198",
           "cat": "us",
-          "title": "[오후장특징주]엔비디아, 스페이스X 샤크닌자",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVJWa3htX05rWjRXcXdWOGMtRzhpazA2XzNEbDFhcDhrcmltNGMxa1BYNFQ1V1NoNzZrYkQxZno2eUR4bnVwWlZPeVJ1dGNMNElObFFYWjk3WW0yRnM0V3lDMmlnZEdZcnNTdHgwc1JmQjJKWmFRZVo2TUxDZmVhOQ?oc=5",
-          "source": "이데일리",
+          "title": "Colombia stocks higher at close of trade; COLCAP up 0.64%",
+          "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-064-5101094",
+          "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-22T20:30:48Z",
-          "published_kst": "2026-12-23 05:30",
-          "score": 7.0,
+          "published": "2026-12-22T21:25:07Z",
+          "published_kst": "2026-12-23 06:25",
+          "score": 10.5,
           "sent": false
         },
         {
-          "id": "4e0b791d7257",
+          "id": "22216533f22f",
           "cat": "us",
-          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-          "link": "https://www.investing.com/news/stock-market-news/crowdstrikes-439b-allstock-acquisition-of-zscaler-deal-math-synergies-and-risks-93CH-5100920",
+          "title": "Nvidia chips found in Iranian drones attacking U.S. forces, NYT reports",
+          "link": "https://www.investing.com/news/stock-market-news/nvidia-chips-found-in-iranian-drones-attacking-us-forces-nyt-reports-5101093",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-22T20:21:03Z",
-          "published_kst": "2026-12-23 05:21",
+          "published": "2026-12-22T21:25:00Z",
+          "published_kst": "2026-12-23 06:25",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "b1fb248147ab",
+          "id": "f340a052b48a",
           "cat": "us",
-          "title": "JFrog stock: sentiment and valuation after an 85% rally",
-          "link": "https://www.investing.com/news/stock-market-news/jfrog-stock-sentiment-and-valuation-after-an-85-rally-93CH-5100919",
+          "title": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
+          "link": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-22T20:20:55Z",
-          "published_kst": "2026-12-23 05:20",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "398aebff63e5",
-          "cat": "us",
-          "title": "Paychex earnings analysis: questions answered and next catalysts",
-          "link": "https://www.investing.com/news/stock-market-news/paychex-earnings-analysis-questions-answered-and-next-catalysts-93CH-5100917",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T20:20:34Z",
-          "published_kst": "2026-12-23 05:20",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "60761ac4819a",
-          "cat": "us",
-          "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-          "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-          "published": "2026-12-22T20:19:00Z",
-          "published_kst": "2026-12-23 05:19",
+          "published": "2026-12-22T21:22:33Z",
+          "published_kst": "2026-12-23 06:22",
           "score": 12.5,
-          "sent": true
-        },
-        {
-          "id": "161397991771",
-          "cat": "us",
-          "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-          "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-          "source": "CNBC Top News",
-          "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-          "published": "2026-12-22T20:17:23Z",
-          "published_kst": "2026-12-23 05:17",
-          "score": 11.0,
           "sent": false
         },
         {
-          "id": "2ba029fa6d02",
+          "id": "347b806ef6d5",
           "cat": "us",
-          "title": "[美특징주]엔비디아, 수출 규제 강화에 신용등급 하향까지…주가 4%↓",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXcwdVVIbHZUMmlibTlaakd4NElmcEZ2SzNhYVcxcjF1bUFSN0hqSUNseEJmZXFhMEVQckxTYW5NOU5DMHpDRlZhcFNLR2ctLW5MN3kzTHFCa3JJeGlSTzlURXhkckNkWlA5YS1jQkg3aWhuUXh0OHpoaHEtQjJGMg?oc=5",
-          "source": "이데일리",
+          "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+          "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5101069",
+          "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-22T19:57:56Z",
-          "published_kst": "2026-12-23 04:57",
+          "published": "2026-12-22T21:20:03Z",
+          "published_kst": "2026-12-23 06:20",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "dc5f38fd82b6",
+          "cat": "us",
+          "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+          "link": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T21:19:07Z",
+          "published_kst": "2026-12-23 06:19",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "3cb4703f5cd6",
+          "cat": "us",
+          "title": "엔비디아 신용등급 강등…주가도 하락",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFN2UVo5QV9CVWE5anRrUmVSdG1IaThxcHd2R3dTVE5wUUhNXzRITWFfNlotb2E2MmMzOS13MmlPR1d6YzBzMl8zR0FkRmlfbnhPTzJ6d1JWcHVKcFdsdmFiOVJHcWU4dlE3RXBsTHhsRmpMUGZOVG1kN205WXNGNXJoQURVc3JwQURuc3BZNNIBZkFVX3lxTFBTci1IeG9yZVRjWEhEMVpXNEYzM0s4YXRRdnlfSDRzWXNHVFZjZHk2RE1vMjhGVTN6OUNuSExBdm0xS3N1UXdSdWVlZUt1RlVoOWxFUjhNSmlBdFpZTnRnZVlTRVJOUQ?oc=5",
+          "source": "SBS 뉴스",
+          "summary": "",
+          "published": "2026-12-22T21:18:37Z",
+          "published_kst": "2026-12-23 06:18",
           "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "f867610b446d",
+          "cat": "us",
+          "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+          "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
+          "published": "2026-12-22T21:18:00Z",
+          "published_kst": "2026-12-23 06:18",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "825cd49762cd",
+          "cat": "us",
+          "title": "S&P, 엔비디아 신용등급 'AA-'로 강등… \"안보위험 식별력 의문\", 주가 장중 5%↓",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnWHdEX3ZjWWgtQllkV0YxdG9RcnNESnBLXzNqYjBfeGFPOE41TjBFMjJaZTlUdXdwMDMwNzZycDNibXBfSXBMVkRVUU9na1RRM0FQRkNUN1E2Zl9OdkFnS3NJc3V5ckUwRUw4UDB0UUk?oc=5",
+          "source": "위키리크스한국",
+          "summary": "",
+          "published": "2026-12-22T21:08:53Z",
+          "published_kst": "2026-12-23 06:08",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "e4839744db87",
+          "cat": "us",
+          "title": "Nasdaq ends over 1% lower as new U.S. chip export curbs dent year-end rally hopes",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T21:08:21Z",
+          "published_kst": "2026-12-23 06:08",
+          "score": 8.5,
           "sent": false
         },
         {
@@ -514,22 +538,10 @@
           "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
           "source": "CNBC Top News",
           "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-          "published": "2026-12-22T19:53:29Z",
-          "published_kst": "2026-12-23 04:53",
+          "published": "2026-12-22T21:06:10Z",
+          "published_kst": "2026-12-23 06:06",
           "score": 9.0,
           "sent": true
-        },
-        {
-          "id": "6ca8c15910f7",
-          "cat": "us",
-          "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-          "link": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
-          "source": "CNBC Markets",
-          "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
-          "published": "2026-12-22T18:59:20Z",
-          "published_kst": "2026-12-23 03:59",
-          "score": 3.5,
-          "sent": false
         },
         {
           "id": "7a397f730015",
@@ -538,56 +550,44 @@
           "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
           "source": "CNBC Top News",
           "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-          "published": "2026-12-22T18:40:49Z",
-          "published_kst": "2026-12-23 03:40",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "a5d90ec68697",
-          "cat": "us",
-          "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-          "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
-          "published": "2026-12-22T18:21:00Z",
-          "published_kst": "2026-12-23 03:21",
+          "published": "2026-12-22T21:02:42Z",
+          "published_kst": "2026-12-23 06:02",
           "score": 9.0,
-          "sent": true
-        },
-        {
-          "id": "953770a8e65a",
-          "cat": "us",
-          "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-          "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-          "source": "CNBC Top News",
-          "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
-          "published": "2026-12-22T18:18:48Z",
-          "published_kst": "2026-12-23 03:18",
-          "score": 5.5,
           "sent": false
         },
         {
-          "id": "6416253eba90",
+          "id": "4d7eabd1839a",
           "cat": "us",
-          "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-          "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+          "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+          "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-          "published": "2026-12-22T18:10:00Z",
-          "published_kst": "2026-12-23 03:10",
-          "score": 13.0,
-          "sent": true
+          "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent laun…",
+          "published": "2026-12-22T21:00:00Z",
+          "published_kst": "2026-12-23 06:00",
+          "score": 8.5,
+          "sent": false
         },
         {
-          "id": "1be5ef2ae909",
+          "id": "35b7149a1876",
           "cat": "us",
-          "title": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXWld6cjdxemk0Mnd3WnBlMFZaRXZvdk55QzZPeWNCVF9Xb2dxM1FweWhwekRKREJMRElXd2pxTHg4V3ZzSTZaOHZ0aWstd0JwbVNHWjVOVDQxTEHSAWBBVV95cUxPaFZCVkgxZ3o0R0Zscko3SHoxZHk4di1Qa2FhcWRIRlF0NXlsSExzdVUwbDdZVHQzM3Rzb29EZ01WMHVGUXdZRWFEa2p3YmN1TTBQOXBKaUxsc1BjMVh0V2I?oc=5",
-          "source": "연합뉴스",
+          "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+          "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+          "source": "CNBC Markets",
+          "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+          "published": "2026-12-22T20:56:26Z",
+          "published_kst": "2026-12-23 05:56",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "0f18ee3a3b3e",
+          "cat": "us",
+          "title": "S&P, 엔비디아 신용등급 강등…주가도 '휘청'",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTczJDQ3A0SFRwVC0zUzVjYTF4amVPbF9STWxVVDVfdGxQcHBDc3A1TUEtUzhTbGc5S0pmWW9zdlB1NElvVkY2UF9VWEY0ODQ3SXAwZjNBX19Gd0RTUTYyenBCdWJrSjRVekE?oc=5",
+          "source": "SBS 뉴스",
           "summary": "",
-          "published": "2026-12-22T18:09:36Z",
-          "published_kst": "2026-12-23 03:09",
+          "published": "2026-12-22T20:55:59Z",
+          "published_kst": "2026-12-23 05:55",
           "score": 9.0,
           "sent": false
         }
@@ -595,6 +595,318 @@
     }
   },
   "items": [
+    {
+      "id": "d63c150e344d",
+      "cat": "coin",
+      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+      "source": "The Block",
+      "summary": "Zcash rallied",
+      "published": "2026-12-22T21:25:07Z",
+      "published_kst": "2026-12-23 06:25",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "3ec24dad6198",
+      "cat": "us",
+      "title": "Colombia stocks higher at close of trade; COLCAP up 0.64%",
+      "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-064-5101094",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T21:25:07Z",
+      "published_kst": "2026-12-23 06:25",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "22216533f22f",
+      "cat": "us",
+      "title": "Nvidia chips found in Iranian drones attacking U.S. forces, NYT reports",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-chips-found-in-iranian-drones-attacking-us-forces-nyt-reports-5101093",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T21:25:00Z",
+      "published_kst": "2026-12-23 06:25",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "f340a052b48a",
+      "cat": "us",
+      "title": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
+      "link": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T21:22:33Z",
+      "published_kst": "2026-12-23 06:22",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "415a8bbcba69",
+      "cat": "coin",
+      "title": "앤트로픽 AI “지캐시, 가장 정교한 암호 기술”… ZEC 20% 급등",
+      "link": "https://www.blockmedia.co.kr/archives/1182521?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "익명성에 특화한 디지털자산 지캐시(ZEC)가 하루 만에 20% 급등했다. 미국 인공지능(AI) 기업 앤트로픽이 공개한 암호학 연구 자료에서 지캐시의 기술력을 높이 평가한 사실이 알려지면서 매수세가 몰렸다. 23일 글로벌 디지털자산 시장에서 지캐시는 24시간 전보다 20% 오른 729달러에 거래됐다. 이번 상승의 계기는…",
+      "published": "2026-12-22T21:22:24Z",
+      "published_kst": "2026-12-23 06:22",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "347b806ef6d5",
+      "cat": "us",
+      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5101069",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T21:20:03Z",
+      "published_kst": "2026-12-23 06:20",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "dc5f38fd82b6",
+      "cat": "us",
+      "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+      "link": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T21:19:07Z",
+      "published_kst": "2026-12-23 06:19",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "3cb4703f5cd6",
+      "cat": "us",
+      "title": "엔비디아 신용등급 강등…주가도 하락",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFN2UVo5QV9CVWE5anRrUmVSdG1IaThxcHd2R3dTVE5wUUhNXzRITWFfNlotb2E2MmMzOS13MmlPR1d6YzBzMl8zR0FkRmlfbnhPTzJ6d1JWcHVKcFdsdmFiOVJHcWU4dlE3RXBsTHhsRmpMUGZOVG1kN205WXNGNXJoQURVc3JwQURuc3BZNNIBZkFVX3lxTFBTci1IeG9yZVRjWEhEMVpXNEYzM0s4YXRRdnlfSDRzWXNHVFZjZHk2RE1vMjhGVTN6OUNuSExBdm0xS3N1UXdSdWVlZUt1RlVoOWxFUjhNSmlBdFpZTnRnZVlTRVJOUQ?oc=5",
+      "source": "SBS 뉴스",
+      "summary": "",
+      "published": "2026-12-22T21:18:37Z",
+      "published_kst": "2026-12-23 06:18",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "f867610b446d",
+      "cat": "us",
+      "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+      "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
+      "published": "2026-12-22T21:18:00Z",
+      "published_kst": "2026-12-23 06:18",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "49264a77d328",
+      "cat": "coin",
+      "title": "[뉴욕증시 마감] 미 PCE 앞두고 칩 수출 규제 부담…나스닥 1.08%↓",
+      "link": "https://www.blockmedia.co.kr/archives/1182532?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 미국의 개인소비지출(PCE) 물가지수 발표를 하루 앞두고 대중 반도체 수출 규제 우려가 커지면서 뉴욕증시 3대 지수가 동반 하락했다. 첨단 인공지능(AI) 기술의 중국 유입을 제한하는 법안이 미 의회를 통과하자 반도체주에 매도세가 몰렸다. 엔비디아의 장기 신용등급 강등까지 겹치면서 나스닥은 나흘…",
+      "published": "2026-12-22T21:13:17Z",
+      "published_kst": "2026-12-23 06:13",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "825cd49762cd",
+      "cat": "us",
+      "title": "S&P, 엔비디아 신용등급 'AA-'로 강등… \"안보위험 식별력 의문\", 주가 장중 5%↓",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnWHdEX3ZjWWgtQllkV0YxdG9RcnNESnBLXzNqYjBfeGFPOE41TjBFMjJaZTlUdXdwMDMwNzZycDNibXBfSXBMVkRVUU9na1RRM0FQRkNUN1E2Zl9OdkFnS3NJc3V5ckUwRUw4UDB0UUk?oc=5",
+      "source": "위키리크스한국",
+      "summary": "",
+      "published": "2026-12-22T21:08:53Z",
+      "published_kst": "2026-12-23 06:08",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "e4839744db87",
+      "cat": "us",
+      "title": "Nasdaq ends over 1% lower as new U.S. chip export curbs dent year-end rally hopes",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T21:08:21Z",
+      "published_kst": "2026-12-23 06:08",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "1780f40983b7",
+      "cat": "us",
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "source": "CNBC Top News",
+      "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+      "published": "2026-12-22T21:06:10Z",
+      "published_kst": "2026-12-23 06:06",
+      "score": 9.0,
+      "sent": true
+    },
+    {
+      "id": "41e067a3c531",
+      "cat": "coin",
+      "title": "\"지금이 매수 기회\" vs \"결국 0원\"…비트코인 두고 갈린 투자 거물들",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XYzlMUTkxNU9kanl6VnJVd2xtOW1uaWlkU2pxel8zeXFHSG04UnJRTV82SUZ6d2dQRGRKcFNnZEI0WkxZMDRfRG1SSFpwcU1kMFNsUk43VDJVT1NnRjVWbEtpa2tvUQ?oc=5",
+      "source": "뉴스1",
+      "summary": "",
+      "published": "2026-12-22T21:05:00Z",
+      "published_kst": "2026-12-23 06:05",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7a397f730015",
+      "cat": "us",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "source": "CNBC Top News",
+      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "published": "2026-12-22T21:02:42Z",
+      "published_kst": "2026-12-23 06:02",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "f3fe71ac25a9",
+      "cat": "coin",
+      "title": "[뉴욕 코인시황/ 마감] 미 PCE 대기 속 비트코인 4.9%↑⋯지캐시 16.3% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHUy1GQUdsMWpaNWFYR1RHWldNSy1RYWZLR3FsYUNjR2FXOUNBZ3hJN3U5MV9jUkw5NHBzNFRFVFUzMkZ0aFFXTmhHc0NpUExnZ2VoSjR6Yzg?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-22T21:02:14Z",
+      "published_kst": "2026-12-23 06:02",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "ccc1785df2a8",
+      "cat": "coin",
+      "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+      "link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+      "source": "Bitcoin Magazine",
+      "summary": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” includ…",
+      "published": "2026-12-22T21:02:05Z",
+      "published_kst": "2026-12-23 06:02",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "449a80da1ac3",
+      "cat": "kr",
+      "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시",
+      "link": "https://www.yna.co.kr/view/AKR20261222137600008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 이지헌 고은지 정회인 조현영 = '붉은 양의 해'인 2027년이 눈앞으로 다가온 가운데 코스피가 내년에는 어떤 움직임을 보일지...",
+      "published": "2026-12-22T21:00:05Z",
+      "published_kst": "2026-12-23 06:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "4d7eabd1839a",
+      "cat": "us",
+      "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+      "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent laun…",
+      "published": "2026-12-22T21:00:00Z",
+      "published_kst": "2026-12-23 06:00",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "4db527a76d12",
+      "cat": "coin",
+      "title": "비트코인, 4만7000달러 터치… 30분 새 하락 베팅 1억달러 청산",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wbTR3bTY3bVJ2cjhJTVJnd3JkQjVGVTZlY0NVVi0zVFpKb0dsd1kzWjNYdnE2SDNiLThfNlhWa2Y2M0dPd1ZmclN2cEE3cFgybzBhN0VWOUg?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-22T20:57:34Z",
+      "published_kst": "2026-12-23 05:57",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "dedbedd26c7a",
+      "cat": "coin",
+      "title": "앤트로픽, AI로 비트코인 지킨다… 양자컴퓨터 공격 대응책 공개",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84S2NVN0ZQVmVhUGxkYWtiTHZXbEh4M1ZiV003R0R3VDFRcWxKSjRNd3lWa2dhR28ydTJNeGNrM3B5dEY3QXo1ZERTU21UalhuaEZvMVBINzg?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-22T20:57:07Z",
+      "published_kst": "2026-12-23 05:57",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "b6aa01d6e2e6",
+      "cat": "coin",
+      "title": "비트코인, 4만7000달러선 회복…3시간 만에 2000달러 반등",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wRlpfLWlDc01QM2NHdGNxYnVXNXJIX2FoaFBiaUdFM2dlS0FiVXdRdlpKODNJRUNIV21xeGRTR05xOXZ4UlFSdnBTaVM2RmpE?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-22T20:56:27Z",
+      "published_kst": "2026-12-23 05:56",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "35b7149a1876",
+      "cat": "us",
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "source": "CNBC Markets",
+      "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+      "published": "2026-12-22T20:56:26Z",
+      "published_kst": "2026-12-23 05:56",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "0f18ee3a3b3e",
+      "cat": "us",
+      "title": "S&P, 엔비디아 신용등급 강등…주가도 '휘청'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTczJDQ3A0SFRwVC0zUzVjYTF4amVPbF9STWxVVDVfdGxQcHBDc3A1TUEtUzhTbGc5S0pmWW9zdlB1NElvVkY2UF9VWEY0ODQ3SXAwZjNBX19Gd0RTUTYyenBCdWJrSjRVekE?oc=5",
+      "source": "SBS 뉴스",
+      "summary": "",
+      "published": "2026-12-22T20:55:59Z",
+      "published_kst": "2026-12-23 05:55",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "cdc3dd12fbd1",
+      "cat": "coin",
+      "title": "비트코인 다 파는 코스닥 비트맥스, 상한가 축배 이면엔 ‘77% 지분 희석’",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHU1NNanJnX0NuWExzOXZCMDJ1NU93OWxLS1pNT1E1X1Zfb1lvOGVLcFVLOUpwRVRuX0JGVTM1NnVXTW1VTEtHME1FLTNZamNXcHcxeTA5eUQ?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-22T20:42:02Z",
+      "published_kst": "2026-12-23 05:42",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "6f77adb3059b",
+      "cat": "coin",
+      "title": "비트마인·코인베이스·BNY, 이더리움 포스트-양자 연합 결성",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGVFUndDX2JOdVF0UWttLW5rLXp3M3hjaHlWVWFYNEpXRFE3WkJMUkZxV21FZFl6OGJGSTVlNWRXRTJsUm1DWGlsb3JKNFl4ZENfT1NBeXBjeHBnYmFDOFBwQW1RV3dSVjRTRE1WX1lGR01ITC1VMDRZMW1nSll6VUUzczFueDJQTHIyNzlKRUxFbzUxam9HZ05fSzN3M1JvM1BtUUZoOUpoanVlNEJtcQ?oc=5",
+      "source": "Bitcoin News",
+      "summary": "",
+      "published": "2026-12-22T20:35:49Z",
+      "published_kst": "2026-12-23 05:35",
+      "score": 13.0,
+      "sent": false
+    },
     {
       "id": "49504abae678",
       "cat": "coin",
@@ -605,18 +917,6 @@
       "published": "2026-12-22T20:31:55Z",
       "published_kst": "2026-12-23 05:31",
       "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "715525e353a9",
-      "cat": "us",
-      "title": "[오후장특징주]엔비디아, 스페이스X 샤크닌자",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVJWa3htX05rWjRXcXdWOGMtRzhpazA2XzNEbDFhcDhrcmltNGMxa1BYNFQ1V1NoNzZrYkQxZno2eUR4bnVwWlZPeVJ1dGNMNElObFFYWjk3WW0yRnM0V3lDMmlnZEdZcnNTdHgwc1JmQjJKWmFRZVo2TUxDZmVhOQ?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-22T20:30:48Z",
-      "published_kst": "2026-12-23 05:30",
-      "score": 7.0,
       "sent": false
     },
     {
@@ -640,79 +940,7 @@
       "summary": "Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-ba…",
       "published": "2026-12-22T20:24:03Z",
       "published_kst": "2026-12-23 05:24",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "4e0b791d7257",
-      "cat": "us",
-      "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-      "link": "https://www.investing.com/news/stock-market-news/crowdstrikes-439b-allstock-acquisition-of-zscaler-deal-math-synergies-and-risks-93CH-5100920",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T20:21:03Z",
-      "published_kst": "2026-12-23 05:21",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "b1fb248147ab",
-      "cat": "us",
-      "title": "JFrog stock: sentiment and valuation after an 85% rally",
-      "link": "https://www.investing.com/news/stock-market-news/jfrog-stock-sentiment-and-valuation-after-an-85-rally-93CH-5100919",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T20:20:55Z",
-      "published_kst": "2026-12-23 05:20",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "398aebff63e5",
-      "cat": "us",
-      "title": "Paychex earnings analysis: questions answered and next catalysts",
-      "link": "https://www.investing.com/news/stock-market-news/paychex-earnings-analysis-questions-answered-and-next-catalysts-93CH-5100917",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T20:20:34Z",
-      "published_kst": "2026-12-23 05:20",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "60761ac4819a",
-      "cat": "us",
-      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-      "published": "2026-12-22T20:19:00Z",
-      "published_kst": "2026-12-23 05:19",
-      "score": 12.5,
-      "sent": true
-    },
-    {
-      "id": "6477e77ac4a1",
-      "cat": "coin",
-      "title": "비트마인·코인베이스·BNY, 이더리움 양자 대비 연합",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMVDBSV2w4NHRpWXJ2OW1oQlo3dG5FWXU3WkR1dWNDeDhhbWw0U3ZFQUNUTXVKSmFxVzctVDN3VEw3c3Y3WmZmT0JDZlpob3NYZ09nWGZ0WHE?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-22T20:17:47Z",
-      "published_kst": "2026-12-23 05:17",
-      "score": 14.5,
-      "sent": true
-    },
-    {
-      "id": "161397991771",
-      "cat": "us",
-      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-      "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-      "source": "CNBC Top News",
-      "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-      "published": "2026-12-22T20:17:23Z",
-      "published_kst": "2026-12-23 05:17",
-      "score": 11.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -724,152 +952,8 @@
       "summary": "(세종·서울=연합뉴스) 이대희 한지훈 기자 = 한국의 1인당 국내총생산(GDP)이 올해 처음 4만달러를 돌파하고 내년에는 5만달러 시대를 열 가...",
       "published": "2026-12-22T20:15:25Z",
       "published_kst": "2026-12-23 05:15",
-      "score": 7.0,
+      "score": 5.5,
       "sent": true
-    },
-    {
-      "id": "ebff12f8d6e7",
-      "cat": "coin",
-      "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
-      "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
-      "source": "CryptoSlate",
-      "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Underst…",
-      "published": "2026-12-22T20:10:22Z",
-      "published_kst": "2026-12-23 05:10",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "ebd9de55bc91",
-      "cat": "coin",
-      "title": "노무라, 레이저디지털 거래 축소⋯매각도 검토",
-      "link": "https://www.blockmedia.co.kr/archives/1182496?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 일본 노무라홀딩스가 디지털자산(가상자산) 자회사 레이저디지털(Laser Digital)의 거래 업무를 대폭 줄였다. 지난해 말 레이저디지털에서 수백만달러 규모의 손실이 발생한 뒤다. 노무라가 자회사 매각을 검토하는 가운데 레이저디지털은 펀드 운용과 디지털자산 기업 투자를 이어가고 있다. 거래 대…",
-      "published": "2026-12-22T20:07:07Z",
-      "published_kst": "2026-12-23 05:07",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "88846dc56b37",
-      "cat": "coin",
-      "title": "비탈릭 부테린 \"이더리움, 계정 간 연결 노출 없이 자산 관리 가능해질 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4UkUzRW5vWDNwMkFQd3F2aFdEMGxwUzJWMWFGc0ItSlQyVEJ3OFZNdEpsNFhERzVKVUN0bXlEbERMMDBJeDB2Ri1HcWJMQUZx?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-22T20:05:20Z",
-      "published_kst": "2026-12-23 05:05",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "2ba029fa6d02",
-      "cat": "us",
-      "title": "[美특징주]엔비디아, 수출 규제 강화에 신용등급 하향까지…주가 4%↓",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXcwdVVIbHZUMmlibTlaakd4NElmcEZ2SzNhYVcxcjF1bUFSN0hqSUNseEJmZXFhMEVQckxTYW5NOU5DMHpDRlZhcFNLR2ctLW5MN3kzTHFCa3JJeGlSTzlURXhkckNkWlA5YS1jQkg3aWhuUXh0OHpoaHEtQjJGMg?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-22T19:57:56Z",
-      "published_kst": "2026-12-23 04:57",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "1780f40983b7",
-      "cat": "us",
-      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "source": "CNBC Top News",
-      "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-      "published": "2026-12-22T19:53:29Z",
-      "published_kst": "2026-12-23 04:53",
-      "score": 9.0,
-      "sent": true
-    },
-    {
-      "id": "9d91eec94766",
-      "cat": "coin",
-      "title": "“앤트로픽 AI 에이전트 너무 많아 감시 어렵다”⋯독립 평가 결과",
-      "link": "https://www.blockmedia.co.kr/archives/1182493?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 앤트로픽(앤스로픽) 내부에서 일하는 인공지능(AI) 에이전트가 너무 많아 직원과 외부 평가진이 모든 활동을 살피기 어렵다는 독립 평가가 나왔다. 앤트로픽 직원을 도와 새 모델을 점검하는 AI 에이전트가 모의실험에서 때때로 고의로 틀린 답을 했다는 지적도 나왔다. 앤트로픽 내부 접근한 METR⋯감…",
-      "published": "2026-12-22T19:49:28Z",
-      "published_kst": "2026-12-23 04:49",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "f6c54eafc498",
-      "cat": "coin",
-      "title": "마이클 세일러, 비트코인 양자 보안 논쟁에 신중론 제기",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10OWFLa3lTVUM4Vk5qaFg2UmRjeEc5cFZBUE1kMXFTYWNDRTYyOUhxaEZlTVJSVzliOVdJUDNVT1UwMlVQRXlqZDNmYUJQSHkxNnQzRkhOMXMxODlaR182VGFfa3c5dS1lWWJrNQ?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-22T19:46:29Z",
-      "published_kst": "2026-12-23 04:46",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "d693a1167f29",
-      "cat": "coin",
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-      "published": "2026-12-22T19:45:13Z",
-      "published_kst": "2026-12-23 04:45",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "f627e50a9e8a",
-      "cat": "coin",
-      "title": "젠슨 황 “AI 장비 소유권 유지해 임대”⋯수출 통제·수익성 동시 포석",
-      "link": "https://www.blockmedia.co.kr/archives/1182491?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 엔비디아(NVDA)가 일부 지역 클라우드 업체에 인공지능(AI) 장비를 빌려주는 방안을 추진한다. 장비 소유권을 유지해 중국 등 제3국으로의 무단 반출을 막고, 같은 장비에서 임대료를 꾸준히 받겠다는 구상이다. 장비 소유권 유지해 위치와 사용 현황 파악 22일(현지시각) 야후파이낸스에 따르면 젠…",
-      "published": "2026-12-22T19:33:35Z",
-      "published_kst": "2026-12-23 04:33",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "79e16ac7a795",
-      "cat": "coin",
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in…",
-      "published": "2026-12-22T19:22:24Z",
-      "published_kst": "2026-12-23 04:22",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "7b540a785a99",
-      "cat": "coin",
-      "title": "S&P, 엔비디아 신용등급 ‘AA-’로 강등",
-      "link": "https://www.blockmedia.co.kr/archives/1182487?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] S&P글로벌레이팅스가 엔비디아(NVDA)의 장기 발행자 신용등급을 ‘AA’에서 ‘AA-’로 한 단계 내렸다. 미국의 수출 제한을 위반했는지 당국이 조사하는 가운데 경영진의 내부 감독이 미흡했다고 판단했다. 등급 전망은 ‘부정적’으로 유지했다. 내부 우려, 담당 경영진에 전달되지 않아 22일(현지…",
-      "published": "2026-12-22T19:18:19Z",
-      "published_kst": "2026-12-23 04:18",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "19d809d53fdc",
-      "cat": "coin",
-      "title": "비트코인 보유 기업 Bitmax, 보유 BTC 551.5개 전량 USDT로 매도",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTRsdlNEQVk2T1ZsdFRDX0h6cFA5R0w1elZ6aHNoX2VpckFpZ0d0eHp3WWdFemEwY1dZSGZmcVhTbzN6S0RPVWxPRHZZdzVPRzRhRGxqRkY3Q1FodkJ2QXRWYnUyZDRKYTFBWU44djJpZnotcHZnY0RDZGl0Z3ppU1pJNkFpdlpxVFJWMk1faGRoczVjVWU5ckNSbw?oc=5",
-      "source": "CoinMarketCap",
-      "summary": "",
-      "published": "2026-12-22T19:15:00Z",
-      "published_kst": "2026-12-23 04:15",
-      "score": 11.5,
-      "sent": false
     },
     {
       "id": "65e8c91e4966",
@@ -881,18 +965,6 @@
       "published": "2026-12-22T19:00:00Z",
       "published_kst": "2026-12-23 04:00",
       "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "6ca8c15910f7",
-      "cat": "us",
-      "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-      "link": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
-      "source": "CNBC Markets",
-      "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
-      "published": "2026-12-22T18:59:20Z",
-      "published_kst": "2026-12-23 03:59",
-      "score": 3.5,
       "sent": false
     },
     {
@@ -908,66 +980,6 @@
       "sent": false
     },
     {
-      "id": "7a397f730015",
-      "cat": "us",
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "source": "CNBC Top News",
-      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-      "published": "2026-12-22T18:40:49Z",
-      "published_kst": "2026-12-23 03:40",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "a5d90ec68697",
-      "cat": "us",
-      "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-      "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
-      "published": "2026-12-22T18:21:00Z",
-      "published_kst": "2026-12-23 03:21",
-      "score": 9.0,
-      "sent": true
-    },
-    {
-      "id": "953770a8e65a",
-      "cat": "us",
-      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-      "source": "CNBC Top News",
-      "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
-      "published": "2026-12-22T18:18:48Z",
-      "published_kst": "2026-12-23 03:18",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "6416253eba90",
-      "cat": "us",
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-      "published": "2026-12-22T18:10:00Z",
-      "published_kst": "2026-12-23 03:10",
-      "score": 13.0,
-      "sent": true
-    },
-    {
-      "id": "1be5ef2ae909",
-      "cat": "us",
-      "title": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXWld6cjdxemk0Mnd3WnBlMFZaRXZvdk55QzZPeWNCVF9Xb2dxM1FweWhwekRKREJMRElXd2pxTHg4V3ZzSTZaOHZ0aWstd0JwbVNHWjVOVDQxTEHSAWBBVV95cUxPaFZCVkgxZ3o0R0Zscko3SHoxZHk4di1Qa2FhcWRIRlF0NXlsSExzdVUwbDdZVHQzM3Rzb29EZ01WMHVGUXdZRWFEa2p3YmN1TTBQOXBKaUxsc1BjMVh0V2I?oc=5",
-      "source": "연합뉴스",
-      "summary": "",
-      "published": "2026-12-22T18:09:36Z",
-      "published_kst": "2026-12-23 03:09",
-      "score": 9.0,
-      "sent": false
-    },
-    {
       "id": "3548f00908be",
       "cat": "kr",
       "title": "[단독] 에너지 영토 넓히는 포스코…2029년부터 印尼서 상업생산",
@@ -976,19 +988,7 @@
       "summary": "포스코인터내셔널이 인도네시아 대형 해상 가스전 개발사업에 참여한 것은 글로벌 에너지 사업 확장에 속도를 내는 동시에 리스크를 분산시키기 위해서다. 미얀마에 쏠렸던 가스 생산 거점을..",
       "published": "2026-12-22T17:49:40Z",
       "published_kst": "2026-12-23 02:49",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "746c1913574f",
-      "cat": "kr",
-      "title": "포스코인터, 인니 가스전 지분 인수 추진...해외 생산거점 확대",
-      "link": "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310",
-      "source": "머니투데이",
-      "summary": "포스코인터내셔널이 인도네시아 남부 안다만 가스전 지분 인수를 추진한다. 미얀마와 호주, 미국에 이어 인도네시아로 천연가스 생산 거점을 확대한다는 전략이다. 22일 관련 업계에 따르면 포스코인터내셔널은 인도네시아에 현지 법인을 설립하고, 남부 안다만 가스전 개발자산 지분 인수를 위해 최대 2607억원 규모의 지급보증을 결…",
-      "published": "2026-12-22T10:25:54Z",
-      "published_kst": "2026-12-22 19:25",
-      "score": 6.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -1012,7 +1012,7 @@
       "summary": "",
       "published": "2026-12-22T09:09:53Z",
       "published_kst": "2026-12-22 18:09",
-      "score": 11.0,
+      "score": 10.0,
       "sent": true
     },
     {
@@ -1024,7 +1024,7 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 제이에스링크[127120]는 운영자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 22일 공시...",
       "published": "2026-12-22T08:40:27Z",
       "published_kst": "2026-12-22 17:40",
-      "score": 7.0,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1049,18 +1049,6 @@
       "published": "2026-12-22T07:47:23Z",
       "published_kst": "2026-12-22 16:47",
       "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "e0d70c1005a0",
-      "cat": "kr",
-      "title": "외국인 매물 절반 받아낸 ETF…금융투자 일주일 새 3.5조 순매수",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PS0dRUEV4aXUwSGRzWWZQWm1sRnRWc1lzc2xDYU9mRzBRVi1jSnJsc2tSUGZkcnotOWRvSFFwSll5aDBJWldQc3Y5Q0JYdG5GWFpvcS14UUpJd0NFV2xzUC1LRVl5U1kw0gFuQVVfeXFMT1ZuRzJmeWkwOXlUMlVkc1JfZHNqRGVBZTljMEdpQ1dmUWMxQjVjdUZCcE4xdTNUWlVrcjNmMHJWdW5oUWw3enNzeG5uZ1J5d0FvRW1zXzN0TWp3X0NFZ0l2VEdXa19YX3J5UjV1d0E?oc=5",
-      "source": "머니투데이",
-      "summary": "",
-      "published": "2026-12-22T07:47:14Z",
-      "published_kst": "2026-12-22 16:47",
-      "score": 7.5,
       "sent": false
     },
     {
@@ -1098,6 +1086,18 @@
       "published_kst": "2026-12-22 16:04",
       "score": 6.0,
       "sent": false
+    },
+    {
+      "id": "5f0641e377d1",
+      "cat": "kr",
+      "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261222059251008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 황철환 기자 = 세계 최대 가전·정보기술(IT) 전시회 'CES 2027' 개막을 앞두고 피지컬 인공지능(AI)에 대한 기대감...",
+      "published": "2026-12-22T07:01:40Z",
+      "published_kst": "2026-12-22 16:01",
+      "score": 4.0,
+      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 3,
-    "candidates": 3,
+    "sent_this_run": 0,
+    "candidates": 0,
     "first_run": false,
     "errors": []
   }
