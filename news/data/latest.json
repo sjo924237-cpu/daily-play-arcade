@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-22T02:44:32Z",
-  "generated_at_kst": "2026-12-22 11:44",
+  "generated_at": "2026-12-22T03:42:43Z",
+  "generated_at_kst": "2026-12-22 12:42",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 45491.0,
-        "krw": 60867685,
-        "change_24h": -0.75
+        "usd": 45719.0,
+        "krw": 61260637,
+        "change_24h": 0.28
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1502.36,
-        "krw": 2010196,
-        "change_24h": -0.21
+        "usd": 1506.1,
+        "krw": 2018107,
+        "change_24h": 0.1
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.04,
-        "krw": 77662,
-        "change_24h": -1.43
+        "usd": 58.02,
+        "krw": 77741,
+        "change_24h": -1.74
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.76,
-        "krw": 1011,
-        "change_24h": -1.57
+        "krw": 1013,
+        "change_24h": -1.36
       }
     ],
     "fx": {
-      "usd_krw": 1337.64,
-      "change_pct": 0.4
+      "usd_krw": 1338.92,
+      "change_pct": 0.5
     },
     "indices": [
       {
         "symbol": "KOSPI",
         "name": "코스피",
-        "value": 5192.36,
-        "change_pct": -1.85
+        "value": 5204.03,
+        "change_pct": -1.63
       },
       {
         "symbol": "KOSDAQ",
         "name": "코스닥",
-        "value": 747.74,
-        "change_pct": -1.51
+        "value": 747.2,
+        "change_pct": -1.58
       },
       {
         "symbol": "SPX",
@@ -62,7 +62,7 @@
         "change_pct": 0.52
       }
     ],
-    "updated_at": "2026-12-22T02:44:59Z"
+    "updated_at": "2026-12-22T03:43:10Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,114 @@
       "count": 14,
       "items": [
         {
+          "id": "75fd15ca6764",
+          "cat": "coin",
+          "title": "솔라나 소규모 검증인들 ‘존폐 기로’… “연 271 SOL 투표비, 버티기 힘겹다”",
+          "link": "https://www.blockmedia.co.kr/archives/1182145?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "솔라나(SOL) 생태계를 떠받쳐 온 소규모 검증인(밸리데이터)들이 무거운 고정 비용의 덫에 갇혔다. 네트워크 참여를 위해 매년 수백 SOL의 투표 수수료를 내야 하는 데다, 든든한 버팀목이었던 솔라나재단의 보조금마저 단계적으로 끊기면서 ‘본전치기’조차 버거운 상황에 놓인 것이다. 크립토슬레이트와 네트워크 데이터에 따르면…",
+          "published": "2026-12-22T03:34:19Z",
+          "published_kst": "2026-12-22 12:34",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "5a2c0fc1a9fd",
+          "cat": "coin",
+          "title": "비트마인, 이더리움 6,548개 추가 매입···전체 공급량 5% 목표 달성",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNMEZtLS1XX0lhRHFXWEdtdmFqMlZnaDJpNnVPX0ExXzR2UVU0WDFwWFY5MGcxYlUwcVVTNlBQWTVSVmgzdDBYeEVsNk82VERKNE9TZjl3OHhVZUoybUJEWGZrMXJ0NTlMVWQzVFdXWS1LLVBRS3VOSER5UHNEaEplOWdSVkNJTnY4TlMyMDh2WEZpNU1CenB0X01hTUFxZVR6VDBKdWxPTE5Jcm9vQV9KNG9vM2ZKZy1iX0dYeThDM1hHUGdyel9SRlBxVFV3bTJ2UzhsV0lRTU1UVTBINWNEeWw5U2h4cmFYZVB2b19FaFI0NnMydTBMYXJfNTZNRndkb0NVSnBwa0xteEJ4MXZxb241bl9kclBrZkxQQllwdlpwOWh1U3BDc1Q3RllJUG9pcGE3MFpsbWF6QQ?oc=5",
+          "source": "Benzinga",
+          "summary": "",
+          "published": "2026-12-22T03:28:24Z",
+          "published_kst": "2026-12-22 12:28",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "b74243ced4ce",
+          "cat": "coin",
+          "title": "하락장에 비트코인 '줍줍'…스트래티지, 매입량 3배 늘려 85만 개 확보",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mcWpNM2dfREgzUVlKdGhDUnhEdGs2ck5Lcm9KeURZV1Fpd1A0TXRMaVJMV3BUQzh1VzV4Tm5HUXVSQXdKT2ZLbzQ4bFdXYmNITENUYnVIdVF3cHhjME5Rb1NyZ0gxZw?oc=5",
+          "source": "뉴스1",
+          "summary": "",
+          "published": "2026-12-22T03:20:56Z",
+          "published_kst": "2026-12-22 12:20",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "54e44597e548",
+          "cat": "coin",
+          "title": "앵커리지디지털, 비트코인 양자내성 거래 성공…내년 장비 상용화 추진",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HVTlzYUNfOEV1dUNFcXUya3pBQ1NFU2xwSFpwMnVVTVNHbHBZT3VhVzlMajdwbmk0d21CcnhlVDljckU4eEVSYjh6ekdKeGQwQi1JbmZHQkJWbVdvYnpVTEY2QWJtQQ?oc=5",
+          "source": "뉴스1",
+          "summary": "",
+          "published": "2026-12-22T03:20:41Z",
+          "published_kst": "2026-12-22 12:20",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "c6d0f547503f",
+          "cat": "coin",
+          "title": "이더리움 '큰손' 비트마인, 76주만에 비축 목표 달성…전체 공급량 5% 확보",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tZ050V0pNclRRN0Vnd05PY1VwZUxDNVFUcUhZbTlEbXVkQ2d2YVlZc0tOQzZ0ZmJvdHNmazUxeG1tdkY3c25obG9MOHVtT185OTJNNXN0RGpKWDZhTFJza2o5eTNuQQ?oc=5",
+          "source": "뉴스1",
+          "summary": "",
+          "published": "2026-12-22T03:20:26Z",
+          "published_kst": "2026-12-22 12:20",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "fe44e8d29ea9",
+          "cat": "coin",
+          "title": "美 반도체 수출 통제 법안 통과에 아시아 증시 약세… 코스피 2% 하락",
+          "link": "https://www.blockmedia.co.kr/archives/1182191?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국 하원이 대(對)중국 반도체 수출 통제 강화 법안을 통과시키면서 인공지능(AI) 관련주에 대한 투자 심리가 위축돼 22일 아시아 주요 증시가 일제히 약세를 보였다. 성탄절 연휴를 앞두고 거래가 한산한 가운데 코스피지수는 2% 떨어지며 낙폭을 키웠다. 블룸버그 통신에 따르면 이날 일본을 제외한 아시아·태평양 주식 지수…",
+          "published": "2026-12-22T03:19:47Z",
+          "published_kst": "2026-12-22 12:19",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "98f0a4f625cd",
+          "cat": "coin",
+          "title": "비트코인 4만5000달러선 등락… 디지털자산 ‘산타랠리’ 기대감은 여전",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40OXFpT3NBT29VeGhpSFlURFlDUWlBXy1TQkRwa1NpLXNwc195WThTU2pkb0theV9ySjFQM2pMOXUwZF80SmhCQUVBUGo1WTdrS1VvQXZvUi0?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-22T03:11:56Z",
+          "published_kst": "2026-12-22 12:11",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "e0fc18710dc1",
+          "cat": "coin",
+          "title": "[코인시황] 비트코인 4만5000달러선 약세…美 PCE에 쏠린 눈",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0eENZZmlHUEVpcmJ1Ni1nQTJyV3Q1dy1IV3M1QXRZQ18xMGpRY3V6TGdsdW5ENTBzaDkzcnBvMUVLZDNPM1VZMngwd0xvU09CbDlxTUZKeWJqcy1RSzNmOUF0dm1HcS14dnJITnYwY9IBc0FVX3lxTE9zb1R2eXh3cXd5eFJZbHBIeUZ2clUxS0FJTHUxOFU1UzVqcThkN202Y3pTQzFyN2d0MkpPUU9rTzJJdUZkaERNWjNNamVzYWxCbmloTzlMYjd3bWhlTW12Z3lKNHhMNzNOdktBQ2g4Y2NQaTQ?oc=5",
+          "source": "뉴스웍스",
+          "summary": "",
+          "published": "2026-12-22T02:43:22Z",
+          "published_kst": "2026-12-22 11:43",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "5c30da023657",
+          "cat": "coin",
+          "title": "마이클 세일러 \"비트코인 양자 대응은 선택사항…강제 이전 불필요\"",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aSnFLQ0pUY3c3YWZmQ3VyeE1hMFdYT3FmeFk3VUxteUU3RE1CUlJqNDBPSmhNcWl2d3JuNVQwcUw2amJ1WFJpa0JUX3UwSjBPb1JhX1NEdmd5XzBUWGhwc3ZjSWtCZXRLRlNsajVxc0tUQTQ?oc=5",
+          "source": "디지털투데이",
+          "summary": "",
+          "published": "2026-12-22T02:33:49Z",
+          "published_kst": "2026-12-22 11:33",
+          "score": 9.5,
+          "sent": false
+        },
+        {
           "id": "937301f36e1a",
           "cat": "coin",
           "title": "비트코인(BTC) 4만 5,000달러 깨졌다…금리 탓일까",
@@ -80,7 +188,7 @@
           "summary": "",
           "published": "2026-12-22T02:32:47Z",
           "published_kst": "2026-12-22 11:32",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -92,7 +200,7 @@
           "summary": "",
           "published": "2026-12-22T02:32:06Z",
           "published_kst": "2026-12-22 11:32",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -104,7 +212,7 @@
           "summary": "Glassnode says the shift extended beyond exchanges, while Coinbase separately reported that 92% of stored Bitcoin meets its wallet security criteria. Read the full story on Crypto…",
           "published": "2026-12-22T02:30:14Z",
           "published_kst": "2026-12-22 11:30",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +224,7 @@
           "summary": "",
           "published": "2026-12-22T02:14:44Z",
           "published_kst": "2026-12-22 11:14",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -128,114 +236,6 @@
           "summary": "",
           "published": "2026-12-22T02:02:01Z",
           "published_kst": "2026-12-22 11:02",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "0792d45821f7",
-          "cat": "coin",
-          "title": "“연 5% 美 국채보다 비트코인”… 린 올든이 주목한 ‘순희석률’의 함정",
-          "link": "https://www.blockmedia.co.kr/archives/1182121?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "미국 10년물 국채 금리가 연 5% 수준을 웃도는 반면 비트코인은 이자를 전혀 주지 않지만, 장기적인 통화 가치 하락(화폐 희석)을 감안하면 비트코인이 국채보다 유리하다는 글로벌 투자 전략가의 분석이 나왔다. 21일(현지시각) 벤징가에 따르면 글로벌 투자 전략가 린 올든은 최근 팟캐스트 ‘라이즈 앤 루인(Rise & R…",
-          "published": "2026-12-22T02:02:01Z",
-          "published_kst": "2026-12-22 11:02",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "74b60e1c95f6",
-          "cat": "coin",
-          "title": "비트코인 양자 대응 청신호…예측시장, 2027년 업그레이드에 무게",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53ek41eGgwQkhnMUxwYkZINEdaUEpxV2pqenU0RDhOR3ZJSHZTWWdVZmptQTRTZnJ5UTNBbWNUR09uUnY4UWdPYVk5bTlCZm1DcnRKSHNYRmJuV0x2TDVWTG5UVmFnQ3EwQzd6ckNMeG56MUk?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2026-12-22T01:44:10Z",
-          "published_kst": "2026-12-22 10:44",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "a0319f0f2467",
-          "cat": "coin",
-          "title": "비트맥스, 비트코인 전량 매각 결정에 상한가…460억원 유상증자도 추진",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuNnp0Q18ybkg5dmRGbGtnSmNRN2sycEtyc1dHZnhnSlBRaUFqeTRCUjF2cm9hWmtEandXb0dHbEp5V1dtNmlkWTg4b2VqNWNf?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-22T01:39:14Z",
-          "published_kst": "2026-12-22 10:39",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "61799dbfd85a",
-          "cat": "coin",
-          "title": "비트마인, 이더리움 전체 공급량 5% 확보…76주 연속 매입",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZdGk1S1JoWnhFWkU5OHdJd0QtZG1KdGhncTBPdTdSVTBkdGQ4cEtzanNnRTN2eVcyWG5QekNiSkQ4OXF1VkNmUWRXWTdWZ1A4Q0tQcw?oc=5",
-          "source": "이투데이",
-          "summary": "",
-          "published": "2026-12-22T01:39:00Z",
-          "published_kst": "2026-12-22 10:39",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "a6c739582c61",
-          "cat": "coin",
-          "title": "비트코인 4.4만달러…크리스마스 100억달러 옵션 만기 '변수'[코인브리핑]",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ncWlUbXM5Y3VuUFRWYzBlVEhoeF9YS24wOUVReUZGbUl2eXZzX0ZCOEhJYmZ3LVZsejRXREprd1QwWmhNX2QzMFEyUlN6V1doT29VVFFwaENJQUl1NG1zVVY4ajVhZw?oc=5",
-          "source": "뉴스1",
-          "summary": "",
-          "published": "2026-12-22T01:35:45Z",
-          "published_kst": "2026-12-22 10:35",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "374c74c1bf02",
-          "cat": "coin",
-          "title": "DAT 비트맥스, 비트코인 전량 매각 발표하자 상한가",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTDloYngtWmFnR0tKNFFad2R2ZDJSTFR2UWdkSDFubU9WZU5DTW9hWU1BRi1Qc005OTlXZG5Cem1pZ0l6TWFoUExweHk0MUJvZnduSkUyOHUwd2piWVNwdHlTZS1aYWlRamZmSUlyVHhnUQ?oc=5",
-          "source": "디지털애셋",
-          "summary": "",
-          "published": "2026-12-22T01:31:33Z",
-          "published_kst": "2026-12-22 10:31",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "4dde34618af9",
-          "cat": "coin",
-          "title": "어린이 1인당 304달러씩… 머스크·스페이스X, 최대 200억달러 ‘통 큰 기부’ 시동",
-          "link": "https://www.blockmedia.co.kr/archives/1182117?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "일론 머스크 최고경영자(CEO)와 그가 이끄는 우주기업 스페이스X(SPCX)가 미국 어린이 920만 명의 투자 계좌에 약 28억달러(약 4조원) 규모의 주식 배포를 시작했다. 도널드 트럼프 미국 대통령은 간판 정책으로 도입한 ‘트럼프 계좌(Trump Account)’의 신청률을 끌어올리기 위해 기업들과 함께 적극적인 독…",
-          "published": "2026-12-22T01:31:30Z",
-          "published_kst": "2026-12-22 10:31",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "34335b293756",
-          "cat": "coin",
-          "title": "비트코인 40% 더 빠져야 테슬라 ‘정답’…확률 1~3%",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDOGdzNnpOUDNINU1Kb2pDZVl1ckkyR1ByRW9FX0VHeTd3ZkRYWjlQcFZkLXhqSGJxc0d4WGFST2Q0aEdrR1RDMXJB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-22T01:18:57Z",
-          "published_kst": "2026-12-22 10:18",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "4213d91df36c",
-          "cat": "coin",
-          "title": "비트코인 판 머스크는 재평가…도지코인은 93% 추락",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRMXhLN0FHMHozNVFoMFUzdkdfVy1SZGc2VEtZRC01OHo3cXkzNjdGRW45TGdhMVZ0WnFnWEZhcVNmUlAwVlFJcnRR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-22T01:16:57Z",
-          "published_kst": "2026-12-22 10:16",
           "score": 11.5,
           "sent": false
         }
@@ -247,6 +247,18 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "b85a5080689b",
+          "cat": "kr",
+          "title": "美 반도체 규제에 신중한 亞 증시…일단 보합세[Asia오전]",
+          "link": "https://www.mt.co.kr/world/2026/12/22/2026122211413470909",
+          "source": "머니투데이",
+          "summary": "'미 동맹국도 대중국 통제 취해야' 법안에 투자 신중론…연말 휴일 앞두고 거래량 감소해 변동폭 작은듯 22일(현지시간) 아시아 주요 증시는 대체로 보합세다. 이날 일본 닛케이225 지수는 전일 종가 대비 0.08% 상승한 6만1489.32에 오전 거래를 마쳤다. 간밤 미국 증시에서 반도체 종목 약세가 나타난 탓에 도쿄…",
+          "published": "2026-12-22T02:45:05Z",
+          "published_kst": "2026-12-22 11:45",
+          "score": 12.5,
+          "sent": false
+        },
         {
           "id": "160b59fec009",
           "cat": "kr",
@@ -260,6 +272,18 @@
           "sent": false
         },
         {
+          "id": "3f081090fe12",
+          "cat": "kr",
+          "title": "국고채 금리 대체로 하락…3년물 장중 연 3.521%",
+          "link": "https://www.yna.co.kr/view/AKR20261222092900008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 22일 국고채 금리가 대체로 하락하고 있다.",
+          "published": "2026-12-22T02:40:42Z",
+          "published_kst": "2026-12-22 11:40",
+          "score": 7.5,
+          "sent": false
+        },
+        {
           "id": "436ebc7e6465",
           "cat": "kr",
           "title": "[특징주] 브리핑] 외국인 DB·기관 엠비디 순매수…기아 동반 매수",
@@ -268,7 +292,7 @@
           "summary": "",
           "published": "2026-12-22T02:32:57Z",
           "published_kst": "2026-12-22 11:32",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -280,7 +304,7 @@
           "summary": "(서울=연합뉴스) 신선미 기자 = 셀트리온[068270]은 비만치료제 후보물질 'CT-G32/SCO-940'(이하 CT-G32)의 주요 독성시험...",
           "published": "2026-12-22T02:28:52Z",
           "published_kst": "2026-12-22 11:28",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -292,7 +316,7 @@
           "summary": "(서울=연합뉴스) 이도흔 기자 = 카카오뱅크[323410]는 지난 21일 신용보증기금과 중소기업 및 개인사업자 금융 지원을 위한 특별출연 업무 ...",
           "published": "2026-12-22T02:25:31Z",
           "published_kst": "2026-12-22 11:25",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -304,7 +328,7 @@
           "summary": "머스크·스페이스X 각각 1주씩 매칭해 2주씩 지급 시작 트럼프 계좌 7000만개 활성화될 경우 27조원 규모 일론 머스크 스페이스X 최고경영자(CEO)가 크리스마스를 앞두고 미국 어린이들에게 스페이스X 주식을 나눠주기 시작했다. 21일(현지시간) 스페이스X는 이날 활성화된 트럼프 계좌에 자사 주식을 주기 시작했다고 밝혔…",
           "published": "2026-12-22T02:20:44Z",
           "published_kst": "2026-12-22 11:20",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -316,7 +340,7 @@
           "summary": "",
           "published": "2026-12-22T02:07:16Z",
           "published_kst": "2026-12-22 11:07",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -328,7 +352,7 @@
           "summary": "중국 대형 부동산 개발업체 뤼디홀딩스가 주가 1위안 선이 무너지며 상장폐지 위기에 직면했다. 회사가 최대 1억위안(약 200억원) 규모의 자사주 매입에 나서고 회장을 비롯한 경영진도 사재를 투입하기로 했다. 중국 부동산 시장의 장기 침체로 대형 개발업체들의 주가가 잇따라 1위안을 밑돌면서 업계에 '2차 상장폐지 물결'이…",
           "published": "2026-12-22T01:47:55Z",
           "published_kst": "2026-12-22 10:47",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -341,30 +365,6 @@
           "published": "2026-12-22T01:32:42Z",
           "published_kst": "2026-12-22 10:32",
           "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "f1b893ea2d58",
-          "cat": "kr",
-          "title": "국내주식 장기투자때 세제 인센티브…올해만 107번 울린 '사이드카' 손질",
-          "link": "https://www.mt.co.kr/economy/2026/12/22/2026122121221041625",
-          "source": "머니투데이",
-          "summary": "[경제정책방향] 정부가 국내주식 장기투자에 세제상 인센티브를 주는 방안을 추진한다. 배당소득 분리과세 확대와 소득공제 혜택 강화 등이 거론된다. 또 사이드카 등 증시 변동성 완화장치의 효용성도 검토해 보완에 나선다. 미국, 일본 등과 같이 사이드카 없이 서킷브레이커나 개별종목 단위 장치만 운영하는 방안을 검토할 것으로…",
-          "published": "2026-12-22T01:31:50Z",
-          "published_kst": "2026-12-22 10:31",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "9f8af67b4b8e",
-          "cat": "kr",
-          "title": "GS건설·포스코이앤씨, 필리핀서 5719억원 규모 도로공사 수주",
-          "link": "https://www.mt.co.kr/estate/2026/12/22/2026122208495573365",
-          "source": "머니투데이",
-          "summary": "GS건설과 포스코이앤씨가 필리핀에서 5700억원 규모의 도로 건설공사를 공동 수주했다. 이번 수주를 계기로 동남아시아 인프라 시장에서 사업 기반을 확대할 계획이다. GS건설은 필리핀 공공사업도로부(DPWH)가 발주한 '라구나호 호반도로(LLRN) Stage 1-CP1B' 건설공사 계약을 체결했다고 22일 밝혔다. 전체…",
-          "published": "2026-12-22T01:30:50Z",
-          "published_kst": "2026-12-22 10:30",
-          "score": 7.0,
           "sent": false
         },
         {
@@ -412,7 +412,7 @@
           "summary": "(서울=연합뉴스) 정회인 기자 = 삼성자산운용과 KB자산운용이 각각 코스닥시장과 국내 인공지능(AI) 데이터센터 관련 기업에 투자하는 상장지수펀...",
           "published": "2026-12-22T00:33:38Z",
           "published_kst": "2026-12-22 09:33",
-          "score": 11.5,
+          "score": 10.0,
           "sent": false
         }
       ]
@@ -423,6 +423,18 @@
       "emoji": "🇺🇸",
       "count": 14,
       "items": [
+        {
+          "id": "4cd783e2e024",
+          "cat": "us",
+          "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
+          "link": "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-22T03:25:04Z",
+          "published_kst": "2026-12-22 12:25",
+          "score": 10.5,
+          "sent": false
+        },
         {
           "id": "82d66773d420",
           "cat": "us",
@@ -444,19 +456,7 @@
           "summary": "",
           "published": "2026-12-22T00:27:29Z",
           "published_kst": "2026-12-22 09:27",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "713db6c4e1a2",
-          "cat": "us",
-          "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
-          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-22T00:08:56Z",
-          "published_kst": "2026-12-22 09:08",
-          "score": 7.0,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -468,7 +468,7 @@
           "summary": "",
           "published": "2026-12-22T00:03:08Z",
           "published_kst": "2026-12-22 09:03",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -588,13 +588,121 @@
           "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
           "published": "2026-12-21T21:32:00Z",
           "published_kst": "2026-12-22 06:32",
-          "score": 5.5,
+          "score": 4.5,
           "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "75fd15ca6764",
+      "cat": "coin",
+      "title": "솔라나 소규모 검증인들 ‘존폐 기로’… “연 271 SOL 투표비, 버티기 힘겹다”",
+      "link": "https://www.blockmedia.co.kr/archives/1182145?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "솔라나(SOL) 생태계를 떠받쳐 온 소규모 검증인(밸리데이터)들이 무거운 고정 비용의 덫에 갇혔다. 네트워크 참여를 위해 매년 수백 SOL의 투표 수수료를 내야 하는 데다, 든든한 버팀목이었던 솔라나재단의 보조금마저 단계적으로 끊기면서 ‘본전치기’조차 버거운 상황에 놓인 것이다. 크립토슬레이트와 네트워크 데이터에 따르면…",
+      "published": "2026-12-22T03:34:19Z",
+      "published_kst": "2026-12-22 12:34",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "5a2c0fc1a9fd",
+      "cat": "coin",
+      "title": "비트마인, 이더리움 6,548개 추가 매입···전체 공급량 5% 목표 달성",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNMEZtLS1XX0lhRHFXWEdtdmFqMlZnaDJpNnVPX0ExXzR2UVU0WDFwWFY5MGcxYlUwcVVTNlBQWTVSVmgzdDBYeEVsNk82VERKNE9TZjl3OHhVZUoybUJEWGZrMXJ0NTlMVWQzVFdXWS1LLVBRS3VOSER5UHNEaEplOWdSVkNJTnY4TlMyMDh2WEZpNU1CenB0X01hTUFxZVR6VDBKdWxPTE5Jcm9vQV9KNG9vM2ZKZy1iX0dYeThDM1hHUGdyel9SRlBxVFV3bTJ2UzhsV0lRTU1UVTBINWNEeWw5U2h4cmFYZVB2b19FaFI0NnMydTBMYXJfNTZNRndkb0NVSnBwa0xteEJ4MXZxb241bl9kclBrZkxQQllwdlpwOWh1U3BDc1Q3RllJUG9pcGE3MFpsbWF6QQ?oc=5",
+      "source": "Benzinga",
+      "summary": "",
+      "published": "2026-12-22T03:28:24Z",
+      "published_kst": "2026-12-22 12:28",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "4cd783e2e024",
+      "cat": "us",
+      "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
+      "link": "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-22T03:25:04Z",
+      "published_kst": "2026-12-22 12:25",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "b74243ced4ce",
+      "cat": "coin",
+      "title": "하락장에 비트코인 '줍줍'…스트래티지, 매입량 3배 늘려 85만 개 확보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mcWpNM2dfREgzUVlKdGhDUnhEdGs2ck5Lcm9KeURZV1Fpd1A0TXRMaVJMV3BUQzh1VzV4Tm5HUXVSQXdKT2ZLbzQ4bFdXYmNITENUYnVIdVF3cHhjME5Rb1NyZ0gxZw?oc=5",
+      "source": "뉴스1",
+      "summary": "",
+      "published": "2026-12-22T03:20:56Z",
+      "published_kst": "2026-12-22 12:20",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "54e44597e548",
+      "cat": "coin",
+      "title": "앵커리지디지털, 비트코인 양자내성 거래 성공…내년 장비 상용화 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HVTlzYUNfOEV1dUNFcXUya3pBQ1NFU2xwSFpwMnVVTVNHbHBZT3VhVzlMajdwbmk0d21CcnhlVDljckU4eEVSYjh6ekdKeGQwQi1JbmZHQkJWbVdvYnpVTEY2QWJtQQ?oc=5",
+      "source": "뉴스1",
+      "summary": "",
+      "published": "2026-12-22T03:20:41Z",
+      "published_kst": "2026-12-22 12:20",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "c6d0f547503f",
+      "cat": "coin",
+      "title": "이더리움 '큰손' 비트마인, 76주만에 비축 목표 달성…전체 공급량 5% 확보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tZ050V0pNclRRN0Vnd05PY1VwZUxDNVFUcUhZbTlEbXVkQ2d2YVlZc0tOQzZ0ZmJvdHNmazUxeG1tdkY3c25obG9MOHVtT185OTJNNXN0RGpKWDZhTFJza2o5eTNuQQ?oc=5",
+      "source": "뉴스1",
+      "summary": "",
+      "published": "2026-12-22T03:20:26Z",
+      "published_kst": "2026-12-22 12:20",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "fe44e8d29ea9",
+      "cat": "coin",
+      "title": "美 반도체 수출 통제 법안 통과에 아시아 증시 약세… 코스피 2% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1182191?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국 하원이 대(對)중국 반도체 수출 통제 강화 법안을 통과시키면서 인공지능(AI) 관련주에 대한 투자 심리가 위축돼 22일 아시아 주요 증시가 일제히 약세를 보였다. 성탄절 연휴를 앞두고 거래가 한산한 가운데 코스피지수는 2% 떨어지며 낙폭을 키웠다. 블룸버그 통신에 따르면 이날 일본을 제외한 아시아·태평양 주식 지수…",
+      "published": "2026-12-22T03:19:47Z",
+      "published_kst": "2026-12-22 12:19",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "98f0a4f625cd",
+      "cat": "coin",
+      "title": "비트코인 4만5000달러선 등락… 디지털자산 ‘산타랠리’ 기대감은 여전",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40OXFpT3NBT29VeGhpSFlURFlDUWlBXy1TQkRwa1NpLXNwc195WThTU2pkb0theV9ySjFQM2pMOXUwZF80SmhCQUVBUGo1WTdrS1VvQXZvUi0?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-22T03:11:56Z",
+      "published_kst": "2026-12-22 12:11",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "b85a5080689b",
+      "cat": "kr",
+      "title": "美 반도체 규제에 신중한 亞 증시…일단 보합세[Asia오전]",
+      "link": "https://www.mt.co.kr/world/2026/12/22/2026122211413470909",
+      "source": "머니투데이",
+      "summary": "'미 동맹국도 대중국 통제 취해야' 법안에 투자 신중론…연말 휴일 앞두고 거래량 감소해 변동폭 작은듯 22일(현지시간) 아시아 주요 증시는 대체로 보합세다. 이날 일본 닛케이225 지수는 전일 종가 대비 0.08% 상승한 6만1489.32에 오전 거래를 마쳤다. 간밤 미국 증시에서 반도체 종목 약세가 나타난 탓에 도쿄…",
+      "published": "2026-12-22T02:45:05Z",
+      "published_kst": "2026-12-22 11:45",
+      "score": 12.5,
+      "sent": false
+    },
     {
       "id": "160b59fec009",
       "cat": "kr",
@@ -608,6 +716,42 @@
       "sent": false
     },
     {
+      "id": "e0fc18710dc1",
+      "cat": "coin",
+      "title": "[코인시황] 비트코인 4만5000달러선 약세…美 PCE에 쏠린 눈",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0eENZZmlHUEVpcmJ1Ni1nQTJyV3Q1dy1IV3M1QXRZQ18xMGpRY3V6TGdsdW5ENTBzaDkzcnBvMUVLZDNPM1VZMngwd0xvU09CbDlxTUZKeWJqcy1RSzNmOUF0dm1HcS14dnJITnYwY9IBc0FVX3lxTE9zb1R2eXh3cXd5eFJZbHBIeUZ2clUxS0FJTHUxOFU1UzVqcThkN202Y3pTQzFyN2d0MkpPUU9rTzJJdUZkaERNWjNNamVzYWxCbmloTzlMYjd3bWhlTW12Z3lKNHhMNzNOdktBQ2g4Y2NQaTQ?oc=5",
+      "source": "뉴스웍스",
+      "summary": "",
+      "published": "2026-12-22T02:43:22Z",
+      "published_kst": "2026-12-22 11:43",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "3f081090fe12",
+      "cat": "kr",
+      "title": "국고채 금리 대체로 하락…3년물 장중 연 3.521%",
+      "link": "https://www.yna.co.kr/view/AKR20261222092900008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 22일 국고채 금리가 대체로 하락하고 있다.",
+      "published": "2026-12-22T02:40:42Z",
+      "published_kst": "2026-12-22 11:40",
+      "score": 7.5,
+      "sent": false
+    },
+    {
+      "id": "5c30da023657",
+      "cat": "coin",
+      "title": "마이클 세일러 \"비트코인 양자 대응은 선택사항…강제 이전 불필요\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aSnFLQ0pUY3c3YWZmQ3VyeE1hMFdYT3FmeFk3VUxteUU3RE1CUlJqNDBPSmhNcWl2d3JuNVQwcUw2amJ1WFJpa0JUX3UwSjBPb1JhX1NEdmd5XzBUWGhwc3ZjSWtCZXRLRlNsajVxc0tUQTQ?oc=5",
+      "source": "디지털투데이",
+      "summary": "",
+      "published": "2026-12-22T02:33:49Z",
+      "published_kst": "2026-12-22 11:33",
+      "score": 9.5,
+      "sent": false
+    },
+    {
       "id": "436ebc7e6465",
       "cat": "kr",
       "title": "[특징주] 브리핑] 외국인 DB·기관 엠비디 순매수…기아 동반 매수",
@@ -616,7 +760,7 @@
       "summary": "",
       "published": "2026-12-22T02:32:57Z",
       "published_kst": "2026-12-22 11:32",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -628,7 +772,7 @@
       "summary": "",
       "published": "2026-12-22T02:32:47Z",
       "published_kst": "2026-12-22 11:32",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -640,7 +784,7 @@
       "summary": "",
       "published": "2026-12-22T02:32:06Z",
       "published_kst": "2026-12-22 11:32",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -652,7 +796,7 @@
       "summary": "Glassnode says the shift extended beyond exchanges, while Coinbase separately reported that 92% of stored Bitcoin meets its wallet security criteria. Read the full story on Crypto…",
       "published": "2026-12-22T02:30:14Z",
       "published_kst": "2026-12-22 11:30",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +808,7 @@
       "summary": "(서울=연합뉴스) 신선미 기자 = 셀트리온[068270]은 비만치료제 후보물질 'CT-G32/SCO-940'(이하 CT-G32)의 주요 독성시험...",
       "published": "2026-12-22T02:28:52Z",
       "published_kst": "2026-12-22 11:28",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -676,7 +820,7 @@
       "summary": "(서울=연합뉴스) 이도흔 기자 = 카카오뱅크[323410]는 지난 21일 신용보증기금과 중소기업 및 개인사업자 금융 지원을 위한 특별출연 업무 ...",
       "published": "2026-12-22T02:25:31Z",
       "published_kst": "2026-12-22 11:25",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -688,7 +832,7 @@
       "summary": "머스크·스페이스X 각각 1주씩 매칭해 2주씩 지급 시작 트럼프 계좌 7000만개 활성화될 경우 27조원 규모 일론 머스크 스페이스X 최고경영자(CEO)가 크리스마스를 앞두고 미국 어린이들에게 스페이스X 주식을 나눠주기 시작했다. 21일(현지시간) 스페이스X는 이날 활성화된 트럼프 계좌에 자사 주식을 주기 시작했다고 밝혔…",
       "published": "2026-12-22T02:20:44Z",
       "published_kst": "2026-12-22 11:20",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -700,7 +844,7 @@
       "summary": "",
       "published": "2026-12-22T02:14:44Z",
       "published_kst": "2026-12-22 11:14",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -712,7 +856,7 @@
       "summary": "",
       "published": "2026-12-22T02:07:16Z",
       "published_kst": "2026-12-22 11:07",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -724,19 +868,7 @@
       "summary": "",
       "published": "2026-12-22T02:02:01Z",
       "published_kst": "2026-12-22 11:02",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "0792d45821f7",
-      "cat": "coin",
-      "title": "“연 5% 美 국채보다 비트코인”… 린 올든이 주목한 ‘순희석률’의 함정",
-      "link": "https://www.blockmedia.co.kr/archives/1182121?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "미국 10년물 국채 금리가 연 5% 수준을 웃도는 반면 비트코인은 이자를 전혀 주지 않지만, 장기적인 통화 가치 하락(화폐 희석)을 감안하면 비트코인이 국채보다 유리하다는 글로벌 투자 전략가의 분석이 나왔다. 21일(현지시각) 벤징가에 따르면 글로벌 투자 전략가 린 올든은 최근 팟캐스트 ‘라이즈 앤 루인(Rise & R…",
-      "published": "2026-12-22T02:02:01Z",
-      "published_kst": "2026-12-22 11:02",
-      "score": 12.5,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -748,55 +880,7 @@
       "summary": "중국 대형 부동산 개발업체 뤼디홀딩스가 주가 1위안 선이 무너지며 상장폐지 위기에 직면했다. 회사가 최대 1억위안(약 200억원) 규모의 자사주 매입에 나서고 회장을 비롯한 경영진도 사재를 투입하기로 했다. 중국 부동산 시장의 장기 침체로 대형 개발업체들의 주가가 잇따라 1위안을 밑돌면서 업계에 '2차 상장폐지 물결'이…",
       "published": "2026-12-22T01:47:55Z",
       "published_kst": "2026-12-22 10:47",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "74b60e1c95f6",
-      "cat": "coin",
-      "title": "비트코인 양자 대응 청신호…예측시장, 2027년 업그레이드에 무게",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53ek41eGgwQkhnMUxwYkZINEdaUEpxV2pqenU0RDhOR3ZJSHZTWWdVZmptQTRTZnJ5UTNBbWNUR09uUnY4UWdPYVk5bTlCZm1DcnRKSHNYRmJuV0x2TDVWTG5UVmFnQ3EwQzd6ckNMeG56MUk?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2026-12-22T01:44:10Z",
-      "published_kst": "2026-12-22 10:44",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "a0319f0f2467",
-      "cat": "coin",
-      "title": "비트맥스, 비트코인 전량 매각 결정에 상한가…460억원 유상증자도 추진",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuNnp0Q18ybkg5dmRGbGtnSmNRN2sycEtyc1dHZnhnSlBRaUFqeTRCUjF2cm9hWmtEandXb0dHbEp5V1dtNmlkWTg4b2VqNWNf?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-22T01:39:14Z",
-      "published_kst": "2026-12-22 10:39",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "61799dbfd85a",
-      "cat": "coin",
-      "title": "비트마인, 이더리움 전체 공급량 5% 확보…76주 연속 매입",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZdGk1S1JoWnhFWkU5OHdJd0QtZG1KdGhncTBPdTdSVTBkdGQ4cEtzanNnRTN2eVcyWG5QekNiSkQ4OXF1VkNmUWRXWTdWZ1A4Q0tQcw?oc=5",
-      "source": "이투데이",
-      "summary": "",
-      "published": "2026-12-22T01:39:00Z",
-      "published_kst": "2026-12-22 10:39",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "a6c739582c61",
-      "cat": "coin",
-      "title": "비트코인 4.4만달러…크리스마스 100억달러 옵션 만기 '변수'[코인브리핑]",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ncWlUbXM5Y3VuUFRWYzBlVEhoeF9YS24wOUVReUZGbUl2eXZzX0ZCOEhJYmZ3LVZsejRXREprd1QwWmhNX2QzMFEyUlN6V1doT29VVFFwaENJQUl1NG1zVVY4ajVhZw?oc=5",
-      "source": "뉴스1",
-      "summary": "",
-      "published": "2026-12-22T01:35:45Z",
-      "published_kst": "2026-12-22 10:35",
-      "score": 9.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -821,78 +905,6 @@
       "published": "2026-12-22T01:32:42Z",
       "published_kst": "2026-12-22 10:32",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "f1b893ea2d58",
-      "cat": "kr",
-      "title": "국내주식 장기투자때 세제 인센티브…올해만 107번 울린 '사이드카' 손질",
-      "link": "https://www.mt.co.kr/economy/2026/12/22/2026122121221041625",
-      "source": "머니투데이",
-      "summary": "[경제정책방향] 정부가 국내주식 장기투자에 세제상 인센티브를 주는 방안을 추진한다. 배당소득 분리과세 확대와 소득공제 혜택 강화 등이 거론된다. 또 사이드카 등 증시 변동성 완화장치의 효용성도 검토해 보완에 나선다. 미국, 일본 등과 같이 사이드카 없이 서킷브레이커나 개별종목 단위 장치만 운영하는 방안을 검토할 것으로…",
-      "published": "2026-12-22T01:31:50Z",
-      "published_kst": "2026-12-22 10:31",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "374c74c1bf02",
-      "cat": "coin",
-      "title": "DAT 비트맥스, 비트코인 전량 매각 발표하자 상한가",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTDloYngtWmFnR0tKNFFad2R2ZDJSTFR2UWdkSDFubU9WZU5DTW9hWU1BRi1Qc005OTlXZG5Cem1pZ0l6TWFoUExweHk0MUJvZnduSkUyOHUwd2piWVNwdHlTZS1aYWlRamZmSUlyVHhnUQ?oc=5",
-      "source": "디지털애셋",
-      "summary": "",
-      "published": "2026-12-22T01:31:33Z",
-      "published_kst": "2026-12-22 10:31",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "4dde34618af9",
-      "cat": "coin",
-      "title": "어린이 1인당 304달러씩… 머스크·스페이스X, 최대 200억달러 ‘통 큰 기부’ 시동",
-      "link": "https://www.blockmedia.co.kr/archives/1182117?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "일론 머스크 최고경영자(CEO)와 그가 이끄는 우주기업 스페이스X(SPCX)가 미국 어린이 920만 명의 투자 계좌에 약 28억달러(약 4조원) 규모의 주식 배포를 시작했다. 도널드 트럼프 미국 대통령은 간판 정책으로 도입한 ‘트럼프 계좌(Trump Account)’의 신청률을 끌어올리기 위해 기업들과 함께 적극적인 독…",
-      "published": "2026-12-22T01:31:30Z",
-      "published_kst": "2026-12-22 10:31",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "9f8af67b4b8e",
-      "cat": "kr",
-      "title": "GS건설·포스코이앤씨, 필리핀서 5719억원 규모 도로공사 수주",
-      "link": "https://www.mt.co.kr/estate/2026/12/22/2026122208495573365",
-      "source": "머니투데이",
-      "summary": "GS건설과 포스코이앤씨가 필리핀에서 5700억원 규모의 도로 건설공사를 공동 수주했다. 이번 수주를 계기로 동남아시아 인프라 시장에서 사업 기반을 확대할 계획이다. GS건설은 필리핀 공공사업도로부(DPWH)가 발주한 '라구나호 호반도로(LLRN) Stage 1-CP1B' 건설공사 계약을 체결했다고 22일 밝혔다. 전체…",
-      "published": "2026-12-22T01:30:50Z",
-      "published_kst": "2026-12-22 10:30",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "34335b293756",
-      "cat": "coin",
-      "title": "비트코인 40% 더 빠져야 테슬라 ‘정답’…확률 1~3%",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDOGdzNnpOUDNINU1Kb2pDZVl1ckkyR1ByRW9FX0VHeTd3ZkRYWjlQcFZkLXhqSGJxc0d4WGFST2Q0aEdrR1RDMXJB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-22T01:18:57Z",
-      "published_kst": "2026-12-22 10:18",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "4213d91df36c",
-      "cat": "coin",
-      "title": "비트코인 판 머스크는 재평가…도지코인은 93% 추락",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRMXhLN0FHMHozNVFoMFUzdkdfVy1SZGc2VEtZRC01OHo3cXkzNjdGRW45TGdhMVZ0WnFnWEZhcVNmUlAwVlFJcnRR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-22T01:16:57Z",
-      "published_kst": "2026-12-22 10:16",
-      "score": 11.5,
       "sent": false
     },
     {
@@ -940,7 +952,7 @@
       "summary": "(서울=연합뉴스) 정회인 기자 = 삼성자산운용과 KB자산운용이 각각 코스닥시장과 국내 인공지능(AI) 데이터센터 관련 기업에 투자하는 상장지수펀...",
       "published": "2026-12-22T00:33:38Z",
       "published_kst": "2026-12-22 09:33",
-      "score": 11.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -952,19 +964,7 @@
       "summary": "",
       "published": "2026-12-22T00:27:29Z",
       "published_kst": "2026-12-22 09:27",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "713db6c4e1a2",
-      "cat": "us",
-      "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-22T00:08:56Z",
-      "published_kst": "2026-12-22 09:08",
-      "score": 7.0,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -976,7 +976,7 @@
       "summary": "",
       "published": "2026-12-22T00:03:08Z",
       "published_kst": "2026-12-22 09:03",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1096,7 +1096,7 @@
       "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
       "published": "2026-12-21T21:32:00Z",
       "published_kst": "2026-12-22 06:32",
-      "score": 5.5,
+      "score": 4.5,
       "sent": false
     }
   ],
