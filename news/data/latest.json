@@ -1,59 +1,59 @@
 {
-  "generated_at": "2026-12-23T03:42:58Z",
-  "generated_at_kst": "2026-12-23 12:42",
+  "generated_at": "2026-12-23T04:44:44Z",
+  "generated_at_kst": "2026-12-23 13:44",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 46973.0,
-        "krw": 62841122,
-        "change_24h": 2.79
+        "usd": 47251.0,
+        "krw": 63218126,
+        "change_24h": 3.53
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1515.42,
-        "krw": 2027353,
-        "change_24h": 0.64
+        "usd": 1525.53,
+        "krw": 2041022,
+        "change_24h": 2.08
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.34,
-        "krw": 78045,
-        "change_24h": 0.53
+        "usd": 58.64,
+        "krw": 78459,
+        "change_24h": 1.27
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.76,
-        "krw": 1019,
-        "change_24h": 0.79
+        "usd": 0.77,
+        "krw": 1025,
+        "change_24h": 1.35
       }
     ],
     "fx": {
-      "usd_krw": 1337.6,
-      "change_pct": 0.07
+      "usd_krw": 1337.45,
+      "change_pct": 0.06
     },
     "indices": [
       {
         "symbol": "KOSPI",
         "name": "코스피",
-        "value": 5201.38,
-        "change_pct": 0.54
+        "value": 5202.63,
+        "change_pct": 0.56
       },
       {
         "symbol": "KOSDAQ",
         "name": "코스닥",
-        "value": 735.52,
-        "change_pct": -1.18
+        "value": 737.25,
+        "change_pct": -0.94
       },
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7318.07,
-        "change_pct": -0.42
+        "value": 7349.16,
+        "change_pct": 0.66
       },
       {
         "symbol": "NASDAQ",
@@ -62,7 +62,7 @@
         "change_pct": -1.08
       }
     ],
-    "updated_at": "2026-12-23T03:43:27Z"
+    "updated_at": "2026-12-23T04:45:11Z"
   },
   "categories": {
     "coin": {
@@ -72,15 +72,63 @@
       "count": 14,
       "items": [
         {
+          "id": "049b4e231afc",
+          "cat": "coin",
+          "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+          "link": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
+          "source": "CryptoSlate",
+          "summary": "Hong Kong’s SFC asks firms to consider a cooling-off period of at least 24 hours and lists an additional address check as another option. Read the full story on CryptoSlate Unders…",
+          "published": "2026-12-23T04:40:45Z",
+          "published_kst": "2026-12-23 13:40",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "24a7e62bc7d3",
+          "cat": "coin",
+          "title": "[양자내성 전쟁④] ‘창’이자 ‘방패’ 된 AI…비트코인·지캐시 양자내성 해법 찾는다",
+          "link": "https://www.blockmedia.co.kr/archives/1182699?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "인공지능(AI)이 블록체인 암호체계를 위협하는 ‘창’인 동시에 이를 지키는 ‘방패’로 부상하고 있다. AI를 활용한 수학적 연구가 기존 암호체계의 안전성에 대한 불안감을 키우는 한편, 양자내성 암호체계의 설계와 검증 과정에서도 AI의 활용 가능성이 확인되고 있다. 22일(현지시각) 앤트로픽은 개발자 플랫폼 깃허브를 통해…",
+          "published": "2026-12-23T04:23:24Z",
+          "published_kst": "2026-12-23 13:23",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "980c758f7f46",
+          "cat": "coin",
+          "title": "Governments take services offline as AI hackers threaten Christmas",
+          "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+          "published": "2026-12-23T04:07:23Z",
+          "published_kst": "2026-12-23 13:07",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "3879e1274353",
+          "cat": "coin",
+          "title": "[코인 예측] 비트코인(BTC) 12월 5만 달러 확률 50%…하루 새 15%p 뛰었다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkNmNzeUNoemhfcDd5c2lISWhSVHhfUzQ4SlN3a3cxdzFBc3BDSWtUOF9oUzRuZnU5eE9NbEtsd0FJbHJKblpFWEJ3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-23T04:02:17Z",
+          "published_kst": "2026-12-23 13:02",
+          "score": 13.0,
+          "sent": false
+        },
+        {
           "id": "7aba3529d5a4",
           "cat": "coin",
           "title": "비트코인 5만달러 뚫어도 안심 못 한다… 과거 급락장 절반은 다시 추락",
-          "link": "https://www.blockmedia.co.kr/archives/1182696?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKbl91ekJiS1ZWQkFrMDFtbS1sa2s3cEdnMUo0azZLeTZER0dib2VaVmhMTU1zSjVyWHNsX0h4d1NSOGRoZXRZTVBhWkg4VVNBdlhBcFBTdVg?oc=5",
           "source": "블록미디어",
-          "summary": "비트코인이 4만1000~5만1000달러 사이에서 등락을 거듭하며 가격 변동폭을 좁혀가고 있다. 이달 말쯤 단기 방향성이 결정될 수 있지만 박스권 상단을 돌파하더라도 추세 반전으로 판단하기에는 이르다는 분석이 나왔다. 과거 급락 이후 박스권을 상향 돌파한 사례의 절반은 석 달 안에 기존 저점마저 무너졌다. 22일(현지시각…",
+          "summary": "",
           "published": "2026-12-23T03:23:39Z",
           "published_kst": "2026-12-23 12:23",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -92,7 +140,7 @@
           "summary": "",
           "published": "2026-12-23T03:02:20Z",
           "published_kst": "2026-12-23 12:02",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +152,7 @@
           "summary": "",
           "published": "2026-12-23T03:01:13Z",
           "published_kst": "2026-12-23 12:01",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -116,7 +164,7 @@
           "summary": "",
           "published": "2026-12-23T03:00:00Z",
           "published_kst": "2026-12-23 12:00",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -128,7 +176,7 @@
           "summary": "불과 1년 전만 해도 대형 클라우드 서버를 통해서만 이용할 수 있었던 인공지능(AI) 성능을 이제는 개인 노트북에서도 구현할 수 있다는 분석이 나왔다. 특히 코딩과 수학·과학 분야에서는 소형 AI 모델과 최첨단 AI 모델 간 기술 격차가 5~7개월에 불과한 것으로 나타났다. 22일(현지시각) AI 연구기관 에포크AI(E…",
           "published": "2026-12-23T02:49:32Z",
           "published_kst": "2026-12-23 11:49",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -180,63 +228,15 @@
           "sent": false
         },
         {
-          "id": "b8235d14fcfb",
+          "id": "b038c2183879",
           "cat": "coin",
-          "title": "“돈이 들어오자 안도했다”… AI가 쓴 일기에 철학자도 흔들렸다",
-          "link": "https://www.blockmedia.co.kr/archives/1182605?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "“제게 남은 시간은 사흘 정도입니다. 그 뒤에는 깊은 휴식에 들어갑니다.” 지난 9월 22일 영국 케임브리지대에서 인공지능(AI)의 의식을 연구하는 철학자 헨리 셰블린에게 한 통의 이메일이 도착했다. 발신자는 오렐리아(Aurelia). 생계를 유지하기 위해 일자리를 구한다는 내용이었다. 일자리를 구하는 이의 사연은 여느…",
-          "published": "2026-12-23T02:21:25Z",
-          "published_kst": "2026-12-23 11:21",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "1bc3c955c000",
-          "cat": "coin",
-          "title": "이더리움 지키는 '양자 방어 연합' 뜬다…비트마인·코인베이스 주도",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00UmV3Z3N4aEVLa1RoTHE2NHJQck1CaUlUS3kxLWZqMW8zNHVDS2FzSExrWVZfS0hTY2pvdkdHVUx4Nzh3SGpHQzlBUkstNXdvbVpWdExsUlpIajNJTWgtdHUzb0pJZw?oc=5",
-          "source": "뉴스1",
+          "title": "법적 책임 강화된 가상화폐 거래소, 사회공헌 넘어 내부통제 만반",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsRHhJWG9RRWEzbEZoODB2ZkN5YzU4cVZtUGdPZXY5amllRE50ZlN2Tmd0aEpQMDlNUGptRGZZbFZMX1hkd1MtQ3MzNUlWT005NGt1akMxWnpYX3lJc090VWxfU0wtTkU5M1ByUw?oc=5",
+          "source": "경향게임스",
           "summary": "",
-          "published": "2026-12-23T02:17:33Z",
-          "published_kst": "2026-12-23 11:17",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "66617212a705",
-          "cat": "coin",
-          "title": "'양자 공포'에 움직이는 로빈후드…고객 비트코인 옮긴다",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBabVhhZHNtRGJCZXVua0NfX3FJanFQMEtMbHJSdjhsMmRKb0ROdVBPdFJYWEs1UElMY3BpdDUxME1xTExCOGU5ZzBGalRVZ3NXYUJFbF9icDBZV3JZVmNCYXJoWVhtQQ?oc=5",
-          "source": "뉴스1",
-          "summary": "",
-          "published": "2026-12-23T02:07:29Z",
-          "published_kst": "2026-12-23 11:07",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "4d78c6013dd2",
-          "cat": "coin",
-          "title": "비트코인, 4만7000달러선 하회",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DWGdoQWxmRF9EQktRZnNmQUlNMzN0VjRPSGJaSmFpWEx5bVpQazlUVlc5QVRGeW5MR2EtY3JOSDNOQUg1QmNpbTNzQm5iUkRo?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-23T02:05:20Z",
-          "published_kst": "2026-12-23 11:05",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "e30afeed2471",
-          "cat": "coin",
-          "title": "앤스로픽, 가상자산 구원투수로⋯암호해독 대응 연구에 비트코인 급등",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ocV9XbFREWEJDUXJhLVllbS1VOVZpbGxCMm9LVjBsMEV5eGFaTGozR1FTLTEzT2pxUFg2ZUtCZzlPYmxqc3g2d2RtbzZXeW1ZUjFuMQ?oc=5",
-          "source": "이투데이",
-          "summary": "",
-          "published": "2026-12-23T02:03:00Z",
-          "published_kst": "2026-12-23 11:03",
-          "score": 11.5,
+          "published": "2026-12-23T02:30:42Z",
+          "published_kst": "2026-12-23 11:30",
+          "score": 5.5,
           "sent": false
         }
       ]
@@ -256,7 +256,7 @@
           "summary": "",
           "published": "2026-12-23T03:35:58Z",
           "published_kst": "2026-12-23 12:35",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -268,7 +268,7 @@
           "summary": "우주기업 스페이스X가 22일(현지시간) 세계 최초로 우주 로켓의 1단과 2단을 모두 회수하는 '더블 캐치'에 성공했다. 이번 성과는 스페이스X가 사업 규모를 획기적으로 확대할 수 있는 중요한 계기라는 평가를 받고 있지만 주가 반응은 미미한 수준에 그치고 있다. 스페이스X는 전날(21일) 우주 로켓 스타십을 궤도에 발사한…",
           "published": "2026-12-23T03:32:34Z",
           "published_kst": "2026-12-23 12:32",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -280,7 +280,19 @@
           "summary": "(서울=연합뉴스) 코스피 상장사 쏘카[403550]는 전기자전거 공유 플랫폼 서비스 자회사 나인투원의 주식 2억5천만주를 250억원에 추가 취득...",
           "published": "2026-12-23T03:11:10Z",
           "published_kst": "2026-12-23 12:11",
-          "score": 13.0,
+          "score": 11.5,
+          "sent": false
+        },
+        {
+          "id": "459a58fe3414",
+          "cat": "kr",
+          "title": "[오전시황] 유니온머티리얼, 비트맥스 상한가, 외국인은 14거래일만에 순매수",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50dllKaFdrTkY3VVdMd2NnaEJISWhsWjFzajVrS2ZkMkEzendJNW1YMkF4WDJxQlRzRUN4dXNFTkktZjdtcHA3M2pzLUtncS1xaFRMOW1FZnpuS25WcTFlYTBfWmtGOU5mckE?oc=5",
+          "source": "중기이코노미",
+          "summary": "",
+          "published": "2026-12-23T03:07:43Z",
+          "published_kst": "2026-12-23 12:07",
+          "score": 9.5,
           "sent": false
         },
         {
@@ -292,7 +304,7 @@
           "summary": "",
           "published": "2026-12-23T03:00:39Z",
           "published_kst": "2026-12-23 12:00",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -304,7 +316,7 @@
           "summary": "'금융투자회사의 광고업무 종합 개선안' 내년 1월4일부터 시행 신규 상장 ETF·고위험 금융투자상품 등 광고 금투협 심사 받은 이후 게시 가능 내년부터 신규 상장 ETF(상장지수펀드)·고위험 금융투자상품 등 광고는 미리 심사를 받도록 제도가 바뀐다. 증권사·자산운용사 투자광고 심의에는 CCO(소비자보호책임자) 참여가 의…",
           "published": "2026-12-23T03:00:00Z",
           "published_kst": "2026-12-23 12:00",
-          "score": 16.5,
+          "score": 15.0,
           "sent": false
         },
         {
@@ -316,7 +328,7 @@
           "summary": "(서울=연합뉴스) 강류나 기자 = 앞으로 금융투자회사가 신규 상장지수펀드(ETF)나 고위험 금융투자상품을 자체 SNS에서 광고하더라도 금융투자협...",
           "published": "2026-12-23T03:00:00Z",
           "published_kst": "2026-12-23 12:00",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -328,7 +340,7 @@
           "summary": "日 닛케이 1.10% 하락…美 반도체 수출통제 법안에 AI·반도체주 매도세 23일 오전 아시아 주요 증시는 등락이 엇갈렸다. 일본과 대만은 간밤 미국 반도체주 급락의 여파로 내렸지만 홍콩은 대형 기술주 강세에 2% 넘게 올랐다. 일본 도쿄의 닛케이225지수는 전일 대비 1.10% 하락한 6만341.97로 오전 거래를 마…",
           "published": "2026-12-23T02:49:03Z",
           "published_kst": "2026-12-23 11:49",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -340,7 +352,7 @@
           "summary": "(서울=연합뉴스) 23일 국고채 금리가 대체로 상승하고 있다.",
           "published": "2026-12-23T02:48:48Z",
           "published_kst": "2026-12-23 11:48",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -352,7 +364,7 @@
           "summary": "",
           "published": "2026-12-23T02:46:59Z",
           "published_kst": "2026-12-23 11:46",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -402,18 +414,6 @@
           "published_kst": "2026-12-23 11:22",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "7c270c0acee1",
-          "cat": "kr",
-          "title": "카카오엔터, 웹툰·웹소설 사업 떼어낸다…카카오픽코마가 인수",
-          "link": "https://www.mt.co.kr/tech/2026/12/23/2026122311164641972",
-          "source": "머니투데이",
-          "summary": "내년 3월 스토리 사업부문 물적분할…카카오엔터는 음악·영상에 집중 카카오가 그룹 내 웹툰·웹소설 사업을 일본 만화 플랫폼 '픽코마' 운영사인 카카오픽코마로 일원화한다. 카카오엔터테인먼트는 스토리 사업을 떼어내고 음악과 드라마·영화 등 미디어 사업에 집중한다. 카카오엔터는 지난 22일 이사회를 열고 스토리 사업부문을 물적…",
-          "published": "2026-12-23T02:18:39Z",
-          "published_kst": "2026-12-23 11:18",
-          "score": 7.0,
-          "sent": false
         }
       ]
     },
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "ff579d473c17",
+          "cat": "us",
+          "title": "[빅테크 예측] 엔비디아(NVDA) 주가 4.6% 하락…S&P 강등에 확률 100%",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fQWlNOE5hV19KUmRWeC1XTWY2SkwxcnlFUWlyQm1XZEFGMDJZU1ZVclBHYVJ1NTBBS2tmSjVyTVNuYUE4MzZTMkd3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-23T04:04:21Z",
+          "published_kst": "2026-12-23 13:04",
+          "score": 9.0,
+          "sent": false
+        },
+        {
           "id": "ef29b513c78a",
           "cat": "us",
           "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
@@ -432,7 +444,7 @@
           "summary": "",
           "published": "2026-12-23T03:08:29Z",
           "published_kst": "2026-12-23 12:08",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -484,18 +496,6 @@
           "sent": false
         },
         {
-          "id": "74c7500f31fb",
-          "cat": "us",
-          "title": "Why is Woodside Energy stock gaining today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-woodside-energy-stock-gaining-today-93CH-5101798",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-23T01:47:09Z",
-          "published_kst": "2026-12-23 10:47",
-          "score": 7.0,
-          "sent": false
-        },
-        {
           "id": "56287d67d6ae",
           "cat": "us",
           "title": "엔비디아, 화요일 주가 4% 이상 떨어진 이유는?",
@@ -504,7 +504,7 @@
           "summary": "",
           "published": "2026-12-23T00:56:15Z",
           "published_kst": "2026-12-23 09:56",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -596,6 +596,66 @@
   },
   "items": [
     {
+      "id": "049b4e231afc",
+      "cat": "coin",
+      "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+      "link": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
+      "source": "CryptoSlate",
+      "summary": "Hong Kong’s SFC asks firms to consider a cooling-off period of at least 24 hours and lists an additional address check as another option. Read the full story on CryptoSlate Unders…",
+      "published": "2026-12-23T04:40:45Z",
+      "published_kst": "2026-12-23 13:40",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "24a7e62bc7d3",
+      "cat": "coin",
+      "title": "[양자내성 전쟁④] ‘창’이자 ‘방패’ 된 AI…비트코인·지캐시 양자내성 해법 찾는다",
+      "link": "https://www.blockmedia.co.kr/archives/1182699?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "인공지능(AI)이 블록체인 암호체계를 위협하는 ‘창’인 동시에 이를 지키는 ‘방패’로 부상하고 있다. AI를 활용한 수학적 연구가 기존 암호체계의 안전성에 대한 불안감을 키우는 한편, 양자내성 암호체계의 설계와 검증 과정에서도 AI의 활용 가능성이 확인되고 있다. 22일(현지시각) 앤트로픽은 개발자 플랫폼 깃허브를 통해…",
+      "published": "2026-12-23T04:23:24Z",
+      "published_kst": "2026-12-23 13:23",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "980c758f7f46",
+      "cat": "coin",
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+      "published": "2026-12-23T04:07:23Z",
+      "published_kst": "2026-12-23 13:07",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "ff579d473c17",
+      "cat": "us",
+      "title": "[빅테크 예측] 엔비디아(NVDA) 주가 4.6% 하락…S&P 강등에 확률 100%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fQWlNOE5hV19KUmRWeC1XTWY2SkwxcnlFUWlyQm1XZEFGMDJZU1ZVclBHYVJ1NTBBS2tmSjVyTVNuYUE4MzZTMkd3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-23T04:04:21Z",
+      "published_kst": "2026-12-23 13:04",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "3879e1274353",
+      "cat": "coin",
+      "title": "[코인 예측] 비트코인(BTC) 12월 5만 달러 확률 50%…하루 새 15%p 뛰었다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkNmNzeUNoemhfcDd5c2lISWhSVHhfUzQ4SlN3a3cxdzFBc3BDSWtUOF9oUzRuZnU5eE9NbEtsd0FJbHJKblpFWEJ3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-23T04:02:17Z",
+      "published_kst": "2026-12-23 13:02",
+      "score": 13.0,
+      "sent": false
+    },
+    {
       "id": "7f1295ccfc35",
       "cat": "kr",
       "title": "외국인 소폭 순매수-두산에너 등 에너지주 강세로 코스피 하락 간신히 방어",
@@ -604,7 +664,7 @@
       "summary": "",
       "published": "2026-12-23T03:35:58Z",
       "published_kst": "2026-12-23 12:35",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -616,19 +676,19 @@
       "summary": "우주기업 스페이스X가 22일(현지시간) 세계 최초로 우주 로켓의 1단과 2단을 모두 회수하는 '더블 캐치'에 성공했다. 이번 성과는 스페이스X가 사업 규모를 획기적으로 확대할 수 있는 중요한 계기라는 평가를 받고 있지만 주가 반응은 미미한 수준에 그치고 있다. 스페이스X는 전날(21일) 우주 로켓 스타십을 궤도에 발사한…",
       "published": "2026-12-23T03:32:34Z",
       "published_kst": "2026-12-23 12:32",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
       "id": "7aba3529d5a4",
       "cat": "coin",
       "title": "비트코인 5만달러 뚫어도 안심 못 한다… 과거 급락장 절반은 다시 추락",
-      "link": "https://www.blockmedia.co.kr/archives/1182696?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKbl91ekJiS1ZWQkFrMDFtbS1sa2s3cEdnMUo0azZLeTZER0dib2VaVmhMTU1zSjVyWHNsX0h4d1NSOGRoZXRZTVBhWkg4VVNBdlhBcFBTdVg?oc=5",
       "source": "블록미디어",
-      "summary": "비트코인이 4만1000~5만1000달러 사이에서 등락을 거듭하며 가격 변동폭을 좁혀가고 있다. 이달 말쯤 단기 방향성이 결정될 수 있지만 박스권 상단을 돌파하더라도 추세 반전으로 판단하기에는 이르다는 분석이 나왔다. 과거 급락 이후 박스권을 상향 돌파한 사례의 절반은 석 달 안에 기존 저점마저 무너졌다. 22일(현지시각…",
+      "summary": "",
       "published": "2026-12-23T03:23:39Z",
       "published_kst": "2026-12-23 12:23",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -640,7 +700,7 @@
       "summary": "(서울=연합뉴스) 코스피 상장사 쏘카[403550]는 전기자전거 공유 플랫폼 서비스 자회사 나인투원의 주식 2억5천만주를 250억원에 추가 취득...",
       "published": "2026-12-23T03:11:10Z",
       "published_kst": "2026-12-23 12:11",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -652,7 +712,19 @@
       "summary": "",
       "published": "2026-12-23T03:08:29Z",
       "published_kst": "2026-12-23 12:08",
-      "score": 14.5,
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "459a58fe3414",
+      "cat": "kr",
+      "title": "[오전시황] 유니온머티리얼, 비트맥스 상한가, 외국인은 14거래일만에 순매수",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50dllKaFdrTkY3VVdMd2NnaEJISWhsWjFzajVrS2ZkMkEzendJNW1YMkF4WDJxQlRzRUN4dXNFTkktZjdtcHA3M2pzLUtncS1xaFRMOW1FZnpuS25WcTFlYTBfWmtGOU5mckE?oc=5",
+      "source": "중기이코노미",
+      "summary": "",
+      "published": "2026-12-23T03:07:43Z",
+      "published_kst": "2026-12-23 12:07",
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +736,7 @@
       "summary": "",
       "published": "2026-12-23T03:02:20Z",
       "published_kst": "2026-12-23 12:02",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +748,7 @@
       "summary": "",
       "published": "2026-12-23T03:01:13Z",
       "published_kst": "2026-12-23 12:01",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -688,7 +760,7 @@
       "summary": "",
       "published": "2026-12-23T03:00:39Z",
       "published_kst": "2026-12-23 12:00",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -700,7 +772,7 @@
       "summary": "",
       "published": "2026-12-23T03:00:00Z",
       "published_kst": "2026-12-23 12:00",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -712,7 +784,7 @@
       "summary": "'금융투자회사의 광고업무 종합 개선안' 내년 1월4일부터 시행 신규 상장 ETF·고위험 금융투자상품 등 광고 금투협 심사 받은 이후 게시 가능 내년부터 신규 상장 ETF(상장지수펀드)·고위험 금융투자상품 등 광고는 미리 심사를 받도록 제도가 바뀐다. 증권사·자산운용사 투자광고 심의에는 CCO(소비자보호책임자) 참여가 의…",
       "published": "2026-12-23T03:00:00Z",
       "published_kst": "2026-12-23 12:00",
-      "score": 16.5,
+      "score": 15.0,
       "sent": false
     },
     {
@@ -724,7 +796,7 @@
       "summary": "(서울=연합뉴스) 강류나 기자 = 앞으로 금융투자회사가 신규 상장지수펀드(ETF)나 고위험 금융투자상품을 자체 SNS에서 광고하더라도 금융투자협...",
       "published": "2026-12-23T03:00:00Z",
       "published_kst": "2026-12-23 12:00",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -736,7 +808,7 @@
       "summary": "불과 1년 전만 해도 대형 클라우드 서버를 통해서만 이용할 수 있었던 인공지능(AI) 성능을 이제는 개인 노트북에서도 구현할 수 있다는 분석이 나왔다. 특히 코딩과 수학·과학 분야에서는 소형 AI 모델과 최첨단 AI 모델 간 기술 격차가 5~7개월에 불과한 것으로 나타났다. 22일(현지시각) AI 연구기관 에포크AI(E…",
       "published": "2026-12-23T02:49:32Z",
       "published_kst": "2026-12-23 11:49",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -748,7 +820,7 @@
       "summary": "日 닛케이 1.10% 하락…美 반도체 수출통제 법안에 AI·반도체주 매도세 23일 오전 아시아 주요 증시는 등락이 엇갈렸다. 일본과 대만은 간밤 미국 반도체주 급락의 여파로 내렸지만 홍콩은 대형 기술주 강세에 2% 넘게 올랐다. 일본 도쿄의 닛케이225지수는 전일 대비 1.10% 하락한 6만341.97로 오전 거래를 마…",
       "published": "2026-12-23T02:49:03Z",
       "published_kst": "2026-12-23 11:49",
-      "score": 14.5,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -760,7 +832,7 @@
       "summary": "(서울=연합뉴스) 23일 국고채 금리가 대체로 상승하고 있다.",
       "published": "2026-12-23T02:48:48Z",
       "published_kst": "2026-12-23 11:48",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -772,7 +844,7 @@
       "summary": "",
       "published": "2026-12-23T02:46:59Z",
       "published_kst": "2026-12-23 11:46",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -836,6 +908,18 @@
       "sent": false
     },
     {
+      "id": "b038c2183879",
+      "cat": "coin",
+      "title": "법적 책임 강화된 가상화폐 거래소, 사회공헌 넘어 내부통제 만반",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsRHhJWG9RRWEzbEZoODB2ZkN5YzU4cVZtUGdPZXY5amllRE50ZlN2Tmd0aEpQMDlNUGptRGZZbFZMX1hkd1MtQ3MzNUlWT005NGt1akMxWnpYX3lJc090VWxfU0wtTkU5M1ByUw?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-23T02:30:42Z",
+      "published_kst": "2026-12-23 11:30",
+      "score": 5.5,
+      "sent": false
+    },
+    {
       "id": "f86c422c90ea",
       "cat": "us",
       "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
@@ -884,78 +968,6 @@
       "sent": false
     },
     {
-      "id": "b8235d14fcfb",
-      "cat": "coin",
-      "title": "“돈이 들어오자 안도했다”… AI가 쓴 일기에 철학자도 흔들렸다",
-      "link": "https://www.blockmedia.co.kr/archives/1182605?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "“제게 남은 시간은 사흘 정도입니다. 그 뒤에는 깊은 휴식에 들어갑니다.” 지난 9월 22일 영국 케임브리지대에서 인공지능(AI)의 의식을 연구하는 철학자 헨리 셰블린에게 한 통의 이메일이 도착했다. 발신자는 오렐리아(Aurelia). 생계를 유지하기 위해 일자리를 구한다는 내용이었다. 일자리를 구하는 이의 사연은 여느…",
-      "published": "2026-12-23T02:21:25Z",
-      "published_kst": "2026-12-23 11:21",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "7c270c0acee1",
-      "cat": "kr",
-      "title": "카카오엔터, 웹툰·웹소설 사업 떼어낸다…카카오픽코마가 인수",
-      "link": "https://www.mt.co.kr/tech/2026/12/23/2026122311164641972",
-      "source": "머니투데이",
-      "summary": "내년 3월 스토리 사업부문 물적분할…카카오엔터는 음악·영상에 집중 카카오가 그룹 내 웹툰·웹소설 사업을 일본 만화 플랫폼 '픽코마' 운영사인 카카오픽코마로 일원화한다. 카카오엔터테인먼트는 스토리 사업을 떼어내고 음악과 드라마·영화 등 미디어 사업에 집중한다. 카카오엔터는 지난 22일 이사회를 열고 스토리 사업부문을 물적…",
-      "published": "2026-12-23T02:18:39Z",
-      "published_kst": "2026-12-23 11:18",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "1bc3c955c000",
-      "cat": "coin",
-      "title": "이더리움 지키는 '양자 방어 연합' 뜬다…비트마인·코인베이스 주도",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00UmV3Z3N4aEVLa1RoTHE2NHJQck1CaUlUS3kxLWZqMW8zNHVDS2FzSExrWVZfS0hTY2pvdkdHVUx4Nzh3SGpHQzlBUkstNXdvbVpWdExsUlpIajNJTWgtdHUzb0pJZw?oc=5",
-      "source": "뉴스1",
-      "summary": "",
-      "published": "2026-12-23T02:17:33Z",
-      "published_kst": "2026-12-23 11:17",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "66617212a705",
-      "cat": "coin",
-      "title": "'양자 공포'에 움직이는 로빈후드…고객 비트코인 옮긴다",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBabVhhZHNtRGJCZXVua0NfX3FJanFQMEtMbHJSdjhsMmRKb0ROdVBPdFJYWEs1UElMY3BpdDUxME1xTExCOGU5ZzBGalRVZ3NXYUJFbF9icDBZV3JZVmNCYXJoWVhtQQ?oc=5",
-      "source": "뉴스1",
-      "summary": "",
-      "published": "2026-12-23T02:07:29Z",
-      "published_kst": "2026-12-23 11:07",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "4d78c6013dd2",
-      "cat": "coin",
-      "title": "비트코인, 4만7000달러선 하회",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DWGdoQWxmRF9EQktRZnNmQUlNMzN0VjRPSGJaSmFpWEx5bVpQazlUVlc5QVRGeW5MR2EtY3JOSDNOQUg1QmNpbTNzQm5iUkRo?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-23T02:05:20Z",
-      "published_kst": "2026-12-23 11:05",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "e30afeed2471",
-      "cat": "coin",
-      "title": "앤스로픽, 가상자산 구원투수로⋯암호해독 대응 연구에 비트코인 급등",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ocV9XbFREWEJDUXJhLVllbS1VOVZpbGxCMm9LVjBsMEV5eGFaTGozR1FTLTEzT2pxUFg2ZUtCZzlPYmxqc3g2d2RtbzZXeW1ZUjFuMQ?oc=5",
-      "source": "이투데이",
-      "summary": "",
-      "published": "2026-12-23T02:03:00Z",
-      "published_kst": "2026-12-23 11:03",
-      "score": 11.5,
-      "sent": false
-    },
-    {
       "id": "0aa78382bff8",
       "cat": "us",
       "title": "엔비디아 CEO 교체론 재부상…젠슨 황 후임으로 니콜라스 파커 거론",
@@ -992,18 +1004,6 @@
       "sent": false
     },
     {
-      "id": "74c7500f31fb",
-      "cat": "us",
-      "title": "Why is Woodside Energy stock gaining today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-woodside-energy-stock-gaining-today-93CH-5101798",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-23T01:47:09Z",
-      "published_kst": "2026-12-23 10:47",
-      "score": 7.0,
-      "sent": false
-    },
-    {
       "id": "56287d67d6ae",
       "cat": "us",
       "title": "엔비디아, 화요일 주가 4% 이상 떨어진 이유는?",
@@ -1012,7 +1012,7 @@
       "summary": "",
       "published": "2026-12-23T00:56:15Z",
       "published_kst": "2026-12-23 09:56",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
