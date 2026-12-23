@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-23T11:36:05Z",
-  "generated_at_kst": "2026-12-23 20:36",
+  "generated_at": "2026-12-23T12:45:09Z",
+  "generated_at_kst": "2026-12-23 21:45",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 47119.0,
-        "krw": 63084872,
-        "change_24h": 3.61
+        "usd": 47324.0,
+        "krw": 63371572,
+        "change_24h": 4.46
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1515.21,
-        "krw": 2028618,
-        "change_24h": 2.72
+        "usd": 1522.86,
+        "krw": 2039243,
+        "change_24h": 3.88
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.94,
-        "krw": 78924,
-        "change_24h": 2.25
+        "usd": 59.29,
+        "krw": 79398,
+        "change_24h": 3.43
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.77,
-        "krw": 1024,
-        "change_24h": 2.45
+        "krw": 1029,
+        "change_24h": 3.44
       }
     ],
     "fx": {
-      "usd_krw": 1338.77,
-      "change_pct": 0.16
+      "usd_krw": 1338.48,
+      "change_pct": 0.14
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -1.08
       }
     ],
-    "updated_at": "2026-12-23T11:36:32Z"
+    "updated_at": "2026-12-23T12:45:36Z"
   },
   "categories": {
     "coin": {
@@ -72,15 +72,123 @@
       "count": 14,
       "items": [
         {
+          "id": "975098e9bf92",
+          "cat": "coin",
+          "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+          "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+          "source": "Decrypt",
+          "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+          "published": "2026-12-23T12:40:51Z",
+          "published_kst": "2026-12-23 21:40",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "f241bc4ca7f6",
+          "cat": "coin",
+          "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+          "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+          "published": "2026-12-23T12:30:44Z",
+          "published_kst": "2026-12-23 21:30",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "8a051ebdfcc3",
+          "cat": "coin",
+          "title": "이더리움재단, AI 개발 역량 평가하는 '이더벤치' 공개",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90OFk1MnlhWHdhb3N4LXB3VUxGVjMyY043Skx6Y1VvMWszdEJ4VndCUFZrbkFpWUtJVnVjWGhJMDNYRGF5ZU1hZWtPc19lSmZH?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-23T12:30:13Z",
+          "published_kst": "2026-12-23 21:30",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "cbd910278038",
+          "cat": "coin",
+          "title": "비트코인 3만 달러·이더리움 850달러…분석가가 제시한 마지막 조정 시나리오",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmSnN2NGdzNVJrd1lhbXVmbnJhclowSnB1OWotMjRkZlBfM3Q1Y3NOWVc2cVZzU3BSWXVVVE9oYnNJWUZoZWFrUjVn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-23T12:18:00Z",
+          "published_kst": "2026-12-23 21:18",
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "10dccc42d71b",
+          "cat": "coin",
+          "title": "Bitcoin short squeeze faded as spot sellers took the lead",
+          "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
+          "source": "CryptoSlate",
+          "summary": "Bitcoin traded below Tuesday’s close as aggressive sellers led across tracked spot exchanges ahead of U.S. inflation and GDP data. Read the full story on CryptoSlate Understand th…",
+          "published": "2026-12-23T12:14:53Z",
+          "published_kst": "2026-12-23 21:14",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "c8b6dbdbd041",
+          "cat": "coin",
+          "title": "헤지펀드, 비트코인 선물 숏 3주 새 64% 확대…ETF 유출과 겹쳤다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVb0pRb3l3Vjg3dFhBTWg1dXpGYTk1TjJWNTRQVURwRDZlOEtDYzY4aktiZDJ6QkF3bHoxdjN2UTF5RU52ZjN4STBXQjZXT1ZGZmozRmpRUTFiQlNra1d4ZGlTbExNcm8?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-23T12:13:33Z",
+          "published_kst": "2026-12-23 21:13",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "b40f661b4584",
+          "cat": "coin",
+          "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+          "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+          "published": "2026-12-23T11:46:08Z",
+          "published_kst": "2026-12-23 20:46",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "8c7cd0ecd19b",
+          "cat": "coin",
+          "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+          "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+          "source": "Decrypt",
+          "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
+          "published": "2026-12-23T11:38:12Z",
+          "published_kst": "2026-12-23 20:38",
+          "score": 5.0,
+          "sent": false
+        },
+        {
           "id": "ff3b747a5b4f",
           "cat": "coin",
           "title": "“8번 중 7번 내렸다”… 비트코인 ETF 유출 속 헤지펀드 ‘숏 베팅’ 급증",
-          "link": "https://www.blockmedia.co.kr/archives/1182768?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55WGZ6eUtzVGdCUHVzUlVDdlJWb1BILXZpek9WUUtrcUxsVWJJMjloblR4cEd0MTZfUGFWOVV5V2JkaFd6VTB5cENoaE52ZzZSX1hOUFVDcVM?oc=5",
           "source": "블록미디어",
-          "summary": "미국 비트코인(BTC) 현물 상장지수펀드(ETF)에서 자금 이탈이 계속되는 가운데 헤지펀드 등 레버리지 펀드가 선물 매도(숏) 포지션을 대폭 늘린 것으로 나타났다. 과거 2년간 이 같은 흐름이 나타난 8차례 중 7차례는 이후 일주일간 비트코인 가격이 하락해 시장의 경계감이 커지고 있다. 다만 자산운용사들은 오히려 선물…",
+          "summary": "",
           "published": "2026-12-23T11:33:27Z",
           "published_kst": "2026-12-23 20:33",
-          "score": 14.5,
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "45d4ffdeca63",
+          "cat": "coin",
+          "title": "비트코인 5만달러 재도전하나…크리스마스 옵션 만기가 관건",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZE1wU3Z1YS1CX09VeE1aelU2d1Vnd0xUdkkxUkhTSTM0M0hwZXlUb01GeER5OGk4NkMyQ3RITVItMkVaMlFfb282ZWZ5SGNuM1dXQVJtcGdUVTJUUzc1Y2lrNG9hMTZfNUJPNWlQNnhrX3c?oc=5",
+          "source": "디지털투데이",
+          "summary": "",
+          "published": "2026-12-23T11:32:00Z",
+          "published_kst": "2026-12-23 20:32",
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +200,7 @@
           "summary": "",
           "published": "2026-12-23T11:30:51Z",
           "published_kst": "2026-12-23 20:30",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +212,7 @@
           "summary": "Variational Research projects more than $200 million in USDC deposits and liquidity, with new Omni accounts expected to settle on Arc first. Read the full story on CryptoSlate Und…",
           "published": "2026-12-23T11:30:42Z",
           "published_kst": "2026-12-23 20:30",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -116,7 +224,7 @@
           "summary": "",
           "published": "2026-12-23T11:11:00Z",
           "published_kst": "2026-12-23 20:11",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,115 +236,7 @@
           "summary": "",
           "published": "2026-12-23T11:10:00Z",
           "published_kst": "2026-12-23 20:10",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "6f33d0a66474",
-          "cat": "coin",
-          "title": "비트코인부터 지캐시·스트래티지까지…앤트로픽발 안도 랠리 확산",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sNDZQWFNVQlNrRmltQXVMWnRpZGh5T1pwLWhwM1Q0MkhkWE44dlUyMG5GSUJiRWp6SldKTWxtbEhnay01Zy1QbFBB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-23T11:06:00Z",
-          "published_kst": "2026-12-23 20:06",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "ef0acd77b288",
-          "cat": "coin",
-          "title": "비트코인 흔드는 양자컴퓨팅 공포…이더리움에는 기회 되나",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkMTF5SjFnR3dENHNnQmlOcS15OENYaDFHR0JHbU1jU0QtblhkNDNPOS1EblJmSnZ1THBQZjktYU1WUWVxSnY4WmNB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-23T11:04:00Z",
-          "published_kst": "2026-12-23 20:04",
-          "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "d04bd7accd8c",
-          "cat": "coin",
-          "title": "공포·탐욕지수 50, 알트코인 시즌 지수 56…업비트·빗썸 관련주도 '눈길'",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaSEhLMW9xV0ZkRWZ5dm5Ba2hmZUN2OWttSzl0eWxsMjRTSk9IZ05Fc3kwcVFVRk1YNE03UGstNEd4WmpibnpfN2NFSE44SERzSnJ2WW9ncGRWeWQzRTlmbmJmT19GZ2hVaGN5N3Rxc1NqYmfSAXdBVV95cUxNWUlUVUpTUHFQOHBLV0l5S3c5cE42UElrRHBnUGR2SVhXWmxvZFVsUnR5eFItS0diaEZQYk01TjBZYW43REJOQ2RQRXVOV0VxQVNMV05BRklGYldtTC1rYzJDTHFTM3YzN0FFbGpSZ2s5OEJkYjJkZw?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-23T11:01:30Z",
-          "published_kst": "2026-12-23 20:01",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "a2a027fa7109",
-          "cat": "coin",
-          "title": "How to survive a merry little crypto interrogation this Christmas",
-          "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
-          "published": "2026-12-23T11:00:00Z",
-          "published_kst": "2026-12-23 20:00",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "607f96fff0bc",
-          "cat": "coin",
-          "title": "비트코인 5만 달러 돌파 또 실패…앤트로픽발 반등은 끝났나",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5tQXd1VHViZkxKWWVmTHpoYWN2NTBWRjh1cGZDM2Z3N0w1QUZ3akZzeUtuNENVLTdHME9PaHpWd0FDanFUOV95bThn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-23T10:57:00Z",
-          "published_kst": "2026-12-23 19:57",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "494c5b79f81c",
-          "cat": "coin",
-          "title": "거래대금 몰린 비트코인·리플…티사이언티픽·위지트 노려라",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KRlYyVzVkTWFMSG9PRmppUFZjQVFvTEJ1Y2dVc2J1Wk5DWVp4Z09hRElBdThnSmpXRjV4b05oYWZlZEZlUDJvcVRqZnhSLVFOZmxCMGhNWkxSSURhanpPMHNYYUJ5VHpwSjdZTFhuWnFUMVXSAXdBVV95cUxPWklzWTVtTDZVdGRYTWVNS2hEYkwyVDRubFdJbXctRWVac1JCSWw1VmI3dlBkQW93am9RLUt0cWJPcE1EZUpUSU05NFFBUzJ0djJrOHQ5VE5JaVdTWHc1RlJsZFVlUGEzREhtMWV4T0hOU21sTzdiVQ?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-23T10:55:07Z",
-          "published_kst": "2026-12-23 19:55",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "1e3937302def",
-          "cat": "coin",
-          "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-          "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-          "published": "2026-12-23T10:44:56Z",
-          "published_kst": "2026-12-23 19:44",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "417e60190149",
-          "cat": "coin",
-          "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-          "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-          "source": "Decrypt",
-          "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-          "published": "2026-12-23T10:43:50Z",
-          "published_kst": "2026-12-23 19:43",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "6dbceacff8aa",
-          "cat": "coin",
-          "title": "비트코인, 4년 만에 가장 싼 구간 진입… 바닥 확신한 개미들 ‘빚투’가 변수",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hZjFyRmQ3eGNMcldRaWNLbFczTDlIUDh3aHR4MzQ2YjF5OHAwWk9CY1ZQZWFkVUdNMWJrUTk0OVVnVjlhVnNFa3ZxUXI0NFc0ejVhekZvODc?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-23T10:35:30Z",
-          "published_kst": "2026-12-23 19:35",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         }
       ]
@@ -248,6 +248,54 @@
       "count": 14,
       "items": [
         {
+          "id": "faaa9f5209d8",
+          "cat": "kr",
+          "title": "주성엔지니어링, 임직원 500명에 특별 주식 보상… 50만주 부여",
+          "link": "https://www.mk.co.kr/news/business/12241580",
+          "source": "매일경제",
+          "summary": "23일 임시이사회서 결의 발행주식총수 약 1.1% 규모주성엔지니어링이 전 임직원을 대상으로 약 50만주 규모의 특별 주식 보상을 추진한다. 향후 5년간 경영목표 달성과 개인별 성과..",
+          "published": "2026-12-23T18:43:47Z",
+          "published_kst": "2026-12-24 03:43",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "bb0d74887e02",
+          "cat": "kr",
+          "title": "올해 온누리상품권 판매액 6.1조원…역대 최대실적",
+          "link": "https://www.mk.co.kr/news/business/12241564",
+          "source": "매일경제",
+          "summary": "내년 디지털 온누리 최대 15% 혜택23일 중소벤처기업부(중기부)는 지난 14일 기준 올해 온누리상품권 판매액이 6조1000억원으로 역대 최대 실적을 기록했다고 밝혔다. 온누리상품..",
+          "published": "2026-12-23T18:25:33Z",
+          "published_kst": "2026-12-24 03:25",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "dd0949baaa8b",
+          "cat": "kr",
+          "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
+          "link": "https://www.mk.co.kr/news/stock/12241538",
+          "source": "매일경제",
+          "summary": "인공지능(AI) 기술이 사이버 보안 시장의 판도를 바꾸기 시작하면서 관련 기업 주가도 가파른 상승세를 나타내고 있다. 생성형 AI와 AI 에이전트 확산으로 사이버 공격이 자동화되자..",
+          "published": "2026-12-23T17:55:59Z",
+          "published_kst": "2026-12-24 02:55",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "14fa2ee73791",
+          "cat": "kr",
+          "title": "코스피, 0.97% 오른 5천223.44 마감…기관·외국인 쌍끌이에 5천200 사수",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wYmFNZ1Y0MTBpSW50Sm5hRDlFNGpvVk1UbERyd3Brd3dLaWdjZFVvb2FyYS0xY3JmYlV3b1lnamptaW1sbFZ2WlpUNkw4TkdTZ05aMUZWQ2VTS1YxNlB3czVQV3QtT1o1?oc=5",
+          "source": "공감신문",
+          "summary": "",
+          "published": "2026-12-23T12:38:23Z",
+          "published_kst": "2026-12-23 21:38",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "c54cb45d48a9",
           "cat": "kr",
           "title": "이엠앤아이, 30억원 제3자배정 유상증자",
@@ -256,7 +304,7 @@
           "summary": "(서울=연합뉴스) 코스닥 상장사 이엠앤아이[083470]는 운영자금 등 약 30억원을 조달하고자 제3자배정 유상증자를 결정했다고 23일 공시했다...",
           "published": "2026-12-23T10:46:29Z",
           "published_kst": "2026-12-23 19:46",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -272,6 +320,18 @@
           "sent": false
         },
         {
+          "id": "0361ac22f988",
+          "cat": "kr",
+          "title": "외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS2hRT2FWaEhaTk9qM1hhUHhfeWRoUkVIdEhxWUw2UnY2WHpYaEp5b3NVZUQ4SUg4Z0V4aDR2WExPczlFczg1QXc4S3B5cTQwd09PRXFLTVF4dw?oc=5",
+          "source": "네이버페이 머니스토리",
+          "summary": "",
+          "published": "2026-12-23T09:53:17Z",
+          "published_kst": "2026-12-23 18:53",
+          "score": 9.5,
+          "sent": false
+        },
+        {
           "id": "5fd6188051ca",
           "cat": "kr",
           "title": "코스피 오전 장중 2%대 강세…외국인 13거래일 만에 ‘사자’ 전환",
@@ -280,7 +340,7 @@
           "summary": "",
           "published": "2026-12-23T09:43:14Z",
           "published_kst": "2026-12-23 18:43",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -292,7 +352,7 @@
           "summary": "▶ 진행 - 김민 앵커 ▶ 출연 - 제시카 MTNW 어드바이저 ▶▶▶ 제시카의 라스트 콜 애프터 마켓 특징주 ① >>> LS에코에너지 - 미중 반도체 갈등에 희토류주 급등… '상한가' - 60일선 지지 시 진입 가능… 45000원 손절 대응 애프터 마켓 특징주 ② >>> 두산에너빌리티 - 美 가스발전·원전 프로젝트 기대…",
           "published": "2026-12-23T09:41:30Z",
           "published_kst": "2026-12-23 18:41",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -304,7 +364,7 @@
           "summary": "",
           "published": "2026-12-23T09:35:06Z",
           "published_kst": "2026-12-23 18:35",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -316,7 +376,7 @@
           "summary": "",
           "published": "2026-12-23T08:57:26Z",
           "published_kst": "2026-12-23 17:57",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -328,19 +388,7 @@
           "summary": "",
           "published": "2026-12-23T08:55:00Z",
           "published_kst": "2026-12-23 17:55",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "5925c125ae9a",
-          "cat": "kr",
-          "title": "미래대응기금 운용 개시…기관 매수에 코스피 0.97% 상승",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rMEthd3F3SGcyMG9HRU9Hc3ZxSXQwcUVabmFuNlJYb3pSZHVsaWpXNlgzOVdheW9oWmZJMjdHUDMzdDdkUTM3RG4zcURyT3pZTHlLSnJxMHg0emxfSHdtdXRwRGd1V2I2VEd6cU54clkwRXdma1hn?oc=5",
-          "source": "AMEET MEDIA",
-          "summary": "",
-          "published": "2026-12-23T08:54:10Z",
-          "published_kst": "2026-12-23 17:54",
-          "score": 9.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -352,7 +400,7 @@
           "summary": "",
           "published": "2026-12-23T08:53:00Z",
           "published_kst": "2026-12-23 17:53",
-          "score": 11.5,
+          "score": 10.0,
           "sent": false
         },
         {
@@ -364,55 +412,7 @@
           "summary": "",
           "published": "2026-12-23T08:44:11Z",
           "published_kst": "2026-12-23 17:44",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "d0f74e8fd594",
-          "cat": "kr",
-          "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5",
-          "source": "전자신문",
-          "summary": "",
-          "published": "2026-12-23T08:42:10Z",
-          "published_kst": "2026-12-23 17:42",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "302404555dd4",
-          "cat": "kr",
-          "title": "씨메스로보틱스, 50억원 제3자배정 유상증자",
-          "link": "https://www.yna.co.kr/view/AKR20261223158200008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스닥 상장사 씨메스로보틱스[475400]는 운영자금 등 약 50억원을 조달하고자 제3자배정 유상증자를 결정했다고 23일 공시...",
-          "published": "2026-12-23T08:29:13Z",
-          "published_kst": "2026-12-23 17:29",
           "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "c71f25d656e0",
-          "cat": "kr",
-          "title": "미래대응기금 운용 개시…코스피 반등·코스닥 하락",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yVm5BN2sxR1RHbTdoczN0bFYyQ214My1oc2xoekswNlBRTURtaWlGWkZmUTNLRzFMMlNnVnlLUUlBUjFUYl9HRUlkVzBXWGgwVDZvek5jcy1uekFYVzhILVZ2RWQ2TVdsd1BV?oc=5",
-          "source": "애드뉴스인천",
-          "summary": "",
-          "published": "2026-12-23T08:14:00Z",
-          "published_kst": "2026-12-23 17:14",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "63e9d257d649",
-          "cat": "kr",
-          "title": "증시 반등·외인 매도에도 국고채 혼조세…3년물 8개월만 최저(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261223146651008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 고은지 기자 = 증시 반등과 외국인 매도에도 미래대응기금에 대한 수급 기대감 등이 섞이며 국고채 금리가 23일 혼조세를 나타냈...",
-          "published": "2026-12-23T08:11:59Z",
-          "published_kst": "2026-12-23 17:11",
-          "score": 12.0,
           "sent": false
         }
       ]
@@ -424,28 +424,28 @@
       "count": 14,
       "items": [
         {
-          "id": "bacbb50c63c5",
+          "id": "9482870b6ff3",
           "cat": "us",
-          "title": "Why is TomTom stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-23T11:16:37Z",
-          "published_kst": "2026-12-23 20:16",
+          "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
+          "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "The health insurer’s stock has soared 65% so far this year. Will 2027 be another banner year?",
+          "published": "2026-12-23T12:36:00Z",
+          "published_kst": "2026-12-23 21:36",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "13001ac9720a",
+          "id": "60761ac4819a",
           "cat": "us",
-          "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-          "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+          "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+          "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the…",
-          "published": "2026-12-23T11:16:00Z",
-          "published_kst": "2026-12-23 20:16",
-          "score": 16.5,
-          "sent": false
+          "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
+          "published": "2026-12-23T12:31:00Z",
+          "published_kst": "2026-12-23 21:31",
+          "score": 12.5,
+          "sent": true
         },
         {
           "id": "ddcc262267f9",
@@ -454,9 +454,69 @@
           "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
           "source": "The Guardian Business",
           "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100…",
-          "published": "2026-12-23T11:15:04Z",
-          "published_kst": "2026-12-23 20:15",
+          "published": "2026-12-23T12:27:36Z",
+          "published_kst": "2026-12-23 21:27",
           "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "9cfeafcd567f",
+          "cat": "us",
+          "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+          "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered c…",
+          "published": "2026-12-23T12:20:00Z",
+          "published_kst": "2026-12-23 21:20",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "fade377cbf8e",
+          "cat": "us",
+          "title": "Why is Xerox stock surging today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-xerox-stock-surging-today-93CH-5102238",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T12:10:39Z",
+          "published_kst": "2026-12-23 21:10",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "18352b885ceb",
+          "cat": "us",
+          "title": "AI chip stocks shed up to half their value since October, study shows",
+          "link": "https://www.investing.com/news/stock-market-news/ai-chip-stocks-shed-up-to-half-their-value-since-october-study-shows-5102229",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T12:05:26Z",
+          "published_kst": "2026-12-23 21:05",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "b3a88c103cda",
+          "cat": "us",
+          "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+          "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
+          "published": "2026-12-23T12:05:00Z",
+          "published_kst": "2026-12-23 21:05",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "a6d1b268de6d",
+          "cat": "us",
+          "title": "U.S. stock futures stabilize with key inflation report ahead",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T12:03:40Z",
+          "published_kst": "2026-12-23 21:03",
+          "score": 10.5,
           "sent": false
         },
         {
@@ -466,9 +526,33 @@
           "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
           "source": "CNBC Top News",
           "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-          "published": "2026-12-23T11:08:41Z",
-          "published_kst": "2026-12-23 20:08",
+          "published": "2026-12-23T11:40:56Z",
+          "published_kst": "2026-12-23 20:40",
+          "score": 9.5,
+          "sent": false
+        },
+        {
+          "id": "ad5275d3fb0d",
+          "cat": "us",
+          "title": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
+          "link": "https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T11:37:50Z",
+          "published_kst": "2026-12-23 20:37",
           "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "d56169ef36c7",
+          "cat": "us",
+          "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+          "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the t…",
+          "published": "2026-12-23T11:16:00Z",
+          "published_kst": "2026-12-23 20:16",
+          "score": 15.0,
           "sent": false
         },
         {
@@ -480,19 +564,19 @@
           "summary": "",
           "published": "2026-12-23T10:59:17Z",
           "published_kst": "2026-12-23 19:59",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
-          "id": "9a9bd219e509",
+          "id": "7353a090118e",
           "cat": "us",
-          "title": "Raymond James sees improving European airline pricing, favours this stock",
-          "link": "https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
-          "source": "Investing.com",
+          "title": "엔비디아 주가 S&P AA- 강등, NVDA 영향은",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjcyYW42WGdCakU0bXI5N016RDZWZ2pndlh2VWJLd2xFcUw5a1Y3ZV9DeGRmYU9LenJYRjRFbS0ydWdKSF81TlFDNmxMX0VGMzR1alpuZXQ5cjJhZmRIekt4SWRTMG5XR3daT3JnTWNFOUROWWVfNUZvdVc3T0lpbw?oc=5",
+          "source": "FinanceFeeds",
           "summary": "",
-          "published": "2026-12-23T10:56:11Z",
-          "published_kst": "2026-12-23 19:56",
-          "score": 8.5,
+          "published": "2026-12-23T10:30:49Z",
+          "published_kst": "2026-12-23 19:30",
+          "score": 7.5,
           "sent": false
         },
         {
@@ -506,105 +590,297 @@
           "published_kst": "2026-12-23 19:06",
           "score": 11.5,
           "sent": false
-        },
-        {
-          "id": "ffa721997856",
-          "cat": "us",
-          "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-          "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-          "source": "CNBC Top News",
-          "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-          "published": "2026-12-23T08:46:15Z",
-          "published_kst": "2026-12-23 17:46",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "c14a5fdd4959",
-          "cat": "us",
-          "title": "엔비디아 주가 오늘 왜 하락했나? 칩 수출 법안·S&P 신용등급 강등",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85X1I5TTdyXzFWMHdyTjlNdXAtTWdwMEFNUU5PRjdFdFp5a1d0d3h0dU1ucVlleEtpSmptVEY2TmFZeDRiLU1UU3AxS1ZqdkVfOU9aanZyb2FaY2xQVmZLUnd6QUh2MkU5SDR0NWNmaG1qZw?oc=5",
-          "source": "FinanceFeeds",
-          "summary": "",
-          "published": "2026-12-23T07:55:51Z",
-          "published_kst": "2026-12-23 16:55",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "ff579d473c17",
-          "cat": "us",
-          "title": "[빅테크 예측] 엔비디아(NVDA) 주가 4.6% 하락…S&P 강등에 확률 100%",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fQWlNOE5hV19KUmRWeC1XTWY2SkwxcnlFUWlyQm1XZEFGMDJZU1ZVclBHYVJ1NTBBS2tmSjVyTVNuYUE4MzZTMkd3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-23T04:04:21Z",
-          "published_kst": "2026-12-23 13:04",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "f3afc21c38c4",
-          "cat": "us",
-          "title": "[분석] 젠슨 황 떠나면 엔비디아 주가 오른다? 2027년 파격 예언",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94MlFkazJlWExXSV8yWVhPUTRBOElGbHNDUHdtRUFES2pwV21kSHdzVEt1QjNZemllOUdyUm50dkk5UUpGRTdUVHozcGlzOWVPWXZoX2xSVVd3Qms1aF90bEc5cnE5b1ZCTXc?oc=5",
-          "source": "초이스스탁US",
-          "summary": "",
-          "published": "2026-12-23T02:00:00Z",
-          "published_kst": "2026-12-23 11:00",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "b66e70300e6a",
-          "cat": "us",
-          "title": "엔비디아 주가가 나스닥 지수를 25,000선 아래로 끌어내렸다.",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDIybWZzZTV6SDJZUkE1bEVhOW9RUkRsNnViNzNJcWtQV0NFNFN2VVA2NzhVUjdIc0NXdEM4eHM0VTZ1MmNJb2tQLW1YeEhaczFMQldhTjM4a3ZNU0hxcjNLUHBmSUxxcnFTUGtZRlVVbU5sdFN5YmtBcVhETHNXSUZRU2J6dw?oc=5",
-          "source": "Vietnam.vn",
-          "summary": "",
-          "published": "2026-12-23T01:56:50Z",
-          "published_kst": "2026-12-23 10:56",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "56287d67d6ae",
-          "cat": "us",
-          "title": "엔비디아, 화요일 주가 4% 이상 떨어진 이유는?",
-          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZjN1WFJNNW9kZVlhczk2Q0d2TUVVczVhWHVsNGhoZURtZjVlSFdzMEVQZ1FiM0lIbHE0S29EMC1UNHlSeHFrR3RvUGlZVzRwNEdEc0JWVGMxUk9UaVIwRkNqTHdLZllORUZSTEZVRlJIcnQxeVFyMV9GbGc0dkJsdlRaY0tUUVg3WWg2NFltdkdfYzQybVN1Tm9aLW1ibDlHQURlamxMZnFRTGNSUHdQZnBKdEY1QTh6MklPcHRlcWZtUXpreFlLNkZrczdPV1d2NVhLSkk5OFMtOF82MHFvbWdtcE92eFAwb1BOMG1SdVBGN1plc0hReEJuSmI5ckdoVWJhUXI2cXEyc0llcW1nZHYzRlVhMHplX0FUX0NOMi1hbW1wNVdpcDBR?oc=5",
-          "source": "Benzinga",
-          "summary": "",
-          "published": "2026-12-23T01:00:16Z",
-          "published_kst": "2026-12-23 10:00",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "6943b09b8391",
-          "cat": "us",
-          "title": "엔비디아 신용등급 한 단계 강등…주가도 하루 새 4.6% 급락",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5QTNvdVVVdGZ5eUc4OGsxVmJQSVBUNFFGbl82V1VKZDJUWVk5eFpldUJTVkstd3o0RGdqajBNWTBkV0hFYlRMNDU5ZkVERUZYR01vcFd3?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2026-12-23T00:12:00Z",
-          "published_kst": "2026-12-23 09:12",
-          "score": 3.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
     {
+      "id": "faaa9f5209d8",
+      "cat": "kr",
+      "title": "주성엔지니어링, 임직원 500명에 특별 주식 보상… 50만주 부여",
+      "link": "https://www.mk.co.kr/news/business/12241580",
+      "source": "매일경제",
+      "summary": "23일 임시이사회서 결의 발행주식총수 약 1.1% 규모주성엔지니어링이 전 임직원을 대상으로 약 50만주 규모의 특별 주식 보상을 추진한다. 향후 5년간 경영목표 달성과 개인별 성과..",
+      "published": "2026-12-23T18:43:47Z",
+      "published_kst": "2026-12-24 03:43",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "bb0d74887e02",
+      "cat": "kr",
+      "title": "올해 온누리상품권 판매액 6.1조원…역대 최대실적",
+      "link": "https://www.mk.co.kr/news/business/12241564",
+      "source": "매일경제",
+      "summary": "내년 디지털 온누리 최대 15% 혜택23일 중소벤처기업부(중기부)는 지난 14일 기준 올해 온누리상품권 판매액이 6조1000억원으로 역대 최대 실적을 기록했다고 밝혔다. 온누리상품..",
+      "published": "2026-12-23T18:25:33Z",
+      "published_kst": "2026-12-24 03:25",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "dd0949baaa8b",
+      "cat": "kr",
+      "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
+      "link": "https://www.mk.co.kr/news/stock/12241538",
+      "source": "매일경제",
+      "summary": "인공지능(AI) 기술이 사이버 보안 시장의 판도를 바꾸기 시작하면서 관련 기업 주가도 가파른 상승세를 나타내고 있다. 생성형 AI와 AI 에이전트 확산으로 사이버 공격이 자동화되자..",
+      "published": "2026-12-23T17:55:59Z",
+      "published_kst": "2026-12-24 02:55",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "975098e9bf92",
+      "cat": "coin",
+      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+      "source": "Decrypt",
+      "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+      "published": "2026-12-23T12:40:51Z",
+      "published_kst": "2026-12-23 21:40",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "14fa2ee73791",
+      "cat": "kr",
+      "title": "코스피, 0.97% 오른 5천223.44 마감…기관·외국인 쌍끌이에 5천200 사수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wYmFNZ1Y0MTBpSW50Sm5hRDlFNGpvVk1UbERyd3Brd3dLaWdjZFVvb2FyYS0xY3JmYlV3b1lnamptaW1sbFZ2WlpUNkw4TkdTZ05aMUZWQ2VTS1YxNlB3czVQV3QtT1o1?oc=5",
+      "source": "공감신문",
+      "summary": "",
+      "published": "2026-12-23T12:38:23Z",
+      "published_kst": "2026-12-23 21:38",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "9482870b6ff3",
+      "cat": "us",
+      "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
+      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "The health insurer’s stock has soared 65% so far this year. Will 2027 be another banner year?",
+      "published": "2026-12-23T12:36:00Z",
+      "published_kst": "2026-12-23 21:36",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "60761ac4819a",
+      "cat": "us",
+      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
+      "published": "2026-12-23T12:31:00Z",
+      "published_kst": "2026-12-23 21:31",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "f241bc4ca7f6",
+      "cat": "coin",
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+      "published": "2026-12-23T12:30:44Z",
+      "published_kst": "2026-12-23 21:30",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "8a051ebdfcc3",
+      "cat": "coin",
+      "title": "이더리움재단, AI 개발 역량 평가하는 '이더벤치' 공개",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90OFk1MnlhWHdhb3N4LXB3VUxGVjMyY043Skx6Y1VvMWszdEJ4VndCUFZrbkFpWUtJVnVjWGhJMDNYRGF5ZU1hZWtPc19lSmZH?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-23T12:30:13Z",
+      "published_kst": "2026-12-23 21:30",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "ddcc262267f9",
+      "cat": "us",
+      "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "source": "The Guardian Business",
+      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100…",
+      "published": "2026-12-23T12:27:36Z",
+      "published_kst": "2026-12-23 21:27",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "9cfeafcd567f",
+      "cat": "us",
+      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered c…",
+      "published": "2026-12-23T12:20:00Z",
+      "published_kst": "2026-12-23 21:20",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "cbd910278038",
+      "cat": "coin",
+      "title": "비트코인 3만 달러·이더리움 850달러…분석가가 제시한 마지막 조정 시나리오",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmSnN2NGdzNVJrd1lhbXVmbnJhclowSnB1OWotMjRkZlBfM3Q1Y3NOWVc2cVZzU3BSWXVVVE9oYnNJWUZoZWFrUjVn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-23T12:18:00Z",
+      "published_kst": "2026-12-23 21:18",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "10dccc42d71b",
+      "cat": "coin",
+      "title": "Bitcoin short squeeze faded as spot sellers took the lead",
+      "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
+      "source": "CryptoSlate",
+      "summary": "Bitcoin traded below Tuesday’s close as aggressive sellers led across tracked spot exchanges ahead of U.S. inflation and GDP data. Read the full story on CryptoSlate Understand th…",
+      "published": "2026-12-23T12:14:53Z",
+      "published_kst": "2026-12-23 21:14",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "c8b6dbdbd041",
+      "cat": "coin",
+      "title": "헤지펀드, 비트코인 선물 숏 3주 새 64% 확대…ETF 유출과 겹쳤다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVb0pRb3l3Vjg3dFhBTWg1dXpGYTk1TjJWNTRQVURwRDZlOEtDYzY4aktiZDJ6QkF3bHoxdjN2UTF5RU52ZjN4STBXQjZXT1ZGZmozRmpRUTFiQlNra1d4ZGlTbExNcm8?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-23T12:13:33Z",
+      "published_kst": "2026-12-23 21:13",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "fade377cbf8e",
+      "cat": "us",
+      "title": "Why is Xerox stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-xerox-stock-surging-today-93CH-5102238",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T12:10:39Z",
+      "published_kst": "2026-12-23 21:10",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "18352b885ceb",
+      "cat": "us",
+      "title": "AI chip stocks shed up to half their value since October, study shows",
+      "link": "https://www.investing.com/news/stock-market-news/ai-chip-stocks-shed-up-to-half-their-value-since-october-study-shows-5102229",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T12:05:26Z",
+      "published_kst": "2026-12-23 21:05",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "b3a88c103cda",
+      "cat": "us",
+      "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
+      "published": "2026-12-23T12:05:00Z",
+      "published_kst": "2026-12-23 21:05",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "a6d1b268de6d",
+      "cat": "us",
+      "title": "U.S. stock futures stabilize with key inflation report ahead",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T12:03:40Z",
+      "published_kst": "2026-12-23 21:03",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "b40f661b4584",
+      "cat": "coin",
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+      "published": "2026-12-23T11:46:08Z",
+      "published_kst": "2026-12-23 20:46",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "161397991771",
+      "cat": "us",
+      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "source": "CNBC Top News",
+      "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+      "published": "2026-12-23T11:40:56Z",
+      "published_kst": "2026-12-23 20:40",
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "8c7cd0ecd19b",
+      "cat": "coin",
+      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+      "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+      "source": "Decrypt",
+      "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
+      "published": "2026-12-23T11:38:12Z",
+      "published_kst": "2026-12-23 20:38",
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "ad5275d3fb0d",
+      "cat": "us",
+      "title": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
+      "link": "https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T11:37:50Z",
+      "published_kst": "2026-12-23 20:37",
+      "score": 11.0,
+      "sent": false
+    },
+    {
       "id": "ff3b747a5b4f",
       "cat": "coin",
       "title": "“8번 중 7번 내렸다”… 비트코인 ETF 유출 속 헤지펀드 ‘숏 베팅’ 급증",
-      "link": "https://www.blockmedia.co.kr/archives/1182768?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55WGZ6eUtzVGdCUHVzUlVDdlJWb1BILXZpek9WUUtrcUxsVWJJMjloblR4cEd0MTZfUGFWOVV5V2JkaFd6VTB5cENoaE52ZzZSX1hOUFVDcVM?oc=5",
       "source": "블록미디어",
-      "summary": "미국 비트코인(BTC) 현물 상장지수펀드(ETF)에서 자금 이탈이 계속되는 가운데 헤지펀드 등 레버리지 펀드가 선물 매도(숏) 포지션을 대폭 늘린 것으로 나타났다. 과거 2년간 이 같은 흐름이 나타난 8차례 중 7차례는 이후 일주일간 비트코인 가격이 하락해 시장의 경계감이 커지고 있다. 다만 자산운용사들은 오히려 선물…",
+      "summary": "",
       "published": "2026-12-23T11:33:27Z",
       "published_kst": "2026-12-23 20:33",
-      "score": 14.5,
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "45d4ffdeca63",
+      "cat": "coin",
+      "title": "비트코인 5만달러 재도전하나…크리스마스 옵션 만기가 관건",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZE1wU3Z1YS1CX09VeE1aelU2d1Vnd0xUdkkxUkhTSTM0M0hwZXlUb01GeER5OGk4NkMyQ3RITVItMkVaMlFfb282ZWZ5SGNuM1dXQVJtcGdUVTJUUzc1Y2lrNG9hMTZfNUJPNWlQNnhrX3c?oc=5",
+      "source": "디지털투데이",
+      "summary": "",
+      "published": "2026-12-23T11:32:00Z",
+      "published_kst": "2026-12-23 20:32",
+      "score": 9.5,
       "sent": false
     },
     {
@@ -616,7 +892,7 @@
       "summary": "",
       "published": "2026-12-23T11:30:51Z",
       "published_kst": "2026-12-23 20:30",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,43 +904,19 @@
       "summary": "Variational Research projects more than $200 million in USDC deposits and liquidity, with new Omni accounts expected to settle on Arc first. Read the full story on CryptoSlate Und…",
       "published": "2026-12-23T11:30:42Z",
       "published_kst": "2026-12-23 20:30",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
-      "id": "bacbb50c63c5",
+      "id": "d56169ef36c7",
       "cat": "us",
-      "title": "Why is TomTom stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-23T11:16:37Z",
-      "published_kst": "2026-12-23 20:16",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "13001ac9720a",
-      "cat": "us",
-      "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+      "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
       "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the…",
+      "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the t…",
       "published": "2026-12-23T11:16:00Z",
       "published_kst": "2026-12-23 20:16",
-      "score": 16.5,
-      "sent": false
-    },
-    {
-      "id": "ddcc262267f9",
-      "cat": "us",
-      "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-      "source": "The Guardian Business",
-      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100…",
-      "published": "2026-12-23T11:15:04Z",
-      "published_kst": "2026-12-23 20:15",
-      "score": 11.0,
+      "score": 15.0,
       "sent": false
     },
     {
@@ -676,7 +928,7 @@
       "summary": "",
       "published": "2026-12-23T11:11:00Z",
       "published_kst": "2026-12-23 20:11",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,67 +940,7 @@
       "summary": "",
       "published": "2026-12-23T11:10:00Z",
       "published_kst": "2026-12-23 20:10",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "161397991771",
-      "cat": "us",
-      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-      "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-      "source": "CNBC Top News",
-      "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-      "published": "2026-12-23T11:08:41Z",
-      "published_kst": "2026-12-23 20:08",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "6f33d0a66474",
-      "cat": "coin",
-      "title": "비트코인부터 지캐시·스트래티지까지…앤트로픽발 안도 랠리 확산",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sNDZQWFNVQlNrRmltQXVMWnRpZGh5T1pwLWhwM1Q0MkhkWE44dlUyMG5GSUJiRWp6SldKTWxtbEhnay01Zy1QbFBB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-23T11:06:00Z",
-      "published_kst": "2026-12-23 20:06",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "ef0acd77b288",
-      "cat": "coin",
-      "title": "비트코인 흔드는 양자컴퓨팅 공포…이더리움에는 기회 되나",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkMTF5SjFnR3dENHNnQmlOcS15OENYaDFHR0JHbU1jU0QtblhkNDNPOS1EblJmSnZ1THBQZjktYU1WUWVxSnY4WmNB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-23T11:04:00Z",
-      "published_kst": "2026-12-23 20:04",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "d04bd7accd8c",
-      "cat": "coin",
-      "title": "공포·탐욕지수 50, 알트코인 시즌 지수 56…업비트·빗썸 관련주도 '눈길'",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaSEhLMW9xV0ZkRWZ5dm5Ba2hmZUN2OWttSzl0eWxsMjRTSk9IZ05Fc3kwcVFVRk1YNE03UGstNEd4WmpibnpfN2NFSE44SERzSnJ2WW9ncGRWeWQzRTlmbmJmT19GZ2hVaGN5N3Rxc1NqYmfSAXdBVV95cUxNWUlUVUpTUHFQOHBLV0l5S3c5cE42UElrRHBnUGR2SVhXWmxvZFVsUnR5eFItS0diaEZQYk01TjBZYW43REJOQ2RQRXVOV0VxQVNMV05BRklGYldtTC1rYzJDTHFTM3YzN0FFbGpSZ2s5OEJkYjJkZw?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-23T11:01:30Z",
-      "published_kst": "2026-12-23 20:01",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "a2a027fa7109",
-      "cat": "coin",
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
-      "published": "2026-12-23T11:00:00Z",
-      "published_kst": "2026-12-23 20:00",
-      "score": 10.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -760,43 +952,7 @@
       "summary": "",
       "published": "2026-12-23T10:59:17Z",
       "published_kst": "2026-12-23 19:59",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "607f96fff0bc",
-      "cat": "coin",
-      "title": "비트코인 5만 달러 돌파 또 실패…앤트로픽발 반등은 끝났나",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5tQXd1VHViZkxKWWVmTHpoYWN2NTBWRjh1cGZDM2Z3N0w1QUZ3akZzeUtuNENVLTdHME9PaHpWd0FDanFUOV95bThn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-23T10:57:00Z",
-      "published_kst": "2026-12-23 19:57",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "9a9bd219e509",
-      "cat": "us",
-      "title": "Raymond James sees improving European airline pricing, favours this stock",
-      "link": "https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-23T10:56:11Z",
-      "published_kst": "2026-12-23 19:56",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "494c5b79f81c",
-      "cat": "coin",
-      "title": "거래대금 몰린 비트코인·리플…티사이언티픽·위지트 노려라",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KRlYyVzVkTWFMSG9PRmppUFZjQVFvTEJ1Y2dVc2J1Wk5DWVp4Z09hRElBdThnSmpXRjV4b05oYWZlZEZlUDJvcVRqZnhSLVFOZmxCMGhNWkxSSURhanpPMHNYYUJ5VHpwSjdZTFhuWnFUMVXSAXdBVV95cUxPWklzWTVtTDZVdGRYTWVNS2hEYkwyVDRubFdJbXctRWVac1JCSWw1VmI3dlBkQW93am9RLUt0cWJPcE1EZUpUSU05NFFBUzJ0djJrOHQ5VE5JaVdTWHc1RlJsZFVlUGEzREhtMWV4T0hOU21sTzdiVQ?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-23T10:55:07Z",
-      "published_kst": "2026-12-23 19:55",
-      "score": 13.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -808,43 +964,19 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 이엠앤아이[083470]는 운영자금 등 약 30억원을 조달하고자 제3자배정 유상증자를 결정했다고 23일 공시했다...",
       "published": "2026-12-23T10:46:29Z",
       "published_kst": "2026-12-23 19:46",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
-      "id": "1e3937302def",
-      "cat": "coin",
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-      "published": "2026-12-23T10:44:56Z",
-      "published_kst": "2026-12-23 19:44",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "417e60190149",
-      "cat": "coin",
-      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-      "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-      "source": "Decrypt",
-      "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-      "published": "2026-12-23T10:43:50Z",
-      "published_kst": "2026-12-23 19:43",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "6dbceacff8aa",
-      "cat": "coin",
-      "title": "비트코인, 4년 만에 가장 싼 구간 진입… 바닥 확신한 개미들 ‘빚투’가 변수",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hZjFyRmQ3eGNMcldRaWNLbFczTDlIUDh3aHR4MzQ2YjF5OHAwWk9CY1ZQZWFkVUdNMWJrUTk0OVVnVjlhVnNFa3ZxUXI0NFc0ejVhekZvODc?oc=5",
-      "source": "블록미디어",
+      "id": "7353a090118e",
+      "cat": "us",
+      "title": "엔비디아 주가 S&P AA- 강등, NVDA 영향은",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjcyYW42WGdCakU0bXI5N016RDZWZ2pndlh2VWJLd2xFcUw5a1Y3ZV9DeGRmYU9LenJYRjRFbS0ydWdKSF81TlFDNmxMX0VGMzR1alpuZXQ5cjJhZmRIekt4SWRTMG5XR3daT3JnTWNFOUROWWVfNUZvdVc3T0lpbw?oc=5",
+      "source": "FinanceFeeds",
       "summary": "",
-      "published": "2026-12-23T10:35:30Z",
-      "published_kst": "2026-12-23 19:35",
-      "score": 11.0,
+      "published": "2026-12-23T10:30:49Z",
+      "published_kst": "2026-12-23 19:30",
+      "score": 7.5,
       "sent": false
     },
     {
@@ -872,6 +1004,18 @@
       "sent": false
     },
     {
+      "id": "0361ac22f988",
+      "cat": "kr",
+      "title": "외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS2hRT2FWaEhaTk9qM1hhUHhfeWRoUkVIdEhxWUw2UnY2WHpYaEp5b3NVZUQ4SUg4Z0V4aDR2WExPczlFczg1QXc4S3B5cTQwd09PRXFLTVF4dw?oc=5",
+      "source": "네이버페이 머니스토리",
+      "summary": "",
+      "published": "2026-12-23T09:53:17Z",
+      "published_kst": "2026-12-23 18:53",
+      "score": 9.5,
+      "sent": false
+    },
+    {
       "id": "5fd6188051ca",
       "cat": "kr",
       "title": "코스피 오전 장중 2%대 강세…외국인 13거래일 만에 ‘사자’ 전환",
@@ -880,7 +1024,7 @@
       "summary": "",
       "published": "2026-12-23T09:43:14Z",
       "published_kst": "2026-12-23 18:43",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -892,7 +1036,7 @@
       "summary": "▶ 진행 - 김민 앵커 ▶ 출연 - 제시카 MTNW 어드바이저 ▶▶▶ 제시카의 라스트 콜 애프터 마켓 특징주 ① >>> LS에코에너지 - 미중 반도체 갈등에 희토류주 급등… '상한가' - 60일선 지지 시 진입 가능… 45000원 손절 대응 애프터 마켓 특징주 ② >>> 두산에너빌리티 - 美 가스발전·원전 프로젝트 기대…",
       "published": "2026-12-23T09:41:30Z",
       "published_kst": "2026-12-23 18:41",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -904,7 +1048,7 @@
       "summary": "",
       "published": "2026-12-23T09:35:06Z",
       "published_kst": "2026-12-23 18:35",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -916,7 +1060,7 @@
       "summary": "",
       "published": "2026-12-23T08:57:26Z",
       "published_kst": "2026-12-23 17:57",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -928,19 +1072,7 @@
       "summary": "",
       "published": "2026-12-23T08:55:00Z",
       "published_kst": "2026-12-23 17:55",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "5925c125ae9a",
-      "cat": "kr",
-      "title": "미래대응기금 운용 개시…기관 매수에 코스피 0.97% 상승",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rMEthd3F3SGcyMG9HRU9Hc3ZxSXQwcUVabmFuNlJYb3pSZHVsaWpXNlgzOVdheW9oWmZJMjdHUDMzdDdkUTM3RG4zcURyT3pZTHlLSnJxMHg0emxfSHdtdXRwRGd1V2I2VEd6cU54clkwRXdma1hn?oc=5",
-      "source": "AMEET MEDIA",
-      "summary": "",
-      "published": "2026-12-23T08:54:10Z",
-      "published_kst": "2026-12-23 17:54",
-      "score": 9.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -952,19 +1084,7 @@
       "summary": "",
       "published": "2026-12-23T08:53:00Z",
       "published_kst": "2026-12-23 17:53",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "ffa721997856",
-      "cat": "us",
-      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "source": "CNBC Top News",
-      "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-      "published": "2026-12-23T08:46:15Z",
-      "published_kst": "2026-12-23 17:46",
-      "score": 5.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -976,127 +1096,7 @@
       "summary": "",
       "published": "2026-12-23T08:44:11Z",
       "published_kst": "2026-12-23 17:44",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "d0f74e8fd594",
-      "cat": "kr",
-      "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5",
-      "source": "전자신문",
-      "summary": "",
-      "published": "2026-12-23T08:42:10Z",
-      "published_kst": "2026-12-23 17:42",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "302404555dd4",
-      "cat": "kr",
-      "title": "씨메스로보틱스, 50억원 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261223158200008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 씨메스로보틱스[475400]는 운영자금 등 약 50억원을 조달하고자 제3자배정 유상증자를 결정했다고 23일 공시...",
-      "published": "2026-12-23T08:29:13Z",
-      "published_kst": "2026-12-23 17:29",
       "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "c71f25d656e0",
-      "cat": "kr",
-      "title": "미래대응기금 운용 개시…코스피 반등·코스닥 하락",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yVm5BN2sxR1RHbTdoczN0bFYyQ214My1oc2xoekswNlBRTURtaWlGWkZmUTNLRzFMMlNnVnlLUUlBUjFUYl9HRUlkVzBXWGgwVDZvek5jcy1uekFYVzhILVZ2RWQ2TVdsd1BV?oc=5",
-      "source": "애드뉴스인천",
-      "summary": "",
-      "published": "2026-12-23T08:14:00Z",
-      "published_kst": "2026-12-23 17:14",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "63e9d257d649",
-      "cat": "kr",
-      "title": "증시 반등·외인 매도에도 국고채 혼조세…3년물 8개월만 최저(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261223146651008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 고은지 기자 = 증시 반등과 외국인 매도에도 미래대응기금에 대한 수급 기대감 등이 섞이며 국고채 금리가 23일 혼조세를 나타냈...",
-      "published": "2026-12-23T08:11:59Z",
-      "published_kst": "2026-12-23 17:11",
-      "score": 12.0,
-      "sent": false
-    },
-    {
-      "id": "c14a5fdd4959",
-      "cat": "us",
-      "title": "엔비디아 주가 오늘 왜 하락했나? 칩 수출 법안·S&P 신용등급 강등",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85X1I5TTdyXzFWMHdyTjlNdXAtTWdwMEFNUU5PRjdFdFp5a1d0d3h0dU1ucVlleEtpSmptVEY2TmFZeDRiLU1UU3AxS1ZqdkVfOU9aanZyb2FaY2xQVmZLUnd6QUh2MkU5SDR0NWNmaG1qZw?oc=5",
-      "source": "FinanceFeeds",
-      "summary": "",
-      "published": "2026-12-23T07:55:51Z",
-      "published_kst": "2026-12-23 16:55",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "ff579d473c17",
-      "cat": "us",
-      "title": "[빅테크 예측] 엔비디아(NVDA) 주가 4.6% 하락…S&P 강등에 확률 100%",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fQWlNOE5hV19KUmRWeC1XTWY2SkwxcnlFUWlyQm1XZEFGMDJZU1ZVclBHYVJ1NTBBS2tmSjVyTVNuYUE4MzZTMkd3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-23T04:04:21Z",
-      "published_kst": "2026-12-23 13:04",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "f3afc21c38c4",
-      "cat": "us",
-      "title": "[분석] 젠슨 황 떠나면 엔비디아 주가 오른다? 2027년 파격 예언",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94MlFkazJlWExXSV8yWVhPUTRBOElGbHNDUHdtRUFES2pwV21kSHdzVEt1QjNZemllOUdyUm50dkk5UUpGRTdUVHozcGlzOWVPWXZoX2xSVVd3Qms1aF90bEc5cnE5b1ZCTXc?oc=5",
-      "source": "초이스스탁US",
-      "summary": "",
-      "published": "2026-12-23T02:00:00Z",
-      "published_kst": "2026-12-23 11:00",
-      "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "b66e70300e6a",
-      "cat": "us",
-      "title": "엔비디아 주가가 나스닥 지수를 25,000선 아래로 끌어내렸다.",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDIybWZzZTV6SDJZUkE1bEVhOW9RUkRsNnViNzNJcWtQV0NFNFN2VVA2NzhVUjdIc0NXdEM4eHM0VTZ1MmNJb2tQLW1YeEhaczFMQldhTjM4a3ZNU0hxcjNLUHBmSUxxcnFTUGtZRlVVbU5sdFN5YmtBcVhETHNXSUZRU2J6dw?oc=5",
-      "source": "Vietnam.vn",
-      "summary": "",
-      "published": "2026-12-23T01:56:50Z",
-      "published_kst": "2026-12-23 10:56",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "56287d67d6ae",
-      "cat": "us",
-      "title": "엔비디아, 화요일 주가 4% 이상 떨어진 이유는?",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZjN1WFJNNW9kZVlhczk2Q0d2TUVVczVhWHVsNGhoZURtZjVlSFdzMEVQZ1FiM0lIbHE0S29EMC1UNHlSeHFrR3RvUGlZVzRwNEdEc0JWVGMxUk9UaVIwRkNqTHdLZllORUZSTEZVRlJIcnQxeVFyMV9GbGc0dkJsdlRaY0tUUVg3WWg2NFltdkdfYzQybVN1Tm9aLW1ibDlHQURlamxMZnFRTGNSUHdQZnBKdEY1QTh6MklPcHRlcWZtUXpreFlLNkZrczdPV1d2NVhLSkk5OFMtOF82MHFvbWdtcE92eFAwb1BOMG1SdVBGN1plc0hReEJuSmI5ckdoVWJhUXI2cXEyc0llcW1nZHYzRlVhMHplX0FUX0NOMi1hbW1wNVdpcDBR?oc=5",
-      "source": "Benzinga",
-      "summary": "",
-      "published": "2026-12-23T01:00:16Z",
-      "published_kst": "2026-12-23 10:00",
-      "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "6943b09b8391",
-      "cat": "us",
-      "title": "엔비디아 신용등급 한 단계 강등…주가도 하루 새 4.6% 급락",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5QTNvdVVVdGZ5eUc4OGsxVmJQSVBUNFFGbl82V1VKZDJUWVk5eFpldUJTVkstd3o0RGdqajBNWTBkV0hFYlRMNDU5ZkVERUZYR01vcFd3?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2026-12-23T00:12:00Z",
-      "published_kst": "2026-12-23 09:12",
-      "score": 3.0,
       "sent": false
     }
   ],
