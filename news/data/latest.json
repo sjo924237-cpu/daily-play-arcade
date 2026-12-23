@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-23T13:52:00Z",
-  "generated_at_kst": "2026-12-23 22:52",
+  "generated_at": "2026-12-23T14:43:51Z",
+  "generated_at_kst": "2026-12-23 23:43",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 46796.0,
-        "krw": 62690328,
-        "change_24h": 3.71
+        "usd": 46381.0,
+        "krw": 62140751,
+        "change_24h": 2.38
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1504.57,
-        "krw": 2015617,
-        "change_24h": 2.77
+        "usd": 1488.35,
+        "krw": 1994092,
+        "change_24h": 1.11
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.39,
-        "krw": 78218,
-        "change_24h": 2.19
+        "usd": 58.23,
+        "krw": 78019,
+        "change_24h": 1.37
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.76,
-        "krw": 1015,
-        "change_24h": 2.57
+        "krw": 1013,
+        "change_24h": 1.9
       }
     ],
     "fx": {
-      "usd_krw": 1338.85,
-      "change_pct": 0.17
+      "usd_krw": 1339.31,
+      "change_pct": 0.2
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7318.07,
-        "change_pct": -0.42
+        "value": 7344.62,
+        "change_pct": 0.36
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24745.98,
-        "change_pct": -1.08
+        "value": 24852.23,
+        "change_pct": 0.43
       }
     ],
-    "updated_at": "2026-12-23T13:52:27Z"
+    "updated_at": "2026-12-23T14:44:17Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "96c15c078f7a",
+          "cat": "coin",
+          "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+          "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+          "source": "Decrypt",
+          "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+          "published": "2026-12-23T14:34:13Z",
+          "published_kst": "2026-12-23 23:34",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "323a96dc8ab8",
+          "cat": "coin",
+          "title": "미국 3분기 성장률 4.3%⋯투자·소비·정부 지출 견인",
+          "link": "https://www.blockmedia.co.kr/archives/1183032?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 미국의 3분기 실질 국내총생산(GDP)이 전분기 대비 연 4.3% 증가했다. 2차 추계와 같은 수치로, 2분기 성장률 2.2%를 웃돌았다. 투자와 소비, 정부 지출이 성장을 이끌었다. 민간 내수 증가율은 5.5%로 종전보다 낮아졌고, 분기 개인소비지출(PCE) 물가 상승률은 소폭 상향됐다. 투자…",
+          "published": "2026-12-23T14:21:26Z",
+          "published_kst": "2026-12-23 23:21",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "351377fe8f91",
+          "cat": "coin",
+          "title": "미 11월 PCE 3.8%로 예상 상회⋯근원 3.4% 부합(상보)",
+          "link": "https://www.blockmedia.co.kr/archives/1183029?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 미국의 11월 개인소비지출(PCE) 물가가 1년 전보다 3.8% 올라 시장 예상치 3.7%를 0.1%포인트 웃돌았다. 식품과 에너지를 뺀 근원 PCE 물가 상승률은 3.4%로 예상과 같았다. 한 달 전과 비교하면 두 지표의 상승세가 모두 둔화했다. 물가를 반영한 실질 소비는 10월 감소에서 11…",
+          "published": "2026-12-23T14:05:46Z",
+          "published_kst": "2026-12-23 23:05",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "c84049afc93c",
+          "cat": "coin",
+          "title": "[속보] 비트코인 4만6000달러대 하락",
+          "link": "https://www.blockmedia.co.kr/archives/1183021?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 23일(현지시각) 비트코인(BTC)이 4만6840.55달러에 거래되고 있다. 1시간 전보다 0.88% 내렸으나 24시간 전보다 3.87%, 7일 전보다 7.03% 올랐다.",
+          "published": "2026-12-23T14:00:23Z",
+          "published_kst": "2026-12-23 23:00",
+          "score": 14.5,
+          "sent": false
+        },
+        {
           "id": "229dbbcda1b2",
           "cat": "coin",
           "title": "[속보] 미국 11월 PCE 전년 대비 3.8% 상승…예상치 상회",
@@ -80,7 +128,19 @@
           "summary": "[멕시코=심영재 특파원] 미국의 11월 개인소비지출(PCE) 물가지수가 전년 동월 대비 3.8% 상승했다. 시장 예상치(3.7%)에 상회했다. 근원 PCE 물가지수는 전년 동월 대비 3.4% 올랐다. 전월 대비 PCE는 0.1% 상승했다. 근원 PCE는 0.2% 올랐다.",
           "published": "2026-12-23T13:34:52Z",
           "published_kst": "2026-12-23 22:34",
-          "score": 6.5,
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "270dcbf039e3",
+          "cat": "coin",
+          "title": "구매에서 지출, 자가 보관까지: 블록의 비트코인 생태계 속으로",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFNGOTRycHU1VUtDclBwcDNtemhhVU0zdXlsN3JQZ283VHhsdG9jX1N3N2ppbl8yMWQ4ZG13OFRWYTZCR0kwUGFrbUN4ZWYxS1VHSnBVZURWQ1AzMl9rTDJ3aXB2SXZnUWRYMlkwMGNFZFRDNzF5RFdkdEE3ZU9uTzNGSC1ZNWFYNks1QVk1SXQ5N0NhTmpmOHdXbVhRakhuZ0wxdEhYMDk0X3IwSUl2MkZJbDNac0dyVHJUYw?oc=5",
+          "source": "Bitcoin News",
+          "summary": "",
+          "published": "2026-12-23T13:22:53Z",
+          "published_kst": "2026-12-23 22:22",
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +152,7 @@
           "summary": "",
           "published": "2026-12-23T13:20:33Z",
           "published_kst": "2026-12-23 22:20",
-          "score": 15.0,
+          "score": 13.5,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
           "published": "2026-12-23T13:16:26Z",
           "published_kst": "2026-12-23 22:16",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -116,7 +176,7 @@
           "summary": "",
           "published": "2026-12-23T13:13:02Z",
           "published_kst": "2026-12-23 22:13",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -128,7 +188,7 @@
           "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
           "published": "2026-12-23T12:54:54Z",
           "published_kst": "2026-12-23 21:54",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -178,66 +238,6 @@
           "published_kst": "2026-12-23 21:30",
           "score": 9.0,
           "sent": false
-        },
-        {
-          "id": "8a051ebdfcc3",
-          "cat": "coin",
-          "title": "이더리움재단, AI 개발 역량 평가하는 '이더벤치' 공개",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90OFk1MnlhWHdhb3N4LXB3VUxGVjMyY043Skx6Y1VvMWszdEJ4VndCUFZrbkFpWUtJVnVjWGhJMDNYRGF5ZU1hZWtPc19lSmZH?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-23T12:30:13Z",
-          "published_kst": "2026-12-23 21:30",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "cbd910278038",
-          "cat": "coin",
-          "title": "비트코인 3만 달러·이더리움 850달러…분석가가 제시한 마지막 조정 시나리오",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmSnN2NGdzNVJrd1lhbXVmbnJhclowSnB1OWotMjRkZlBfM3Q1Y3NOWVc2cVZzU3BSWXVVVE9oYnNJWUZoZWFrUjVn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-23T12:18:00Z",
-          "published_kst": "2026-12-23 21:18",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "10dccc42d71b",
-          "cat": "coin",
-          "title": "Bitcoin short squeeze faded as spot sellers took the lead",
-          "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
-          "source": "CryptoSlate",
-          "summary": "Bitcoin traded below Tuesday’s close as aggressive sellers led across tracked spot exchanges ahead of U.S. inflation and GDP data. Read the full story on CryptoSlate Understand th…",
-          "published": "2026-12-23T12:14:53Z",
-          "published_kst": "2026-12-23 21:14",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "c8b6dbdbd041",
-          "cat": "coin",
-          "title": "헤지펀드, 비트코인 선물 숏 3주 새 64% 확대…ETF 유출과 겹쳤다",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVb0pRb3l3Vjg3dFhBTWg1dXpGYTk1TjJWNTRQVURwRDZlOEtDYzY4aktiZDJ6QkF3bHoxdjN2UTF5RU52ZjN4STBXQjZXT1ZGZmozRmpRUTFiQlNra1d4ZGlTbExNcm8?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-23T12:13:33Z",
-          "published_kst": "2026-12-23 21:13",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "b40f661b4584",
-          "cat": "coin",
-          "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-          "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
-          "published": "2026-12-23T11:46:08Z",
-          "published_kst": "2026-12-23 20:46",
-          "score": 5.0,
-          "sent": false
         }
       ]
     },
@@ -281,6 +281,18 @@
           "published": "2026-12-23T17:55:59Z",
           "published_kst": "2026-12-24 02:55",
           "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "98f579bfa946",
+          "cat": "kr",
+          "title": "외국인 매수 지속 감소, 외국인 순매도 규모 Rp152.27 billion으로 확대",
+          "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNT0w5aVpPVTBIM2dhTlZCMWgyRzkzS2h2bHpzMUlNc1Q0c1hScUpDMG1tVXM2RzhiaENZU2VTODhJTndNZlpLNThua094OFM5SFZaUjJMV3huNmF0R3Y2SkRheFdMRnR6RjZUdTdoQ051Z2d0WUUwSFJYSHBkNi1OQlF2dzJUNzh4X1FPeGVKYTVVUTExYWpiVjlpd1FYWEo5MFNESVR1dTVYWnJZVFZxdFZhU1IxZE14N0R5SDVIZlNNWURLVVh1d0oyRVEzMHJRaS1Xd2k4d1NOT0p6UXZycXY5OVZ6X2xZZ3FNc3JXQ3hfVmlHSXNUdkVWQUJLbkhWS1NDcXhkbmNrWWtwQlJERThEclF1ZG4yd2NScWdrdFpNVXJxSmowaGl3VExxanZTYjlUV2c3SHR2NHpMc1NJMWxZcHZ0V1JFTk82bVU4cENDRmRhOENJd0hvZzhueUViTWgwSjRiYV9QSkFoQTlZTkNaZw?oc=5",
+          "source": "IDNFinancials",
+          "summary": "",
+          "published": "2026-12-23T14:30:00Z",
+          "published_kst": "2026-12-23 23:30",
+          "score": 11.0,
           "sent": false
         },
         {
@@ -402,18 +414,6 @@
           "published_kst": "2026-12-23 17:44",
           "score": 8.0,
           "sent": false
-        },
-        {
-          "id": "d0f74e8fd594",
-          "cat": "kr",
-          "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5",
-          "source": "전자신문",
-          "summary": "",
-          "published": "2026-12-23T08:42:10Z",
-          "published_kst": "2026-12-23 17:42",
-          "score": 8.0,
-          "sent": false
         }
       ]
     },
@@ -424,15 +424,39 @@
       "count": 14,
       "items": [
         {
-          "id": "f1edc920312b",
+          "id": "36e5507eb86b",
           "cat": "us",
-          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-          "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-          "source": "CNBC Top News",
-          "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-          "published": "2026-12-23T13:52:04Z",
-          "published_kst": "2026-12-23 22:52",
-          "score": 15.0,
+          "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+          "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Moderna’s shares soared this year as the biotech company’s personalized cancer vaccine moves closer to reality.",
+          "published": "2026-12-23T14:37:00Z",
+          "published_kst": "2026-12-23 23:37",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "68b028d88247",
+          "cat": "us",
+          "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+          "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 wit…",
+          "published": "2026-12-23T14:25:00Z",
+          "published_kst": "2026-12-23 23:25",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "9b73c48a4aec",
+          "cat": "us",
+          "title": "William Blair reveals its top 12 large-cap stock picks for 2027",
+          "link": "https://www.investing.com/news/stock-market-news/william-blair-reveals-its-top-12-largecap-stock-picks-for-2027-5102488",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T14:24:37Z",
+          "published_kst": "2026-12-23 23:24",
+          "score": 8.5,
           "sent": false
         },
         {
@@ -442,57 +466,117 @@
           "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
           "source": "CNBC Top News",
           "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-          "published": "2026-12-23T13:41:21Z",
-          "published_kst": "2026-12-23 22:41",
+          "published": "2026-12-23T14:23:44Z",
+          "published_kst": "2026-12-23 23:23",
           "score": 11.0,
           "sent": false
         },
         {
-          "id": "ddcc262267f9",
+          "id": "f1edc920312b",
           "cat": "us",
-          "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-          "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-          "source": "The Guardian Business",
-          "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100…",
-          "published": "2026-12-23T13:39:48Z",
-          "published_kst": "2026-12-23 22:39",
-          "score": 11.0,
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "source": "CNBC Top News",
+          "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+          "published": "2026-12-23T14:20:19Z",
+          "published_kst": "2026-12-23 23:20",
+          "score": 15.0,
           "sent": false
         },
         {
-          "id": "68b028d88247",
+          "id": "2438e9b3a300",
           "cat": "us",
-          "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-          "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with…",
-          "published": "2026-12-23T13:36:00Z",
-          "published_kst": "2026-12-23 22:36",
-          "score": 10.5,
+          "title": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
+          "link": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+          "source": "CNBC Markets",
+          "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
+          "published": "2026-12-23T14:15:06Z",
+          "published_kst": "2026-12-23 23:15",
+          "score": 5.0,
           "sent": false
         },
         {
-          "id": "834f080b53a1",
+          "id": "f80714251fb4",
           "cat": "us",
-          "title": "Citi bets on AI-driven growth in naming top internet stock picks for 2027",
-          "link": "https://www.investing.com/news/stock-market-news/citi-bets-on-aidriven-growth-in-naming-top-internet-stock-picks-for-2027-5102361",
+          "title": "Why is Imperial Brands stock surging today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-surging-today-93CH-5102479",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-23T13:31:52Z",
-          "published_kst": "2026-12-23 22:31",
+          "published": "2026-12-23T14:14:48Z",
+          "published_kst": "2026-12-23 23:14",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "7e456b943b04",
+          "id": "ad0fa62cee27",
           "cat": "us",
-          "title": "Top USA Chemicals Stocks Ranked by Jefferies",
-          "link": "https://www.investing.com/news/stock-market-news/top-usa-chemicals-stocks-ranked-by-jefferies-5102355",
+          "title": "Why is Compass Pathways stock surging today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-compass-pathways-stock-surging-today-93CH-5102477",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-23T13:28:48Z",
-          "published_kst": "2026-12-23 22:28",
-          "score": 10.5,
+          "published": "2026-12-23T14:11:57Z",
+          "published_kst": "2026-12-23 23:11",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "03ffec022163",
+          "cat": "us",
+          "title": "Imperial Brands receives ‘best and final’ takeover offer, as Santa rally drives FTSE 100 higher – business live",
+          "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+          "source": "The Guardian Business",
+          "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100…",
+          "published": "2026-12-23T14:11:55Z",
+          "published_kst": "2026-12-23 23:11",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "2ee3cd6e9d35",
+          "cat": "us",
+          "title": "Which Magnificent 7 stock offers the most upside for 2027?",
+          "link": "https://www.investing.com/news/stock-market-news/which-magnificent-7-stock-offers-the-most-upside-for-2027-93CH-5102466",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T14:06:08Z",
+          "published_kst": "2026-12-23 23:06",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "f2dc5524c3b7",
+          "cat": "us",
+          "title": "Our top 10 things to watch in the stock market Wednesday",
+          "link": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+          "source": "CNBC Top News",
+          "summary": "The November PCE came in hotter than expected.",
+          "published": "2026-12-23T14:05:59Z",
+          "published_kst": "2026-12-23 23:05",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "1da1c351cf45",
+          "cat": "us",
+          "title": "뉴욕증시 나스닥 주가 하락…11월 PCE 주시",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSbi1JTEgyMWwyV2ltRTJiQnRGNzFVcWxZUXBXWlBDX2ozYzA1MkplUXpaUXpVUGY1UUxtbzY5WTVnTERabFZWcDJyTQ?oc=5",
+          "source": "재경일보",
+          "summary": "",
+          "published": "2026-12-23T14:00:39Z",
+          "published_kst": "2026-12-23 23:00",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "566e45169782",
+          "cat": "us",
+          "title": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion",
+          "link": "https://www.investing.com/news/stock-market-news/imperial-brands-stock-surges-as-altria-japan-tobacco-raise-bid-to-40-billion-5102446",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T13:59:49Z",
+          "published_kst": "2026-12-23 22:59",
+          "score": 8.5,
           "sent": false
         },
         {
@@ -505,90 +589,6 @@
           "published": "2026-12-23T12:36:00Z",
           "published_kst": "2026-12-23 21:36",
           "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "60761ac4819a",
-          "cat": "us",
-          "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-          "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-          "published": "2026-12-23T12:31:00Z",
-          "published_kst": "2026-12-23 21:31",
-          "score": 11.0,
-          "sent": true
-        },
-        {
-          "id": "9cfeafcd567f",
-          "cat": "us",
-          "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-          "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered c…",
-          "published": "2026-12-23T12:20:00Z",
-          "published_kst": "2026-12-23 21:20",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "161397991771",
-          "cat": "us",
-          "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-          "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-          "source": "CNBC Top News",
-          "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-          "published": "2026-12-23T11:40:56Z",
-          "published_kst": "2026-12-23 20:40",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "2f7a63755d5b",
-          "cat": "us",
-          "title": "[TODAY엔비디아]고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3dDTXVpZHFydVNpMFZ2SVZVQ01ERE5jMGFTYVlyRTF1WlZRQllTWTNkbjRJR3RreUxTVXF4c043cjlBT3FPREhMVkNkbDZmVEZYS29CZnJNZldUR2dydFE3VDZfMTNsbkFjWGpBbmlIVmVEZzMwMDJ5aFVBb3hjeg?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-23T10:59:17Z",
-          "published_kst": "2026-12-23 19:59",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "7353a090118e",
-          "cat": "us",
-          "title": "엔비디아 주가 S&P AA- 강등, NVDA 영향은",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjcyYW42WGdCakU0bXI5N016RDZWZ2pndlh2VWJLd2xFcUw5a1Y3ZV9DeGRmYU9LenJYRjRFbS0ydWdKSF81TlFDNmxMX0VGMzR1alpuZXQ5cjJhZmRIekt4SWRTMG5XR3daT3JnTWNFOUROWWVfNUZvdVc3T0lpbw?oc=5",
-          "source": "FinanceFeeds",
-          "summary": "",
-          "published": "2026-12-23T10:30:49Z",
-          "published_kst": "2026-12-23 19:30",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "ffa721997856",
-          "cat": "us",
-          "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-          "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-          "source": "CNBC Top News",
-          "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-          "published": "2026-12-23T08:46:15Z",
-          "published_kst": "2026-12-23 17:46",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "c14a5fdd4959",
-          "cat": "us",
-          "title": "엔비디아 주가 오늘 왜 하락했나? 칩 수출 법안·S&P 신용등급 강등",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85X1I5TTdyXzFWMHdyTjlNdXAtTWdwMEFNUU5PRjdFdFp5a1d0d3h0dU1ucVlleEtpSmptVEY2TmFZeDRiLU1UU3AxS1ZqdkVfOU9aanZyb2FaY2xQVmZLUnd6QUh2MkU5SDR0NWNmaG1qZw?oc=5",
-          "source": "FinanceFeeds",
-          "summary": "",
-          "published": "2026-12-23T07:55:51Z",
-          "published_kst": "2026-12-23 16:55",
-          "score": 6.0,
           "sent": false
         }
       ]
@@ -632,38 +632,38 @@
       "sent": false
     },
     {
-      "id": "f1edc920312b",
+      "id": "36e5507eb86b",
       "cat": "us",
-      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "source": "CNBC Top News",
-      "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-      "published": "2026-12-23T13:52:04Z",
-      "published_kst": "2026-12-23 22:52",
-      "score": 15.0,
+      "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Moderna’s shares soared this year as the biotech company’s personalized cancer vaccine moves closer to reality.",
+      "published": "2026-12-23T14:37:00Z",
+      "published_kst": "2026-12-23 23:37",
+      "score": 14.5,
       "sent": false
     },
     {
-      "id": "3b6e90ab6bf1",
-      "cat": "us",
-      "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "source": "CNBC Top News",
-      "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-      "published": "2026-12-23T13:41:21Z",
-      "published_kst": "2026-12-23 22:41",
-      "score": 11.0,
+      "id": "96c15c078f7a",
+      "cat": "coin",
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+      "source": "Decrypt",
+      "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+      "published": "2026-12-23T14:34:13Z",
+      "published_kst": "2026-12-23 23:34",
+      "score": 10.5,
       "sent": false
     },
     {
-      "id": "ddcc262267f9",
-      "cat": "us",
-      "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-      "source": "The Guardian Business",
-      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100…",
-      "published": "2026-12-23T13:39:48Z",
-      "published_kst": "2026-12-23 22:39",
+      "id": "98f579bfa946",
+      "cat": "kr",
+      "title": "외국인 매수 지속 감소, 외국인 순매도 규모 Rp152.27 billion으로 확대",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNT0w5aVpPVTBIM2dhTlZCMWgyRzkzS2h2bHpzMUlNc1Q0c1hScUpDMG1tVXM2RzhiaENZU2VTODhJTndNZlpLNThua094OFM5SFZaUjJMV3huNmF0R3Y2SkRheFdMRnR6RjZUdTdoQ051Z2d0WUUwSFJYSHBkNi1OQlF2dzJUNzh4X1FPeGVKYTVVUTExYWpiVjlpd1FYWEo5MFNESVR1dTVYWnJZVFZxdFZhU1IxZE14N0R5SDVIZlNNWURLVVh1d0oyRVEzMHJRaS1Xd2k4d1NOT0p6UXZycXY5OVZ6X2xZZ3FNc3JXQ3hfVmlHSXNUdkVWQUJLbkhWS1NDcXhkbmNrWWtwQlJERThEclF1ZG4yd2NScWdrdFpNVXJxSmowaGl3VExxanZTYjlUV2c3SHR2NHpMc1NJMWxZcHZ0V1JFTk82bVU4cENDRmRhOENJd0hvZzhueUViTWgwSjRiYV9QSkFoQTlZTkNaZw?oc=5",
+      "source": "IDNFinancials",
+      "summary": "",
+      "published": "2026-12-23T14:30:00Z",
+      "published_kst": "2026-12-23 23:30",
       "score": 11.0,
       "sent": false
     },
@@ -673,10 +673,178 @@
       "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
       "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with…",
-      "published": "2026-12-23T13:36:00Z",
-      "published_kst": "2026-12-23 22:36",
+      "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 wit…",
+      "published": "2026-12-23T14:25:00Z",
+      "published_kst": "2026-12-23 23:25",
       "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "9b73c48a4aec",
+      "cat": "us",
+      "title": "William Blair reveals its top 12 large-cap stock picks for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/william-blair-reveals-its-top-12-largecap-stock-picks-for-2027-5102488",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T14:24:37Z",
+      "published_kst": "2026-12-23 23:24",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "3b6e90ab6bf1",
+      "cat": "us",
+      "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "source": "CNBC Top News",
+      "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+      "published": "2026-12-23T14:23:44Z",
+      "published_kst": "2026-12-23 23:23",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "323a96dc8ab8",
+      "cat": "coin",
+      "title": "미국 3분기 성장률 4.3%⋯투자·소비·정부 지출 견인",
+      "link": "https://www.blockmedia.co.kr/archives/1183032?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 미국의 3분기 실질 국내총생산(GDP)이 전분기 대비 연 4.3% 증가했다. 2차 추계와 같은 수치로, 2분기 성장률 2.2%를 웃돌았다. 투자와 소비, 정부 지출이 성장을 이끌었다. 민간 내수 증가율은 5.5%로 종전보다 낮아졌고, 분기 개인소비지출(PCE) 물가 상승률은 소폭 상향됐다. 투자…",
+      "published": "2026-12-23T14:21:26Z",
+      "published_kst": "2026-12-23 23:21",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "f1edc920312b",
+      "cat": "us",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "source": "CNBC Top News",
+      "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "published": "2026-12-23T14:20:19Z",
+      "published_kst": "2026-12-23 23:20",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "2438e9b3a300",
+      "cat": "us",
+      "title": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
+      "link": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+      "source": "CNBC Markets",
+      "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
+      "published": "2026-12-23T14:15:06Z",
+      "published_kst": "2026-12-23 23:15",
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "f80714251fb4",
+      "cat": "us",
+      "title": "Why is Imperial Brands stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-surging-today-93CH-5102479",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T14:14:48Z",
+      "published_kst": "2026-12-23 23:14",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "ad0fa62cee27",
+      "cat": "us",
+      "title": "Why is Compass Pathways stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-compass-pathways-stock-surging-today-93CH-5102477",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T14:11:57Z",
+      "published_kst": "2026-12-23 23:11",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "03ffec022163",
+      "cat": "us",
+      "title": "Imperial Brands receives ‘best and final’ takeover offer, as Santa rally drives FTSE 100 higher – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "source": "The Guardian Business",
+      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100…",
+      "published": "2026-12-23T14:11:55Z",
+      "published_kst": "2026-12-23 23:11",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "2ee3cd6e9d35",
+      "cat": "us",
+      "title": "Which Magnificent 7 stock offers the most upside for 2027?",
+      "link": "https://www.investing.com/news/stock-market-news/which-magnificent-7-stock-offers-the-most-upside-for-2027-93CH-5102466",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T14:06:08Z",
+      "published_kst": "2026-12-23 23:06",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "f2dc5524c3b7",
+      "cat": "us",
+      "title": "Our top 10 things to watch in the stock market Wednesday",
+      "link": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "source": "CNBC Top News",
+      "summary": "The November PCE came in hotter than expected.",
+      "published": "2026-12-23T14:05:59Z",
+      "published_kst": "2026-12-23 23:05",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "351377fe8f91",
+      "cat": "coin",
+      "title": "미 11월 PCE 3.8%로 예상 상회⋯근원 3.4% 부합(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1183029?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 미국의 11월 개인소비지출(PCE) 물가가 1년 전보다 3.8% 올라 시장 예상치 3.7%를 0.1%포인트 웃돌았다. 식품과 에너지를 뺀 근원 PCE 물가 상승률은 3.4%로 예상과 같았다. 한 달 전과 비교하면 두 지표의 상승세가 모두 둔화했다. 물가를 반영한 실질 소비는 10월 감소에서 11…",
+      "published": "2026-12-23T14:05:46Z",
+      "published_kst": "2026-12-23 23:05",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "1da1c351cf45",
+      "cat": "us",
+      "title": "뉴욕증시 나스닥 주가 하락…11월 PCE 주시",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSbi1JTEgyMWwyV2ltRTJiQnRGNzFVcWxZUXBXWlBDX2ozYzA1MkplUXpaUXpVUGY1UUxtbzY5WTVnTERabFZWcDJyTQ?oc=5",
+      "source": "재경일보",
+      "summary": "",
+      "published": "2026-12-23T14:00:39Z",
+      "published_kst": "2026-12-23 23:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "c84049afc93c",
+      "cat": "coin",
+      "title": "[속보] 비트코인 4만6000달러대 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1183021?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 23일(현지시각) 비트코인(BTC)이 4만6840.55달러에 거래되고 있다. 1시간 전보다 0.88% 내렸으나 24시간 전보다 3.87%, 7일 전보다 7.03% 올랐다.",
+      "published": "2026-12-23T14:00:23Z",
+      "published_kst": "2026-12-23 23:00",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "566e45169782",
+      "cat": "us",
+      "title": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion",
+      "link": "https://www.investing.com/news/stock-market-news/imperial-brands-stock-surges-as-altria-japan-tobacco-raise-bid-to-40-billion-5102446",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T13:59:49Z",
+      "published_kst": "2026-12-23 22:59",
+      "score": 8.5,
       "sent": false
     },
     {
@@ -688,31 +856,19 @@
       "summary": "[멕시코=심영재 특파원] 미국의 11월 개인소비지출(PCE) 물가지수가 전년 동월 대비 3.8% 상승했다. 시장 예상치(3.7%)에 상회했다. 근원 PCE 물가지수는 전년 동월 대비 3.4% 올랐다. 전월 대비 PCE는 0.1% 상승했다. 근원 PCE는 0.2% 올랐다.",
       "published": "2026-12-23T13:34:52Z",
       "published_kst": "2026-12-23 22:34",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
-      "id": "834f080b53a1",
-      "cat": "us",
-      "title": "Citi bets on AI-driven growth in naming top internet stock picks for 2027",
-      "link": "https://www.investing.com/news/stock-market-news/citi-bets-on-aidriven-growth-in-naming-top-internet-stock-picks-for-2027-5102361",
-      "source": "Investing.com",
+      "id": "270dcbf039e3",
+      "cat": "coin",
+      "title": "구매에서 지출, 자가 보관까지: 블록의 비트코인 생태계 속으로",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFNGOTRycHU1VUtDclBwcDNtemhhVU0zdXlsN3JQZ283VHhsdG9jX1N3N2ppbl8yMWQ4ZG13OFRWYTZCR0kwUGFrbUN4ZWYxS1VHSnBVZURWQ1AzMl9rTDJ3aXB2SXZnUWRYMlkwMGNFZFRDNzF5RFdkdEE3ZU9uTzNGSC1ZNWFYNks1QVk1SXQ5N0NhTmpmOHdXbVhRakhuZ0wxdEhYMDk0X3IwSUl2MkZJbDNac0dyVHJUYw?oc=5",
+      "source": "Bitcoin News",
       "summary": "",
-      "published": "2026-12-23T13:31:52Z",
-      "published_kst": "2026-12-23 22:31",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "7e456b943b04",
-      "cat": "us",
-      "title": "Top USA Chemicals Stocks Ranked by Jefferies",
-      "link": "https://www.investing.com/news/stock-market-news/top-usa-chemicals-stocks-ranked-by-jefferies-5102355",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-23T13:28:48Z",
-      "published_kst": "2026-12-23 22:28",
-      "score": 10.5,
+      "published": "2026-12-23T13:22:53Z",
+      "published_kst": "2026-12-23 22:22",
+      "score": 9.5,
       "sent": false
     },
     {
@@ -724,7 +880,7 @@
       "summary": "",
       "published": "2026-12-23T13:20:33Z",
       "published_kst": "2026-12-23 22:20",
-      "score": 15.0,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -736,7 +892,7 @@
       "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
       "published": "2026-12-23T13:16:26Z",
       "published_kst": "2026-12-23 22:16",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -748,7 +904,7 @@
       "summary": "",
       "published": "2026-12-23T13:13:02Z",
       "published_kst": "2026-12-23 22:13",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -760,7 +916,7 @@
       "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
       "published": "2026-12-23T12:54:54Z",
       "published_kst": "2026-12-23 21:54",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -824,18 +980,6 @@
       "sent": false
     },
     {
-      "id": "60761ac4819a",
-      "cat": "us",
-      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-      "published": "2026-12-23T12:31:00Z",
-      "published_kst": "2026-12-23 21:31",
-      "score": 11.0,
-      "sent": true
-    },
-    {
       "id": "f241bc4ca7f6",
       "cat": "coin",
       "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
@@ -848,102 +992,6 @@
       "sent": false
     },
     {
-      "id": "8a051ebdfcc3",
-      "cat": "coin",
-      "title": "이더리움재단, AI 개발 역량 평가하는 '이더벤치' 공개",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90OFk1MnlhWHdhb3N4LXB3VUxGVjMyY043Skx6Y1VvMWszdEJ4VndCUFZrbkFpWUtJVnVjWGhJMDNYRGF5ZU1hZWtPc19lSmZH?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-23T12:30:13Z",
-      "published_kst": "2026-12-23 21:30",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "9cfeafcd567f",
-      "cat": "us",
-      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered c…",
-      "published": "2026-12-23T12:20:00Z",
-      "published_kst": "2026-12-23 21:20",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "cbd910278038",
-      "cat": "coin",
-      "title": "비트코인 3만 달러·이더리움 850달러…분석가가 제시한 마지막 조정 시나리오",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmSnN2NGdzNVJrd1lhbXVmbnJhclowSnB1OWotMjRkZlBfM3Q1Y3NOWVc2cVZzU3BSWXVVVE9oYnNJWUZoZWFrUjVn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-23T12:18:00Z",
-      "published_kst": "2026-12-23 21:18",
-      "score": 13.5,
-      "sent": false
-    },
-    {
-      "id": "10dccc42d71b",
-      "cat": "coin",
-      "title": "Bitcoin short squeeze faded as spot sellers took the lead",
-      "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
-      "source": "CryptoSlate",
-      "summary": "Bitcoin traded below Tuesday’s close as aggressive sellers led across tracked spot exchanges ahead of U.S. inflation and GDP data. Read the full story on CryptoSlate Understand th…",
-      "published": "2026-12-23T12:14:53Z",
-      "published_kst": "2026-12-23 21:14",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "c8b6dbdbd041",
-      "cat": "coin",
-      "title": "헤지펀드, 비트코인 선물 숏 3주 새 64% 확대…ETF 유출과 겹쳤다",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVb0pRb3l3Vjg3dFhBTWg1dXpGYTk1TjJWNTRQVURwRDZlOEtDYzY4aktiZDJ6QkF3bHoxdjN2UTF5RU52ZjN4STBXQjZXT1ZGZmozRmpRUTFiQlNra1d4ZGlTbExNcm8?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-23T12:13:33Z",
-      "published_kst": "2026-12-23 21:13",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "b40f661b4584",
-      "cat": "coin",
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
-      "published": "2026-12-23T11:46:08Z",
-      "published_kst": "2026-12-23 20:46",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "161397991771",
-      "cat": "us",
-      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-      "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-      "source": "CNBC Top News",
-      "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-      "published": "2026-12-23T11:40:56Z",
-      "published_kst": "2026-12-23 20:40",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "2f7a63755d5b",
-      "cat": "us",
-      "title": "[TODAY엔비디아]고점 대비 43% 하락…\"매수 기회\" 분석에 개장전↑",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3dDTXVpZHFydVNpMFZ2SVZVQ01ERE5jMGFTYVlyRTF1WlZRQllTWTNkbjRJR3RreUxTVXF4c043cjlBT3FPREhMVkNkbDZmVEZYS29CZnJNZldUR2dydFE3VDZfMTNsbkFjWGpBbmlIVmVEZzMwMDJ5aFVBb3hjeg?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-23T10:59:17Z",
-      "published_kst": "2026-12-23 19:59",
-      "score": 5.5,
-      "sent": false
-    },
-    {
       "id": "c54cb45d48a9",
       "cat": "kr",
       "title": "이엠앤아이, 30억원 제3자배정 유상증자",
@@ -953,18 +1001,6 @@
       "published": "2026-12-23T10:46:29Z",
       "published_kst": "2026-12-23 19:46",
       "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "7353a090118e",
-      "cat": "us",
-      "title": "엔비디아 주가 S&P AA- 강등, NVDA 영향은",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjcyYW42WGdCakU0bXI5N016RDZWZ2pndlh2VWJLd2xFcUw5a1Y3ZV9DeGRmYU9LenJYRjRFbS0ydWdKSF81TlFDNmxMX0VGMzR1alpuZXQ5cjJhZmRIekt4SWRTMG5XR3daT3JnTWNFOUROWWVfNUZvdVc3T0lpbw?oc=5",
-      "source": "FinanceFeeds",
-      "summary": "",
-      "published": "2026-12-23T10:30:49Z",
-      "published_kst": "2026-12-23 19:30",
-      "score": 6.0,
       "sent": false
     },
     {
@@ -1052,18 +1088,6 @@
       "sent": false
     },
     {
-      "id": "ffa721997856",
-      "cat": "us",
-      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "source": "CNBC Top News",
-      "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-      "published": "2026-12-23T08:46:15Z",
-      "published_kst": "2026-12-23 17:46",
-      "score": 4.0,
-      "sent": false
-    },
-    {
       "id": "a0152bd3ae32",
       "cat": "kr",
       "title": "[마감시황] 코스피 0.97% 상승, 5223.44 마감…미래기금 투자 개시에 기관 매수세",
@@ -1073,30 +1097,6 @@
       "published": "2026-12-23T08:44:11Z",
       "published_kst": "2026-12-23 17:44",
       "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "d0f74e8fd594",
-      "cat": "kr",
-      "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5",
-      "source": "전자신문",
-      "summary": "",
-      "published": "2026-12-23T08:42:10Z",
-      "published_kst": "2026-12-23 17:42",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "c14a5fdd4959",
-      "cat": "us",
-      "title": "엔비디아 주가 오늘 왜 하락했나? 칩 수출 법안·S&P 신용등급 강등",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85X1I5TTdyXzFWMHdyTjlNdXAtTWdwMEFNUU5PRjdFdFp5a1d0d3h0dU1ucVlleEtpSmptVEY2TmFZeDRiLU1UU3AxS1ZqdkVfOU9aanZyb2FaY2xQVmZLUnd6QUh2MkU5SDR0NWNmaG1qZw?oc=5",
-      "source": "FinanceFeeds",
-      "summary": "",
-      "published": "2026-12-23T07:55:51Z",
-      "published_kst": "2026-12-23 16:55",
-      "score": 6.0,
       "sent": false
     }
   ],
