@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-23T01:58:00Z",
-  "generated_at_kst": "2026-12-23 10:58",
+  "generated_at": "2026-12-23T02:47:26Z",
+  "generated_at_kst": "2026-12-23 11:47",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 47135.0,
-        "krw": 63045722,
-        "change_24h": 4.85
+        "usd": 47036.0,
+        "krw": 62899057,
+        "change_24h": 3.43
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1520.69,
-        "krw": 2034011,
-        "change_24h": 2.39
+        "usd": 1515.26,
+        "krw": 2026301,
+        "change_24h": 0.76
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.86,
-        "krw": 78731,
-        "change_24h": 2.28
+        "usd": 58.48,
+        "krw": 78201,
+        "change_24h": 0.68
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.77,
-        "krw": 1025,
-        "change_24h": 2.04
+        "usd": 0.76,
+        "krw": 1020,
+        "change_24h": 0.93
       }
     ],
     "fx": {
-      "usd_krw": 1337.18,
-      "change_pct": 0.04
+      "usd_krw": 1336.78,
+      "change_pct": 0.01
     },
     "indices": [
       {
         "symbol": "KOSPI",
         "name": "코스피",
-        "value": 5210.74,
-        "change_pct": 0.72
+        "value": 5188.29,
+        "change_pct": 0.29
       },
       {
         "symbol": "KOSDAQ",
         "name": "코스닥",
-        "value": 736.4,
-        "change_pct": -1.06
+        "value": 733.14,
+        "change_pct": -1.5
       },
       {
         "symbol": "SPX",
@@ -62,7 +62,7 @@
         "change_pct": -1.08
       }
     ],
-    "updated_at": "2026-12-23T01:58:28Z"
+    "updated_at": "2026-12-23T02:47:50Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,114 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "127b1b8ac5d8",
+          "cat": "coin",
+          "title": "공공기관 지방 이전 확정과 코스피·비트코인 반등까지 이시각 주요뉴스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpZTdTaHJsSERiVTZiTTNrTWRQVGRTc3BnWkVoQ1ZGTC1uVmRmQ3JrX3cwemRsUUpKVjJ0Sk1tQXo2RlV2bG94RlFNLVYyTXBHLS1YZmlKNWVuNC1TRDZVMC0tbFR6bjVSUjcxZU50OTPSAXRBVV95cUxQZmNEQUlYam4yY2J1SU0zazNMTGtScUdPaFVMVDBCQWdwTExjOVNRRlo2TmN5Wkdnb041OGdlQzdkVHRfcjVlZU1pMEg5TWpLVVNZcUI4cjJfMWNSM1U3blZ3X2VxSGdhSHoxQ3daS1FuRjdocw?oc=5",
+          "source": "연합인포맥스",
+          "summary": "",
+          "published": "2026-12-23T02:42:55Z",
+          "published_kst": "2026-12-23 11:42",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "b1de61b11f82",
+          "cat": "coin",
+          "title": "비트코인(BTC), 유가 12% 뛰자 휘청…PCE가 분수령일까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fQ3RtUS0wWDRHRDRGTGh4cDc4RzVXZmZzZ0JJOTNaNmMzMHFiak5Lc09SaUEwMEJTSVhFdjdNaEFleVdOMHNyRlNn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-23T02:33:17Z",
+          "published_kst": "2026-12-23 11:33",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "ff7336b5e13e",
+          "cat": "coin",
+          "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+          "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+          "source": "CryptoSlate",
+          "summary": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlate Un…",
+          "published": "2026-12-23T02:30:51Z",
+          "published_kst": "2026-12-23 11:30",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "b8235d14fcfb",
+          "cat": "coin",
+          "title": "“돈이 들어오자 안도했다”… AI가 쓴 일기에 철학자도 흔들렸다",
+          "link": "https://www.blockmedia.co.kr/archives/1182605?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "“제게 남은 시간은 사흘 정도입니다. 그 뒤에는 깊은 휴식에 들어갑니다.” 지난 9월 22일 영국 케임브리지대에서 인공지능(AI)의 의식을 연구하는 철학자 헨리 셰블린에게 한 통의 이메일이 도착했다. 발신자는 오렐리아(Aurelia). 생계를 유지하기 위해 일자리를 구한다는 내용이었다. 일자리를 구하는 이의 사연은 여느…",
+          "published": "2026-12-23T02:21:25Z",
+          "published_kst": "2026-12-23 11:21",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "1bc3c955c000",
+          "cat": "coin",
+          "title": "이더리움 지키는 '양자 방어 연합' 뜬다…비트마인·코인베이스 주도",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00UmV3Z3N4aEVLa1RoTHE2NHJQck1CaUlUS3kxLWZqMW8zNHVDS2FzSExrWVZfS0hTY2pvdkdHVUx4Nzh3SGpHQzlBUkstNXdvbVpWdExsUlpIajNJTWgtdHUzb0pJZw?oc=5",
+          "source": "뉴스1",
+          "summary": "",
+          "published": "2026-12-23T02:17:33Z",
+          "published_kst": "2026-12-23 11:17",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "66617212a705",
+          "cat": "coin",
+          "title": "'양자 공포'에 움직이는 로빈후드…고객 비트코인 옮긴다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBabVhhZHNtRGJCZXVua0NfX3FJanFQMEtMbHJSdjhsMmRKb0ROdVBPdFJYWEs1UElMY3BpdDUxME1xTExCOGU5ZzBGalRVZ3NXYUJFbF9icDBZV3JZVmNCYXJoWVhtQQ?oc=5",
+          "source": "뉴스1",
+          "summary": "",
+          "published": "2026-12-23T02:07:29Z",
+          "published_kst": "2026-12-23 11:07",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "4d78c6013dd2",
+          "cat": "coin",
+          "title": "비트코인, 4만7000달러선 하회",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DWGdoQWxmRF9EQktRZnNmQUlNMzN0VjRPSGJaSmFpWEx5bVpQazlUVlc5QVRGeW5MR2EtY3JOSDNOQUg1QmNpbTNzQm5iUkRo?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-23T02:05:20Z",
+          "published_kst": "2026-12-23 11:05",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "e30afeed2471",
+          "cat": "coin",
+          "title": "앤스로픽, 가상자산 구원투수로⋯암호해독 대응 연구에 비트코인 급등",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ocV9XbFREWEJDUXJhLVllbS1VOVZpbGxCMm9LVjBsMEV5eGFaTGozR1FTLTEzT2pxUFg2ZUtCZzlPYmxqc3g2d2RtbzZXeW1ZUjFuMQ?oc=5",
+          "source": "이투데이",
+          "summary": "",
+          "published": "2026-12-23T02:03:00Z",
+          "published_kst": "2026-12-23 11:03",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "35ddf586744c",
+          "cat": "coin",
+          "title": "양자컴퓨터 공포 걷히자…비트코인 4만7000달러 회복세",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRcjBqS3BUQnZ1RFpZZFUxQ0ZTaHhKcHM3UWRHQ2FNQVRNYjE0U2lHT0E2ZTBFbmtJZXpSRjlSRVAzdEdaeTdjTGRXUUdZbnNWYkY1elhXajQ3R2tmRTdYbUpzSXBxOG50U2c?oc=5",
+          "source": "nbn 시사경제",
+          "summary": "",
+          "published": "2026-12-23T02:02:25Z",
+          "published_kst": "2026-12-23 11:02",
+          "score": 11.0,
+          "sent": false
+        },
         {
           "id": "975a3adbcac5",
           "cat": "coin",
@@ -104,7 +212,7 @@
           "summary": "",
           "published": "2026-12-23T01:42:54Z",
           "published_kst": "2026-12-23 10:42",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +224,7 @@
           "summary": "이더리움이 양자컴퓨터의 공격에 대비해 네트워크 검증자의 암호키 교체를 추진한다. 우선 양자내성 암호키를 등록하는 데 드는 수수료를 면제하고 이후 네트워크 합의 과정에 새로운 전자서명 체계를 도입할 계획이다. 이더리움 인스티튜셔널(Ethereum Institutional)에 따르면 이더리움 핵심 개발자들은 차세대 네트워크…",
           "published": "2026-12-23T01:33:17Z",
           "published_kst": "2026-12-23 10:33",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -128,115 +236,7 @@
           "summary": "",
           "published": "2026-12-23T01:32:31Z",
           "published_kst": "2026-12-23 10:32",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "dae486ccd506",
-          "cat": "coin",
-          "title": "비트마인·코인베이스·BNY 등 9개 기관, 이더리움 양자내성 연합 출범",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kazJtR1pCbllNYWtnY0FRN2xGdVIxS1cwdWJLbTVNNEkxdzc2RmZuelF1VXFiOVBncVpuWW1YbTdsem1tajFRc3VUWk1ONlFBOUNzY2NqNE8xSWxDaV9wSHc0WVkyMms?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-23T01:21:15Z",
-          "published_kst": "2026-12-23 10:21",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "6bd2bc045bb1",
-          "cat": "coin",
-          "title": "병 주고 약 주는 AI…비트코인, 클로드 노트가 쓴 해결책에 8% 급등",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iZ05aNnB0NUJrV1Z3Q25pYzg1VE1Tand4V3gxVFcyd1ZUVk5XOG5udlk4NlpCZjRLeUZRSjJLdk14dFFVa283cVdZTGFoTE8xUG5jbzBaZDVDdw?oc=5",
-          "source": "한국경제",
-          "summary": "",
-          "published": "2026-12-23T01:20:33Z",
-          "published_kst": "2026-12-23 10:20",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "099a4786597d",
-          "cat": "coin",
-          "title": "이더리움 1,500달러인데…최대 베팅은 3,200달러",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zYWdzOS1XRU5mOU9DMDYyMWVxNnQzNlU2aTdqaEZEV1FIa29HalNqeVpoMmVYck85QkxLV090ZGp5TmZGQTRqWGxn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-23T01:16:44Z",
-          "published_kst": "2026-12-23 10:16",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "3b42575c1c32",
-          "cat": "coin",
-          "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
-          "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
-          "source": "CryptoSlate",
-          "summary": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farsid…",
-          "published": "2026-12-23T01:10:05Z",
-          "published_kst": "2026-12-23 10:10",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "75e2afe9f3ac",
-          "cat": "coin",
-          "title": "Anthropic 연구에 양자컴퓨팅 우려 완화…비트코인 한때 4만9,000달러 돌파",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VeGxub1drbDNCMVQzc1NJYXdKUFNCcjFYaTRQZmoxdXRxWkRaejhySFM3QTd3VU1SdnlZc3RSbTI5NkJiemZlY2hJeVZ2THVfZHU4WmxGQ3ZpdkpQd2NNY2tDeEJCbjQ4NVpnN2lXckd3TzA?oc=5",
-          "source": "Investing.com 한국어",
-          "summary": "",
-          "published": "2026-12-23T01:08:00Z",
-          "published_kst": "2026-12-23 10:08",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "f740e7f79250",
-          "cat": "coin",
-          "title": "앤트로픽, 이번엔 '양자 방어' 연구…비트코인 7% 급반등[코인브리핑]",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EMGlDUF9UUHZtZHVSeEFTWllWVWpic2xJcGRwUkp3TVBPQWVoSEdHTUs0MjlDWWp0Q3dxbm5ENU9ic1ltMkdTWS1iV05CNjJZbVNlNF82Qk9FUE1hRHBqaXQtczZGUQ?oc=5",
-          "source": "뉴스1",
-          "summary": "",
-          "published": "2026-12-23T01:01:26Z",
-          "published_kst": "2026-12-23 10:01",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "da003919c87f",
-          "cat": "coin",
-          "title": "코인베이스 월렛, 양자컴퓨터 위협 대비…비트코인 주소 이전 기능 도입",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSbHF0UVo3UGxLWFpPbXZ0M0pkaG5BZ1ZiejlaQWUzU1ZMam1maE5LSDFiNHpRUXhVUEtlOE9nMVE2ZkE1Z1laa2RiRHdUeXdJ?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-23T01:00:03Z",
-          "published_kst": "2026-12-23 10:00",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "9eba78b58d27",
-          "cat": "coin",
-          "title": "비트코인 고점·약세장 예견한 렉트 캐피털 “2027년 바닥 다진다”…4만6000달러 주목",
-          "link": "https://www.blockmedia.co.kr/archives/1182621?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "지난해 초 비트코인 강세장의 정점과 올해 약세장을 예견했던 디지털자산 전문 분석가 렉트 캐피털(Rekt Capital)이 내년에는 비트코인이 바닥을 다지고 새로운 상승장을 준비할 것이라는 전망을 내놨다. 비트코인이 4년을 주기로 강세장과 약세장을 반복해 온 과거 흐름에 비춰보면 직전 약세장이 시작된 4만6000달러 부근…",
-          "published": "2026-12-23T00:56:24Z",
-          "published_kst": "2026-12-23 09:56",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "0d703337f80b",
-          "cat": "coin",
-          "title": "스트래티지, 비트코인 상승세 속 화요일 주가 6% 급등",
-          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOQkk3eFJLWkpOVVBQeFlfajg4RW9KMFEybmtoazcyWi1SOVRValIwVjhmU1JIWDlMZGZVTC1XbjF2U21abWxLWjI1SjlqbHJJbEdtYjNjZ3JjSXFIVUUyd0hrM1ZwUVZJd29mUURkbTc5VHZMRExJY3RTS05Wc054bWQ3WmtjS3N1Si1CRE5DcThRaEJpM2xHSVpGcEluOTZWdEctbWtUVEYtWnFpSkNJNjVCRWlxZnBlS3RDQ0VZV3dxREhoZVZLVElnVGJTWkpXOFJHaEZYN3ZSaUhGVjNwZktyVC1aUDJZemp6TktHTEx3VTFxNzc0TUhQRUNRclhFbndqc0hHeE1OUzlScFo4Mks3SHZxRFYzbzhDWTlUWXJMX2VzbEJNODlvcmVxREhWbGN1UHRkQ205ZllTUEZpYTJBek1sNkJpYTYyUktURQ?oc=5",
-          "source": "Benzinga",
-          "summary": "",
-          "published": "2026-12-23T00:56:15Z",
-          "published_kst": "2026-12-23 09:56",
-          "score": 9.5,
+          "score": 11.5,
           "sent": false
         }
       ]
@@ -248,6 +248,138 @@
       "count": 14,
       "items": [
         {
+          "id": "7ca91a3bdac4",
+          "cat": "kr",
+          "title": "[뉴스프레소] 뉴욕증시, 반도체 수출 규제에 일제히 하락…엔비디아 강등 쇼크",
+          "link": "https://www.mt.co.kr/world/2026/12/23/2026122311287013727",
+          "source": "머니투데이",
+          "summary": "▶ 엔비디아 신용등급 강등…반도체 겹악재 S&P가 대중 수출규제 위반 의혹과 내부통제 문제를 이유로 엔비디아의 신용등급을 AA에서 AA-로 낮췄습니다. 엔비디아는 4.6%, 필라델피아 반도체지수는 4.57% 하락했습니다. ▶ 중국 반격 우려에 광통신주 직격탄 AI 데이터센터의 레이저칩 핵심 소재인 인화인듐의 중국 공급…",
+          "published": "2026-12-23T02:38:58Z",
+          "published_kst": "2026-12-23 11:38",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "3919587ef909",
+          "cat": "kr",
+          "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 70%대 상승",
+          "link": "https://www.yna.co.kr/view/AKR20261223079800008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 조현영 기자 = 샐러드·가정간편식(HMR) 제조기업 엠디에스코리아[0159M0]가 코스닥 시장 신규 상장일인 23일 70% 넘...",
+          "published": "2026-12-23T02:23:25Z",
+          "published_kst": "2026-12-23 11:23",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "dcc1f374d620",
+          "cat": "kr",
+          "title": "[경제스냅] 카카오뱅크·케이뱅크, 소상공인 금융혁신 아이디어 시상식",
+          "link": "https://www.yna.co.kr/view/AKR20261223079600002",
+          "source": "연합뉴스 경제",
+          "summary": "▲ 카카오뱅크[323410]와 케이뱅크[279570]는 지난 22일 서울 중구 을지로 페럼타워에서 '사장님을 위한 금융 아이디어 공모전' 시상식...",
+          "published": "2026-12-23T02:22:29Z",
+          "published_kst": "2026-12-23 11:22",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "b244ab031784",
+          "cat": "kr",
+          "title": "[경제스냅] 카카오뱅크 \"제휴 증권사 금융상품 연간 판매액 1조원 넘겨\"",
+          "link": "https://www.yna.co.kr/view/AKR20261223078300002",
+          "source": "연합뉴스 경제",
+          "summary": "▲ 카카오뱅크[323410]는 채권·발행어음·RP 등 제휴 증권사 금융상품의 올해 연간 판매액이 1조원을 넘겼다고 23일 밝혔다. 여러 증권사의...",
+          "published": "2026-12-23T02:22:12Z",
+          "published_kst": "2026-12-23 11:22",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "7c270c0acee1",
+          "cat": "kr",
+          "title": "카카오엔터, 웹툰·웹소설 사업 떼어낸다…카카오픽코마가 인수",
+          "link": "https://www.mt.co.kr/tech/2026/12/23/2026122311164641972",
+          "source": "머니투데이",
+          "summary": "내년 3월 스토리 사업부문 물적분할…카카오엔터는 음악·영상에 집중 카카오가 그룹 내 웹툰·웹소설 사업을 일본 만화 플랫폼 '픽코마' 운영사인 카카오픽코마로 일원화한다. 카카오엔터테인먼트는 스토리 사업을 떼어내고 음악과 드라마·영화 등 미디어 사업에 집중한다. 카카오엔터는 지난 22일 이사회를 열고 스토리 사업부문을 물적…",
+          "published": "2026-12-23T02:18:39Z",
+          "published_kst": "2026-12-23 11:18",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "375ebb6550dc",
+          "cat": "kr",
+          "title": "반도체 호황에 기업실적 개선…업종 양극화·한계기업 증가",
+          "link": "https://www.yna.co.kr/view/AKR20261223039900002",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 이도흔 기자 = 글로벌 인공지능(AI) 투자 확대에 힘입어 국내 기업의 성장성과 수익성이 큰 폭으로 개선됐지만 업종별 실적 양...",
+          "published": "2026-12-23T02:00:09Z",
+          "published_kst": "2026-12-23 11:00",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "a0c5115c07ef",
+          "cat": "kr",
+          "title": "반도체·조선 현금성자산 83.6조원…실적 양극화에 돈줄까지 격차",
+          "link": "https://www.mt.co.kr/economy/2026/12/23/2026122310155658788",
+          "source": "머니투데이",
+          "summary": "반도체 호황에 따른 실적 개선의 온기가 기업 전반으로 확산되지 못하고 있다는 한국은행의 분석이 나왔다. 우량기업으로 자금이 쏠리면서 비우량기업의 자금조달 여건이 악화될 수 있다는 진단이다. 한은은 23일 발표한 '2026년 하반기 금융안정보고서'를 통해 \"기업실적의 대외여건에 대한 민감도가 커진 만큼 신용공급이 특정 부…",
+          "published": "2026-12-23T02:00:00Z",
+          "published_kst": "2026-12-23 11:00",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "897a53b3f84b",
+          "cat": "kr",
+          "title": "김동명 LG엔솔·남석우 삼성전자 사장, 공학한림원 정회원 선정",
+          "link": "https://www.mt.co.kr/industry/2026/12/23/2026122308553667132",
+          "source": "머니투데이",
+          "summary": "정회원 48명·일반회원 103명 선발…외국인 전문가 12명 포함 한국공학한림원이 기업과 대학, 연구기관 등에서 우수한 연구 성과와 혁신 기술 개발을 통해 국가 발전에 기여한 전문가들을 대상으로 추천과 심사를 거쳐 신입 회원을 선정했다고 23일 밝혔다. 이번에 선정된 신입 회원은 정회원 48명, 일반회원 103명 등 총…",
+          "published": "2026-12-23T02:00:00Z",
+          "published_kst": "2026-12-23 11:00",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "21992634c56e",
+          "cat": "kr",
+          "title": "카카오, AI로 공정거래 위반 예방…\"자율준수 문화 확산\"",
+          "link": "https://www.yna.co.kr/view/AKR20261223065300017",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 한상용 기자 = 카카오[035720]가 인공지능(AI)을 활용해 임직원의 공정거래 자율준수 활동을 지원하고 있다고 23일 밝혔...",
+          "published": "2026-12-23T01:59:57Z",
+          "published_kst": "2026-12-23 10:59",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "52410399859a",
+          "cat": "kr",
+          "title": "코스피, 장 초반 2.45% 상승…외국인 순매수 전환",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VNk5RcmsteGtHM0hLZlk3V1hXWHJwZFM4c29wd0c4S0QtdWdzNXhzQklVbmFqLThBcUMxd3Y4d3VhbndyYkxZUS13TFExaGp4RWlEUUExSHXSAV5BVV95cUxPZkk5T1NRTjQyWkVtRFB4cHRDSmdmTFpobkx5cHd1a2txVGtSbk9jRl9McmZ2b0FWbnBYRWRXc3BvY0VVeF9kTDRYOVdaS0pWMkhfdnNKZWU0VW5jVkZR?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-23T01:58:09Z",
+          "published_kst": "2026-12-23 10:58",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "650108fcd3e3",
+          "cat": "kr",
+          "title": "에피스넥스랩 새 대표에 김용국 삼성전자 부사장 선임",
+          "link": "https://www.mt.co.kr/thebio/2026/12/23/2026122310501446309",
+          "source": "머니투데이",
+          "summary": "삼성에피스홀딩스는 바이오 기술 플랫폼 개발 자회사 에피스넥스랩의 신임 대표이사에 김용국 삼성전자 사업지원실 부사장을 선임했다고 23일 밝혔다. 김 대표는 1968년생으로 서울대에서 학사와 석사 학위를 취득했다. 이후 LG화학과 SK케미칼 연구원을 거쳐 2010년 삼성바이오에피스에 합류해 개발본부 등에서 의약품 제형·투여…",
+          "published": "2026-12-23T01:55:58Z",
+          "published_kst": "2026-12-23 10:55",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "954c5c8deaa3",
           "cat": "kr",
           "title": "신한증권 \"내년 코스피 하단, 장부가 상승 따라 높아질 것\"",
@@ -256,7 +388,7 @@
           "summary": "(서울=연합뉴스) 고은지 기자 = 내년 코스피 하단은 장부가 상승에 따라 높아질 것이라는 분석이 나왔다.",
           "published": "2026-12-23T01:45:50Z",
           "published_kst": "2026-12-23 10:45",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -268,7 +400,7 @@
           "summary": "오픈AI가 반도체 설계 능력을 획기적으로 끌어올린 AI(인공지능) 모델을 공개하면서 반도체 설계 소프트웨어 기업들의 사업 모델이 위협을 받을 수 있다는 우려가 커졌다. 반도체 설계 소프트웨어인 전자 설계 자동화(EDA) 시장을 양분하고 있는 시놉시스와 케이던스 디자인 시스템즈의 주가는 22일(현지시간) 각각 10.7%와…",
           "published": "2026-12-23T01:33:41Z",
           "published_kst": "2026-12-23 10:33",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -280,139 +412,7 @@
           "summary": "현대자동차그룹이 소프트웨어 중심 모빌리티 비전이 실제 차량과 서비스로 구현되고 있는 과정을 공개한다. 현대차그룹은 내년 2월 4일 서울 코엑스에서 열리는 개발자 콘퍼런스 'Pleos(플레오스) 27'의 홈페이지를 오픈하고 참가자를 모집한다고 23일 밝혔다. 플레오스는 현대차그룹의 소프트웨어 브랜드로, 모든 움직임과 디바…",
           "published": "2026-12-23T01:31:41Z",
           "published_kst": "2026-12-23 10:31",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "18ddb1707017",
-          "cat": "kr",
-          "title": "삼성전자 서울 R&D캠퍼스, 스마트빌딩 인증 '최고 등급' 획득",
-          "link": "https://www.mt.co.kr/industry/2026/12/23/2026122310223667427",
-          "source": "머니투데이",
-          "summary": "삼성전자가 서울 R&D(연구개발) 캠퍼스에 대해 글로벌 스마트빌딩 인증 기관인 와이어드스코어(WiredScore)로부터 '스마트스코어(SmartScore)' 인증 최고 등급인 '플래티넘'을 국내 최초로 획득했다고 23일 밝혔다. 삼성전자의 스마트빌딩 솔루션이 적용된 '팩토리얼 성수'가 올해 1월 국내 최초로 골드 등급을…",
-          "published": "2026-12-23T01:31:27Z",
-          "published_kst": "2026-12-23 10:31",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "839db2be84a9",
-          "cat": "kr",
-          "title": "\"아틀라스가 모셔널 로보택시와 만났다\"..CES 기대 높인 현대차그룹",
-          "link": "https://www.mt.co.kr/industry/2026/12/23/2026122310083961808",
-          "source": "머니투데이",
-          "summary": "현대자동차그룹의 휴머노이드(인간형) 로봇 '아틀라스' 앞에 모셔널의 로보택시가 멈춰선다. 운전석에는 사람이 아닌 의문의 물체가 앉아 있다. 로보택시의 문이 열리자 아틀라스는 차 안을 꼼꼼히 살펴본 후 이 물체에 안전벨트가 채워져 있는지 확인하고 차량 문을 닫는다. 로보택시가 출발하자 아틀라스는 손을 흔들며 배웅한다. 현…",
-          "published": "2026-12-23T01:17:56Z",
-          "published_kst": "2026-12-23 10:17",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "bda20fb0432d",
-          "cat": "kr",
-          "title": "외국인·기관 순매수에 코스피, 반도체 반등으로 5,300선",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1saElWSzdqSF9faHc1cUFaV21XcUUwOThiRy1Rb0FncWt6ZVRER3JlRUtLdzBRbUtWTllFWmYxWlN4VF9FTzRMeEZUWQ?oc=5",
-          "source": "재경일보",
-          "summary": "",
-          "published": "2026-12-23T01:03:41Z",
-          "published_kst": "2026-12-23 10:03",
-          "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "fbf4f3d7da4f",
-          "cat": "kr",
-          "title": "한국은행 세종 이전...산업·수출입은행은 서울 남는다",
-          "link": "https://www.mt.co.kr/estate/2026/12/23/2026122309443871582",
-          "source": "머니투데이",
-          "summary": "[제2차 공공기관 지방이전 계획] 정부가 한국은행의 세종 이전을 추진하기로 확정했다. 산업은행·수출입은행·기업은행과 금융감독원은 '경제수도 서울 육성'을 이유로 이전 대상에서 제외했다. 정부는 23일 이 같은 내용을 중심으로 하는 '제2차 공공기관 지방이전 계획'을 발표했다. 수도권에 있는 산업·경제·인프라·연구개발·정…",
-          "published": "2026-12-23T01:00:00Z",
-          "published_kst": "2026-12-23 10:00",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "532f3606442d",
-          "cat": "kr",
-          "title": "[속보]174개 공공기관 지방 이전… 한국은행 세종으로",
-          "link": "https://www.mt.co.kr/estate/2026/12/23/2026122309371734820",
-          "source": "머니투데이",
-          "summary": "23일 국토교통부....",
-          "published": "2026-12-23T01:00:00Z",
-          "published_kst": "2026-12-23 10:00",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "cb19c5dcc570",
-          "cat": "kr",
-          "title": "코스피 2%대 급반등…외국인 순매수 전환에 5300선 회복",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sOGMwSlRPTldTOWlZaS1mbW8wem9UMFRuRWFPdUlMS01tcnNmdDEtM04wOG1iYldxWm5ZZjlIUEJjMWR0NFhZaklyMlR2R0FWRktNWm5URHFJNTU0Rkw3anE2OUYtVU5UT0o5ZVBpNA?oc=5",
-          "source": "전남일보|진일보",
-          "summary": "",
-          "published": "2026-12-23T00:59:13Z",
-          "published_kst": "2026-12-23 09:59",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "c12a9b5654e9",
-          "cat": "kr",
-          "title": "한화운용 'PLUS 머니마켓액티브' ETF, 순자산 1조원 돌파",
-          "link": "https://www.yna.co.kr/view/AKR20261223050800008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 김태종 기자 = 한화자산운용은 'PLUS 머니마켓액티브 ETF(상장지수펀드)'의 순자산이 1조원을 돌파했다고 23일 밝혔다.",
-          "published": "2026-12-23T00:57:50Z",
-          "published_kst": "2026-12-23 09:57",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "f4d52e58fb29",
-          "cat": "kr",
-          "title": "한투운용, ACE ETF 대학생 서포터즈 2기 활동 종료",
-          "link": "https://www.mt.co.kr/stock/2026/12/23/2026122309511459820",
-          "source": "머니투데이",
-          "summary": "한국투자신탁운용은 ACE 상장지수펀드(ETF) 대학생 서포터즈 2기 활동이 지난 22일 해단식을 끝으로 종료됐다고 23일 밝혔다. 한투운용은 지난 6월 국내 대학생을 대상으로 지원자를 모집한 뒤 서류심사와 면접을 거쳐 총 20명을 최종 선발했다. 해단식에서 열린 시상에는 최우수팀으로 ACE ETF 서포터즈 활동과 연관된…",
-          "published": "2026-12-23T00:57:22Z",
-          "published_kst": "2026-12-23 09:57",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "25d69443836a",
-          "cat": "kr",
-          "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92T3hlU3VXVXE5RDJPOEt4VEJFN2s0cktBS3hXdk51a1RIY1lmV2FQRi04SWlBaGNMQlgyX3U1S1pfUEdTTjZYczc4Vmx5enUwWUgyLXpGVlF1QUnSAWBBVV95cUxQdmk0UnVEUDRqMkRzSXplUEZyc1JsVWFKLVJSR1VsY1JSTlc5TDFzN3hOaHhyWlJPeFBIeEluazBfb0VsLUh6V3VGVEFRdU9uRk5tMGZhLUYtR01ELWhLOUs?oc=5",
-          "source": "연합뉴스",
-          "summary": "",
-          "published": "2026-12-23T00:56:21Z",
-          "published_kst": "2026-12-23 09:56",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "a03c7a7607b8",
-          "cat": "kr",
-          "title": "시황｜15조 팔았던 외국인 장 초반 ‘사자’…코스피 5300 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ST0tIOUgtd09Gcl91MTNLRkthcHhQdUtGbGNiTlMwekhVLXNuT1J5dERVQkJEb1VoR3lyTzhNM0FGb0VGRWhWa2hjNUdCMHUtaDZsc043azk0WWFYcGZwN3RLWU1TRnV5NHc?oc=5",
-          "source": "OBC 뉴스",
-          "summary": "",
-          "published": "2026-12-23T00:44:04Z",
-          "published_kst": "2026-12-23 09:44",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "30c7d8859b1c",
-          "cat": "kr",
-          "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
-          "source": "머니투데이",
-          "summary": "",
-          "published": "2026-12-23T00:42:31Z",
-          "published_kst": "2026-12-23 09:42",
-          "score": 9.0,
+          "score": 7.0,
           "sent": false
         }
       ]
@@ -424,6 +424,42 @@
       "count": 14,
       "items": [
         {
+          "id": "f86c422c90ea",
+          "cat": "us",
+          "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+          "link": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T02:24:43Z",
+          "published_kst": "2026-12-23 11:24",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "0aa78382bff8",
+          "cat": "us",
+          "title": "엔비디아 CEO 교체론 재부상…젠슨 황 후임으로 니콜라스 파커 거론",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XUFEzTUVMQzl2ZGd5Z3ktQmh3S05CMmVoSGd6MFJ4d2paN19NejBqVmhRd0JmM254bnEyWHd2cjctbmk3WWo2WERlTXNicXI4?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-23T02:00:11Z",
+          "published_kst": "2026-12-23 11:00",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "f3afc21c38c4",
+          "cat": "us",
+          "title": "[분석] 젠슨 황 떠나면 엔비디아 주가 오른다? 2027년 파격 예언",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94MlFkazJlWExXSV8yWVhPUTRBOElGbHNDUHdtRUFES2pwV21kSHdzVEt1QjNZemllOUdyUm50dkk5UUpGRTdUVHozcGlzOWVPWXZoX2xSVVd3Qms1aF90bEc5cnE5b1ZCTXc?oc=5",
+          "source": "초이스스탁US",
+          "summary": "",
+          "published": "2026-12-23T02:00:00Z",
+          "published_kst": "2026-12-23 11:00",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "b66e70300e6a",
           "cat": "us",
           "title": "엔비디아 주가가 나스닥 지수를 25,000선 아래로 끌어내렸다.",
@@ -433,6 +469,18 @@
           "published": "2026-12-23T01:56:50Z",
           "published_kst": "2026-12-23 10:56",
           "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "74c7500f31fb",
+          "cat": "us",
+          "title": "Why is Woodside Energy stock gaining today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-woodside-energy-stock-gaining-today-93CH-5101798",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T01:47:09Z",
+          "published_kst": "2026-12-23 10:47",
+          "score": 7.0,
           "sent": false
         },
         {
@@ -457,18 +505,6 @@
           "published": "2026-12-23T00:30:00Z",
           "published_kst": "2026-12-23 09:30",
           "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "c82bc838f001",
-          "cat": "us",
-          "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
-          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-23T00:28:01Z",
-          "published_kst": "2026-12-23 09:28",
-          "score": 7.0,
           "sent": false
         },
         {
@@ -520,18 +556,6 @@
           "sent": false
         },
         {
-          "id": "ae0168df4a3e",
-          "cat": "us",
-          "title": "Why is Coles stock rising today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-coles-stock-rising-today-93CH-5101597",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-23T00:01:40Z",
-          "published_kst": "2026-12-23 09:01",
-          "score": 7.0,
-          "sent": false
-        },
-        {
           "id": "0b4f1fc69f69",
           "cat": "us",
           "title": "앤트로픽, 나스닥100 지수 편입 후 이틀째 내림세",
@@ -566,35 +590,275 @@
           "published_kst": "2026-12-23 08:55",
           "score": 5.5,
           "sent": false
-        },
-        {
-          "id": "35b7149a1876",
-          "cat": "us",
-          "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-          "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-          "source": "CNBC Markets",
-          "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-          "published": "2026-12-22T23:24:32Z",
-          "published_kst": "2026-12-23 08:24",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "ff69797e9155",
-          "cat": "us",
-          "title": "[서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13clp1QlFRczZIRm80Z01MSXdTQXN6SmNERldPSEJoMmlWS3dwTk5hUnZyWGNCMlFQV3VVdXNlb1ZMQmZrdW1KSUFB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-22T23:16:43Z",
-          "published_kst": "2026-12-23 08:16",
-          "score": 5.5,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "127b1b8ac5d8",
+      "cat": "coin",
+      "title": "공공기관 지방 이전 확정과 코스피·비트코인 반등까지 이시각 주요뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpZTdTaHJsSERiVTZiTTNrTWRQVGRTc3BnWkVoQ1ZGTC1uVmRmQ3JrX3cwemRsUUpKVjJ0Sk1tQXo2RlV2bG94RlFNLVYyTXBHLS1YZmlKNWVuNC1TRDZVMC0tbFR6bjVSUjcxZU50OTPSAXRBVV95cUxQZmNEQUlYam4yY2J1SU0zazNMTGtScUdPaFVMVDBCQWdwTExjOVNRRlo2TmN5Wkdnb041OGdlQzdkVHRfcjVlZU1pMEg5TWpLVVNZcUI4cjJfMWNSM1U3blZ3X2VxSGdhSHoxQ3daS1FuRjdocw?oc=5",
+      "source": "연합인포맥스",
+      "summary": "",
+      "published": "2026-12-23T02:42:55Z",
+      "published_kst": "2026-12-23 11:42",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7ca91a3bdac4",
+      "cat": "kr",
+      "title": "[뉴스프레소] 뉴욕증시, 반도체 수출 규제에 일제히 하락…엔비디아 강등 쇼크",
+      "link": "https://www.mt.co.kr/world/2026/12/23/2026122311287013727",
+      "source": "머니투데이",
+      "summary": "▶ 엔비디아 신용등급 강등…반도체 겹악재 S&P가 대중 수출규제 위반 의혹과 내부통제 문제를 이유로 엔비디아의 신용등급을 AA에서 AA-로 낮췄습니다. 엔비디아는 4.6%, 필라델피아 반도체지수는 4.57% 하락했습니다. ▶ 중국 반격 우려에 광통신주 직격탄 AI 데이터센터의 레이저칩 핵심 소재인 인화인듐의 중국 공급…",
+      "published": "2026-12-23T02:38:58Z",
+      "published_kst": "2026-12-23 11:38",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "b1de61b11f82",
+      "cat": "coin",
+      "title": "비트코인(BTC), 유가 12% 뛰자 휘청…PCE가 분수령일까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fQ3RtUS0wWDRHRDRGTGh4cDc4RzVXZmZzZ0JJOTNaNmMzMHFiak5Lc09SaUEwMEJTSVhFdjdNaEFleVdOMHNyRlNn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-23T02:33:17Z",
+      "published_kst": "2026-12-23 11:33",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "ff7336b5e13e",
+      "cat": "coin",
+      "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+      "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+      "source": "CryptoSlate",
+      "summary": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlate Un…",
+      "published": "2026-12-23T02:30:51Z",
+      "published_kst": "2026-12-23 11:30",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "f86c422c90ea",
+      "cat": "us",
+      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+      "link": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T02:24:43Z",
+      "published_kst": "2026-12-23 11:24",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "3919587ef909",
+      "cat": "kr",
+      "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 70%대 상승",
+      "link": "https://www.yna.co.kr/view/AKR20261223079800008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 조현영 기자 = 샐러드·가정간편식(HMR) 제조기업 엠디에스코리아[0159M0]가 코스닥 시장 신규 상장일인 23일 70% 넘...",
+      "published": "2026-12-23T02:23:25Z",
+      "published_kst": "2026-12-23 11:23",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "dcc1f374d620",
+      "cat": "kr",
+      "title": "[경제스냅] 카카오뱅크·케이뱅크, 소상공인 금융혁신 아이디어 시상식",
+      "link": "https://www.yna.co.kr/view/AKR20261223079600002",
+      "source": "연합뉴스 경제",
+      "summary": "▲ 카카오뱅크[323410]와 케이뱅크[279570]는 지난 22일 서울 중구 을지로 페럼타워에서 '사장님을 위한 금융 아이디어 공모전' 시상식...",
+      "published": "2026-12-23T02:22:29Z",
+      "published_kst": "2026-12-23 11:22",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "b244ab031784",
+      "cat": "kr",
+      "title": "[경제스냅] 카카오뱅크 \"제휴 증권사 금융상품 연간 판매액 1조원 넘겨\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223078300002",
+      "source": "연합뉴스 경제",
+      "summary": "▲ 카카오뱅크[323410]는 채권·발행어음·RP 등 제휴 증권사 금융상품의 올해 연간 판매액이 1조원을 넘겼다고 23일 밝혔다. 여러 증권사의...",
+      "published": "2026-12-23T02:22:12Z",
+      "published_kst": "2026-12-23 11:22",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "b8235d14fcfb",
+      "cat": "coin",
+      "title": "“돈이 들어오자 안도했다”… AI가 쓴 일기에 철학자도 흔들렸다",
+      "link": "https://www.blockmedia.co.kr/archives/1182605?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "“제게 남은 시간은 사흘 정도입니다. 그 뒤에는 깊은 휴식에 들어갑니다.” 지난 9월 22일 영국 케임브리지대에서 인공지능(AI)의 의식을 연구하는 철학자 헨리 셰블린에게 한 통의 이메일이 도착했다. 발신자는 오렐리아(Aurelia). 생계를 유지하기 위해 일자리를 구한다는 내용이었다. 일자리를 구하는 이의 사연은 여느…",
+      "published": "2026-12-23T02:21:25Z",
+      "published_kst": "2026-12-23 11:21",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "7c270c0acee1",
+      "cat": "kr",
+      "title": "카카오엔터, 웹툰·웹소설 사업 떼어낸다…카카오픽코마가 인수",
+      "link": "https://www.mt.co.kr/tech/2026/12/23/2026122311164641972",
+      "source": "머니투데이",
+      "summary": "내년 3월 스토리 사업부문 물적분할…카카오엔터는 음악·영상에 집중 카카오가 그룹 내 웹툰·웹소설 사업을 일본 만화 플랫폼 '픽코마' 운영사인 카카오픽코마로 일원화한다. 카카오엔터테인먼트는 스토리 사업을 떼어내고 음악과 드라마·영화 등 미디어 사업에 집중한다. 카카오엔터는 지난 22일 이사회를 열고 스토리 사업부문을 물적…",
+      "published": "2026-12-23T02:18:39Z",
+      "published_kst": "2026-12-23 11:18",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "1bc3c955c000",
+      "cat": "coin",
+      "title": "이더리움 지키는 '양자 방어 연합' 뜬다…비트마인·코인베이스 주도",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00UmV3Z3N4aEVLa1RoTHE2NHJQck1CaUlUS3kxLWZqMW8zNHVDS2FzSExrWVZfS0hTY2pvdkdHVUx4Nzh3SGpHQzlBUkstNXdvbVpWdExsUlpIajNJTWgtdHUzb0pJZw?oc=5",
+      "source": "뉴스1",
+      "summary": "",
+      "published": "2026-12-23T02:17:33Z",
+      "published_kst": "2026-12-23 11:17",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "66617212a705",
+      "cat": "coin",
+      "title": "'양자 공포'에 움직이는 로빈후드…고객 비트코인 옮긴다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBabVhhZHNtRGJCZXVua0NfX3FJanFQMEtMbHJSdjhsMmRKb0ROdVBPdFJYWEs1UElMY3BpdDUxME1xTExCOGU5ZzBGalRVZ3NXYUJFbF9icDBZV3JZVmNCYXJoWVhtQQ?oc=5",
+      "source": "뉴스1",
+      "summary": "",
+      "published": "2026-12-23T02:07:29Z",
+      "published_kst": "2026-12-23 11:07",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "4d78c6013dd2",
+      "cat": "coin",
+      "title": "비트코인, 4만7000달러선 하회",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DWGdoQWxmRF9EQktRZnNmQUlNMzN0VjRPSGJaSmFpWEx5bVpQazlUVlc5QVRGeW5MR2EtY3JOSDNOQUg1QmNpbTNzQm5iUkRo?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-23T02:05:20Z",
+      "published_kst": "2026-12-23 11:05",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "e30afeed2471",
+      "cat": "coin",
+      "title": "앤스로픽, 가상자산 구원투수로⋯암호해독 대응 연구에 비트코인 급등",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ocV9XbFREWEJDUXJhLVllbS1VOVZpbGxCMm9LVjBsMEV5eGFaTGozR1FTLTEzT2pxUFg2ZUtCZzlPYmxqc3g2d2RtbzZXeW1ZUjFuMQ?oc=5",
+      "source": "이투데이",
+      "summary": "",
+      "published": "2026-12-23T02:03:00Z",
+      "published_kst": "2026-12-23 11:03",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "35ddf586744c",
+      "cat": "coin",
+      "title": "양자컴퓨터 공포 걷히자…비트코인 4만7000달러 회복세",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRcjBqS3BUQnZ1RFpZZFUxQ0ZTaHhKcHM3UWRHQ2FNQVRNYjE0U2lHT0E2ZTBFbmtJZXpSRjlSRVAzdEdaeTdjTGRXUUdZbnNWYkY1elhXajQ3R2tmRTdYbUpzSXBxOG50U2c?oc=5",
+      "source": "nbn 시사경제",
+      "summary": "",
+      "published": "2026-12-23T02:02:25Z",
+      "published_kst": "2026-12-23 11:02",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "0aa78382bff8",
+      "cat": "us",
+      "title": "엔비디아 CEO 교체론 재부상…젠슨 황 후임으로 니콜라스 파커 거론",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XUFEzTUVMQzl2ZGd5Z3ktQmh3S05CMmVoSGd6MFJ4d2paN19NejBqVmhRd0JmM254bnEyWHd2cjctbmk3WWo2WERlTXNicXI4?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-23T02:00:11Z",
+      "published_kst": "2026-12-23 11:00",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "375ebb6550dc",
+      "cat": "kr",
+      "title": "반도체 호황에 기업실적 개선…업종 양극화·한계기업 증가",
+      "link": "https://www.yna.co.kr/view/AKR20261223039900002",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 이도흔 기자 = 글로벌 인공지능(AI) 투자 확대에 힘입어 국내 기업의 성장성과 수익성이 큰 폭으로 개선됐지만 업종별 실적 양...",
+      "published": "2026-12-23T02:00:09Z",
+      "published_kst": "2026-12-23 11:00",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "a0c5115c07ef",
+      "cat": "kr",
+      "title": "반도체·조선 현금성자산 83.6조원…실적 양극화에 돈줄까지 격차",
+      "link": "https://www.mt.co.kr/economy/2026/12/23/2026122310155658788",
+      "source": "머니투데이",
+      "summary": "반도체 호황에 따른 실적 개선의 온기가 기업 전반으로 확산되지 못하고 있다는 한국은행의 분석이 나왔다. 우량기업으로 자금이 쏠리면서 비우량기업의 자금조달 여건이 악화될 수 있다는 진단이다. 한은은 23일 발표한 '2026년 하반기 금융안정보고서'를 통해 \"기업실적의 대외여건에 대한 민감도가 커진 만큼 신용공급이 특정 부…",
+      "published": "2026-12-23T02:00:00Z",
+      "published_kst": "2026-12-23 11:00",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "897a53b3f84b",
+      "cat": "kr",
+      "title": "김동명 LG엔솔·남석우 삼성전자 사장, 공학한림원 정회원 선정",
+      "link": "https://www.mt.co.kr/industry/2026/12/23/2026122308553667132",
+      "source": "머니투데이",
+      "summary": "정회원 48명·일반회원 103명 선발…외국인 전문가 12명 포함 한국공학한림원이 기업과 대학, 연구기관 등에서 우수한 연구 성과와 혁신 기술 개발을 통해 국가 발전에 기여한 전문가들을 대상으로 추천과 심사를 거쳐 신입 회원을 선정했다고 23일 밝혔다. 이번에 선정된 신입 회원은 정회원 48명, 일반회원 103명 등 총…",
+      "published": "2026-12-23T02:00:00Z",
+      "published_kst": "2026-12-23 11:00",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "f3afc21c38c4",
+      "cat": "us",
+      "title": "[분석] 젠슨 황 떠나면 엔비디아 주가 오른다? 2027년 파격 예언",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94MlFkazJlWExXSV8yWVhPUTRBOElGbHNDUHdtRUFES2pwV21kSHdzVEt1QjNZemllOUdyUm50dkk5UUpGRTdUVHozcGlzOWVPWXZoX2xSVVd3Qms1aF90bEc5cnE5b1ZCTXc?oc=5",
+      "source": "초이스스탁US",
+      "summary": "",
+      "published": "2026-12-23T02:00:00Z",
+      "published_kst": "2026-12-23 11:00",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "21992634c56e",
+      "cat": "kr",
+      "title": "카카오, AI로 공정거래 위반 예방…\"자율준수 문화 확산\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223065300017",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 한상용 기자 = 카카오[035720]가 인공지능(AI)을 활용해 임직원의 공정거래 자율준수 활동을 지원하고 있다고 23일 밝혔...",
+      "published": "2026-12-23T01:59:57Z",
+      "published_kst": "2026-12-23 10:59",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "52410399859a",
+      "cat": "kr",
+      "title": "코스피, 장 초반 2.45% 상승…외국인 순매수 전환",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VNk5RcmsteGtHM0hLZlk3V1hXWHJwZFM4c29wd0c4S0QtdWdzNXhzQklVbmFqLThBcUMxd3Y4d3VhbndyYkxZUS13TFExaGp4RWlEUUExSHXSAV5BVV95cUxPZkk5T1NRTjQyWkVtRFB4cHRDSmdmTFpobkx5cHd1a2txVGtSbk9jRl9McmZ2b0FWbnBYRWRXc3BvY0VVeF9kTDRYOVdaS0pWMkhfdnNKZWU0VW5jVkZR?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-23T01:58:09Z",
+      "published_kst": "2026-12-23 10:58",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "b66e70300e6a",
       "cat": "us",
@@ -605,6 +869,18 @@
       "published": "2026-12-23T01:56:50Z",
       "published_kst": "2026-12-23 10:56",
       "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "650108fcd3e3",
+      "cat": "kr",
+      "title": "에피스넥스랩 새 대표에 김용국 삼성전자 부사장 선임",
+      "link": "https://www.mt.co.kr/thebio/2026/12/23/2026122310501446309",
+      "source": "머니투데이",
+      "summary": "삼성에피스홀딩스는 바이오 기술 플랫폼 개발 자회사 에피스넥스랩의 신임 대표이사에 김용국 삼성전자 사업지원실 부사장을 선임했다고 23일 밝혔다. 김 대표는 1968년생으로 서울대에서 학사와 석사 학위를 취득했다. 이후 LG화학과 SK케미칼 연구원을 거쳐 2010년 삼성바이오에피스에 합류해 개발본부 등에서 의약품 제형·투여…",
+      "published": "2026-12-23T01:55:58Z",
+      "published_kst": "2026-12-23 10:55",
+      "score": 8.5,
       "sent": false
     },
     {
@@ -632,6 +908,18 @@
       "sent": false
     },
     {
+      "id": "74c7500f31fb",
+      "cat": "us",
+      "title": "Why is Woodside Energy stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-woodside-energy-stock-gaining-today-93CH-5101798",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T01:47:09Z",
+      "published_kst": "2026-12-23 10:47",
+      "score": 7.0,
+      "sent": false
+    },
+    {
       "id": "954c5c8deaa3",
       "cat": "kr",
       "title": "신한증권 \"내년 코스피 하단, 장부가 상승 따라 높아질 것\"",
@@ -640,7 +928,7 @@
       "summary": "(서울=연합뉴스) 고은지 기자 = 내년 코스피 하단은 장부가 상승에 따라 높아질 것이라는 분석이 나왔다.",
       "published": "2026-12-23T01:45:50Z",
       "published_kst": "2026-12-23 10:45",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -652,7 +940,7 @@
       "summary": "",
       "published": "2026-12-23T01:42:54Z",
       "published_kst": "2026-12-23 10:42",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +952,7 @@
       "summary": "오픈AI가 반도체 설계 능력을 획기적으로 끌어올린 AI(인공지능) 모델을 공개하면서 반도체 설계 소프트웨어 기업들의 사업 모델이 위협을 받을 수 있다는 우려가 커졌다. 반도체 설계 소프트웨어인 전자 설계 자동화(EDA) 시장을 양분하고 있는 시놉시스와 케이던스 디자인 시스템즈의 주가는 22일(현지시간) 각각 10.7%와…",
       "published": "2026-12-23T01:33:41Z",
       "published_kst": "2026-12-23 10:33",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -676,7 +964,7 @@
       "summary": "이더리움이 양자컴퓨터의 공격에 대비해 네트워크 검증자의 암호키 교체를 추진한다. 우선 양자내성 암호키를 등록하는 데 드는 수수료를 면제하고 이후 네트워크 합의 과정에 새로운 전자서명 체계를 도입할 계획이다. 이더리움 인스티튜셔널(Ethereum Institutional)에 따르면 이더리움 핵심 개발자들은 차세대 네트워크…",
       "published": "2026-12-23T01:33:17Z",
       "published_kst": "2026-12-23 10:33",
-      "score": 14.5,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -688,7 +976,7 @@
       "summary": "",
       "published": "2026-12-23T01:32:31Z",
       "published_kst": "2026-12-23 10:32",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -700,223 +988,7 @@
       "summary": "현대자동차그룹이 소프트웨어 중심 모빌리티 비전이 실제 차량과 서비스로 구현되고 있는 과정을 공개한다. 현대차그룹은 내년 2월 4일 서울 코엑스에서 열리는 개발자 콘퍼런스 'Pleos(플레오스) 27'의 홈페이지를 오픈하고 참가자를 모집한다고 23일 밝혔다. 플레오스는 현대차그룹의 소프트웨어 브랜드로, 모든 움직임과 디바…",
       "published": "2026-12-23T01:31:41Z",
       "published_kst": "2026-12-23 10:31",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "18ddb1707017",
-      "cat": "kr",
-      "title": "삼성전자 서울 R&D캠퍼스, 스마트빌딩 인증 '최고 등급' 획득",
-      "link": "https://www.mt.co.kr/industry/2026/12/23/2026122310223667427",
-      "source": "머니투데이",
-      "summary": "삼성전자가 서울 R&D(연구개발) 캠퍼스에 대해 글로벌 스마트빌딩 인증 기관인 와이어드스코어(WiredScore)로부터 '스마트스코어(SmartScore)' 인증 최고 등급인 '플래티넘'을 국내 최초로 획득했다고 23일 밝혔다. 삼성전자의 스마트빌딩 솔루션이 적용된 '팩토리얼 성수'가 올해 1월 국내 최초로 골드 등급을…",
-      "published": "2026-12-23T01:31:27Z",
-      "published_kst": "2026-12-23 10:31",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "dae486ccd506",
-      "cat": "coin",
-      "title": "비트마인·코인베이스·BNY 등 9개 기관, 이더리움 양자내성 연합 출범",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kazJtR1pCbllNYWtnY0FRN2xGdVIxS1cwdWJLbTVNNEkxdzc2RmZuelF1VXFiOVBncVpuWW1YbTdsem1tajFRc3VUWk1ONlFBOUNzY2NqNE8xSWxDaV9wSHc0WVkyMms?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-23T01:21:15Z",
-      "published_kst": "2026-12-23 10:21",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "6bd2bc045bb1",
-      "cat": "coin",
-      "title": "병 주고 약 주는 AI…비트코인, 클로드 노트가 쓴 해결책에 8% 급등",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iZ05aNnB0NUJrV1Z3Q25pYzg1VE1Tand4V3gxVFcyd1ZUVk5XOG5udlk4NlpCZjRLeUZRSjJLdk14dFFVa283cVdZTGFoTE8xUG5jbzBaZDVDdw?oc=5",
-      "source": "한국경제",
-      "summary": "",
-      "published": "2026-12-23T01:20:33Z",
-      "published_kst": "2026-12-23 10:20",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "839db2be84a9",
-      "cat": "kr",
-      "title": "\"아틀라스가 모셔널 로보택시와 만났다\"..CES 기대 높인 현대차그룹",
-      "link": "https://www.mt.co.kr/industry/2026/12/23/2026122310083961808",
-      "source": "머니투데이",
-      "summary": "현대자동차그룹의 휴머노이드(인간형) 로봇 '아틀라스' 앞에 모셔널의 로보택시가 멈춰선다. 운전석에는 사람이 아닌 의문의 물체가 앉아 있다. 로보택시의 문이 열리자 아틀라스는 차 안을 꼼꼼히 살펴본 후 이 물체에 안전벨트가 채워져 있는지 확인하고 차량 문을 닫는다. 로보택시가 출발하자 아틀라스는 손을 흔들며 배웅한다. 현…",
-      "published": "2026-12-23T01:17:56Z",
-      "published_kst": "2026-12-23 10:17",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "099a4786597d",
-      "cat": "coin",
-      "title": "이더리움 1,500달러인데…최대 베팅은 3,200달러",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zYWdzOS1XRU5mOU9DMDYyMWVxNnQzNlU2aTdqaEZEV1FIa29HalNqeVpoMmVYck85QkxLV090ZGp5TmZGQTRqWGxn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-23T01:16:44Z",
-      "published_kst": "2026-12-23 10:16",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "3b42575c1c32",
-      "cat": "coin",
-      "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
-      "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
-      "source": "CryptoSlate",
-      "summary": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farsid…",
-      "published": "2026-12-23T01:10:05Z",
-      "published_kst": "2026-12-23 10:10",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "75e2afe9f3ac",
-      "cat": "coin",
-      "title": "Anthropic 연구에 양자컴퓨팅 우려 완화…비트코인 한때 4만9,000달러 돌파",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VeGxub1drbDNCMVQzc1NJYXdKUFNCcjFYaTRQZmoxdXRxWkRaejhySFM3QTd3VU1SdnlZc3RSbTI5NkJiemZlY2hJeVZ2THVfZHU4WmxGQ3ZpdkpQd2NNY2tDeEJCbjQ4NVpnN2lXckd3TzA?oc=5",
-      "source": "Investing.com 한국어",
-      "summary": "",
-      "published": "2026-12-23T01:08:00Z",
-      "published_kst": "2026-12-23 10:08",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "bda20fb0432d",
-      "cat": "kr",
-      "title": "외국인·기관 순매수에 코스피, 반도체 반등으로 5,300선",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1saElWSzdqSF9faHc1cUFaV21XcUUwOThiRy1Rb0FncWt6ZVRER3JlRUtLdzBRbUtWTllFWmYxWlN4VF9FTzRMeEZUWQ?oc=5",
-      "source": "재경일보",
-      "summary": "",
-      "published": "2026-12-23T01:03:41Z",
-      "published_kst": "2026-12-23 10:03",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "f740e7f79250",
-      "cat": "coin",
-      "title": "앤트로픽, 이번엔 '양자 방어' 연구…비트코인 7% 급반등[코인브리핑]",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EMGlDUF9UUHZtZHVSeEFTWllWVWpic2xJcGRwUkp3TVBPQWVoSEdHTUs0MjlDWWp0Q3dxbm5ENU9ic1ltMkdTWS1iV05CNjJZbVNlNF82Qk9FUE1hRHBqaXQtczZGUQ?oc=5",
-      "source": "뉴스1",
-      "summary": "",
-      "published": "2026-12-23T01:01:26Z",
-      "published_kst": "2026-12-23 10:01",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "da003919c87f",
-      "cat": "coin",
-      "title": "코인베이스 월렛, 양자컴퓨터 위협 대비…비트코인 주소 이전 기능 도입",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSbHF0UVo3UGxLWFpPbXZ0M0pkaG5BZ1ZiejlaQWUzU1ZMam1maE5LSDFiNHpRUXhVUEtlOE9nMVE2ZkE1Z1laa2RiRHdUeXdJ?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-23T01:00:03Z",
-      "published_kst": "2026-12-23 10:00",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "fbf4f3d7da4f",
-      "cat": "kr",
-      "title": "한국은행 세종 이전...산업·수출입은행은 서울 남는다",
-      "link": "https://www.mt.co.kr/estate/2026/12/23/2026122309443871582",
-      "source": "머니투데이",
-      "summary": "[제2차 공공기관 지방이전 계획] 정부가 한국은행의 세종 이전을 추진하기로 확정했다. 산업은행·수출입은행·기업은행과 금융감독원은 '경제수도 서울 육성'을 이유로 이전 대상에서 제외했다. 정부는 23일 이 같은 내용을 중심으로 하는 '제2차 공공기관 지방이전 계획'을 발표했다. 수도권에 있는 산업·경제·인프라·연구개발·정…",
-      "published": "2026-12-23T01:00:00Z",
-      "published_kst": "2026-12-23 10:00",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "532f3606442d",
-      "cat": "kr",
-      "title": "[속보]174개 공공기관 지방 이전… 한국은행 세종으로",
-      "link": "https://www.mt.co.kr/estate/2026/12/23/2026122309371734820",
-      "source": "머니투데이",
-      "summary": "23일 국토교통부....",
-      "published": "2026-12-23T01:00:00Z",
-      "published_kst": "2026-12-23 10:00",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "cb19c5dcc570",
-      "cat": "kr",
-      "title": "코스피 2%대 급반등…외국인 순매수 전환에 5300선 회복",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sOGMwSlRPTldTOWlZaS1mbW8wem9UMFRuRWFPdUlMS01tcnNmdDEtM04wOG1iYldxWm5ZZjlIUEJjMWR0NFhZaklyMlR2R0FWRktNWm5URHFJNTU0Rkw3anE2OUYtVU5UT0o5ZVBpNA?oc=5",
-      "source": "전남일보|진일보",
-      "summary": "",
-      "published": "2026-12-23T00:59:13Z",
-      "published_kst": "2026-12-23 09:59",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "c12a9b5654e9",
-      "cat": "kr",
-      "title": "한화운용 'PLUS 머니마켓액티브' ETF, 순자산 1조원 돌파",
-      "link": "https://www.yna.co.kr/view/AKR20261223050800008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 김태종 기자 = 한화자산운용은 'PLUS 머니마켓액티브 ETF(상장지수펀드)'의 순자산이 1조원을 돌파했다고 23일 밝혔다.",
-      "published": "2026-12-23T00:57:50Z",
-      "published_kst": "2026-12-23 09:57",
-      "score": 13.5,
-      "sent": false
-    },
-    {
-      "id": "f4d52e58fb29",
-      "cat": "kr",
-      "title": "한투운용, ACE ETF 대학생 서포터즈 2기 활동 종료",
-      "link": "https://www.mt.co.kr/stock/2026/12/23/2026122309511459820",
-      "source": "머니투데이",
-      "summary": "한국투자신탁운용은 ACE 상장지수펀드(ETF) 대학생 서포터즈 2기 활동이 지난 22일 해단식을 끝으로 종료됐다고 23일 밝혔다. 한투운용은 지난 6월 국내 대학생을 대상으로 지원자를 모집한 뒤 서류심사와 면접을 거쳐 총 20명을 최종 선발했다. 해단식에서 열린 시상에는 최우수팀으로 ACE ETF 서포터즈 활동과 연관된…",
-      "published": "2026-12-23T00:57:22Z",
-      "published_kst": "2026-12-23 09:57",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "9eba78b58d27",
-      "cat": "coin",
-      "title": "비트코인 고점·약세장 예견한 렉트 캐피털 “2027년 바닥 다진다”…4만6000달러 주목",
-      "link": "https://www.blockmedia.co.kr/archives/1182621?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "지난해 초 비트코인 강세장의 정점과 올해 약세장을 예견했던 디지털자산 전문 분석가 렉트 캐피털(Rekt Capital)이 내년에는 비트코인이 바닥을 다지고 새로운 상승장을 준비할 것이라는 전망을 내놨다. 비트코인이 4년을 주기로 강세장과 약세장을 반복해 온 과거 흐름에 비춰보면 직전 약세장이 시작된 4만6000달러 부근…",
-      "published": "2026-12-23T00:56:24Z",
-      "published_kst": "2026-12-23 09:56",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "25d69443836a",
-      "cat": "kr",
-      "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92T3hlU3VXVXE5RDJPOEt4VEJFN2s0cktBS3hXdk51a1RIY1lmV2FQRi04SWlBaGNMQlgyX3U1S1pfUEdTTjZYczc4Vmx5enUwWUgyLXpGVlF1QUnSAWBBVV95cUxQdmk0UnVEUDRqMkRzSXplUEZyc1JsVWFKLVJSR1VsY1JSTlc5TDFzN3hOaHhyWlJPeFBIeEluazBfb0VsLUh6V3VGVEFRdU9uRk5tMGZhLUYtR01ELWhLOUs?oc=5",
-      "source": "연합뉴스",
-      "summary": "",
-      "published": "2026-12-23T00:56:21Z",
-      "published_kst": "2026-12-23 09:56",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "0d703337f80b",
-      "cat": "coin",
-      "title": "스트래티지, 비트코인 상승세 속 화요일 주가 6% 급등",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOQkk3eFJLWkpOVVBQeFlfajg4RW9KMFEybmtoazcyWi1SOVRValIwVjhmU1JIWDlMZGZVTC1XbjF2U21abWxLWjI1SjlqbHJJbEdtYjNjZ3JjSXFIVUUyd0hrM1ZwUVZJd29mUURkbTc5VHZMRExJY3RTS05Wc054bWQ3WmtjS3N1Si1CRE5DcThRaEJpM2xHSVpGcEluOTZWdEctbWtUVEYtWnFpSkNJNjVCRWlxZnBlS3RDQ0VZV3dxREhoZVZLVElnVGJTWkpXOFJHaEZYN3ZSaUhGVjNwZktyVC1aUDJZemp6TktHTEx3VTFxNzc0TUhQRUNRclhFbndqc0hHeE1OUzlScFo4Mks3SHZxRFYzbzhDWTlUWXJMX2VzbEJNODlvcmVxREhWbGN1UHRkQ205ZllTUEZpYTJBek1sNkJpYTYyUktURQ?oc=5",
-      "source": "Benzinga",
-      "summary": "",
-      "published": "2026-12-23T00:56:15Z",
-      "published_kst": "2026-12-23 09:56",
-      "score": 9.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -932,30 +1004,6 @@
       "sent": false
     },
     {
-      "id": "a03c7a7607b8",
-      "cat": "kr",
-      "title": "시황｜15조 팔았던 외국인 장 초반 ‘사자’…코스피 5300 눈앞",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ST0tIOUgtd09Gcl91MTNLRkthcHhQdUtGbGNiTlMwekhVLXNuT1J5dERVQkJEb1VoR3lyTzhNM0FGb0VGRWhWa2hjNUdCMHUtaDZsc043azk0WWFYcGZwN3RLWU1TRnV5NHc?oc=5",
-      "source": "OBC 뉴스",
-      "summary": "",
-      "published": "2026-12-23T00:44:04Z",
-      "published_kst": "2026-12-23 09:44",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "30c7d8859b1c",
-      "cat": "kr",
-      "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
-      "source": "머니투데이",
-      "summary": "",
-      "published": "2026-12-23T00:42:31Z",
-      "published_kst": "2026-12-23 09:42",
-      "score": 9.0,
-      "sent": false
-    },
-    {
       "id": "cce7bd3d355d",
       "cat": "us",
       "title": "월가 하락, 미국 칩 수출 규제에 기술주 압박",
@@ -965,18 +1013,6 @@
       "published": "2026-12-23T00:30:00Z",
       "published_kst": "2026-12-23 09:30",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "c82bc838f001",
-      "cat": "us",
-      "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-23T00:28:01Z",
-      "published_kst": "2026-12-23 09:28",
-      "score": 7.0,
       "sent": false
     },
     {
@@ -1028,18 +1064,6 @@
       "sent": false
     },
     {
-      "id": "ae0168df4a3e",
-      "cat": "us",
-      "title": "Why is Coles stock rising today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-coles-stock-rising-today-93CH-5101597",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-23T00:01:40Z",
-      "published_kst": "2026-12-23 09:01",
-      "score": 7.0,
-      "sent": false
-    },
-    {
       "id": "0b4f1fc69f69",
       "cat": "us",
       "title": "앤트로픽, 나스닥100 지수 편입 후 이틀째 내림세",
@@ -1072,30 +1096,6 @@
       "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
       "published": "2026-12-22T23:55:01Z",
       "published_kst": "2026-12-23 08:55",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "35b7149a1876",
-      "cat": "us",
-      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-      "source": "CNBC Markets",
-      "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-      "published": "2026-12-22T23:24:32Z",
-      "published_kst": "2026-12-23 08:24",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "ff69797e9155",
-      "cat": "us",
-      "title": "[서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13clp1QlFRczZIRm80Z01MSXdTQXN6SmNERldPSEJoMmlWS3dwTk5hUnZyWGNCMlFQV3VVdXNlb1ZMQmZrdW1KSUFB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-22T23:16:43Z",
-      "published_kst": "2026-12-23 08:16",
       "score": 5.5,
       "sent": false
     }
