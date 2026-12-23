@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-23T08:52:00Z",
-  "generated_at_kst": "2026-12-23 17:52",
+  "generated_at": "2026-12-23T09:44:15Z",
+  "generated_at_kst": "2026-12-23 18:44",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 47269.0,
-        "krw": 63310749,
-        "change_24h": 4.01
+        "usd": 47152.0,
+        "krw": 63183780,
+        "change_24h": 3.98
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1521.06,
-        "krw": 2037248,
-        "change_24h": 3.6
+        "usd": 1518.81,
+        "krw": 2035213,
+        "change_24h": 3.68
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.04,
-        "krw": 79075,
-        "change_24h": 2.9
+        "usd": 58.91,
+        "krw": 78937,
+        "change_24h": 2.73
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.77,
-        "krw": 1033,
-        "change_24h": 3.3
+        "krw": 1032,
+        "change_24h": 3.16
       }
     ],
     "fx": {
-      "usd_krw": 1339.06,
-      "change_pct": 0.18
+      "usd_krw": 1339.28,
+      "change_pct": 0.2
     },
     "indices": [
       {
@@ -52,8 +52,8 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7349.16,
-        "change_pct": 0.66
+        "value": 7318.07,
+        "change_pct": -0.42
       },
       {
         "symbol": "NASDAQ",
@@ -62,7 +62,7 @@
         "change_pct": -1.08
       }
     ],
-    "updated_at": "2026-12-23T08:52:28Z"
+    "updated_at": "2026-12-23T09:44:38Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,78 @@
       "count": 14,
       "items": [
         {
+          "id": "7dad25d02084",
+          "cat": "coin",
+          "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+          "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+          "published": "2026-12-23T09:38:14Z",
+          "published_kst": "2026-12-23 18:38",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "b053c256b09b",
+          "cat": "coin",
+          "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+          "link": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+          "source": "Bitcoin Magazine",
+          "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state…",
+          "published": "2026-12-23T09:32:00Z",
+          "published_kst": "2026-12-23 18:32",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "ec6c0dd37113",
+          "cat": "coin",
+          "title": "[퇴근길시황] 나스닥 내리자 비트코인 5% 반등… 코스피 5220선 회복, 美물가 주목",
+          "link": "https://www.blockmedia.co.kr/archives/1182874?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "23일 코스피가 기관의 1조원 가까운 순매수에 힘입어 5220선을 회복했다. 간밤 미국 반도체주 급락에도 국내 증시가 반등한 가운데 디지털자산 시장은 더 큰 폭으로 올랐다. 비트코인은 5% 넘게 상승하며 4만7000달러를 회복했고 지캐시는 양자 보안 관련 호재에 18% 가까이 급등했다. 최근 미국 기술주와 비트코인의 엇…",
+          "published": "2026-12-23T09:13:26Z",
+          "published_kst": "2026-12-23 18:13",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "7d5f988793bd",
+          "cat": "coin",
+          "title": "[알쓸코법] 보이스피싱 피해금, 테더로 바꿔주면 공범일까…법원이 무죄를 선고한 이유",
+          "link": "https://www.blockmedia.co.kr/archives/1182870?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "“변호사님, 오픈채팅방에서 테더를 팔고 현금을 받았는데, 알고 보니 그 돈이 보이스피싱 피해금이었다네요. 저도 공범으로 처벌받을 수도 있나요?” 보이스피싱 조직이 범죄피해금을 세탁하는 수단으로 테더(USDT)나 다른 스테이블코인을 많이 쓰다 보니, OTC 거래를 하던 개인이 하루아침에 공범으로 수사를 받는 일도 생기고…",
+          "published": "2026-12-23T09:00:57Z",
+          "published_kst": "2026-12-23 18:00",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "bfb430260b6b",
+          "cat": "coin",
+          "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+          "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+          "published": "2026-12-23T09:00:17Z",
+          "published_kst": "2026-12-23 18:00",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "c6bcaaf88a2a",
+          "cat": "coin",
+          "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
+          "link": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
+          "source": "CryptoSlate",
+          "summary": "The source-chain wait affects payments that need a fresh standard deposit. Senders with enough USDC already in Gateway can move straight to transfer authorization. Read the full s…",
+          "published": "2026-12-23T08:55:04Z",
+          "published_kst": "2026-12-23 17:55",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "0ecabfc2898d",
           "cat": "coin",
           "title": "디지털엑스 “내년 비트코인, 금리·AI가 좌우…스테이블코인·RWA 대중화 본격화”",
@@ -80,7 +152,7 @@
           "summary": "",
           "published": "2026-12-23T08:37:01Z",
           "published_kst": "2026-12-23 17:37",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -92,7 +164,7 @@
           "summary": "앤트로픽의 인공지능(AI) 모델 클로드가 기존 타원곡선이나 격자 기반 암호체계에 직접 의존하지 않고도 공개키 암호체계를 구축할 수 있는 새로운 이론적 접근법을 제시했다. 이에 비탈릭 부테린 이더리움(ETH) 공동창업자는 해당 연구의 암호학적 난독화 기술을 두고 실용화 가능성에 지나친 기대를 걸어서는 안 된다고 지적했다.…",
           "published": "2026-12-23T08:35:05Z",
           "published_kst": "2026-12-23 17:35",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -104,7 +176,7 @@
           "summary": "",
           "published": "2026-12-23T08:21:12Z",
           "published_kst": "2026-12-23 17:21",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -116,7 +188,7 @@
           "summary": "",
           "published": "2026-12-23T08:10:00Z",
           "published_kst": "2026-12-23 17:10",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +200,7 @@
           "summary": "[블록미디어 황효준 에디터] 디지털자산 거래소가 전통 금융시장의 거래 공백을 메우며 가격 발견 기능을 수행하고 있다는 분석이 나왔다. 주식·원자재 등을 기초자산으로 하는 무기한 선물 시장이 성장하면서 전통 증시가 문을 닫은 야간과 주말에도 새로운 정보가 가격에 반영되고 있다는 것이다. 블록비츠(BlockBeats)가 발…",
           "published": "2026-12-23T08:05:00Z",
           "published_kst": "2026-12-23 17:05",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -140,7 +212,7 @@
           "summary": "탈중앙화 디지털자산 거래소(DEX) 유니스왑(Uniswap)이 올해 연간 현물 거래량 6900억달러를 돌파하며 글로벌 가상자산 거래소 순위에서 바이낸스에 이어 세계 2위에 올랐다. 실물자산(RWA) 토큰화와 스테이블코인 거래가 급증하며 몸집을 키운 결과다. 23일 헤이든 아담스(Hayden Adams) 유니스왑 창업자의…",
           "published": "2026-12-23T08:01:31Z",
           "published_kst": "2026-12-23 17:01",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -152,7 +224,7 @@
           "summary": "",
           "published": "2026-12-23T08:00:00Z",
           "published_kst": "2026-12-23 17:00",
-          "score": 15.0,
+          "score": 13.5,
           "sent": false
         },
         {
@@ -166,78 +238,6 @@
           "published_kst": "2026-12-23 16:46",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "8581fd792fc3",
-          "cat": "coin",
-          "title": "비트맥스, 보유 비트코인 551.5개 테더로 전환 완료...약 350억 원 규모",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bVV4VlI1RFl4cFkzSE5CODBBcjVvbUcwbHppemRxYnZ5S0Nqdm5fR1NrWk01dVNJT1FSUHpRVWphWUhlTHRZc19TbkU5bEdYM1FtN1dScDZjQ3V5WmNkbGRIV3FQSGZLMW9iMEctRXgwQ00?oc=5",
-          "source": "Investing.com 한국어",
-          "summary": "",
-          "published": "2026-12-23T07:42:00Z",
-          "published_kst": "2026-12-23 16:42",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "12c148410279",
-          "cat": "coin",
-          "title": "앤트로픽 '양자 방어' 연구에 알트코인 반등…이더리움 4%·지캐시 18%↑",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLazNhaUx4ZUpNckVaZ2FpaU5GZ2podTBodE45NGZkWTZqYkcwSEprYlZDd1NSWHR2M1EwcXE3Q3NIOFhydUxEWl8zZ3lPWnB6VnJWb0Z6eWd2S0pHcU9KUTd6aTVMdw?oc=5",
-          "source": "뉴스1",
-          "summary": "",
-          "published": "2026-12-23T07:36:40Z",
-          "published_kst": "2026-12-23 16:36",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "d156d3119863",
-          "cat": "coin",
-          "title": "앤트로픽 연구에 6% 뛴 비트코인… “ETF 유출·25일 옵션 만기 여전”",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEekdJRER2aXUzZURSSG9DbUw4MWZmSmFpcWVoazZvdDF3NGJIV09qN2NkOWhnY3B0TmVjY0Rpbm9DS3BNdVBrbFJyZzdDZEp5dVZjSE1YMTU?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-23T07:35:24Z",
-          "published_kst": "2026-12-23 16:35",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "60b4392ffde7",
-          "cat": "coin",
-          "title": "비트맥스, 보유 비트코인 551.5개 매도...테더(USDT) 약 349억 6,000만 원 수령 완료",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb1MwazI0aWpXdnZVNEt0REVOdnhnVkhOaFdIOVVRa0Q1M2tmb1RwMmp0aVpBOEZrN0g1TjVObndXNHJLS0xLbDZxMk5mWUVDMjhfV3pKQ2tjQW1GRVh0b0pRdm8wX0NjYmpmdmFUX3NzaUk?oc=5",
-          "source": "Investing.com 한국어",
-          "summary": "",
-          "published": "2026-12-23T07:33:00Z",
-          "published_kst": "2026-12-23 16:33",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "20b2de0b4dca",
-          "cat": "coin",
-          "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-          "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-          "source": "The Block",
-          "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-          "published": "2026-12-23T07:31:47Z",
-          "published_kst": "2026-12-23 16:31",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "e6bbaea46066",
-          "cat": "coin",
-          "title": "[ETF 특징주] \"1만달러도 가능\" 월가, 비트코인 추가 하락에 대비",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50eEs4Ylo4ekJ6QnlFZ2tETXVPOHdJLTZvTWE3VTY3ZjFnLVoyT1RtVTN5dHA3aGptblZjWHY1M1k1V3N5V0F6SGVaUFc3MzJIdEQ2Z1hYOW5mdUtS?oc=5",
-          "source": "뉴스핌",
-          "summary": "",
-          "published": "2026-12-23T07:21:00Z",
-          "published_kst": "2026-12-23 16:21",
-          "score": 9.5,
-          "sent": false
         }
       ]
     },
@@ -248,6 +248,54 @@
       "count": 14,
       "items": [
         {
+          "id": "30fa1b67dfdf",
+          "cat": "kr",
+          "title": "[종목상담 주식민원처리반] 독일 머크社와 세포 이미징 자동화 제품 공급계약 '큐리오시스'",
+          "link": "https://www.mt.co.kr/stock/2026/12/23/2026122318327061048",
+          "source": "머니투데이",
+          "summary": "▶ 진행 - 김민 앵커 ▶ 출연 - 제시카 MTNW 어드바이저 ▶▶▶ 제시카의 라스트 콜 애프터 마켓 특징주 ① >>> LS에코에너지 - 미중 반도체 갈등에 희토류주 급등… '상한가' - 60일선 지지 시 진입 가능… 45000원 손절 대응 애프터 마켓 특징주 ② >>> 두산에너빌리티 - 美 가스발전·원전 프로젝트 기대…",
+          "published": "2026-12-23T09:41:30Z",
+          "published_kst": "2026-12-23 18:41",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "e77c29aaccbf",
+          "cat": "kr",
+          "title": "[마감시황] 코스피, 기관 9596억 순매수에 0.97% 반등···5223.44 마감",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04aldkRlFnb2xmT2YwUkkwdmFoYzVEckgySFVqUlVBTlRNeUtkVFlYTW0tUzFWYTIyN3Aza0k1bWQxS2dhcmtvRzNZNm1lWVVTbzVtT2VzXzUwSEh1LXdGREJLWUItcTZWMTNCMmNB?oc=5",
+          "source": "위클리오늘",
+          "summary": "",
+          "published": "2026-12-23T08:57:26Z",
+          "published_kst": "2026-12-23 17:57",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "109ca2e07be1",
+          "cat": "kr",
+          "title": "[마감시황] 12/23 코스피 5,223.44, 원전·건설 순환매 반등",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2Zqb1JGMzgxc0ZlbVZaY09XLVdlVmY0SW5td2c4VGo0QUl3MHlaNGY3MjJzTXpRejVBOV9EVm9TYmczcjFNemNJTnRoa2czSm5xS0JzaGpLUjZLOHpGa1c3MmpESzFFTnlHN3RvclA0NTk0ZW5rM2dUWmRNMnB1bzRfdVBocnRvSGQ3dnpFQWw?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "summary": "",
+          "published": "2026-12-23T08:55:00Z",
+          "published_kst": "2026-12-23 17:55",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "e9bfda47ae14",
+          "cat": "kr",
+          "title": "[데답 수급 체크] 외국인은 현물 13일 팔면서 선물은 3조 원 샀습니다… 과거 같은 엇갈림 6번, 석 달 뒤 4번은 코스피가 더 높았습니다",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNczhSckpWSTJ0TE52THpDY1hBbUVuSjRzX2I0bVVmcDM3SWZCU1hBMTRtX2tzVzk0WmFxblRMdlRTNzVNR3hIZkJSa0ZybnNyN0ZPNFNBeWlyT3d3OFQxMFh2QmJZVldnTmhYOFFQSi1HcGIxNU1vR3FiaHZ4THhXNU9hUEs2a0NOOENUeXk2bWNfNzQ0?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "summary": "",
+          "published": "2026-12-23T08:53:00Z",
+          "published_kst": "2026-12-23 17:53",
+          "score": 13.0,
+          "sent": false
+        },
+        {
           "id": "a0152bd3ae32",
           "cat": "kr",
           "title": "[마감시황] 코스피 0.97% 상승, 5223.44 마감…미래기금 투자 개시에 기관 매수세",
@@ -256,7 +304,7 @@
           "summary": "",
           "published": "2026-12-23T08:44:11Z",
           "published_kst": "2026-12-23 17:44",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -268,7 +316,7 @@
           "summary": "",
           "published": "2026-12-23T08:42:10Z",
           "published_kst": "2026-12-23 17:42",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -280,7 +328,7 @@
           "summary": "(서울=연합뉴스) 코스닥 상장사 씨메스로보틱스[475400]는 운영자금 등 약 50억원을 조달하고자 제3자배정 유상증자를 결정했다고 23일 공시...",
           "published": "2026-12-23T08:29:13Z",
           "published_kst": "2026-12-23 17:29",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -292,7 +340,19 @@
           "summary": "지난해 유가증권시장(코스피) 상장사의 내부감사기구와 외부감사인 간 소통 횟수가 핵심감사제 전면 도입 이후 가장 큰 폭으로 늘었다. 다만 자산 규모가 작은 상장사의 소통 횟수는 소폭 증가하는 데 그치면서 대형 상장사와의 격차는 오히려 확대됐다. 23일 한국상장회사협의회(상장협)가 유가증권시장 12월 결산 상장사 786곳의…",
           "published": "2026-12-23T08:24:00Z",
           "published_kst": "2026-12-23 17:24",
-          "score": 12.5,
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "c71f25d656e0",
+          "cat": "kr",
+          "title": "미래대응기금 운용 개시…코스피 반등·코스닥 하락",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yVm5BN2sxR1RHbTdoczN0bFYyQ214My1oc2xoekswNlBRTURtaWlGWkZmUTNLRzFMMlNnVnlLUUlBUjFUYl9HRUlkVzBXWGgwVDZvek5jcy1uekFYVzhILVZ2RWQ2TVdsd1BV?oc=5",
+          "source": "애드뉴스인천",
+          "summary": "",
+          "published": "2026-12-23T08:14:00Z",
+          "published_kst": "2026-12-23 17:14",
+          "score": 7.5,
           "sent": false
         },
         {
@@ -304,7 +364,7 @@
           "summary": "(서울=연합뉴스) 고은지 기자 = 증시 반등과 외국인 매도에도 미래대응기금에 대한 수급 기대감 등이 섞이며 국고채 금리가 23일 혼조세를 나타냈...",
           "published": "2026-12-23T08:11:59Z",
           "published_kst": "2026-12-23 17:11",
-          "score": 15.0,
+          "score": 13.5,
           "sent": false
         },
         {
@@ -316,7 +376,7 @@
           "summary": "중국 BYD가 유럽연합(EU) 시장에서 현대자동차에 이어 기아의 월간 판매량까지 넘어서며 추격에 속도를 내고 있다. 특히 기아가 시장 평균보다 빠르게 성장하고도 BYD에 순위를 내줄 만큼 경쟁이 치열해졌다. 현대차·기아는 내년 주력 SUV(다목적스포츠차량)의 세대교체와 전기차·하이브리드 제품군 확대를 통해 반격에 나선다…",
           "published": "2026-12-23T08:10:00Z",
           "published_kst": "2026-12-23 17:10",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -328,7 +388,7 @@
           "summary": "",
           "published": "2026-12-23T08:08:17Z",
           "published_kst": "2026-12-23 17:08",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -340,7 +400,7 @@
           "summary": "(서울=연합뉴스) 코스피 상장사 태영건설[009410]은 약 300억원의 자금 조달을 위해 제3자배정 유상증자를 결정했다고 23일 공시했다.",
           "published": "2026-12-23T08:03:15Z",
           "published_kst": "2026-12-23 17:03",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -352,67 +412,7 @@
           "summary": "[내일의 전략] 코스피 0.97% 올라 5200선 회복 \"삼전닉스 시가총액 비중 낮아져, 본격 반등하려면 반도체 회복 필요\" 23일 코스피 시장에서 외국인이 14거래일 만에 순매수로 거래를 마쳤다. 기관과 외국인 매수세에 힘입어 5200선을 회복한 코스피는 11월 미국 PCE(개인소비지출) 물가지수 발표라는 주요 변수를…",
           "published": "2026-12-23T08:00:21Z",
           "published_kst": "2026-12-23 17:00",
-          "score": 16.5,
-          "sent": false
-        },
-        {
-          "id": "459b7c1bbc5f",
-          "cat": "kr",
-          "title": "코스피, 기관 1조원 순매수에 반등···원전·희토류주 강세 속 5220선 마감",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nalV0LWxsaGVRUUluZ09JZklDaGpFRDZ5cGxZeEJjckJIUmFtLUlCSWJLaUpyNmwzTjFwY090S29JWTktb0lkb2oyS0twc055M3FuMVNwZ2k2TmdGT0Z6cG13R0VydjU0dFE?oc=5",
-          "source": "서울파이낸스",
-          "summary": "",
-          "published": "2026-12-23T07:59:21Z",
-          "published_kst": "2026-12-23 16:59",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "d704809d344b",
-          "cat": "kr",
-          "title": "[클로징 벨] 코스피, 5,300선 찍고 5,223.44 마감…기관 9,566억원 순매수",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KUEF1N05qNEdKaHctbmNHLWNoaXMtSHd0NXlFM042SDNIWEZETTZHOFdHSHNtazV1clk3N1JrNERDVkZGWmNMejRLcExaMkVHbXR6UkQ1ZEhxVURBVU53dWRTY0pfSi14Z2lr?oc=5",
-          "source": "https://www.standingout.kr/",
-          "summary": "",
-          "published": "2026-12-23T07:42:10Z",
-          "published_kst": "2026-12-23 16:42",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "8d1b37fb5939",
-          "cat": "kr",
-          "title": "코스피 5,223 마감…미래기금 자금 유입·기관 쌍끌이에 0.97% 반등",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkRzZ1Ty03eXZGc1EwQzVKczVjVi1McVVraVdJYmxFOXpRUXhtVmpnUDJuVGtMOVZkUzBFdUFhOHVxTFk1RXhuclUxRDlMckdEN3p1VnRHdmdySGhqVk9zUHI2R3FEQldyLVRDcnpscmg1TVNDQjMwVk9PMTQ?oc=5",
-          "source": "글로벌에픽",
-          "summary": "",
-          "published": "2026-12-23T07:42:06Z",
-          "published_kst": "2026-12-23 16:42",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "65b3eedc67e3",
-          "cat": "kr",
-          "title": "국고채 금리 대체로 상승 …3년물 연 3.463%",
-          "link": "https://www.yna.co.kr/view/AKR20261223146600008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 23일 국고채 금리가 대체로 상승 했다.",
-          "published": "2026-12-23T07:41:01Z",
-          "published_kst": "2026-12-23 16:41",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "430e95c2c3a5",
-          "cat": "kr",
-          "title": "코스피 1% 반등 5200선 회복…기관 1조 육박 순매수 [투자360]",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zdVl3dEk1M2NzUzFBU0Y1TVMzNmUzblBTdVFkcjA2MXgyWG1pT3dFOF9GMGVPODNYb25vZndJbWhuWDBfZ0FWSDJtcmxiRFBwUGVMWWdn?oc=5",
-          "source": "헤럴드경제",
-          "summary": "",
-          "published": "2026-12-23T07:39:23Z",
-          "published_kst": "2026-12-23 16:39",
-          "score": 9.5,
+          "score": 15.0,
           "sent": false
         }
       ]
@@ -424,6 +424,78 @@
       "count": 14,
       "items": [
         {
+          "id": "01069a9d435d",
+          "cat": "us",
+          "title": "Why is Harbour Energy stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T09:06:56Z",
+          "published_kst": "2026-12-23 18:06",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "5404d5d1043f",
+          "cat": "us",
+          "title": "Why is Freenet stock rallying today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-freenet-stock-rallying-today-93CH-5102049",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T09:01:31Z",
+          "published_kst": "2026-12-23 18:01",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "ddcc262267f9",
+          "cat": "us",
+          "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+          "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+          "source": "The Guardian Business",
+          "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Newsflash: China is reportedly considering broad new restricti…",
+          "published": "2026-12-23T09:00:28Z",
+          "published_kst": "2026-12-23 18:00",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "336cdcb7a0e4",
+          "cat": "us",
+          "title": "Why is Prosus stock rallying today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-prosus-stock-rallying-today-93CH-5102047",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T08:59:56Z",
+          "published_kst": "2026-12-23 17:59",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "753febb18d91",
+          "cat": "us",
+          "title": "Why is Alstom stock rallying today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-rallying-today-93CH-5102046",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T08:58:24Z",
+          "published_kst": "2026-12-23 17:58",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "37af83f34600",
+          "cat": "us",
+          "title": "Why is Stellantis stock gaining today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-gaining-today-93CH-5102040",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-23T08:48:43Z",
+          "published_kst": "2026-12-23 17:48",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "ffa721997856",
           "cat": "us",
           "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
@@ -433,54 +505,6 @@
           "published": "2026-12-23T08:46:15Z",
           "published_kst": "2026-12-23 17:46",
           "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "49ac0dd39271",
-          "cat": "us",
-          "title": "Santa rally lifts shares at London stock market as oil falls, after Trump says ‘no immediate plan’ to attack Iran – business live",
-          "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-          "source": "The Guardian Business",
-          "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London London’s stock market has opened high, as the traditional ‘San…",
-          "published": "2026-12-23T08:25:46Z",
-          "published_kst": "2026-12-23 17:25",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "32d53c3764a3",
-          "cat": "us",
-          "title": "European shares rise on strength in banks, defence stocks",
-          "link": "https://www.investing.com/news/stock-market-news/european-shares-rise-on-strength-in-banks-defence-stocks-5102030",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-23T08:24:24Z",
-          "published_kst": "2026-12-23 17:24",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "f72c9be6d7a4",
-          "cat": "us",
-          "title": "Up 62% since April: Target hikes send this AI-picked health stock to a new record",
-          "link": "https://www.investing.com/news/stock-market-news/up-62-since-april-target-hikes-send-this-aipicked-health-stock-to-a-new-record-5102029",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-23T08:22:17Z",
-          "published_kst": "2026-12-23 17:22",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "e41150e2c0a8",
-          "cat": "us",
-          "title": "FTSE 100 today: Stocks rise ahead of key U.S. inflation data",
-          "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-ahead-of-key-us-inflation-data-5102028",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-23T08:20:09Z",
-          "published_kst": "2026-12-23 17:20",
-          "score": 12.5,
           "sent": false
         },
         {
@@ -566,35 +590,203 @@
           "published_kst": "2026-12-23 09:08",
           "score": 11.0,
           "sent": false
-        },
-        {
-          "id": "891c2f06661a",
-          "cat": "us",
-          "title": "[월가 영수증] 테슬라 주가, 중국 흔들려도 목표가 490달러 올렸다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IYVc2VGZyXzZfb1FzX2EwOFZRNzIzaldSeEpTTkNiQ0JGQ0VTWkJySGczZ1Z2aGlCdENiT1B6SEtGT1Z2WllWU3Jn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-23T00:03:11Z",
-          "published_kst": "2026-12-23 09:03",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "0b4f1fc69f69",
-          "cat": "us",
-          "title": "앤트로픽, 나스닥100 지수 편입 후 이틀째 내림세",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NbXZUWVVzaWJGbVNLajdQR1p5QXI4TFd0MmpVZWhHSGVVSGFrYW1mTmhkbkhwVE1XUnVOUjVZU2hSaTRHd1lyZ2lycHZNRjdjZ0xhdXphTnNIQVJlbEt2Sl9OUld5dms0ZW5DdzhXS2FxQQ?oc=5",
-          "source": "KB Think",
-          "summary": "",
-          "published": "2026-12-23T00:00:27Z",
-          "published_kst": "2026-12-23 09:00",
-          "score": 5.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "30fa1b67dfdf",
+      "cat": "kr",
+      "title": "[종목상담 주식민원처리반] 독일 머크社와 세포 이미징 자동화 제품 공급계약 '큐리오시스'",
+      "link": "https://www.mt.co.kr/stock/2026/12/23/2026122318327061048",
+      "source": "머니투데이",
+      "summary": "▶ 진행 - 김민 앵커 ▶ 출연 - 제시카 MTNW 어드바이저 ▶▶▶ 제시카의 라스트 콜 애프터 마켓 특징주 ① >>> LS에코에너지 - 미중 반도체 갈등에 희토류주 급등… '상한가' - 60일선 지지 시 진입 가능… 45000원 손절 대응 애프터 마켓 특징주 ② >>> 두산에너빌리티 - 美 가스발전·원전 프로젝트 기대…",
+      "published": "2026-12-23T09:41:30Z",
+      "published_kst": "2026-12-23 18:41",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "7dad25d02084",
+      "cat": "coin",
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+      "published": "2026-12-23T09:38:14Z",
+      "published_kst": "2026-12-23 18:38",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "b053c256b09b",
+      "cat": "coin",
+      "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+      "link": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+      "source": "Bitcoin Magazine",
+      "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state…",
+      "published": "2026-12-23T09:32:00Z",
+      "published_kst": "2026-12-23 18:32",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "ec6c0dd37113",
+      "cat": "coin",
+      "title": "[퇴근길시황] 나스닥 내리자 비트코인 5% 반등… 코스피 5220선 회복, 美물가 주목",
+      "link": "https://www.blockmedia.co.kr/archives/1182874?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "23일 코스피가 기관의 1조원 가까운 순매수에 힘입어 5220선을 회복했다. 간밤 미국 반도체주 급락에도 국내 증시가 반등한 가운데 디지털자산 시장은 더 큰 폭으로 올랐다. 비트코인은 5% 넘게 상승하며 4만7000달러를 회복했고 지캐시는 양자 보안 관련 호재에 18% 가까이 급등했다. 최근 미국 기술주와 비트코인의 엇…",
+      "published": "2026-12-23T09:13:26Z",
+      "published_kst": "2026-12-23 18:13",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "01069a9d435d",
+      "cat": "us",
+      "title": "Why is Harbour Energy stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T09:06:56Z",
+      "published_kst": "2026-12-23 18:06",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "5404d5d1043f",
+      "cat": "us",
+      "title": "Why is Freenet stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-freenet-stock-rallying-today-93CH-5102049",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T09:01:31Z",
+      "published_kst": "2026-12-23 18:01",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "7d5f988793bd",
+      "cat": "coin",
+      "title": "[알쓸코법] 보이스피싱 피해금, 테더로 바꿔주면 공범일까…법원이 무죄를 선고한 이유",
+      "link": "https://www.blockmedia.co.kr/archives/1182870?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "“변호사님, 오픈채팅방에서 테더를 팔고 현금을 받았는데, 알고 보니 그 돈이 보이스피싱 피해금이었다네요. 저도 공범으로 처벌받을 수도 있나요?” 보이스피싱 조직이 범죄피해금을 세탁하는 수단으로 테더(USDT)나 다른 스테이블코인을 많이 쓰다 보니, OTC 거래를 하던 개인이 하루아침에 공범으로 수사를 받는 일도 생기고…",
+      "published": "2026-12-23T09:00:57Z",
+      "published_kst": "2026-12-23 18:00",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "ddcc262267f9",
+      "cat": "us",
+      "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "source": "The Guardian Business",
+      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Newsflash: China is reportedly considering broad new restricti…",
+      "published": "2026-12-23T09:00:28Z",
+      "published_kst": "2026-12-23 18:00",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "bfb430260b6b",
+      "cat": "coin",
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+      "published": "2026-12-23T09:00:17Z",
+      "published_kst": "2026-12-23 18:00",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "336cdcb7a0e4",
+      "cat": "us",
+      "title": "Why is Prosus stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-prosus-stock-rallying-today-93CH-5102047",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T08:59:56Z",
+      "published_kst": "2026-12-23 17:59",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "753febb18d91",
+      "cat": "us",
+      "title": "Why is Alstom stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-rallying-today-93CH-5102046",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T08:58:24Z",
+      "published_kst": "2026-12-23 17:58",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "e77c29aaccbf",
+      "cat": "kr",
+      "title": "[마감시황] 코스피, 기관 9596억 순매수에 0.97% 반등···5223.44 마감",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04aldkRlFnb2xmT2YwUkkwdmFoYzVEckgySFVqUlVBTlRNeUtkVFlYTW0tUzFWYTIyN3Aza0k1bWQxS2dhcmtvRzNZNm1lWVVTbzVtT2VzXzUwSEh1LXdGREJLWUItcTZWMTNCMmNB?oc=5",
+      "source": "위클리오늘",
+      "summary": "",
+      "published": "2026-12-23T08:57:26Z",
+      "published_kst": "2026-12-23 17:57",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "c6bcaaf88a2a",
+      "cat": "coin",
+      "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
+      "link": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
+      "source": "CryptoSlate",
+      "summary": "The source-chain wait affects payments that need a fresh standard deposit. Senders with enough USDC already in Gateway can move straight to transfer authorization. Read the full s…",
+      "published": "2026-12-23T08:55:04Z",
+      "published_kst": "2026-12-23 17:55",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "109ca2e07be1",
+      "cat": "kr",
+      "title": "[마감시황] 12/23 코스피 5,223.44, 원전·건설 순환매 반등",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2Zqb1JGMzgxc0ZlbVZaY09XLVdlVmY0SW5td2c4VGo0QUl3MHlaNGY3MjJzTXpRejVBOV9EVm9TYmczcjFNemNJTnRoa2czSm5xS0JzaGpLUjZLOHpGa1c3MmpESzFFTnlHN3RvclA0NTk0ZW5rM2dUWmRNMnB1bzRfdVBocnRvSGQ3dnpFQWw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "summary": "",
+      "published": "2026-12-23T08:55:00Z",
+      "published_kst": "2026-12-23 17:55",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "e9bfda47ae14",
+      "cat": "kr",
+      "title": "[데답 수급 체크] 외국인은 현물 13일 팔면서 선물은 3조 원 샀습니다… 과거 같은 엇갈림 6번, 석 달 뒤 4번은 코스피가 더 높았습니다",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNczhSckpWSTJ0TE52THpDY1hBbUVuSjRzX2I0bVVmcDM3SWZCU1hBMTRtX2tzVzk0WmFxblRMdlRTNzVNR3hIZkJSa0ZybnNyN0ZPNFNBeWlyT3d3OFQxMFh2QmJZVldnTmhYOFFQSi1HcGIxNU1vR3FiaHZ4THhXNU9hUEs2a0NOOENUeXk2bWNfNzQ0?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "summary": "",
+      "published": "2026-12-23T08:53:00Z",
+      "published_kst": "2026-12-23 17:53",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "37af83f34600",
+      "cat": "us",
+      "title": "Why is Stellantis stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-gaining-today-93CH-5102040",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-23T08:48:43Z",
+      "published_kst": "2026-12-23 17:48",
+      "score": 8.5,
+      "sent": false
+    },
     {
       "id": "ffa721997856",
       "cat": "us",
@@ -616,7 +808,7 @@
       "summary": "",
       "published": "2026-12-23T08:44:11Z",
       "published_kst": "2026-12-23 17:44",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,7 +820,7 @@
       "summary": "",
       "published": "2026-12-23T08:42:10Z",
       "published_kst": "2026-12-23 17:42",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -640,7 +832,7 @@
       "summary": "",
       "published": "2026-12-23T08:37:01Z",
       "published_kst": "2026-12-23 17:37",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -652,7 +844,7 @@
       "summary": "앤트로픽의 인공지능(AI) 모델 클로드가 기존 타원곡선이나 격자 기반 암호체계에 직접 의존하지 않고도 공개키 암호체계를 구축할 수 있는 새로운 이론적 접근법을 제시했다. 이에 비탈릭 부테린 이더리움(ETH) 공동창업자는 해당 연구의 암호학적 난독화 기술을 두고 실용화 가능성에 지나친 기대를 걸어서는 안 된다고 지적했다.…",
       "published": "2026-12-23T08:35:05Z",
       "published_kst": "2026-12-23 17:35",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -664,31 +856,7 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 씨메스로보틱스[475400]는 운영자금 등 약 50억원을 조달하고자 제3자배정 유상증자를 결정했다고 23일 공시...",
       "published": "2026-12-23T08:29:13Z",
       "published_kst": "2026-12-23 17:29",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "49ac0dd39271",
-      "cat": "us",
-      "title": "Santa rally lifts shares at London stock market as oil falls, after Trump says ‘no immediate plan’ to attack Iran – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-      "source": "The Guardian Business",
-      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London London’s stock market has opened high, as the traditional ‘San…",
-      "published": "2026-12-23T08:25:46Z",
-      "published_kst": "2026-12-23 17:25",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "32d53c3764a3",
-      "cat": "us",
-      "title": "European shares rise on strength in banks, defence stocks",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-rise-on-strength-in-banks-defence-stocks-5102030",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-23T08:24:24Z",
-      "published_kst": "2026-12-23 17:24",
-      "score": 10.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -700,19 +868,7 @@
       "summary": "지난해 유가증권시장(코스피) 상장사의 내부감사기구와 외부감사인 간 소통 횟수가 핵심감사제 전면 도입 이후 가장 큰 폭으로 늘었다. 다만 자산 규모가 작은 상장사의 소통 횟수는 소폭 증가하는 데 그치면서 대형 상장사와의 격차는 오히려 확대됐다. 23일 한국상장회사협의회(상장협)가 유가증권시장 12월 결산 상장사 786곳의…",
       "published": "2026-12-23T08:24:00Z",
       "published_kst": "2026-12-23 17:24",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "f72c9be6d7a4",
-      "cat": "us",
-      "title": "Up 62% since April: Target hikes send this AI-picked health stock to a new record",
-      "link": "https://www.investing.com/news/stock-market-news/up-62-since-april-target-hikes-send-this-aipicked-health-stock-to-a-new-record-5102029",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-23T08:22:17Z",
-      "published_kst": "2026-12-23 17:22",
-      "score": 8.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -724,19 +880,19 @@
       "summary": "",
       "published": "2026-12-23T08:21:12Z",
       "published_kst": "2026-12-23 17:21",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
-      "id": "e41150e2c0a8",
-      "cat": "us",
-      "title": "FTSE 100 today: Stocks rise ahead of key U.S. inflation data",
-      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-ahead-of-key-us-inflation-data-5102028",
-      "source": "Investing.com",
+      "id": "c71f25d656e0",
+      "cat": "kr",
+      "title": "미래대응기금 운용 개시…코스피 반등·코스닥 하락",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yVm5BN2sxR1RHbTdoczN0bFYyQ214My1oc2xoekswNlBRTURtaWlGWkZmUTNLRzFMMlNnVnlLUUlBUjFUYl9HRUlkVzBXWGgwVDZvek5jcy1uekFYVzhILVZ2RWQ2TVdsd1BV?oc=5",
+      "source": "애드뉴스인천",
       "summary": "",
-      "published": "2026-12-23T08:20:09Z",
-      "published_kst": "2026-12-23 17:20",
-      "score": 12.5,
+      "published": "2026-12-23T08:14:00Z",
+      "published_kst": "2026-12-23 17:14",
+      "score": 7.5,
       "sent": false
     },
     {
@@ -748,7 +904,7 @@
       "summary": "(서울=연합뉴스) 고은지 기자 = 증시 반등과 외국인 매도에도 미래대응기금에 대한 수급 기대감 등이 섞이며 국고채 금리가 23일 혼조세를 나타냈...",
       "published": "2026-12-23T08:11:59Z",
       "published_kst": "2026-12-23 17:11",
-      "score": 15.0,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -760,7 +916,7 @@
       "summary": "",
       "published": "2026-12-23T08:10:00Z",
       "published_kst": "2026-12-23 17:10",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -772,7 +928,7 @@
       "summary": "중국 BYD가 유럽연합(EU) 시장에서 현대자동차에 이어 기아의 월간 판매량까지 넘어서며 추격에 속도를 내고 있다. 특히 기아가 시장 평균보다 빠르게 성장하고도 BYD에 순위를 내줄 만큼 경쟁이 치열해졌다. 현대차·기아는 내년 주력 SUV(다목적스포츠차량)의 세대교체와 전기차·하이브리드 제품군 확대를 통해 반격에 나선다…",
       "published": "2026-12-23T08:10:00Z",
       "published_kst": "2026-12-23 17:10",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -784,7 +940,7 @@
       "summary": "",
       "published": "2026-12-23T08:08:17Z",
       "published_kst": "2026-12-23 17:08",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -796,7 +952,7 @@
       "summary": "[블록미디어 황효준 에디터] 디지털자산 거래소가 전통 금융시장의 거래 공백을 메우며 가격 발견 기능을 수행하고 있다는 분석이 나왔다. 주식·원자재 등을 기초자산으로 하는 무기한 선물 시장이 성장하면서 전통 증시가 문을 닫은 야간과 주말에도 새로운 정보가 가격에 반영되고 있다는 것이다. 블록비츠(BlockBeats)가 발…",
       "published": "2026-12-23T08:05:00Z",
       "published_kst": "2026-12-23 17:05",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -808,7 +964,7 @@
       "summary": "(서울=연합뉴스) 코스피 상장사 태영건설[009410]은 약 300억원의 자금 조달을 위해 제3자배정 유상증자를 결정했다고 23일 공시했다.",
       "published": "2026-12-23T08:03:15Z",
       "published_kst": "2026-12-23 17:03",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -820,7 +976,7 @@
       "summary": "탈중앙화 디지털자산 거래소(DEX) 유니스왑(Uniswap)이 올해 연간 현물 거래량 6900억달러를 돌파하며 글로벌 가상자산 거래소 순위에서 바이낸스에 이어 세계 2위에 올랐다. 실물자산(RWA) 토큰화와 스테이블코인 거래가 급증하며 몸집을 키운 결과다. 23일 헤이든 아담스(Hayden Adams) 유니스왑 창업자의…",
       "published": "2026-12-23T08:01:31Z",
       "published_kst": "2026-12-23 17:01",
-      "score": 14.5,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -832,7 +988,7 @@
       "summary": "[내일의 전략] 코스피 0.97% 올라 5200선 회복 \"삼전닉스 시가총액 비중 낮아져, 본격 반등하려면 반도체 회복 필요\" 23일 코스피 시장에서 외국인이 14거래일 만에 순매수로 거래를 마쳤다. 기관과 외국인 매수세에 힘입어 5200선을 회복한 코스피는 11월 미국 PCE(개인소비지출) 물가지수 발표라는 주요 변수를…",
       "published": "2026-12-23T08:00:21Z",
       "published_kst": "2026-12-23 17:00",
-      "score": 16.5,
+      "score": 15.0,
       "sent": false
     },
     {
@@ -844,19 +1000,7 @@
       "summary": "",
       "published": "2026-12-23T08:00:00Z",
       "published_kst": "2026-12-23 17:00",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "459b7c1bbc5f",
-      "cat": "kr",
-      "title": "코스피, 기관 1조원 순매수에 반등···원전·희토류주 강세 속 5220선 마감",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nalV0LWxsaGVRUUluZ09JZklDaGpFRDZ5cGxZeEJjckJIUmFtLUlCSWJLaUpyNmwzTjFwY090S29JWTktb0lkb2oyS0twc055M3FuMVNwZ2k2TmdGT0Z6cG13R0VydjU0dFE?oc=5",
-      "source": "서울파이낸스",
-      "summary": "",
-      "published": "2026-12-23T07:59:21Z",
-      "published_kst": "2026-12-23 16:59",
-      "score": 11.0,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -868,126 +1012,6 @@
       "summary": "",
       "published": "2026-12-23T07:46:00Z",
       "published_kst": "2026-12-23 16:46",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "d704809d344b",
-      "cat": "kr",
-      "title": "[클로징 벨] 코스피, 5,300선 찍고 5,223.44 마감…기관 9,566억원 순매수",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KUEF1N05qNEdKaHctbmNHLWNoaXMtSHd0NXlFM042SDNIWEZETTZHOFdHSHNtazV1clk3N1JrNERDVkZGWmNMejRLcExaMkVHbXR6UkQ1ZEhxVURBVU53dWRTY0pfSi14Z2lr?oc=5",
-      "source": "https://www.standingout.kr/",
-      "summary": "",
-      "published": "2026-12-23T07:42:10Z",
-      "published_kst": "2026-12-23 16:42",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "8d1b37fb5939",
-      "cat": "kr",
-      "title": "코스피 5,223 마감…미래기금 자금 유입·기관 쌍끌이에 0.97% 반등",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkRzZ1Ty03eXZGc1EwQzVKczVjVi1McVVraVdJYmxFOXpRUXhtVmpnUDJuVGtMOVZkUzBFdUFhOHVxTFk1RXhuclUxRDlMckdEN3p1VnRHdmdySGhqVk9zUHI2R3FEQldyLVRDcnpscmg1TVNDQjMwVk9PMTQ?oc=5",
-      "source": "글로벌에픽",
-      "summary": "",
-      "published": "2026-12-23T07:42:06Z",
-      "published_kst": "2026-12-23 16:42",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "8581fd792fc3",
-      "cat": "coin",
-      "title": "비트맥스, 보유 비트코인 551.5개 테더로 전환 완료...약 350억 원 규모",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bVV4VlI1RFl4cFkzSE5CODBBcjVvbUcwbHppemRxYnZ5S0Nqdm5fR1NrWk01dVNJT1FSUHpRVWphWUhlTHRZc19TbkU5bEdYM1FtN1dScDZjQ3V5WmNkbGRIV3FQSGZLMW9iMEctRXgwQ00?oc=5",
-      "source": "Investing.com 한국어",
-      "summary": "",
-      "published": "2026-12-23T07:42:00Z",
-      "published_kst": "2026-12-23 16:42",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "65b3eedc67e3",
-      "cat": "kr",
-      "title": "국고채 금리 대체로 상승 …3년물 연 3.463%",
-      "link": "https://www.yna.co.kr/view/AKR20261223146600008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 23일 국고채 금리가 대체로 상승 했다.",
-      "published": "2026-12-23T07:41:01Z",
-      "published_kst": "2026-12-23 16:41",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "430e95c2c3a5",
-      "cat": "kr",
-      "title": "코스피 1% 반등 5200선 회복…기관 1조 육박 순매수 [투자360]",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zdVl3dEk1M2NzUzFBU0Y1TVMzNmUzblBTdVFkcjA2MXgyWG1pT3dFOF9GMGVPODNYb25vZndJbWhuWDBfZ0FWSDJtcmxiRFBwUGVMWWdn?oc=5",
-      "source": "헤럴드경제",
-      "summary": "",
-      "published": "2026-12-23T07:39:23Z",
-      "published_kst": "2026-12-23 16:39",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "12c148410279",
-      "cat": "coin",
-      "title": "앤트로픽 '양자 방어' 연구에 알트코인 반등…이더리움 4%·지캐시 18%↑",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLazNhaUx4ZUpNckVaZ2FpaU5GZ2podTBodE45NGZkWTZqYkcwSEprYlZDd1NSWHR2M1EwcXE3Q3NIOFhydUxEWl8zZ3lPWnB6VnJWb0Z6eWd2S0pHcU9KUTd6aTVMdw?oc=5",
-      "source": "뉴스1",
-      "summary": "",
-      "published": "2026-12-23T07:36:40Z",
-      "published_kst": "2026-12-23 16:36",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "d156d3119863",
-      "cat": "coin",
-      "title": "앤트로픽 연구에 6% 뛴 비트코인… “ETF 유출·25일 옵션 만기 여전”",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEekdJRER2aXUzZURSSG9DbUw4MWZmSmFpcWVoazZvdDF3NGJIV09qN2NkOWhnY3B0TmVjY0Rpbm9DS3BNdVBrbFJyZzdDZEp5dVZjSE1YMTU?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-23T07:35:24Z",
-      "published_kst": "2026-12-23 16:35",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "60b4392ffde7",
-      "cat": "coin",
-      "title": "비트맥스, 보유 비트코인 551.5개 매도...테더(USDT) 약 349억 6,000만 원 수령 완료",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb1MwazI0aWpXdnZVNEt0REVOdnhnVkhOaFdIOVVRa0Q1M2tmb1RwMmp0aVpBOEZrN0g1TjVObndXNHJLS0xLbDZxMk5mWUVDMjhfV3pKQ2tjQW1GRVh0b0pRdm8wX0NjYmpmdmFUX3NzaUk?oc=5",
-      "source": "Investing.com 한국어",
-      "summary": "",
-      "published": "2026-12-23T07:33:00Z",
-      "published_kst": "2026-12-23 16:33",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "20b2de0b4dca",
-      "cat": "coin",
-      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-      "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-      "source": "The Block",
-      "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-      "published": "2026-12-23T07:31:47Z",
-      "published_kst": "2026-12-23 16:31",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "e6bbaea46066",
-      "cat": "coin",
-      "title": "[ETF 특징주] \"1만달러도 가능\" 월가, 비트코인 추가 하락에 대비",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50eEs4Ylo4ekJ6QnlFZ2tETXVPOHdJLTZvTWE3VTY3ZjFnLVoyT1RtVTN5dHA3aGptblZjWHY1M1k1V3N5V0F6SGVaUFc3MzJIdEQ2Z1hYOW5mdUtS?oc=5",
-      "source": "뉴스핌",
-      "summary": "",
-      "published": "2026-12-23T07:21:00Z",
-      "published_kst": "2026-12-23 16:21",
       "score": 9.5,
       "sent": false
     },
@@ -1073,30 +1097,6 @@
       "published": "2026-12-23T00:08:45Z",
       "published_kst": "2026-12-23 09:08",
       "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "891c2f06661a",
-      "cat": "us",
-      "title": "[월가 영수증] 테슬라 주가, 중국 흔들려도 목표가 490달러 올렸다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IYVc2VGZyXzZfb1FzX2EwOFZRNzIzaldSeEpTTkNiQ0JGQ0VTWkJySGczZ1Z2aGlCdENiT1B6SEtGT1Z2WllWU3Jn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-23T00:03:11Z",
-      "published_kst": "2026-12-23 09:03",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "0b4f1fc69f69",
-      "cat": "us",
-      "title": "앤트로픽, 나스닥100 지수 편입 후 이틀째 내림세",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NbXZUWVVzaWJGbVNLajdQR1p5QXI4TFd0MmpVZWhHSGVVSGFrYW1mTmhkbkhwVE1XUnVOUjVZU2hSaTRHd1lyZ2lycHZNRjdjZ0xhdXphTnNIQVJlbEt2Sl9OUld5dms0ZW5DdzhXS2FxQQ?oc=5",
-      "source": "KB Think",
-      "summary": "",
-      "published": "2026-12-23T00:00:27Z",
-      "published_kst": "2026-12-23 09:00",
-      "score": 5.0,
       "sent": false
     }
   ],
