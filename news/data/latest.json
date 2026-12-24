@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-24T05:43:15Z",
-  "generated_at_kst": "2026-12-24 14:43",
+  "generated_at": "2026-12-24T06:51:16Z",
+  "generated_at_kst": "2026-12-24 15:51",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 47420.0,
-        "krw": 63282431,
-        "change_24h": 0.84
+        "usd": 47603.0,
+        "krw": 63614597,
+        "change_24h": 0.93
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1537.4,
-        "krw": 2051680,
-        "change_24h": 1.16
+        "usd": 1540.46,
+        "krw": 2058613,
+        "change_24h": 1.28
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.35,
-        "krw": 79205,
-        "change_24h": 1.73
+        "usd": 59.44,
+        "krw": 79432,
+        "change_24h": 1.59
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.78,
-        "krw": 1047,
-        "change_24h": 2.9
+        "usd": 0.79,
+        "krw": 1050,
+        "change_24h": 2.56
       }
     ],
     "fx": {
-      "usd_krw": 1334.08,
-      "change_pct": -0.21
+      "usd_krw": 1335.92,
+      "change_pct": -0.07
     },
     "indices": [
       {
         "symbol": "KOSPI",
         "name": "코스피",
-        "value": 5268.76,
-        "change_pct": 0.87
+        "value": 5246.42,
+        "change_pct": 0.44
       },
       {
         "symbol": "KOSDAQ",
         "name": "코스닥",
-        "value": 736.73,
-        "change_pct": -0.51
+        "value": 737.23,
+        "change_pct": -0.45
       },
       {
         "symbol": "SPX",
@@ -62,7 +62,7 @@
         "change_pct": 1.14
       }
     ],
-    "updated_at": "2026-12-24T05:43:45Z"
+    "updated_at": "2026-12-24T06:51:43Z"
   },
   "categories": {
     "coin": {
@@ -72,171 +72,171 @@
       "count": 14,
       "items": [
         {
+          "id": "d7b151ddd7ce",
+          "cat": "coin",
+          "title": "비트코인, 2년 연속 하락 마감 눈앞…흔들리는 '4년 주기' 공식",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03QkNHZ3h4dURsdjg5S1pEMXRyQkpZRUd6dnQyS09ST1o5WkFLbUprZnB6cGV4Ty1tMm1ONkZIQk9nYzZnY0NBNHJfRXNGQTFVcXZUTER0Y3EySTEwNmZxcU9ZbVlaSEZ0Qm9ILVFSSWl1dFJL?oc=5",
+          "source": "파이낸셜포스트",
+          "summary": "",
+          "published": "2026-12-24T06:44:23Z",
+          "published_kst": "2026-12-24 15:44",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "4baefe60c149",
+          "cat": "coin",
+          "title": "트럼프와의 밀착이 ‘리스크’로···UAE 실세, 민주당 의회 출범 앞두고 트럼프 가상화폐 사업서 철수",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84cl9fMHVFSGdsU1B2MjhicDFPTm40T3c0NVVrdUpHOU9qNEl3c0pjQ1NDNWpPTy1kbjlQeEJkVjVkektRU2dvclpvUWFTUVBMNkNsSVBMV0U2QdIBX0FVX3lxTFAyV0lkRWxEZlJtaHphRHpjYU83dDcyNjFwX2FLaGNJSkNNcEtRZmNQcUI1RExrR2pXU0g4X29PWWp3RUpnZk1aVEo2WGpRc0NQWGVfVW53ZzdrbWRZejlj?oc=5",
+          "source": "경향신문",
+          "summary": "",
+          "published": "2026-12-24T06:24:00Z",
+          "published_kst": "2026-12-24 15:24",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "f4140c2e9d60",
+          "cat": "coin",
+          "title": "모건스탠리 “양자컴퓨터 위협, 비트코인 투자 논리 무효화 안 해…핵심은 ‘거버넌스’”",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92c3lMRng5SWVycERfeEY0em93Mm5ZX2o3bWhWS3NCNkpMengwd2xYdW15Q3k5RXFuWWdmNjdmcXprOXFQTXFMMUdhME1xMDhDT3ZTT2RCMlAzVE1Ka2F5b2YtbFAzMnlyRjU1cTBVRWQ?oc=5",
+          "source": "블록체인투데이",
+          "summary": "",
+          "published": "2026-12-24T06:14:23Z",
+          "published_kst": "2026-12-24 15:14",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "0cf487c9ef8f",
+          "cat": "coin",
+          "title": "비트코인 $47,600선 유지…양자 보안 대비 은행권으로 확대",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JckdCNHlxT0ROa0dkSHZSd0xuRVJlcEpxeE9TYl9SSVBFOGZ4QUVzMkwzQmR6Y3lCSUFvbjlEZEFQbkVJUlB0cFFmZVJBcU5nVHA2Qkh4bHJIdnlSbWJFdk1NcWRoc2pDUEg4TzNYd1dRWWM?oc=5",
+          "source": "Investing.com 한국어",
+          "summary": "",
+          "published": "2026-12-24T06:11:00Z",
+          "published_kst": "2026-12-24 15:11",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "5efcaa229bf6",
+          "cat": "coin",
+          "title": "[시세] 비트코인(BTC) 반등…4만 6,922달러 지킬까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42dXlRSVJKUFJkbjZUV0JDRlNKWVdoS09sa2NHNHlJa1VEYUtadmdXNHpwam9PQXJucjVOUlFUelM0WDcyNXNSNWp3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-24T06:08:44Z",
+          "published_kst": "2026-12-24 15:08",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "562755cd2218",
+          "cat": "coin",
+          "title": "로빈후드, 테네프 CEO에 ‘머스크식’ 파격 보상… “주가 10배 뛰면 24조원”",
+          "link": "https://www.blockmedia.co.kr/archives/1183258?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국 온라인 브로커리지 플랫폼 로빈후드가 블라디미르 테네프 최고경영자(CEO)에게 최대 173억달러(약 24조2000억원)에 달하는 파격적인 성과 연동 주식 보상 패키지를 승인했다. 과거 테슬라가 일론 머스크 CEO에게 부여했던 대규모 성과 보상 구조와 유사한 방식으로 장기 리더십을 확보하고 주주 가치와 기업 성장을 일…",
+          "published": "2026-12-24T06:08:42Z",
+          "published_kst": "2026-12-24 15:08",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "37b482d42d20",
+          "cat": "coin",
+          "title": "“비트코인 암호 해독에 237조 년”…양자컴퓨터 공포 과장론 vs 156만 BTC ‘역대 최대’ 지갑 이전",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FSWs1ek9TNGIwNlB0VTgtbHVTM0htYzJGRjgyTVUyV3hTaGw1dXljam92bUdsT0k2ZXlOZENwLW1YVHZZcEpJOVpEZEMwazlTWGVoWlMxUVVBTFBMc1oxeW5WT2RzNXJJU0VNSTBGelk?oc=5",
+          "source": "블록체인투데이",
+          "summary": "",
+          "published": "2026-12-24T06:08:26Z",
+          "published_kst": "2026-12-24 15:08",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "b0eaebfc97d1",
+          "cat": "coin",
+          "title": "[시세] 이더리움(ETH) 낙폭 만회…1,483달러 지킬까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BNjkzaWh2ZjJuMWtKSkcwYzA2dU15RHNkNkJIU3NVX3dNRXdUMEFXajdiQWZ1bDhPbmFZbHAxYlpuRkNVeE1GVFhR?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-24T06:07:13Z",
+          "published_kst": "2026-12-24 15:07",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "958dfe04b11a",
+          "cat": "coin",
+          "title": "비트코인(BTC) 46% 털렸고 금은 16%…‘디지털 금’ 맞나",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Od3NHZV8yWTVCb3d1bXdmVHRuVHFKSTcyYVRFTzRxZ2hJSFBpZmRQQXdsQjNTMDhWd3V3bVN0ckNrN0xuNUQ1WlhR?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-24T06:04:05Z",
+          "published_kst": "2026-12-24 15:04",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "bab934fe1f3e",
+          "cat": "coin",
+          "title": "BTC 뉴스: 비트코인 양자 보안 계획…소액 잔액에 1달러 수수료 부담",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON1NzcVRTRmlhNEJRQmp6cWp0OGQzeGtrYk56X2RBVWVQM3FOYWVfT2RIZnBDeGpiTGVaQ3JxTFVMRnNUdDlBZm5zYjEtb3g0X1F0elRIV212aUY5UGVMejlnaTlPRTBGcVl3ZW9vQ1poaXNjam9QNHFWMzV2LVMxOWNYN3VuajNpdUgwZm1qOENFRENaNlNWRVFPSFc0bGJJSElOQ1ZrSnl2QzU3YmJ6UFVRRjNvZlVkY3dpbC02REw?oc=5",
+          "source": "CoinDesk",
+          "summary": "",
+          "published": "2026-12-24T06:03:32Z",
+          "published_kst": "2026-12-24 15:03",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "82be068ac9e2",
+          "cat": "coin",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+          "published": "2026-12-24T06:00:00Z",
+          "published_kst": "2026-12-24 15:00",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "067665b69592",
+          "cat": "coin",
+          "title": "비트코인, 사상 첫 2년 연속 하락 눈앞…'3년 오르고 1년 하락' 공식 흔들",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIWFRJNUlfRFMzT045cHg5Tk54T0lMSzlWMXhBTlRJb2R0UmVCcFZJZFQ2SlZsSGhmTWR5OVJQSlpTRTZsamVibUlMRTA1SHNFQkNfbHRSTVJmdmlWdGtKbdIBeEFVX3lxTE1hU3UxR09SMVE1NVdGTXhmY2dsVjktdjV3Uy1haXlFZXJpOC1aVW5ORVlnZHZjdllpc0lLc3Vyb2FwZmdiRkZONzhXQzVZekN0WTVEaGxIWUhqZmZnZTRpZ2pCVi1Dd0pRdUkzaXlZX1NqTVQyWk8wVA?oc=5",
+          "source": "뉴시스",
+          "summary": "",
+          "published": "2026-12-24T05:50:33Z",
+          "published_kst": "2026-12-24 14:50",
+          "score": 9.5,
+          "sent": false
+        },
+        {
           "id": "b28d86baeb92",
           "cat": "coin",
           "title": "美 비트코인 현물 ETF 하루 만에 순유입… 블랙록 IBIT가 이끌었다",
-          "link": "https://www.blockmedia.co.kr/archives/1183326?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TQnJ6elFqNm5xR2hjMVhwbDVyUV85UTRpY2p0czlxYzFpYjhJQUE5RUR3eExlZWtTOVBzblVqWnZOcmRjRFVqSDBQV0pncTBuUE9EUDA3Nmk?oc=5",
           "source": "블록미디어",
-          "summary": "미국 비트코인 현물 상장지수펀드(ETF) 시장이 하루 만에 순유입세로 돌아섰다. 23일(현지시각) 디지털자산 데이터 플랫폼 소소밸류(SoSoValue)에 따르면 미국 비트코인 현물 ETF 전체로 총 1982만달러(약 277억원)가 순유입됐다. 종목별로는 블랙록의 ‘IBIT’가 5865만달러의 순유입을 기록하며 전체 유입…",
+          "summary": "",
           "published": "2026-12-24T05:41:43Z",
           "published_kst": "2026-12-24 14:41",
-          "score": 14.5,
+          "score": 11.0,
           "sent": false
         },
         {
           "id": "d6ab322b2bc9",
           "cat": "coin",
           "title": "美 이더리움 현물 ETF, 하루 새 1372만달러 순유출… 블랙록 상품만 이탈",
-          "link": "https://www.blockmedia.co.kr/archives/1183322?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IV2xkZFFEWm1fR29zdVNsSmk5RzdyYWpCVVNZWE1FdG5Md2ZOSURGVUFyUlQwRUl6ay1PX3VmMFhZN0xVcGVScGdPckdiMnVwSU92RlNHRW4?oc=5",
           "source": "블록미디어",
-          "summary": "미국 이더리움(Ethereum) 현물 상장지수펀드(ETF) 시장에서 하루 만에 1300만달러가 넘는 자금이 빠져나갔다. 23일(현지시각) 디지털자산 데이터 플랫폼 소소밸류(SoSoValue)에 따르면 이날 미국 이더리움 현물 ETF 전체에서 총 1372만달러(약 192억원)가 순유출됐다. 최근 시장 변동성이 커지면서 투…",
+          "summary": "",
           "published": "2026-12-24T05:37:33Z",
           "published_kst": "2026-12-24 14:37",
-          "score": 16.5,
-          "sent": false
-        },
-        {
-          "id": "5bf530e14c86",
-          "cat": "coin",
-          "title": "美 이더리움 현물 ETF, 이틀째 순유출…블랙록 ETHA서 1370만달러 이탈",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IbXMyTkg1VGc1Umt1Y0d2ajFFOExEdGotX2JTcmQ4R2RjbFRwZEFzVWtQZGYtS1FzMzRleDZpVHl5cFVUVlJBeTV5c3dyYkdI?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-24T05:31:30Z",
-          "published_kst": "2026-12-24 14:31",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "9625e3d1e105",
-          "cat": "coin",
-          "title": "[ETF 플로우] 비트코인(BTC) ETF 265억 순유입…이더리움 2거래일 연속 유출",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rYzVEV1FJc1NWakJMODFWSWxiVUxXcUtOenFNQlpSMi1qb1JFQ0NUN29BQXBQdUdqTklBZUNTMnI4WmpJTzU5dTZn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-24T05:30:50Z",
-          "published_kst": "2026-12-24 14:30",
-          "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "0342411b77d3",
-          "cat": "coin",
-          "title": "Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals",
-          "link": "https://cryptoslate.com/bitcoin-drops-nearly-570-in-an-hour-as-us-economic-data-delivers-mixed-signals/",
-          "source": "CryptoSlate",
-          "summary": "Headline inflation eased to 3.8% in November, while GDP and durable goods arrived in the same US data window. Read the full story on CryptoSlate Understand the crypto stories that…",
-          "published": "2026-12-24T05:30:32Z",
-          "published_kst": "2026-12-24 14:30",
           "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "669179bc3361",
-          "cat": "coin",
-          "title": "’15조원 평가손실’ 비트마인…톰 리 “2500억원 보상, 5년간 성과 연동”",
-          "link": "https://www.blockmedia.co.kr/archives/1183291?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "세계 최대 이더리움(ETH) 보유 기업 비트마인(BMNR)이 17개월간 이어온 이더리움 매집을 종료한 가운데 톰 리 비트마인 회장의 거액의 보상 규모를 둘러싼 논란이 불거졌다. 비트마인의 이더리움 평가손실이 15조원에 육박하는 상황에서 톰 리 회장에게 책정된 보상액이 2500억원을 웃도는 것으로 나타나면서다. 톰 리 회…",
-          "published": "2026-12-24T05:30:16Z",
-          "published_kst": "2026-12-24 14:30",
-          "score": 14.5,
-          "sent": false
-        },
-        {
-          "id": "ada4f80badb2",
-          "cat": "coin",
-          "title": "美 비트코인 현물 ETF, 1980만달러 순유입 전환…블랙록이 유입 주도",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45NURxb0ZTUUc0WmhnZGdUaGdRR3V2d2stc0FQWnpwdmdVN0tjRDFfTHh3SDhieVdYSkpSZHpaRTUzenBmdGhMV0Q1NmljWFpa?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-24T05:27:08Z",
-          "published_kst": "2026-12-24 14:27",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "7393b227e6a5",
-          "cat": "coin",
-          "title": "이더리움, 검증인 줄어도 예치량 늘었다…153만ETH 통합 대기",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TbkN5MXNWbDgzWC1EY2xITkVVU0NZY1M1TUhSYmp5Wl93T1pyOE00WW84TEN3U0xQOGxPRGJUdVRaUGIycXdjQU5KanZ3OXZi?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-24T05:24:42Z",
-          "published_kst": "2026-12-24 14:24",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "a75d63309969",
-          "cat": "coin",
-          "title": "비트코인, 사상 첫 2년 연속 하락 눈앞…'4년 주기' 공식 깨지나",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDFsamVvblpoOENNLVpvX0dibXdkWkFZZHNVdDNYNGcwbDVaYmZ2LTlkTEp0Q09IS0F3QlRFNnVLMmlDN1c0aVEtZlBVRFVoQ1l2em9kRDVySE50c1FBb0hMMHA2bHRZM1FaQ1FROXc5VmdjTnBVTVZMUV83MS16LQ?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-24T05:08:48Z",
-          "published_kst": "2026-12-24 14:08",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "81da44ead5ea",
-          "cat": "coin",
-          "title": "비트코인(BTC), 2년 연속 연간 손실 위기...양자 공포에 '휘청'",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTNGdzU0hSenVaRlNwd24tU1JhWXA4Zi16aHAzNkpXTFVHT3pFREpaZTVqeW52RkRHd3hoQVNEZkN1Tko4NGxYRGNR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-24T05:00:00Z",
-          "published_kst": "2026-12-24 14:00",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "dc01504361bc",
-          "cat": "coin",
-          "title": "미국 비트코인 현물 ETF, 하루새 1980만달러 순유입",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yTzlNc1hfMWxMUUlxcFBQZDBiTmZFRFkwVWRCaE04d3ZOanE2LVh4UWNtQXBMUWRrdElfLXV6ZjVMWjY5MFNDWDJranVpM0NLUjdzT2o1Skt2ZUh6R3R6RFFXY3hPVWlDUkZxclplZ0JJQQ?oc=5",
-          "source": "디지털애셋",
-          "summary": "",
-          "published": "2026-12-24T05:00:00Z",
-          "published_kst": "2026-12-24 14:00",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "cd0cacbc5cbf",
-          "cat": "coin",
-          "title": "미국 이더리움 현물 ETF, 하루새 1370만달러 순유출",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDYmxyaW9yWlJCX1VjcU4yS182cWpJdTgwd3ZlZXdwd1lOc2xTR3FBM28tb3UtN0FxWnB2MUxUMmVVMEE0V2EzSUFHMWVkOFBMNnhDQVpBNXJuUzhPM0NKZmFyaE1aejNHRjZzMlhncHp4Zw?oc=5",
-          "source": "디지털애셋",
-          "summary": "",
-          "published": "2026-12-24T05:00:00Z",
-          "published_kst": "2026-12-24 14:00",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "ba457b9edd2d",
-          "cat": "coin",
-          "title": "[특징주] 비트맥스, 비트코인 전량 처분·신사업 기대…17%대↑",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ODluaHhYS29zS3NnR0dmekkyc2VRQVJHQ1VnOHcxY1dYMnh3a0dJU1MtVi11dEhfVElYd3ZGMlpkYThQbi1VeWwzN1BlN2FuMXhtZFluVHJ2Zw?oc=5",
-          "source": "아주경제",
-          "summary": "",
-          "published": "2026-12-24T04:49:02Z",
-          "published_kst": "2026-12-24 13:49",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "e52576c321c8",
-          "cat": "coin",
-          "title": "UAE 왕실 실세, 트럼프 일가 가상화폐 기업 지분 전량 처분",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xbW82cXBJeEJzNzA2Y3RHOFNKWjlwNzBSY2JXZjRESHVyT1NQWWRDYXN2QXh4SEZpM1R1SHZQeTVYeGRLekVIOU16Wmh5clhzR3l5YWJPRThVWjBP?oc=5",
-          "source": "뉴스핌",
-          "summary": "",
-          "published": "2026-12-24T04:42:00Z",
-          "published_kst": "2026-12-24 13:42",
-          "score": 5.5,
           "sent": false
         }
       ]
@@ -248,6 +248,66 @@
       "count": 14,
       "items": [
         {
+          "id": "fc6d9f435112",
+          "cat": "kr",
+          "title": "[특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261224038651008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 김유아 기자 = 기업용 생성형 인공지능(AI) 솔루션 업체 제논[0158J0]이 코스닥 입성 첫날인 24일 '따블'(공모가 2...",
+          "published": "2026-12-24T06:38:08Z",
+          "published_kst": "2026-12-24 15:38",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "d3715b6bf11b",
+          "cat": "kr",
+          "title": "[스팟] 코스닥, 3.30포인트(0.45%) 내린 737.23 마감",
+          "link": "https://www.mt.co.kr/stock/2026/12/24/2026122415340798081",
+          "source": "머니투데이",
+          "summary": "24일 코스닥 마감....",
+          "published": "2026-12-24T06:35:14Z",
+          "published_kst": "2026-12-24 15:35",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "e0f703736711",
+          "cat": "kr",
+          "title": "[스팟] 코스피, 22.99포인트(0.44%) 오른 5246.43 마감",
+          "link": "https://www.mt.co.kr/stock/2026/12/24/2026122415284292247",
+          "source": "머니투데이",
+          "summary": "24일 코스피 마감....",
+          "published": "2026-12-24T06:34:00Z",
+          "published_kst": "2026-12-24 15:34",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "4965a05daacd",
+          "cat": "kr",
+          "title": "미래대응기금 효과에 코스피 상승세 지속…기관 1조원대 순매수",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9menJxQjA3QVcyTWNPQkZ6eVFJUi1ZWTQ3dkZzMTFDMlNaanl4c0w5S2JlSUJVbnNCTjNwM1M3bUtKTUtOSEhzbGMzYTZVTlM0aThDUVFQbzBhUk4tUHNIWmt3TDVTOHRMUEFHbzlPZVU?oc=5",
+          "source": "연합인포맥스",
+          "summary": "",
+          "published": "2026-12-24T05:59:47Z",
+          "published_kst": "2026-12-24 14:59",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "0325fd4f07d2",
+          "cat": "kr",
+          "title": "대법원, 재판소원 취소사건 배당 예정…\"기존 대법관 주심 배제\"",
+          "link": "https://www.mt.co.kr/society/2026/12/24/2026122414143596876",
+          "source": "머니투데이",
+          "summary": "(상보)\"심리 방식과 내용 등은 담당 재판부가 판단\" 대법원이 헌법재판소의 재판소원 인용 결정에 따른 후속 재판을 빨리 진행하기로 했다. 종전 재판에 관여한 대법관에겐 주심을 맡기지 않기로 했다. 대법원은 24일 언론 공지를 통해 \"후속 재판을 담당하는 법원에 헌재의 재판소원 인용 결정서가 송달되거나 당사자가 이를 제출…",
+          "published": "2026-12-24T05:45:21Z",
+          "published_kst": "2026-12-24 14:45",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "4eb8e7e34e61",
           "cat": "kr",
           "title": "[오후시황] 기관 1.1兆 순매수로 떠받친 코스피…5300선 뚫을까",
@@ -256,19 +316,7 @@
           "summary": "",
           "published": "2026-12-24T05:25:45Z",
           "published_kst": "2026-12-24 14:25",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "d204682e9129",
-          "cat": "kr",
-          "title": "[속보]대법 \"재판소원 취소사건 배당 예정…기존 대법관 주심 배제\"",
-          "link": "https://www.mt.co.kr/society/2026/12/24/2026122414131360140",
-          "source": "머니투데이",
-          "summary": "24일 대법원....",
-          "published": "2026-12-24T05:14:03Z",
-          "published_kst": "2026-12-24 14:14",
-          "score": 8.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -280,55 +328,7 @@
           "summary": "(서울=연합뉴스) 조현영 기자 = 내년 1월부터 대체거래소 넥스트레이드의 거래종목이 기존 598개에서 630개로 늘어난다.",
           "published": "2026-12-24T05:07:43Z",
           "published_kst": "2026-12-24 14:07",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "4d1e2b140b24",
-          "cat": "kr",
-          "title": "미중 무역협정 연장에 亞 증시 반등…닛케이 0.53%↑[Asia오전]",
-          "link": "https://www.mt.co.kr/world/2026/12/24/2026122412071614981",
-          "source": "머니투데이",
-          "summary": "24일 아시아 증시는 미국과 중국의 무역협정 연장에 힘입어 반등했다. 니혼게이자이(닛케이)신문에 따르면 이날 닛케이225지수는 전날보다 0.53% 오른 6만517.11에 오전 거래를 마쳤다. 장중 한때 800포인트 넘게 오르며 6만1000선을 돌파했다. 미중 무역 협정 연장으로 투자심리가 개선됐다. 스콧 베선트 미국 재…",
-          "published": "2026-12-24T04:27:46Z",
-          "published_kst": "2026-12-24 13:27",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "4f1d1ea92488",
-          "cat": "kr",
-          "title": "[뉴스프레소] 뉴욕증시, PCE 3년래 최고에도 반등 성공… 마이클버리 다시 콜옵션?",
-          "link": "https://www.mt.co.kr/world/2026/12/24/2026122412217063720",
-          "source": "머니투데이",
-          "summary": "▶ 미중 무역 휴전 6개월 연장…다우 5만선 회복 미국과 중국이 무역 휴전을 내년 7월 10일까지 연장하면서 뉴욕증시가 반등했습니다. 다만 근원 PCE 물가 상승률이 3.4%로 3년 만에 최고치를 기록하며 추가 금리 인상 부담은 이어졌습니다. ▶ 머스크의 2,500억 달러 선물에 엔비디아 급등 스페이스X가 내년 2,50…",
-          "published": "2026-12-24T04:10:33Z",
-          "published_kst": "2026-12-24 13:10",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "301a4adc6e6c",
-          "cat": "kr",
-          "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
-          "link": "https://www.mt.co.kr/world/2026/12/24/2026122412545573389",
-          "source": "머니투데이",
-          "summary": "앤트로픽이 애널리스트들의 잇단 호평을 받으며 23일(현지시간) 시가총액이 다시 2조달러를 넘어섰다. 앤트로픽 주가는 이날 10.9% 오른 152.91달러로 마감하며 시총이 2조440억달러로 늘어났다. 앤트로픽 주가는 지난 18일 155.07달러로 거래를 마치며 처음으로 시총이 2조달러를 넘어섰으나 지난 21~22일 이틀…",
-          "published": "2026-12-24T04:09:35Z",
-          "published_kst": "2026-12-24 13:09",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "bca909e9c8e1",
-          "cat": "kr",
-          "title": "교보證, 코스피200 월지급식 ELB 공모…\"원금지급형\"",
-          "link": "https://www.mt.co.kr/stock/2026/12/24/2026122412540618537",
-          "source": "머니투데이",
-          "summary": "교보증권이오는 30일까지 코스피200지수를 기초자산으로 하는 3년 만기 하이파이브 원금지급형 월지급식 ELB(주가연계파생결합사채) '교보증권ELB480회'를 공모한다고 24일 밝혔다. 매월 수익평가일에 기초자산의 월수익평가가격이 최초기준가격의 80% 이상이면 세전 월 0.495%(연 5.94%) 수익을 지급한다. 80%…",
-          "published": "2026-12-24T04:07:02Z",
-          "published_kst": "2026-12-24 13:07",
-          "score": 15.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -352,7 +352,7 @@
           "summary": "",
           "published": "2026-12-24T03:34:00Z",
           "published_kst": "2026-12-24 12:34",
-          "score": 11.5,
+          "score": 10.0,
           "sent": false
         },
         {
@@ -364,7 +364,7 @@
           "summary": "(창원=연합뉴스) 김선경 기자 = 김태한 BNK경남은행장이 BNK금융지주의 경남은행·부산은행 통합 검토와 관련해 \"현실적 대안 중 하나\"라는 입...",
           "published": "2026-12-24T03:11:39Z",
           "published_kst": "2026-12-24 12:11",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -376,7 +376,7 @@
           "summary": "(서울=연합뉴스) 24일 국고채 금리가 대체로 상승하고 있다.",
           "published": "2026-12-24T02:47:34Z",
           "published_kst": "2026-12-24 11:47",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -424,15 +424,27 @@
       "count": 14,
       "items": [
         {
-          "id": "60dbeca5bf33",
+          "id": "fca100971a97",
           "cat": "us",
-          "title": "Why is Fortescue stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-fortescue-stock-surging-today-93CH-5103652",
+          "title": "UBS sees 38% median upside across 33 European energy-transition stocks",
+          "link": "https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T03:45:30Z",
-          "published_kst": "2026-12-24 12:45",
-          "score": 7.0,
+          "published": "2026-12-24T06:42:13Z",
+          "published_kst": "2026-12-24 15:42",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "b182c5f2a06f",
+          "cat": "us",
+          "title": "스페이스X, 내년 엔비디아 칩 2500억달러어치 산다",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rUml1bmJFSEpJVnhFcmFuZVVkN0JiUEc1MTVaU2NPcmxnZzVJN2o3Nk5QUDdhc0tueTBJd29GQlF3VWNPamtHbTV0VWRDY1hJUXEzU21zZ0Vmdw?oc=5",
+          "source": "한국경제",
+          "summary": "",
+          "published": "2026-12-24T06:32:39Z",
+          "published_kst": "2026-12-24 15:32",
+          "score": 10.5,
           "sent": false
         },
         {
@@ -442,8 +454,68 @@
           "link": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T03:02:55Z",
-          "published_kst": "2026-12-24 12:02",
+          "published": "2026-12-24T06:22:00Z",
+          "published_kst": "2026-12-24 15:22",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "64bc7ce9a458",
+          "cat": "us",
+          "title": "U.S. stock futures tick up after Wall St gains on trade truce extension",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T06:02:56Z",
+          "published_kst": "2026-12-24 15:02",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "121837c226be",
+          "cat": "us",
+          "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.17%",
+          "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-217-5103667",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T06:00:04Z",
+          "published_kst": "2026-12-24 15:00",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "ccc701a46d3b",
+          "cat": "us",
+          "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
+          "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T05:57:16Z",
+          "published_kst": "2026-12-24 14:57",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "bbda85977758",
+          "cat": "us",
+          "title": "[서학개미 레이더] 앤트로픽 주가, 160억 달러 몰린 나스닥100 입성",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlNjNLWHlZV0xwLU41Y0dUMXNQZGVFQTJXSUtyZTE2TDNOdzhtR3pDeUV3Zlo1NUdjbzVVSndFdTNfTXJSV2hGLTh3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-24T05:55:00Z",
+          "published_kst": "2026-12-24 14:55",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "30cc73d00bc7",
+          "cat": "us",
+          "title": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Mm9Xb0FiQ3JucXczWEJab3lFbG1mQUJTdFdIMDBKQ1lnUW5Md1JVbTQ5LUk0ell2YkFWVmJ0LVJMSWtuVnF4Um9nVlNJdnZvUERoRXhrVWw5MkXSAWBBVV95cUxQMWc2Z014MEdkSzNfNzVGd3dkcjJ1dTExbzVYQlJuZlQxSUJsdkx4YXktS3dpa25wcGtlOUY5M211alhIRGtXRldfOEo4ZVc3OXpmS05xeTdiTms1akJjZVE?oc=5",
+          "source": "연합뉴스",
+          "summary": "",
+          "published": "2026-12-24T05:45:32Z",
+          "published_kst": "2026-12-24 14:45",
           "score": 9.0,
           "sent": false
         },
@@ -456,7 +528,7 @@
           "summary": "",
           "published": "2026-12-24T02:59:41Z",
           "published_kst": "2026-12-24 11:59",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -496,18 +568,6 @@
           "sent": false
         },
         {
-          "id": "c6aaccaff089",
-          "cat": "us",
-          "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-24T01:13:56Z",
-          "published_kst": "2026-12-24 10:13",
-          "score": 5.5,
-          "sent": false
-        },
-        {
           "id": "4d132e95be13",
           "cat": "us",
           "title": "엔비디아 매출 3분의 1 쓸어 담는 스페이스X…주가 두 달 만에 최고",
@@ -516,7 +576,7 @@
           "summary": "",
           "published": "2026-12-24T00:48:33Z",
           "published_kst": "2026-12-24 09:48",
-          "score": 4.0,
+          "score": 3.0,
           "sent": false
         },
         {
@@ -528,67 +588,7 @@
           "summary": "",
           "published": "2026-12-24T00:28:42Z",
           "published_kst": "2026-12-24 09:28",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "da3861197a78",
-          "cat": "us",
-          "title": "스페이스X, 내년 엔비디아 칩 334조원 규모 매입 전망…스타십 ‘더블캐치’에 주가 두 달 만의 최고가",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3MFk4dGZtTUpUTEZVUkNvVmhKVDVDdnQ5Vm5TSXNMYWJ1T3JoZFB1ekhFdTZjU0cxMUYxb0VyRHZVY0I1djlKaW1RVTE3UXdxNXNONTlTeGtIR0t4ZHdvT25LQWxvVFVfTFE?oc=5",
-          "source": "파이낸스스코프",
-          "summary": "",
-          "published": "2026-12-24T00:17:00Z",
-          "published_kst": "2026-12-24 09:17",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "f241ede2a319",
-          "cat": "us",
-          "title": "\"엔비디아·코어위브 주가, 무시하기엔 너무 싸…재매수\"",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZQUdQSGdNbGNCQ2VnMXpYaW56SGNXcUxuNHBna3A2dHJHOTF3NUdYR3RQYXlaTzN0YkV5dFJlZE5nX0ZuazdQOGhKY0lHR0pkd2xZbWZ6Rm91Vk40OFVjWGJpb2loY0xrZTdyOHhSZkE?oc=5",
-          "source": "연합인포맥스",
-          "summary": "",
-          "published": "2026-12-24T00:03:33Z",
-          "published_kst": "2026-12-24 09:03",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "2438e9b3a300",
-          "cat": "us",
-          "title": "Three analysts just raised their price targets on Disney heading into 2027. Here’s why",
-          "link": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
-          "source": "CNBC Markets",
-          "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
-          "published": "2026-12-23T23:48:14Z",
-          "published_kst": "2026-12-24 08:48",
-          "score": 2.0,
-          "sent": false
-        },
-        {
-          "id": "77dc094f0094",
-          "cat": "us",
-          "title": "[서학개미 레이더] 엔비디아 주가 4.36% 반등…다우 첫 5만 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EdTlkZ0I5NHl3MFh5ZnNRU0tCa0g5MmM5NkVxX3FaX0xKMVZhNFBMVk1fYWc0Z3J4c3k0UnhrSkJDaENJRHVDLTZ3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-23T23:46:51Z",
-          "published_kst": "2026-12-24 08:46",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "3a4863c07d89",
-          "cat": "us",
-          "title": "\"무시하기엔 너무 싸다\"…AI株 덜어냈던 큰손, 엔비디아 다시 샀다",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTTlpbDN3U2x5Qlo1c1UwOTZtS3dTSm95S3ZxU3VRZlhCOXdFVGtZQjlfWjhJdWF5LVFTU0xLck9qbmxuYWVsZ1F3RVZxbDBoS0dyN19tVHhTNmluLTBqVGJ4YnVDdUM5R3lxeEJzWlhsZlNDb3JyeVRDcjJHR1BNMA?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-23T23:31:45Z",
-          "published_kst": "2026-12-24 08:31",
-          "score": 3.0,
+          "score": 5.0,
           "sent": false
         }
       ]
@@ -596,87 +596,327 @@
   },
   "items": [
     {
+      "id": "d7b151ddd7ce",
+      "cat": "coin",
+      "title": "비트코인, 2년 연속 하락 마감 눈앞…흔들리는 '4년 주기' 공식",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03QkNHZ3h4dURsdjg5S1pEMXRyQkpZRUd6dnQyS09ST1o5WkFLbUprZnB6cGV4Ty1tMm1ONkZIQk9nYzZnY0NBNHJfRXNGQTFVcXZUTER0Y3EySTEwNmZxcU9ZbVlaSEZ0Qm9ILVFSSWl1dFJL?oc=5",
+      "source": "파이낸셜포스트",
+      "summary": "",
+      "published": "2026-12-24T06:44:23Z",
+      "published_kst": "2026-12-24 15:44",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "fca100971a97",
+      "cat": "us",
+      "title": "UBS sees 38% median upside across 33 European energy-transition stocks",
+      "link": "https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T06:42:13Z",
+      "published_kst": "2026-12-24 15:42",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "fc6d9f435112",
+      "cat": "kr",
+      "title": "[특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261224038651008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 김유아 기자 = 기업용 생성형 인공지능(AI) 솔루션 업체 제논[0158J0]이 코스닥 입성 첫날인 24일 '따블'(공모가 2...",
+      "published": "2026-12-24T06:38:08Z",
+      "published_kst": "2026-12-24 15:38",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "d3715b6bf11b",
+      "cat": "kr",
+      "title": "[스팟] 코스닥, 3.30포인트(0.45%) 내린 737.23 마감",
+      "link": "https://www.mt.co.kr/stock/2026/12/24/2026122415340798081",
+      "source": "머니투데이",
+      "summary": "24일 코스닥 마감....",
+      "published": "2026-12-24T06:35:14Z",
+      "published_kst": "2026-12-24 15:35",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "e0f703736711",
+      "cat": "kr",
+      "title": "[스팟] 코스피, 22.99포인트(0.44%) 오른 5246.43 마감",
+      "link": "https://www.mt.co.kr/stock/2026/12/24/2026122415284292247",
+      "source": "머니투데이",
+      "summary": "24일 코스피 마감....",
+      "published": "2026-12-24T06:34:00Z",
+      "published_kst": "2026-12-24 15:34",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "b182c5f2a06f",
+      "cat": "us",
+      "title": "스페이스X, 내년 엔비디아 칩 2500억달러어치 산다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rUml1bmJFSEpJVnhFcmFuZVVkN0JiUEc1MTVaU2NPcmxnZzVJN2o3Nk5QUDdhc0tueTBJd29GQlF3VWNPamtHbTV0VWRDY1hJUXEzU21zZ0Vmdw?oc=5",
+      "source": "한국경제",
+      "summary": "",
+      "published": "2026-12-24T06:32:39Z",
+      "published_kst": "2026-12-24 15:32",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "4baefe60c149",
+      "cat": "coin",
+      "title": "트럼프와의 밀착이 ‘리스크’로···UAE 실세, 민주당 의회 출범 앞두고 트럼프 가상화폐 사업서 철수",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84cl9fMHVFSGdsU1B2MjhicDFPTm40T3c0NVVrdUpHOU9qNEl3c0pjQ1NDNWpPTy1kbjlQeEJkVjVkektRU2dvclpvUWFTUVBMNkNsSVBMV0U2QdIBX0FVX3lxTFAyV0lkRWxEZlJtaHphRHpjYU83dDcyNjFwX2FLaGNJSkNNcEtRZmNQcUI1RExrR2pXU0g4X29PWWp3RUpnZk1aVEo2WGpRc0NQWGVfVW53ZzdrbWRZejlj?oc=5",
+      "source": "경향신문",
+      "summary": "",
+      "published": "2026-12-24T06:24:00Z",
+      "published_kst": "2026-12-24 15:24",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "3e9429f475f2",
+      "cat": "us",
+      "title": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T06:22:00Z",
+      "published_kst": "2026-12-24 15:22",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "f4140c2e9d60",
+      "cat": "coin",
+      "title": "모건스탠리 “양자컴퓨터 위협, 비트코인 투자 논리 무효화 안 해…핵심은 ‘거버넌스’”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92c3lMRng5SWVycERfeEY0em93Mm5ZX2o3bWhWS3NCNkpMengwd2xYdW15Q3k5RXFuWWdmNjdmcXprOXFQTXFMMUdhME1xMDhDT3ZTT2RCMlAzVE1Ka2F5b2YtbFAzMnlyRjU1cTBVRWQ?oc=5",
+      "source": "블록체인투데이",
+      "summary": "",
+      "published": "2026-12-24T06:14:23Z",
+      "published_kst": "2026-12-24 15:14",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "0cf487c9ef8f",
+      "cat": "coin",
+      "title": "비트코인 $47,600선 유지…양자 보안 대비 은행권으로 확대",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JckdCNHlxT0ROa0dkSHZSd0xuRVJlcEpxeE9TYl9SSVBFOGZ4QUVzMkwzQmR6Y3lCSUFvbjlEZEFQbkVJUlB0cFFmZVJBcU5nVHA2Qkh4bHJIdnlSbWJFdk1NcWRoc2pDUEg4TzNYd1dRWWM?oc=5",
+      "source": "Investing.com 한국어",
+      "summary": "",
+      "published": "2026-12-24T06:11:00Z",
+      "published_kst": "2026-12-24 15:11",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "5efcaa229bf6",
+      "cat": "coin",
+      "title": "[시세] 비트코인(BTC) 반등…4만 6,922달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42dXlRSVJKUFJkbjZUV0JDRlNKWVdoS09sa2NHNHlJa1VEYUtadmdXNHpwam9PQXJucjVOUlFUelM0WDcyNXNSNWp3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-24T06:08:44Z",
+      "published_kst": "2026-12-24 15:08",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "562755cd2218",
+      "cat": "coin",
+      "title": "로빈후드, 테네프 CEO에 ‘머스크식’ 파격 보상… “주가 10배 뛰면 24조원”",
+      "link": "https://www.blockmedia.co.kr/archives/1183258?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국 온라인 브로커리지 플랫폼 로빈후드가 블라디미르 테네프 최고경영자(CEO)에게 최대 173억달러(약 24조2000억원)에 달하는 파격적인 성과 연동 주식 보상 패키지를 승인했다. 과거 테슬라가 일론 머스크 CEO에게 부여했던 대규모 성과 보상 구조와 유사한 방식으로 장기 리더십을 확보하고 주주 가치와 기업 성장을 일…",
+      "published": "2026-12-24T06:08:42Z",
+      "published_kst": "2026-12-24 15:08",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "37b482d42d20",
+      "cat": "coin",
+      "title": "“비트코인 암호 해독에 237조 년”…양자컴퓨터 공포 과장론 vs 156만 BTC ‘역대 최대’ 지갑 이전",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FSWs1ek9TNGIwNlB0VTgtbHVTM0htYzJGRjgyTVUyV3hTaGw1dXljam92bUdsT0k2ZXlOZENwLW1YVHZZcEpJOVpEZEMwazlTWGVoWlMxUVVBTFBMc1oxeW5WT2RzNXJJU0VNSTBGelk?oc=5",
+      "source": "블록체인투데이",
+      "summary": "",
+      "published": "2026-12-24T06:08:26Z",
+      "published_kst": "2026-12-24 15:08",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "b0eaebfc97d1",
+      "cat": "coin",
+      "title": "[시세] 이더리움(ETH) 낙폭 만회…1,483달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BNjkzaWh2ZjJuMWtKSkcwYzA2dU15RHNkNkJIU3NVX3dNRXdUMEFXajdiQWZ1bDhPbmFZbHAxYlpuRkNVeE1GVFhR?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-24T06:07:13Z",
+      "published_kst": "2026-12-24 15:07",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "958dfe04b11a",
+      "cat": "coin",
+      "title": "비트코인(BTC) 46% 털렸고 금은 16%…‘디지털 금’ 맞나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Od3NHZV8yWTVCb3d1bXdmVHRuVHFKSTcyYVRFTzRxZ2hJSFBpZmRQQXdsQjNTMDhWd3V3bVN0ckNrN0xuNUQ1WlhR?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-24T06:04:05Z",
+      "published_kst": "2026-12-24 15:04",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "bab934fe1f3e",
+      "cat": "coin",
+      "title": "BTC 뉴스: 비트코인 양자 보안 계획…소액 잔액에 1달러 수수료 부담",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON1NzcVRTRmlhNEJRQmp6cWp0OGQzeGtrYk56X2RBVWVQM3FOYWVfT2RIZnBDeGpiTGVaQ3JxTFVMRnNUdDlBZm5zYjEtb3g0X1F0elRIV212aUY5UGVMejlnaTlPRTBGcVl3ZW9vQ1poaXNjam9QNHFWMzV2LVMxOWNYN3VuajNpdUgwZm1qOENFRENaNlNWRVFPSFc0bGJJSElOQ1ZrSnl2QzU3YmJ6UFVRRjNvZlVkY3dpbC02REw?oc=5",
+      "source": "CoinDesk",
+      "summary": "",
+      "published": "2026-12-24T06:03:32Z",
+      "published_kst": "2026-12-24 15:03",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "64bc7ce9a458",
+      "cat": "us",
+      "title": "U.S. stock futures tick up after Wall St gains on trade truce extension",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T06:02:56Z",
+      "published_kst": "2026-12-24 15:02",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "121837c226be",
+      "cat": "us",
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.17%",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-217-5103667",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T06:00:04Z",
+      "published_kst": "2026-12-24 15:00",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "82be068ac9e2",
+      "cat": "coin",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "2026-12-24T06:00:00Z",
+      "published_kst": "2026-12-24 15:00",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "4965a05daacd",
+      "cat": "kr",
+      "title": "미래대응기금 효과에 코스피 상승세 지속…기관 1조원대 순매수",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9menJxQjA3QVcyTWNPQkZ6eVFJUi1ZWTQ3dkZzMTFDMlNaanl4c0w5S2JlSUJVbnNCTjNwM1M3bUtKTUtOSEhzbGMzYTZVTlM0aThDUVFQbzBhUk4tUHNIWmt3TDVTOHRMUEFHbzlPZVU?oc=5",
+      "source": "연합인포맥스",
+      "summary": "",
+      "published": "2026-12-24T05:59:47Z",
+      "published_kst": "2026-12-24 14:59",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "ccc701a46d3b",
+      "cat": "us",
+      "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T05:57:16Z",
+      "published_kst": "2026-12-24 14:57",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "bbda85977758",
+      "cat": "us",
+      "title": "[서학개미 레이더] 앤트로픽 주가, 160억 달러 몰린 나스닥100 입성",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlNjNLWHlZV0xwLU41Y0dUMXNQZGVFQTJXSUtyZTE2TDNOdzhtR3pDeUV3Zlo1NUdjbzVVSndFdTNfTXJSV2hGLTh3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-24T05:55:00Z",
+      "published_kst": "2026-12-24 14:55",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "067665b69592",
+      "cat": "coin",
+      "title": "비트코인, 사상 첫 2년 연속 하락 눈앞…'3년 오르고 1년 하락' 공식 흔들",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIWFRJNUlfRFMzT045cHg5Tk54T0lMSzlWMXhBTlRJb2R0UmVCcFZJZFQ2SlZsSGhmTWR5OVJQSlpTRTZsamVibUlMRTA1SHNFQkNfbHRSTVJmdmlWdGtKbdIBeEFVX3lxTE1hU3UxR09SMVE1NVdGTXhmY2dsVjktdjV3Uy1haXlFZXJpOC1aVW5ORVlnZHZjdllpc0lLc3Vyb2FwZmdiRkZONzhXQzVZekN0WTVEaGxIWUhqZmZnZTRpZ2pCVi1Dd0pRdUkzaXlZX1NqTVQyWk8wVA?oc=5",
+      "source": "뉴시스",
+      "summary": "",
+      "published": "2026-12-24T05:50:33Z",
+      "published_kst": "2026-12-24 14:50",
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "30cc73d00bc7",
+      "cat": "us",
+      "title": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Mm9Xb0FiQ3JucXczWEJab3lFbG1mQUJTdFdIMDBKQ1lnUW5Md1JVbTQ5LUk0ell2YkFWVmJ0LVJMSWtuVnF4Um9nVlNJdnZvUERoRXhrVWw5MkXSAWBBVV95cUxQMWc2Z014MEdkSzNfNzVGd3dkcjJ1dTExbzVYQlJuZlQxSUJsdkx4YXktS3dpa25wcGtlOUY5M211alhIRGtXRldfOEo4ZVc3OXpmS05xeTdiTms1akJjZVE?oc=5",
+      "source": "연합뉴스",
+      "summary": "",
+      "published": "2026-12-24T05:45:32Z",
+      "published_kst": "2026-12-24 14:45",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "0325fd4f07d2",
+      "cat": "kr",
+      "title": "대법원, 재판소원 취소사건 배당 예정…\"기존 대법관 주심 배제\"",
+      "link": "https://www.mt.co.kr/society/2026/12/24/2026122414143596876",
+      "source": "머니투데이",
+      "summary": "(상보)\"심리 방식과 내용 등은 담당 재판부가 판단\" 대법원이 헌법재판소의 재판소원 인용 결정에 따른 후속 재판을 빨리 진행하기로 했다. 종전 재판에 관여한 대법관에겐 주심을 맡기지 않기로 했다. 대법원은 24일 언론 공지를 통해 \"후속 재판을 담당하는 법원에 헌재의 재판소원 인용 결정서가 송달되거나 당사자가 이를 제출…",
+      "published": "2026-12-24T05:45:21Z",
+      "published_kst": "2026-12-24 14:45",
+      "score": 7.0,
+      "sent": false
+    },
+    {
       "id": "b28d86baeb92",
       "cat": "coin",
       "title": "美 비트코인 현물 ETF 하루 만에 순유입… 블랙록 IBIT가 이끌었다",
-      "link": "https://www.blockmedia.co.kr/archives/1183326?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TQnJ6elFqNm5xR2hjMVhwbDVyUV85UTRpY2p0czlxYzFpYjhJQUE5RUR3eExlZWtTOVBzblVqWnZOcmRjRFVqSDBQV0pncTBuUE9EUDA3Nmk?oc=5",
       "source": "블록미디어",
-      "summary": "미국 비트코인 현물 상장지수펀드(ETF) 시장이 하루 만에 순유입세로 돌아섰다. 23일(현지시각) 디지털자산 데이터 플랫폼 소소밸류(SoSoValue)에 따르면 미국 비트코인 현물 ETF 전체로 총 1982만달러(약 277억원)가 순유입됐다. 종목별로는 블랙록의 ‘IBIT’가 5865만달러의 순유입을 기록하며 전체 유입…",
+      "summary": "",
       "published": "2026-12-24T05:41:43Z",
       "published_kst": "2026-12-24 14:41",
-      "score": 14.5,
+      "score": 11.0,
       "sent": false
     },
     {
       "id": "d6ab322b2bc9",
       "cat": "coin",
       "title": "美 이더리움 현물 ETF, 하루 새 1372만달러 순유출… 블랙록 상품만 이탈",
-      "link": "https://www.blockmedia.co.kr/archives/1183322?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IV2xkZFFEWm1fR29zdVNsSmk5RzdyYWpCVVNZWE1FdG5Md2ZOSURGVUFyUlQwRUl6ay1PX3VmMFhZN0xVcGVScGdPckdiMnVwSU92RlNHRW4?oc=5",
       "source": "블록미디어",
-      "summary": "미국 이더리움(Ethereum) 현물 상장지수펀드(ETF) 시장에서 하루 만에 1300만달러가 넘는 자금이 빠져나갔다. 23일(현지시각) 디지털자산 데이터 플랫폼 소소밸류(SoSoValue)에 따르면 이날 미국 이더리움 현물 ETF 전체에서 총 1372만달러(약 192억원)가 순유출됐다. 최근 시장 변동성이 커지면서 투…",
+      "summary": "",
       "published": "2026-12-24T05:37:33Z",
       "published_kst": "2026-12-24 14:37",
-      "score": 16.5,
-      "sent": false
-    },
-    {
-      "id": "5bf530e14c86",
-      "cat": "coin",
-      "title": "美 이더리움 현물 ETF, 이틀째 순유출…블랙록 ETHA서 1370만달러 이탈",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IbXMyTkg1VGc1Umt1Y0d2ajFFOExEdGotX2JTcmQ4R2RjbFRwZEFzVWtQZGYtS1FzMzRleDZpVHl5cFVUVlJBeTV5c3dyYkdI?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-24T05:31:30Z",
-      "published_kst": "2026-12-24 14:31",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "9625e3d1e105",
-      "cat": "coin",
-      "title": "[ETF 플로우] 비트코인(BTC) ETF 265억 순유입…이더리움 2거래일 연속 유출",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rYzVEV1FJc1NWakJMODFWSWxiVUxXcUtOenFNQlpSMi1qb1JFQ0NUN29BQXBQdUdqTklBZUNTMnI4WmpJTzU5dTZn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-24T05:30:50Z",
-      "published_kst": "2026-12-24 14:30",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "0342411b77d3",
-      "cat": "coin",
-      "title": "Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals",
-      "link": "https://cryptoslate.com/bitcoin-drops-nearly-570-in-an-hour-as-us-economic-data-delivers-mixed-signals/",
-      "source": "CryptoSlate",
-      "summary": "Headline inflation eased to 3.8% in November, while GDP and durable goods arrived in the same US data window. Read the full story on CryptoSlate Understand the crypto stories that…",
-      "published": "2026-12-24T05:30:32Z",
-      "published_kst": "2026-12-24 14:30",
       "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "669179bc3361",
-      "cat": "coin",
-      "title": "’15조원 평가손실’ 비트마인…톰 리 “2500억원 보상, 5년간 성과 연동”",
-      "link": "https://www.blockmedia.co.kr/archives/1183291?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "세계 최대 이더리움(ETH) 보유 기업 비트마인(BMNR)이 17개월간 이어온 이더리움 매집을 종료한 가운데 톰 리 비트마인 회장의 거액의 보상 규모를 둘러싼 논란이 불거졌다. 비트마인의 이더리움 평가손실이 15조원에 육박하는 상황에서 톰 리 회장에게 책정된 보상액이 2500억원을 웃도는 것으로 나타나면서다. 톰 리 회…",
-      "published": "2026-12-24T05:30:16Z",
-      "published_kst": "2026-12-24 14:30",
-      "score": 14.5,
-      "sent": false
-    },
-    {
-      "id": "ada4f80badb2",
-      "cat": "coin",
-      "title": "美 비트코인 현물 ETF, 1980만달러 순유입 전환…블랙록이 유입 주도",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45NURxb0ZTUUc0WmhnZGdUaGdRR3V2d2stc0FQWnpwdmdVN0tjRDFfTHh3SDhieVdYSkpSZHpaRTUzenBmdGhMV0Q1NmljWFpa?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-24T05:27:08Z",
-      "published_kst": "2026-12-24 14:27",
-      "score": 11.0,
       "sent": false
     },
     {
@@ -688,42 +928,6 @@
       "summary": "",
       "published": "2026-12-24T05:25:45Z",
       "published_kst": "2026-12-24 14:25",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "7393b227e6a5",
-      "cat": "coin",
-      "title": "이더리움, 검증인 줄어도 예치량 늘었다…153만ETH 통합 대기",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TbkN5MXNWbDgzWC1EY2xITkVVU0NZY1M1TUhSYmp5Wl93T1pyOE00WW84TEN3U0xQOGxPRGJUdVRaUGIycXdjQU5KanZ3OXZi?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-24T05:24:42Z",
-      "published_kst": "2026-12-24 14:24",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "d204682e9129",
-      "cat": "kr",
-      "title": "[속보]대법 \"재판소원 취소사건 배당 예정…기존 대법관 주심 배제\"",
-      "link": "https://www.mt.co.kr/society/2026/12/24/2026122414131360140",
-      "source": "머니투데이",
-      "summary": "24일 대법원....",
-      "published": "2026-12-24T05:14:03Z",
-      "published_kst": "2026-12-24 14:14",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "a75d63309969",
-      "cat": "coin",
-      "title": "비트코인, 사상 첫 2년 연속 하락 눈앞…'4년 주기' 공식 깨지나",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDFsamVvblpoOENNLVpvX0dibXdkWkFZZHNVdDNYNGcwbDVaYmZ2LTlkTEp0Q09IS0F3QlRFNnVLMmlDN1c0aVEtZlBVRFVoQ1l2em9kRDVySE50c1FBb0hMMHA2bHRZM1FaQ1FROXc5VmdjTnBVTVZMUV83MS16LQ?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-24T05:08:48Z",
-      "published_kst": "2026-12-24 14:08",
       "score": 11.0,
       "sent": false
     },
@@ -736,115 +940,7 @@
       "summary": "(서울=연합뉴스) 조현영 기자 = 내년 1월부터 대체거래소 넥스트레이드의 거래종목이 기존 598개에서 630개로 늘어난다.",
       "published": "2026-12-24T05:07:43Z",
       "published_kst": "2026-12-24 14:07",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "81da44ead5ea",
-      "cat": "coin",
-      "title": "비트코인(BTC), 2년 연속 연간 손실 위기...양자 공포에 '휘청'",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTNGdzU0hSenVaRlNwd24tU1JhWXA4Zi16aHAzNkpXTFVHT3pFREpaZTVqeW52RkRHd3hoQVNEZkN1Tko4NGxYRGNR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-24T05:00:00Z",
-      "published_kst": "2026-12-24 14:00",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "dc01504361bc",
-      "cat": "coin",
-      "title": "미국 비트코인 현물 ETF, 하루새 1980만달러 순유입",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yTzlNc1hfMWxMUUlxcFBQZDBiTmZFRFkwVWRCaE04d3ZOanE2LVh4UWNtQXBMUWRrdElfLXV6ZjVMWjY5MFNDWDJranVpM0NLUjdzT2o1Skt2ZUh6R3R6RFFXY3hPVWlDUkZxclplZ0JJQQ?oc=5",
-      "source": "디지털애셋",
-      "summary": "",
-      "published": "2026-12-24T05:00:00Z",
-      "published_kst": "2026-12-24 14:00",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "cd0cacbc5cbf",
-      "cat": "coin",
-      "title": "미국 이더리움 현물 ETF, 하루새 1370만달러 순유출",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDYmxyaW9yWlJCX1VjcU4yS182cWpJdTgwd3ZlZXdwd1lOc2xTR3FBM28tb3UtN0FxWnB2MUxUMmVVMEE0V2EzSUFHMWVkOFBMNnhDQVpBNXJuUzhPM0NKZmFyaE1aejNHRjZzMlhncHp4Zw?oc=5",
-      "source": "디지털애셋",
-      "summary": "",
-      "published": "2026-12-24T05:00:00Z",
-      "published_kst": "2026-12-24 14:00",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "ba457b9edd2d",
-      "cat": "coin",
-      "title": "[특징주] 비트맥스, 비트코인 전량 처분·신사업 기대…17%대↑",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ODluaHhYS29zS3NnR0dmekkyc2VRQVJHQ1VnOHcxY1dYMnh3a0dJU1MtVi11dEhfVElYd3ZGMlpkYThQbi1VeWwzN1BlN2FuMXhtZFluVHJ2Zw?oc=5",
-      "source": "아주경제",
-      "summary": "",
-      "published": "2026-12-24T04:49:02Z",
-      "published_kst": "2026-12-24 13:49",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "e52576c321c8",
-      "cat": "coin",
-      "title": "UAE 왕실 실세, 트럼프 일가 가상화폐 기업 지분 전량 처분",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xbW82cXBJeEJzNzA2Y3RHOFNKWjlwNzBSY2JXZjRESHVyT1NQWWRDYXN2QXh4SEZpM1R1SHZQeTVYeGRLekVIOU16Wmh5clhzR3l5YWJPRThVWjBP?oc=5",
-      "source": "뉴스핌",
-      "summary": "",
-      "published": "2026-12-24T04:42:00Z",
-      "published_kst": "2026-12-24 13:42",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "4d1e2b140b24",
-      "cat": "kr",
-      "title": "미중 무역협정 연장에 亞 증시 반등…닛케이 0.53%↑[Asia오전]",
-      "link": "https://www.mt.co.kr/world/2026/12/24/2026122412071614981",
-      "source": "머니투데이",
-      "summary": "24일 아시아 증시는 미국과 중국의 무역협정 연장에 힘입어 반등했다. 니혼게이자이(닛케이)신문에 따르면 이날 닛케이225지수는 전날보다 0.53% 오른 6만517.11에 오전 거래를 마쳤다. 장중 한때 800포인트 넘게 오르며 6만1000선을 돌파했다. 미중 무역 협정 연장으로 투자심리가 개선됐다. 스콧 베선트 미국 재…",
-      "published": "2026-12-24T04:27:46Z",
-      "published_kst": "2026-12-24 13:27",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "4f1d1ea92488",
-      "cat": "kr",
-      "title": "[뉴스프레소] 뉴욕증시, PCE 3년래 최고에도 반등 성공… 마이클버리 다시 콜옵션?",
-      "link": "https://www.mt.co.kr/world/2026/12/24/2026122412217063720",
-      "source": "머니투데이",
-      "summary": "▶ 미중 무역 휴전 6개월 연장…다우 5만선 회복 미국과 중국이 무역 휴전을 내년 7월 10일까지 연장하면서 뉴욕증시가 반등했습니다. 다만 근원 PCE 물가 상승률이 3.4%로 3년 만에 최고치를 기록하며 추가 금리 인상 부담은 이어졌습니다. ▶ 머스크의 2,500억 달러 선물에 엔비디아 급등 스페이스X가 내년 2,50…",
-      "published": "2026-12-24T04:10:33Z",
-      "published_kst": "2026-12-24 13:10",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "301a4adc6e6c",
-      "cat": "kr",
-      "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
-      "link": "https://www.mt.co.kr/world/2026/12/24/2026122412545573389",
-      "source": "머니투데이",
-      "summary": "앤트로픽이 애널리스트들의 잇단 호평을 받으며 23일(현지시간) 시가총액이 다시 2조달러를 넘어섰다. 앤트로픽 주가는 이날 10.9% 오른 152.91달러로 마감하며 시총이 2조440억달러로 늘어났다. 앤트로픽 주가는 지난 18일 155.07달러로 거래를 마치며 처음으로 시총이 2조달러를 넘어섰으나 지난 21~22일 이틀…",
-      "published": "2026-12-24T04:09:35Z",
-      "published_kst": "2026-12-24 13:09",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "bca909e9c8e1",
-      "cat": "kr",
-      "title": "교보證, 코스피200 월지급식 ELB 공모…\"원금지급형\"",
-      "link": "https://www.mt.co.kr/stock/2026/12/24/2026122412540618537",
-      "source": "머니투데이",
-      "summary": "교보증권이오는 30일까지 코스피200지수를 기초자산으로 하는 3년 만기 하이파이브 원금지급형 월지급식 ELB(주가연계파생결합사채) '교보증권ELB480회'를 공모한다고 24일 밝혔다. 매월 수익평가일에 기초자산의 월수익평가가격이 최초기준가격의 80% 이상이면 세전 월 0.495%(연 5.94%) 수익을 지급한다. 80%…",
-      "published": "2026-12-24T04:07:02Z",
-      "published_kst": "2026-12-24 13:07",
-      "score": 15.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -860,18 +956,6 @@
       "sent": false
     },
     {
-      "id": "60dbeca5bf33",
-      "cat": "us",
-      "title": "Why is Fortescue stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-fortescue-stock-surging-today-93CH-5103652",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T03:45:30Z",
-      "published_kst": "2026-12-24 12:45",
-      "score": 7.0,
-      "sent": false
-    },
-    {
       "id": "2976be7dde9c",
       "cat": "kr",
       "title": "기관 1조원 순매수에 코스피 5250선 강보합⋯코스닥 하락 전환",
@@ -880,7 +964,7 @@
       "summary": "",
       "published": "2026-12-24T03:34:00Z",
       "published_kst": "2026-12-24 12:34",
-      "score": 11.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -892,19 +976,7 @@
       "summary": "(창원=연합뉴스) 김선경 기자 = 김태한 BNK경남은행장이 BNK금융지주의 경남은행·부산은행 통합 검토와 관련해 \"현실적 대안 중 하나\"라는 입...",
       "published": "2026-12-24T03:11:39Z",
       "published_kst": "2026-12-24 12:11",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "3e9429f475f2",
-      "cat": "us",
-      "title": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T03:02:55Z",
-      "published_kst": "2026-12-24 12:02",
-      "score": 9.0,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -916,7 +988,7 @@
       "summary": "",
       "published": "2026-12-24T02:59:41Z",
       "published_kst": "2026-12-24 11:59",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -928,7 +1000,7 @@
       "summary": "(서울=연합뉴스) 24일 국고채 금리가 대체로 상승하고 있다.",
       "published": "2026-12-24T02:47:34Z",
       "published_kst": "2026-12-24 11:47",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1004,18 +1076,6 @@
       "sent": false
     },
     {
-      "id": "c6aaccaff089",
-      "cat": "us",
-      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T01:13:56Z",
-      "published_kst": "2026-12-24 10:13",
-      "score": 5.5,
-      "sent": false
-    },
-    {
       "id": "4d132e95be13",
       "cat": "us",
       "title": "엔비디아 매출 3분의 1 쓸어 담는 스페이스X…주가 두 달 만에 최고",
@@ -1024,7 +1084,7 @@
       "summary": "",
       "published": "2026-12-24T00:48:33Z",
       "published_kst": "2026-12-24 09:48",
-      "score": 4.0,
+      "score": 3.0,
       "sent": false
     },
     {
@@ -1036,67 +1096,7 @@
       "summary": "",
       "published": "2026-12-24T00:28:42Z",
       "published_kst": "2026-12-24 09:28",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "da3861197a78",
-      "cat": "us",
-      "title": "스페이스X, 내년 엔비디아 칩 334조원 규모 매입 전망…스타십 ‘더블캐치’에 주가 두 달 만의 최고가",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3MFk4dGZtTUpUTEZVUkNvVmhKVDVDdnQ5Vm5TSXNMYWJ1T3JoZFB1ekhFdTZjU0cxMUYxb0VyRHZVY0I1djlKaW1RVTE3UXdxNXNONTlTeGtIR0t4ZHdvT25LQWxvVFVfTFE?oc=5",
-      "source": "파이낸스스코프",
-      "summary": "",
-      "published": "2026-12-24T00:17:00Z",
-      "published_kst": "2026-12-24 09:17",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "f241ede2a319",
-      "cat": "us",
-      "title": "\"엔비디아·코어위브 주가, 무시하기엔 너무 싸…재매수\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZQUdQSGdNbGNCQ2VnMXpYaW56SGNXcUxuNHBna3A2dHJHOTF3NUdYR3RQYXlaTzN0YkV5dFJlZE5nX0ZuazdQOGhKY0lHR0pkd2xZbWZ6Rm91Vk40OFVjWGJpb2loY0xrZTdyOHhSZkE?oc=5",
-      "source": "연합인포맥스",
-      "summary": "",
-      "published": "2026-12-24T00:03:33Z",
-      "published_kst": "2026-12-24 09:03",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "2438e9b3a300",
-      "cat": "us",
-      "title": "Three analysts just raised their price targets on Disney heading into 2027. Here’s why",
-      "link": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
-      "source": "CNBC Markets",
-      "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
-      "published": "2026-12-23T23:48:14Z",
-      "published_kst": "2026-12-24 08:48",
-      "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "77dc094f0094",
-      "cat": "us",
-      "title": "[서학개미 레이더] 엔비디아 주가 4.36% 반등…다우 첫 5만 돌파",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EdTlkZ0I5NHl3MFh5ZnNRU0tCa0g5MmM5NkVxX3FaX0xKMVZhNFBMVk1fYWc0Z3J4c3k0UnhrSkJDaENJRHVDLTZ3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-23T23:46:51Z",
-      "published_kst": "2026-12-24 08:46",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "3a4863c07d89",
-      "cat": "us",
-      "title": "\"무시하기엔 너무 싸다\"…AI株 덜어냈던 큰손, 엔비디아 다시 샀다",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTTlpbDN3U2x5Qlo1c1UwOTZtS3dTSm95S3ZxU3VRZlhCOXdFVGtZQjlfWjhJdWF5LVFTU0xLck9qbmxuYWVsZ1F3RVZxbDBoS0dyN19tVHhTNmluLTBqVGJ4YnVDdUM5R3lxeEJzWlhsZlNDb3JyeVRDcjJHR1BNMA?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-23T23:31:45Z",
-      "published_kst": "2026-12-24 08:31",
-      "score": 3.0,
+      "score": 5.0,
       "sent": false
     }
   ],
