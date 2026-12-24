@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-24T12:44:52Z",
-  "generated_at_kst": "2026-12-24 21:44",
+  "generated_at": "2026-12-24T13:52:54Z",
+  "generated_at_kst": "2026-12-24 22:52",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48451.0,
-        "krw": 64671002,
-        "change_24h": 2.39
+        "usd": 48592.0,
+        "krw": 64821626,
+        "change_24h": 3.73
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1566.48,
-        "krw": 2090898,
-        "change_24h": 2.88
+        "usd": 1565.75,
+        "krw": 2088725,
+        "change_24h": 3.95
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.49,
-        "krw": 80744,
-        "change_24h": 2.02
+        "usd": 60.4,
+        "krw": 80581,
+        "change_24h": 3.32
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.79,
-        "krw": 1051,
-        "change_24h": 2.48
+        "krw": 1054,
+        "change_24h": 4.23
       }
     ],
     "fx": {
-      "usd_krw": 1334.76,
-      "change_pct": -0.16
+      "usd_krw": 1333.47,
+      "change_pct": -0.26
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": 1.14
       }
     ],
-    "updated_at": "2026-12-24T12:45:15Z"
+    "updated_at": "2026-12-24T13:53:22Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,66 @@
       "count": 14,
       "items": [
         {
+          "id": "711d1a572a0b",
+          "cat": "coin",
+          "title": "비트코인 상승에 코인베이스·Strategy·Robinhood Markets 주가 강세",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82dmdiRDhVcUhPRi1ick1NVDNKTTAzaEp6RnpsNUltdFp0VVNabGZ6Q1RRQlItcy1JenphYUV5Qk5ORmRyUFhXV3ZzQVpjd25mRlI4eUhxTGthTjJTYVF3dzMzU3ZSMWdZOXNqM1BDa2w?oc=5",
+          "source": "Investing.com 한국어",
+          "summary": "",
+          "published": "2026-12-24T13:44:00Z",
+          "published_kst": "2026-12-24 22:44",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "194fea1b6af5",
+          "cat": "coin",
+          "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
+          "link": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+          "source": "CryptoSlate",
+          "summary": "CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matt…",
+          "published": "2026-12-24T13:40:16Z",
+          "published_kst": "2026-12-24 22:40",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "176022f0dccf",
+          "cat": "coin",
+          "title": "비트코인 4만8000달러 회복…미중 휴전 연장·양자 우려 완화",
+          "link": "https://www.blockmedia.co.kr/archives/1183457?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 미국과 중국의 무역휴전 연장과 국제유가 하락, 인공지능(AI) 관련주 반등에 힘입어 4만8000달러를 돌파했다. 이달 초 급락을 촉발했던 양자컴퓨팅 보안 위협에 대한 우려도 완화하면서 위험자산 투자심리가 개선됐다. 24일(현지시각) 블룸버그에 따르면 비트코인은 이날 장중 최대…",
+          "published": "2026-12-24T13:37:52Z",
+          "published_kst": "2026-12-24 22:37",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "82be068ac9e2",
+          "cat": "coin",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+          "published": "2026-12-24T13:25:01Z",
+          "published_kst": "2026-12-24 22:25",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "1e96231463e9",
+          "cat": "coin",
+          "title": "비트코인 양자내성 딜레마…\"20달러 송금에 수수료 1.4달러 낼수도\"",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUGxjVEl5cnlwdEhDRlV0RmJqajlLUG94SDhxTTdvbERSN1NORFpoMkh6TEN5RFFzZlJfZVh0cks0NHA4UnhPODduQzVqRnZyeVFRVmI3a19hNlVJblpsQnk4UzlyVmlMY0dJSkVid29xOVlVb3Mwdy1IQmNwSGM2NQ?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-24T13:00:58Z",
+          "published_kst": "2026-12-24 22:00",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "6c0349ee8741",
           "cat": "coin",
           "title": "Figure wants robots to learn around the clock but humans may remain the limiting factor",
@@ -80,7 +140,7 @@
           "summary": "A separate 700-attempt cube trial shows how a workspace can reset itself after success and when a person still has to step in. Read the full story on CryptoSlate Understand the cr…",
           "published": "2026-12-24T12:40:44Z",
           "published_kst": "2026-12-24 21:40",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -92,7 +152,7 @@
           "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
           "published": "2026-12-24T12:24:16Z",
           "published_kst": "2026-12-24 21:24",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "",
           "published": "2026-12-24T12:20:13Z",
           "published_kst": "2026-12-24 21:20",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +176,7 @@
           "summary": "",
           "published": "2026-12-24T12:07:19Z",
           "published_kst": "2026-12-24 21:07",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +188,7 @@
           "summary": "",
           "published": "2026-12-24T12:05:00Z",
           "published_kst": "2026-12-24 21:05",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -178,66 +238,6 @@
           "published_kst": "2026-12-24 20:18",
           "score": 11.0,
           "sent": false
-        },
-        {
-          "id": "9660d621b1f9",
-          "cat": "coin",
-          "title": "스베르방크, 뱅킹 앱서 비트코인·이더 거래 개시…지갑 신청 4만 건 넘었다",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QZVIwOUxyVHoxRTdUNjAydTVKeDlsMEN5LUtwOFFCNmlGVW9scWQ4QmpPTWNGS2hqVGtwZjJWUFBtOG51NUVHSlB4ZmdZVzRCRDBZWDhR?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2026-12-24T11:05:00Z",
-          "published_kst": "2026-12-24 20:05",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "24d3abc37ad1",
-          "cat": "coin",
-          "title": "US Treasury finalizes rules for state oversight of stablecoins",
-          "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-          "published": "2026-12-24T10:56:22Z",
-          "published_kst": "2026-12-24 19:56",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "61e80527c26d",
-          "cat": "coin",
-          "title": "비트코인 4만7000달러대 회복···106억달러 옵션 만기 앞두고 하락 대비 By 투데이코리아",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XTW1ORDJHM0FpTE1vbzRDck1PYkRkRlRJcDJRbkc3MG02bzVxYnFndF8zcTlPVTlhY3lwWEZDV2c2b0syYnlramwyWnRLdXdMOUhOTVRnTGpJQVVvZ1pwZWsydEZ5QWpGZ1ZIUFppOWM?oc=5",
-          "source": "Investing.com 한국어",
-          "summary": "",
-          "published": "2026-12-24T10:48:00Z",
-          "published_kst": "2026-12-24 19:48",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "c7573e63e860",
-          "cat": "coin",
-          "title": "美·中 무역휴전 연장에 '반등' 비트코인…연말 산타랠리 이어갈까 [강민승의 트레이드나우]",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pVDh4cHg2X3Y0aVhBQlp0Qk05UEFFRndxLWZlRVZQM0lNVXdLUWZuQUNkRFhCc2stSFR2TDJrWm9fWUdMZElwcFloZUZSSGty?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-24T10:44:56Z",
-          "published_kst": "2026-12-24 19:44",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "5fe039dd5621",
-          "cat": "coin",
-          "title": "비트코인 채굴 수익 지표, 4년 만의 최저치… “과거엔 한 달 뒤 반등”",
-          "link": "https://www.blockmedia.co.kr/archives/1183327?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "비트코인 채굴 수익성 지표가 2022년 말 이후 4년 만에 가장 낮은 수준으로 떨어졌다. 가격 반등 흐름 속에서도 채굴 업계의 실적 압박이 커지고 있다는 신호다. 24일 온체인데이터 분석업체 크립토퀀트에 따르면 비트코인 퓨엘 멀티플(Puell Multiple) 7일 이동평균은 지난 22일 기준 0.5679(약 0.568…",
-          "published": "2026-12-24T10:42:25Z",
-          "published_kst": "2026-12-24 19:42",
-          "score": 11.0,
-          "sent": false
         }
       ]
     },
@@ -248,15 +248,15 @@
       "count": 14,
       "items": [
         {
-          "id": "51950ffa562a",
+          "id": "256b7b6c0a70",
           "cat": "kr",
-          "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5",
-          "source": "한국경제",
-          "summary": "",
-          "published": "2026-12-24T11:50:00Z",
-          "published_kst": "2026-12-24 20:50",
-          "score": 8.5,
+          "title": "국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8%",
+          "link": "https://www.mt.co.kr/stock/2026/12/24/2026122421204326991",
+          "source": "머니투데이",
+          "summary": "SAA ±4%p 조정·환헤지 1년 연장 국민연금이 국내주식에 적용했던 한시적 비중확대 조치를 종료하고 전략적자산배분(SAA) 허용범위를 축소키로 결정했다. 전략적 환헤지는 내년 말까지로 연장했다. 국민연금 기금운용위원회는 24일 오후 정부서울청사에서 정은경 보건복지부 장관 주재로 제9차 회의를 열고 이 같은 내용의 조정…",
+          "published": "2026-12-24T12:47:52Z",
+          "published_kst": "2026-12-24 21:47",
+          "score": 7.0,
           "sent": false
         },
         {
@@ -280,7 +280,7 @@
           "summary": "[the300] 정부가 한국은행 본점의 세종시 이전 계획을 발표하자 여야가 정반대 내용의 한국은행법 개정안으로 맞불을 놨다. 더불어민주당은 한은 본점 소재지를 세종시로 변경하는 입법에 나선 반면 국민의힘은 정부의 이전 강제를 금지하는 법안으로 맞섰다. 24일 국회 의안정보시스템에 따르면 강준현 민주당 의원(세종을)은 정…",
           "published": "2026-12-24T10:52:21Z",
           "published_kst": "2026-12-24 19:52",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -292,7 +292,7 @@
           "summary": "",
           "published": "2026-12-24T10:36:00Z",
           "published_kst": "2026-12-24 19:36",
-          "score": 11.5,
+          "score": 10.0,
           "sent": false
         },
         {
@@ -304,7 +304,7 @@
           "summary": "",
           "published": "2026-12-24T10:25:49Z",
           "published_kst": "2026-12-24 19:25",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -316,7 +316,7 @@
           "summary": "▶ 진행 - 신유정 앵커 ▶ 출연 - 박진섭 MTNW 어드바이저 ▶▶▶ 박진섭의 황금선 투자 ▶ 황금선 급등 종목 BEST5 지니언스 > 군사정보 유출 등 보안 이슈 지속… '52주 신고가' 비에이치 > 폴더블폰 수혜 로봇 매출 본격화 기대에 ↑ 현대오토에버 > 'CES 2027', 휴머노이드· 피지컬AI 기대감↑ RF…",
           "published": "2026-12-24T10:05:59Z",
           "published_kst": "2026-12-24 19:05",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -344,6 +344,18 @@
           "sent": false
         },
         {
+          "id": "51950ffa562a",
+          "cat": "kr",
+          "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5",
+          "source": "한국경제",
+          "summary": "",
+          "published": "2026-12-24T08:37:50Z",
+          "published_kst": "2026-12-24 17:37",
+          "score": 5.5,
+          "sent": false
+        },
+        {
           "id": "159fb666a387",
           "cat": "kr",
           "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
@@ -365,18 +377,6 @@
           "published": "2026-12-24T08:24:29Z",
           "published_kst": "2026-12-24 17:24",
           "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "892dc3c1078a",
-          "cat": "kr",
-          "title": "크리스마스 앞둔 亞 증시…미·중 무역휴전 연장에 일제히↑[Asia마감]",
-          "link": "https://www.mt.co.kr/world/2026/12/24/2026122416562277586",
-          "source": "머니투데이",
-          "summary": "日 닛케이 0.7%↑…닛산, 혼다와 합병 협상 재개에 급등 대만 가권 2%↑…美 반도체주 강세 영향 24일 아시아 주요 증시는 일제히 올랐다. 미·중 무역 휴전 연장과 국제유가 하락으로 투자심리가 살아났다. 일본 도쿄의 닛케이225지수는 전일 대비 0.70% 상승한 6만615.39로 거래를 마쳤다. 이날 일본 증시에서는…",
-          "published": "2026-12-24T08:23:16Z",
-          "published_kst": "2026-12-24 17:23",
-          "score": 9.5,
           "sent": false
         },
         {
@@ -424,27 +424,99 @@
       "count": 14,
       "items": [
         {
-          "id": "fcc4379517b8",
+          "id": "2d450909ba7c",
           "cat": "us",
-          "title": "US stock futures rise as US-China trade truce lifts sentiment",
-          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+          "title": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
+          "link": "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T12:18:18Z",
-          "published_kst": "2026-12-24 21:18",
+          "published": "2026-12-24T13:41:22Z",
+          "published_kst": "2026-12-24 22:41",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "3a869f7ae37b",
+          "id": "43db8284805a",
           "cat": "us",
-          "title": "Premarket movers: Rare earth stocks fall on U.S.-China trade truce",
-          "link": "https://www.investing.com/news/stock-market-news/premarket-movers-rare-earth-stocks-fall-on-uschina-trade-truce-5103801",
+          "title": "Former Nvidia customer Megaspeed to be charged in Singapore",
+          "link": "https://www.investing.com/news/stock-market-news/former-nvidia-customer-megaspeed-to-be-charged-in-singapore-5103863",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T12:17:23Z",
-          "published_kst": "2026-12-24 21:17",
+          "published": "2026-12-24T13:33:10Z",
+          "published_kst": "2026-12-24 22:33",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "77e2556d443f",
+          "cat": "us",
+          "title": "Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
+          "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+          "source": "The Guardian Business",
+          "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading toward…",
+          "published": "2026-12-24T13:30:15Z",
+          "published_kst": "2026-12-24 22:30",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "836ffbb270e9",
+          "cat": "us",
+          "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+          "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+          "published": "2026-12-24T13:15:00Z",
+          "published_kst": "2026-12-24 22:15",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "a8724a047f35",
+          "cat": "us",
+          "title": "What is a Santa rally and why does it happen?",
+          "link": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+          "source": "The Guardian Business",
+          "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live – latest updates A “Santa rally” drove the UK’s stock market towards a recor…",
+          "published": "2026-12-24T13:09:06Z",
+          "published_kst": "2026-12-24 22:09",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "664224cb6cd1",
+          "cat": "us",
+          "title": "Canada stock futures edge higher on Christmas Eve on bullion rally, trade truce",
+          "link": "https://www.investing.com/news/stock-market-news/canada-stock-futures-edge-higher-on-christmas-eve-on-bullion-rally-trade-truce-5103799",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T12:56:00Z",
+          "published_kst": "2026-12-24 21:56",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "c3ed8c332b99",
+          "cat": "us",
+          "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+          "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+          "published": "2026-12-24T12:55:00Z",
+          "published_kst": "2026-12-24 21:55",
           "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "374a84176e46",
+          "cat": "us",
+          "title": "[美특징주]스페이스X, 2027년 엔비디아 칩 2500억 달러 구매설…개장 전 주가 엇갈려",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN01vUjBfWDVBZGZyR0tWT0ZPRUpTRjEya29hcDdBOTh0UE0yWjBQU3dHbUdaeEF2akxSeS1zRmlkVV9YSUl0UFNDY1ZEbEdHaGtpWFh3Q2lBR3hnUmt4R0gxMllVdldreU04MEFENXZoaTBPNEgxVm82Xy1UWDVvQg?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-24T12:44:04Z",
+          "published_kst": "2026-12-24 21:44",
+          "score": 7.5,
           "sent": false
         },
         {
@@ -456,7 +528,7 @@
           "summary": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break f…",
           "published": "2026-12-24T12:06:00Z",
           "published_kst": "2026-12-24 21:06",
-          "score": 16.5,
+          "score": 15.0,
           "sent": false
         },
         {
@@ -468,7 +540,7 @@
           "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
           "published": "2026-12-24T12:05:00Z",
           "published_kst": "2026-12-24 21:05",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -480,43 +552,31 @@
           "summary": "",
           "published": "2026-12-24T12:02:58Z",
           "published_kst": "2026-12-24 21:02",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
-          "id": "515dd9c14e3e",
+          "id": "5a847daed332",
           "cat": "us",
-          "title": "Citi’s Top US Interactive Media & Entertainment Stock Picks",
-          "link": "https://www.investing.com/news/stock-market-news/citis-top-us-interactive-media--entertainment-stock-picks-5103774",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-24T11:49:26Z",
-          "published_kst": "2026-12-24 20:49",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "4c8cb1d078ba",
-          "cat": "us",
-          "title": "Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
-          "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-          "source": "The Guardian Business",
-          "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading toward…",
-          "published": "2026-12-24T11:41:08Z",
-          "published_kst": "2026-12-24 20:41",
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "published": "2026-12-24T11:59:46Z",
+          "published_kst": "2026-12-24 20:59",
           "score": 7.5,
           "sent": false
         },
         {
-          "id": "91900257cea0",
+          "id": "db20b5fb43f6",
           "cat": "us",
-          "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-          "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals",
-          "published": "2026-12-24T10:37:00Z",
-          "published_kst": "2026-12-24 19:37",
-          "score": 9.0,
+          "title": "월가, 2027년 다우 유망주 주목…엔비디아·MS·세일즈포스 부각",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcVVLTUgzbVc5UW5tcWhpN3B5T0MxcklsTkFvUjFTTmJldnhiTXFWU1hlMzlqTkVOYk5lWkNzeEdsZ2VvODlyVkMzM09mTGZIVzJfT0xTVWpJX3YwaHgyOERzd1BNYzZldWlTMzQ4bm_SAXRBVV95cUxNWEZabEhJWnZGRVNmZEZfODJfbkR5NjI3cVlBYS1PMVBmaDhLNF9CclhtOG51Ujk2UnkyeTE2M2xkZDlYaGZZYTQtNDBCT0FSLVJhZlZlaFk2NXduTC1hdjFndGhqMUxvR1NWZTl2N0I5bkpMXw?oc=5",
+          "source": "더페어",
+          "summary": "",
+          "published": "2026-12-24T11:30:00Z",
+          "published_kst": "2026-12-24 20:30",
+          "score": 9.5,
           "sent": false
         },
         {
@@ -530,71 +590,179 @@
           "published_kst": "2026-12-24 17:35",
           "score": 5.5,
           "sent": false
-        },
-        {
-          "id": "70da67e6f312",
-          "cat": "us",
-          "title": "뉴욕｜엔비디아, 추락의 저주?…월가서 75달러 폭락 경고",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hWUhncVpQSmF3MkE4YVlYcGZ3OTRsN21fY3pFalEtcDdsalpFZmd0N0xvS3Y5X21iNXJwMlhLY0Y3d2tIVXJtMXFXQW5IRmpSSkJTUGJqTlFPb2lXVlZsZm5iS20tS3BGb3c?oc=5",
-          "source": "OBC 뉴스",
-          "summary": "",
-          "published": "2026-12-24T07:27:40Z",
-          "published_kst": "2026-12-24 16:27",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "b182c5f2a06f",
-          "cat": "us",
-          "title": "스페이스X, 내년 엔비디아 칩 2500억달러어치 산다",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rUml1bmJFSEpJVnhFcmFuZVVkN0JiUEc1MTVaU2NPcmxnZzVJN2o3Nk5QUDdhc0tueTBJd29GQlF3VWNPamtHbTV0VWRDY1hJUXEzU21zZ0Vmdw?oc=5",
-          "source": "한국경제",
-          "summary": "",
-          "published": "2026-12-24T06:32:39Z",
-          "published_kst": "2026-12-24 15:32",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "bbda85977758",
-          "cat": "us",
-          "title": "[서학개미 레이더] 앤트로픽 주가, 160억 달러 몰린 나스닥100 입성",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlNjNLWHlZV0xwLU41Y0dUMXNQZGVFQTJXSUtyZTE2TDNOdzhtR3pDeUV3Zlo1NUdjbzVVSndFdTNfTXJSV2hGLTh3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-24T05:55:00Z",
-          "published_kst": "2026-12-24 14:55",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "30cc73d00bc7",
-          "cat": "us",
-          "title": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Mm9Xb0FiQ3JucXczWEJab3lFbG1mQUJTdFdIMDBKQ1lnUW5Md1JVbTQ5LUk0ell2YkFWVmJ0LVJMSWtuVnF4Um9nVlNJdnZvUERoRXhrVWw5MkXSAWBBVV95cUxQMWc2Z014MEdkSzNfNzVGd3dkcjJ1dTExbzVYQlJuZlQxSUJsdkx4YXktS3dpa25wcGtlOUY5M211alhIRGtXRldfOEo4ZVc3OXpmS05xeTdiTms1akJjZVE?oc=5",
-          "source": "연합뉴스",
-          "summary": "",
-          "published": "2026-12-24T05:45:32Z",
-          "published_kst": "2026-12-24 14:45",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "743161025b2c",
-          "cat": "us",
-          "title": "\"스페이스X, 내년 엔비디아칩 334조원어치 구매\"...주가 3%↑",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ieWNDUHRNYkN3elV4S01BaGRzRnZ5b21aX3Y5enlDdlpINm9iNEgtcXh6SGlESGk0aHF2Um9hX1BEZURYQlFsbE5wYU9NaU5IV2U3TmZHSEVuNlljTS1BeUx0QTJmZXIzdGc?oc=5",
-          "source": "금융소비자뉴스",
-          "summary": "",
-          "published": "2026-12-24T02:59:41Z",
-          "published_kst": "2026-12-24 11:59",
-          "score": 3.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "711d1a572a0b",
+      "cat": "coin",
+      "title": "비트코인 상승에 코인베이스·Strategy·Robinhood Markets 주가 강세",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82dmdiRDhVcUhPRi1ick1NVDNKTTAzaEp6RnpsNUltdFp0VVNabGZ6Q1RRQlItcy1JenphYUV5Qk5ORmRyUFhXV3ZzQVpjd25mRlI4eUhxTGthTjJTYVF3dzMzU3ZSMWdZOXNqM1BDa2w?oc=5",
+      "source": "Investing.com 한국어",
+      "summary": "",
+      "published": "2026-12-24T13:44:00Z",
+      "published_kst": "2026-12-24 22:44",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "2d450909ba7c",
+      "cat": "us",
+      "title": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
+      "link": "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T13:41:22Z",
+      "published_kst": "2026-12-24 22:41",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "194fea1b6af5",
+      "cat": "coin",
+      "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
+      "link": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+      "source": "CryptoSlate",
+      "summary": "CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matt…",
+      "published": "2026-12-24T13:40:16Z",
+      "published_kst": "2026-12-24 22:40",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "176022f0dccf",
+      "cat": "coin",
+      "title": "비트코인 4만8000달러 회복…미중 휴전 연장·양자 우려 완화",
+      "link": "https://www.blockmedia.co.kr/archives/1183457?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 미국과 중국의 무역휴전 연장과 국제유가 하락, 인공지능(AI) 관련주 반등에 힘입어 4만8000달러를 돌파했다. 이달 초 급락을 촉발했던 양자컴퓨팅 보안 위협에 대한 우려도 완화하면서 위험자산 투자심리가 개선됐다. 24일(현지시각) 블룸버그에 따르면 비트코인은 이날 장중 최대…",
+      "published": "2026-12-24T13:37:52Z",
+      "published_kst": "2026-12-24 22:37",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "43db8284805a",
+      "cat": "us",
+      "title": "Former Nvidia customer Megaspeed to be charged in Singapore",
+      "link": "https://www.investing.com/news/stock-market-news/former-nvidia-customer-megaspeed-to-be-charged-in-singapore-5103863",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T13:33:10Z",
+      "published_kst": "2026-12-24 22:33",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "77e2556d443f",
+      "cat": "us",
+      "title": "Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "source": "The Guardian Business",
+      "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading toward…",
+      "published": "2026-12-24T13:30:15Z",
+      "published_kst": "2026-12-24 22:30",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "82be068ac9e2",
+      "cat": "coin",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "2026-12-24T13:25:01Z",
+      "published_kst": "2026-12-24 22:25",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "836ffbb270e9",
+      "cat": "us",
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "published": "2026-12-24T13:15:00Z",
+      "published_kst": "2026-12-24 22:15",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "a8724a047f35",
+      "cat": "us",
+      "title": "What is a Santa rally and why does it happen?",
+      "link": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+      "source": "The Guardian Business",
+      "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live – latest updates A “Santa rally” drove the UK’s stock market towards a recor…",
+      "published": "2026-12-24T13:09:06Z",
+      "published_kst": "2026-12-24 22:09",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "1e96231463e9",
+      "cat": "coin",
+      "title": "비트코인 양자내성 딜레마…\"20달러 송금에 수수료 1.4달러 낼수도\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUGxjVEl5cnlwdEhDRlV0RmJqajlLUG94SDhxTTdvbERSN1NORFpoMkh6TEN5RFFzZlJfZVh0cks0NHA4UnhPODduQzVqRnZyeVFRVmI3a19hNlVJblpsQnk4UzlyVmlMY0dJSkVid29xOVlVb3Mwdy1IQmNwSGM2NQ?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-24T13:00:58Z",
+      "published_kst": "2026-12-24 22:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "664224cb6cd1",
+      "cat": "us",
+      "title": "Canada stock futures edge higher on Christmas Eve on bullion rally, trade truce",
+      "link": "https://www.investing.com/news/stock-market-news/canada-stock-futures-edge-higher-on-christmas-eve-on-bullion-rally-trade-truce-5103799",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T12:56:00Z",
+      "published_kst": "2026-12-24 21:56",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "c3ed8c332b99",
+      "cat": "us",
+      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+      "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+      "published": "2026-12-24T12:55:00Z",
+      "published_kst": "2026-12-24 21:55",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "256b7b6c0a70",
+      "cat": "kr",
+      "title": "국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8%",
+      "link": "https://www.mt.co.kr/stock/2026/12/24/2026122421204326991",
+      "source": "머니투데이",
+      "summary": "SAA ±4%p 조정·환헤지 1년 연장 국민연금이 국내주식에 적용했던 한시적 비중확대 조치를 종료하고 전략적자산배분(SAA) 허용범위를 축소키로 결정했다. 전략적 환헤지는 내년 말까지로 연장했다. 국민연금 기금운용위원회는 24일 오후 정부서울청사에서 정은경 보건복지부 장관 주재로 제9차 회의를 열고 이 같은 내용의 조정…",
+      "published": "2026-12-24T12:47:52Z",
+      "published_kst": "2026-12-24 21:47",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "374a84176e46",
+      "cat": "us",
+      "title": "[美특징주]스페이스X, 2027년 엔비디아 칩 2500억 달러 구매설…개장 전 주가 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN01vUjBfWDVBZGZyR0tWT0ZPRUpTRjEya29hcDdBOTh0UE0yWjBQU3dHbUdaeEF2akxSeS1zRmlkVV9YSUl0UFNDY1ZEbEdHaGtpWFh3Q2lBR3hnUmt4R0gxMllVdldreU04MEFENXZoaTBPNEgxVm82Xy1UWDVvQg?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-24T12:44:04Z",
+      "published_kst": "2026-12-24 21:44",
+      "score": 7.5,
+      "sent": false
+    },
     {
       "id": "6c0349ee8741",
       "cat": "coin",
@@ -604,7 +772,7 @@
       "summary": "A separate 700-attempt cube trial shows how a workspace can reset itself after success and when a person still has to step in. Read the full story on CryptoSlate Understand the cr…",
       "published": "2026-12-24T12:40:44Z",
       "published_kst": "2026-12-24 21:40",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -616,7 +784,7 @@
       "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
       "published": "2026-12-24T12:24:16Z",
       "published_kst": "2026-12-24 21:24",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -628,31 +796,7 @@
       "summary": "",
       "published": "2026-12-24T12:20:13Z",
       "published_kst": "2026-12-24 21:20",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "fcc4379517b8",
-      "cat": "us",
-      "title": "US stock futures rise as US-China trade truce lifts sentiment",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T12:18:18Z",
-      "published_kst": "2026-12-24 21:18",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "3a869f7ae37b",
-      "cat": "us",
-      "title": "Premarket movers: Rare earth stocks fall on U.S.-China trade truce",
-      "link": "https://www.investing.com/news/stock-market-news/premarket-movers-rare-earth-stocks-fall-on-uschina-trade-truce-5103801",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T12:17:23Z",
-      "published_kst": "2026-12-24 21:17",
-      "score": 10.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +808,7 @@
       "summary": "",
       "published": "2026-12-24T12:07:19Z",
       "published_kst": "2026-12-24 21:07",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +820,7 @@
       "summary": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break f…",
       "published": "2026-12-24T12:06:00Z",
       "published_kst": "2026-12-24 21:06",
-      "score": 16.5,
+      "score": 15.0,
       "sent": false
     },
     {
@@ -688,7 +832,7 @@
       "summary": "",
       "published": "2026-12-24T12:05:00Z",
       "published_kst": "2026-12-24 21:05",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -700,7 +844,7 @@
       "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
       "published": "2026-12-24T12:05:00Z",
       "published_kst": "2026-12-24 21:05",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -712,31 +856,19 @@
       "summary": "",
       "published": "2026-12-24T12:02:58Z",
       "published_kst": "2026-12-24 21:02",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
-      "id": "51950ffa562a",
-      "cat": "kr",
-      "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5",
-      "source": "한국경제",
-      "summary": "",
-      "published": "2026-12-24T11:50:00Z",
-      "published_kst": "2026-12-24 20:50",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "515dd9c14e3e",
+      "id": "5a847daed332",
       "cat": "us",
-      "title": "Citi’s Top US Interactive Media & Entertainment Stock Picks",
-      "link": "https://www.investing.com/news/stock-market-news/citis-top-us-interactive-media--entertainment-stock-picks-5103774",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T11:49:26Z",
-      "published_kst": "2026-12-24 20:49",
-      "score": 8.5,
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "published": "2026-12-24T11:59:46Z",
+      "published_kst": "2026-12-24 20:59",
+      "score": 7.5,
       "sent": false
     },
     {
@@ -752,18 +884,6 @@
       "sent": false
     },
     {
-      "id": "4c8cb1d078ba",
-      "cat": "us",
-      "title": "Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-      "source": "The Guardian Business",
-      "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading toward…",
-      "published": "2026-12-24T11:41:08Z",
-      "published_kst": "2026-12-24 20:41",
-      "score": 7.5,
-      "sent": false
-    },
-    {
       "id": "3009610789fb",
       "cat": "kr",
       "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
@@ -773,6 +893,18 @@
       "published": "2026-12-24T11:32:36Z",
       "published_kst": "2026-12-24 20:32",
       "score": 7.5,
+      "sent": false
+    },
+    {
+      "id": "db20b5fb43f6",
+      "cat": "us",
+      "title": "월가, 2027년 다우 유망주 주목…엔비디아·MS·세일즈포스 부각",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcVVLTUgzbVc5UW5tcWhpN3B5T0MxcklsTkFvUjFTTmJldnhiTXFWU1hlMzlqTkVOYk5lWkNzeEdsZ2VvODlyVkMzM09mTGZIVzJfT0xTVWpJX3YwaHgyOERzd1BNYzZldWlTMzQ4bm_SAXRBVV95cUxNWEZabEhJWnZGRVNmZEZfODJfbkR5NjI3cVlBYS1PMVBmaDhLNF9CclhtOG51Ujk2UnkyeTE2M2xkZDlYaGZZYTQtNDBCT0FSLVJhZlZlaFk2NXduTC1hdjFndGhqMUxvR1NWZTl2N0I5bkpMXw?oc=5",
+      "source": "더페어",
+      "summary": "",
+      "published": "2026-12-24T11:30:00Z",
+      "published_kst": "2026-12-24 20:30",
+      "score": 9.5,
       "sent": false
     },
     {
@@ -812,30 +944,6 @@
       "sent": false
     },
     {
-      "id": "9660d621b1f9",
-      "cat": "coin",
-      "title": "스베르방크, 뱅킹 앱서 비트코인·이더 거래 개시…지갑 신청 4만 건 넘었다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QZVIwOUxyVHoxRTdUNjAydTVKeDlsMEN5LUtwOFFCNmlGVW9scWQ4QmpPTWNGS2hqVGtwZjJWUFBtOG51NUVHSlB4ZmdZVzRCRDBZWDhR?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2026-12-24T11:05:00Z",
-      "published_kst": "2026-12-24 20:05",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "24d3abc37ad1",
-      "cat": "coin",
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-      "published": "2026-12-24T10:56:22Z",
-      "published_kst": "2026-12-24 19:56",
-      "score": 7.0,
-      "sent": false
-    },
-    {
       "id": "1e26408431b2",
       "cat": "kr",
       "title": "한국은행 세종行, 입법부터 충돌…與 '이전법' vs 野 '방지법'",
@@ -844,55 +952,7 @@
       "summary": "[the300] 정부가 한국은행 본점의 세종시 이전 계획을 발표하자 여야가 정반대 내용의 한국은행법 개정안으로 맞불을 놨다. 더불어민주당은 한은 본점 소재지를 세종시로 변경하는 입법에 나선 반면 국민의힘은 정부의 이전 강제를 금지하는 법안으로 맞섰다. 24일 국회 의안정보시스템에 따르면 강준현 민주당 의원(세종을)은 정…",
       "published": "2026-12-24T10:52:21Z",
       "published_kst": "2026-12-24 19:52",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "61e80527c26d",
-      "cat": "coin",
-      "title": "비트코인 4만7000달러대 회복···106억달러 옵션 만기 앞두고 하락 대비 By 투데이코리아",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XTW1ORDJHM0FpTE1vbzRDck1PYkRkRlRJcDJRbkc3MG02bzVxYnFndF8zcTlPVTlhY3lwWEZDV2c2b0syYnlramwyWnRLdXdMOUhOTVRnTGpJQVVvZ1pwZWsydEZ5QWpGZ1ZIUFppOWM?oc=5",
-      "source": "Investing.com 한국어",
-      "summary": "",
-      "published": "2026-12-24T10:48:00Z",
-      "published_kst": "2026-12-24 19:48",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "c7573e63e860",
-      "cat": "coin",
-      "title": "美·中 무역휴전 연장에 '반등' 비트코인…연말 산타랠리 이어갈까 [강민승의 트레이드나우]",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pVDh4cHg2X3Y0aVhBQlp0Qk05UEFFRndxLWZlRVZQM0lNVXdLUWZuQUNkRFhCc2stSFR2TDJrWm9fWUdMZElwcFloZUZSSGty?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-24T10:44:56Z",
-      "published_kst": "2026-12-24 19:44",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "5fe039dd5621",
-      "cat": "coin",
-      "title": "비트코인 채굴 수익 지표, 4년 만의 최저치… “과거엔 한 달 뒤 반등”",
-      "link": "https://www.blockmedia.co.kr/archives/1183327?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "비트코인 채굴 수익성 지표가 2022년 말 이후 4년 만에 가장 낮은 수준으로 떨어졌다. 가격 반등 흐름 속에서도 채굴 업계의 실적 압박이 커지고 있다는 신호다. 24일 온체인데이터 분석업체 크립토퀀트에 따르면 비트코인 퓨엘 멀티플(Puell Multiple) 7일 이동평균은 지난 22일 기준 0.5679(약 0.568…",
-      "published": "2026-12-24T10:42:25Z",
-      "published_kst": "2026-12-24 19:42",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "91900257cea0",
-      "cat": "us",
-      "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-      "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals",
-      "published": "2026-12-24T10:37:00Z",
-      "published_kst": "2026-12-24 19:37",
-      "score": 9.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -904,7 +964,7 @@
       "summary": "",
       "published": "2026-12-24T10:36:00Z",
       "published_kst": "2026-12-24 19:36",
-      "score": 11.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -916,7 +976,7 @@
       "summary": "",
       "published": "2026-12-24T10:25:49Z",
       "published_kst": "2026-12-24 19:25",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -928,7 +988,7 @@
       "summary": "▶ 진행 - 신유정 앵커 ▶ 출연 - 박진섭 MTNW 어드바이저 ▶▶▶ 박진섭의 황금선 투자 ▶ 황금선 급등 종목 BEST5 지니언스 > 군사정보 유출 등 보안 이슈 지속… '52주 신고가' 비에이치 > 폴더블폰 수혜 로봇 매출 본격화 기대에 ↑ 현대오토에버 > 'CES 2027', 휴머노이드· 피지컬AI 기대감↑ RF…",
       "published": "2026-12-24T10:05:59Z",
       "published_kst": "2026-12-24 19:05",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -953,6 +1013,18 @@
       "published": "2026-12-24T08:57:07Z",
       "published_kst": "2026-12-24 17:57",
       "score": 8.0,
+      "sent": false
+    },
+    {
+      "id": "51950ffa562a",
+      "cat": "kr",
+      "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5",
+      "source": "한국경제",
+      "summary": "",
+      "published": "2026-12-24T08:37:50Z",
+      "published_kst": "2026-12-24 17:37",
+      "score": 5.5,
       "sent": false
     },
     {
@@ -992,18 +1064,6 @@
       "sent": false
     },
     {
-      "id": "892dc3c1078a",
-      "cat": "kr",
-      "title": "크리스마스 앞둔 亞 증시…미·중 무역휴전 연장에 일제히↑[Asia마감]",
-      "link": "https://www.mt.co.kr/world/2026/12/24/2026122416562277586",
-      "source": "머니투데이",
-      "summary": "日 닛케이 0.7%↑…닛산, 혼다와 합병 협상 재개에 급등 대만 가권 2%↑…美 반도체주 강세 영향 24일 아시아 주요 증시는 일제히 올랐다. 미·중 무역 휴전 연장과 국제유가 하락으로 투자심리가 살아났다. 일본 도쿄의 닛케이225지수는 전일 대비 0.70% 상승한 6만615.39로 거래를 마쳤다. 이날 일본 증시에서는…",
-      "published": "2026-12-24T08:23:16Z",
-      "published_kst": "2026-12-24 17:23",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "ce2c3c9e7edf",
       "cat": "kr",
       "title": "육일씨엔에쓰 \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
@@ -1037,66 +1097,6 @@
       "published": "2026-12-24T07:59:00Z",
       "published_kst": "2026-12-24 16:59",
       "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "70da67e6f312",
-      "cat": "us",
-      "title": "뉴욕｜엔비디아, 추락의 저주?…월가서 75달러 폭락 경고",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hWUhncVpQSmF3MkE4YVlYcGZ3OTRsN21fY3pFalEtcDdsalpFZmd0N0xvS3Y5X21iNXJwMlhLY0Y3d2tIVXJtMXFXQW5IRmpSSkJTUGJqTlFPb2lXVlZsZm5iS20tS3BGb3c?oc=5",
-      "source": "OBC 뉴스",
-      "summary": "",
-      "published": "2026-12-24T07:27:40Z",
-      "published_kst": "2026-12-24 16:27",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "b182c5f2a06f",
-      "cat": "us",
-      "title": "스페이스X, 내년 엔비디아 칩 2500억달러어치 산다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rUml1bmJFSEpJVnhFcmFuZVVkN0JiUEc1MTVaU2NPcmxnZzVJN2o3Nk5QUDdhc0tueTBJd29GQlF3VWNPamtHbTV0VWRDY1hJUXEzU21zZ0Vmdw?oc=5",
-      "source": "한국경제",
-      "summary": "",
-      "published": "2026-12-24T06:32:39Z",
-      "published_kst": "2026-12-24 15:32",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "bbda85977758",
-      "cat": "us",
-      "title": "[서학개미 레이더] 앤트로픽 주가, 160억 달러 몰린 나스닥100 입성",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlNjNLWHlZV0xwLU41Y0dUMXNQZGVFQTJXSUtyZTE2TDNOdzhtR3pDeUV3Zlo1NUdjbzVVSndFdTNfTXJSV2hGLTh3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-24T05:55:00Z",
-      "published_kst": "2026-12-24 14:55",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "30cc73d00bc7",
-      "cat": "us",
-      "title": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Mm9Xb0FiQ3JucXczWEJab3lFbG1mQUJTdFdIMDBKQ1lnUW5Md1JVbTQ5LUk0ell2YkFWVmJ0LVJMSWtuVnF4Um9nVlNJdnZvUERoRXhrVWw5MkXSAWBBVV95cUxQMWc2Z014MEdkSzNfNzVGd3dkcjJ1dTExbzVYQlJuZlQxSUJsdkx4YXktS3dpa25wcGtlOUY5M211alhIRGtXRldfOEo4ZVc3OXpmS05xeTdiTms1akJjZVE?oc=5",
-      "source": "연합뉴스",
-      "summary": "",
-      "published": "2026-12-24T05:45:32Z",
-      "published_kst": "2026-12-24 14:45",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "743161025b2c",
-      "cat": "us",
-      "title": "\"스페이스X, 내년 엔비디아칩 334조원어치 구매\"...주가 3%↑",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ieWNDUHRNYkN3elV4S01BaGRzRnZ5b21aX3Y5enlDdlpINm9iNEgtcXh6SGlESGk0aHF2Um9hX1BEZURYQlFsbE5wYU9NaU5IV2U3TmZHSEVuNlljTS1BeUx0QTJmZXIzdGc?oc=5",
-      "source": "금융소비자뉴스",
-      "summary": "",
-      "published": "2026-12-24T02:59:41Z",
-      "published_kst": "2026-12-24 11:59",
-      "score": 3.0,
       "sent": false
     }
   ],
