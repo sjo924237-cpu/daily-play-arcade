@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-24T17:34:31Z",
-  "generated_at_kst": "2026-12-25 02:34",
+  "generated_at": "2026-12-24T18:34:59Z",
+  "generated_at_kst": "2026-12-25 03:34",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49647.0,
-        "krw": 66197584,
-        "change_24h": 6.17
+        "usd": 48813.0,
+        "krw": 65108713,
+        "change_24h": 4.01
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1578.18,
-        "krw": 2104277,
-        "change_24h": 4.84
+        "usd": 1554.55,
+        "krw": 2073531,
+        "change_24h": 2.86
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 61.21,
-        "krw": 81613,
-        "change_24h": 4.32
+        "usd": 60.55,
+        "krw": 80769,
+        "change_24h": 1.54
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.81,
-        "krw": 1079,
-        "change_24h": 6.23
+        "krw": 1077,
+        "change_24h": 4.65
       }
     ],
     "fx": {
-      "usd_krw": 1333.05,
-      "change_pct": -0.29
+      "usd_krw": 1333.33,
+      "change_pct": -0.27
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7429.47,
-        "change_pct": 0.69
+        "value": 7430.93,
+        "change_pct": 0.71
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 25194.57,
-        "change_pct": 0.66
+        "value": 25187.15,
+        "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-24T17:34:55Z"
+    "updated_at": "2026-12-24T18:35:23Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,78 @@
       "count": 14,
       "items": [
         {
+          "id": "a17dcc48f9a7",
+          "cat": "coin",
+          "title": "[뉴욕증시 마감] 미·중 무역휴전 연장에 다우 433포인트↑…산타 랠리 기대",
+          "link": "https://www.blockmedia.co.kr/archives/1183551?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 24일(현지시각) 뉴욕증시 3대 지수가 미국과 중국의 무역휴전 연장에 힘입어 일제히 상승 마감했다. 전날 반도체주가 이끈 반등이 대형 기술주와 사이버보안주로 이어지면서 다우지수와 S&P500지수는 2주 연속 올랐다. 월가의 ‘산타 랠리’ 기간도 상승세로 출발했다. 다우 5만500선 돌파…나스닥…",
+          "published": "2026-12-24T18:10:49Z",
+          "published_kst": "2026-12-25 03:10",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "2ed2805f194a",
+          "cat": "coin",
+          "title": "'코인 시세조종=사기' 첫 유죄...퀸비 실운영자 징역 6년(종합)",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTaXV0XzF3OUVmRWJCQ0drVGlLQWQ0TlJ3Zmp1RW1kZ1JNb2tLZzdRU2pqOVYweno5em9BV1BJRWp0Szd1NWZlTjBEYXd4T0t2MmJ0bHJrbXk2Y1Z4cWhmUmI0RlZPLU5raTR2Y2RHU0xxZw?oc=5",
+          "source": "디지털애셋",
+          "summary": "",
+          "published": "2026-12-24T18:10:35Z",
+          "published_kst": "2026-12-25 03:10",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "59a2d9eb39f8",
+          "cat": "coin",
+          "title": "The Best AI Large Language Models of 2026",
+          "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+          "source": "Decrypt",
+          "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternativ…",
+          "published": "2026-12-24T18:01:03Z",
+          "published_kst": "2026-12-25 03:01",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "b695cc4718bc",
+          "cat": "coin",
+          "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
+          "link": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+          "source": "CryptoSlate",
+          "summary": "Through Dec. 23, a wallet with an unchanged balance saw its share of total ETH supply shrink by just 0.81%. Read the full story on CryptoSlate Understand the crypto stories that m…",
+          "published": "2026-12-24T18:00:31Z",
+          "published_kst": "2026-12-25 03:00",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "14ea28b3a8a6",
+          "cat": "coin",
+          "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+          "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+          "published": "2026-12-24T18:00:00Z",
+          "published_kst": "2026-12-25 03:00",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "add5a60ff7de",
+          "cat": "coin",
+          "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+          "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+          "published": "2026-12-24T17:31:54Z",
+          "published_kst": "2026-12-25 02:31",
+          "score": 9.0,
+          "sent": true
+        },
+        {
           "id": "d0afb2400199",
           "cat": "coin",
           "title": "앤트로픽, 스페이스X 제치고 시총 6위…신고가 경신",
@@ -80,7 +152,19 @@
           "summary": "[멕시코=심영재 특파원] 인공지능(AI) 개발기업 앤트로픽(앤스로픽·ANT)이 사상 최고가를 경신하며 일론 머스크의 스페이스X를 제치고 글로벌 시가총액 6위에 올라섰다. AI 관련주에 대한 투자 열기가 되살아나면서 최근 한 달간 주가가 94% 가까이 급등했다. 24일(현지시각) 야후파이낸스에 따르면 미국 동부시간 낮 1…",
           "published": "2026-12-24T17:31:01Z",
           "published_kst": "2026-12-25 02:31",
-          "score": 6.5,
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "a029294d267e",
+          "cat": "coin",
+          "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+          "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+          "source": "Bitcoin Magazine",
+          "summary": "▶ Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investor…",
+          "published": "2026-12-24T17:30:07Z",
+          "published_kst": "2026-12-25 02:30",
+          "score": 5.5,
           "sent": false
         },
         {
@@ -92,7 +176,7 @@
           "summary": "",
           "published": "2026-12-24T17:13:20Z",
           "published_kst": "2026-12-25 02:13",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
         },
         {
@@ -104,7 +188,7 @@
           "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
           "published": "2026-12-24T17:01:02Z",
           "published_kst": "2026-12-25 02:01",
-          "score": 12.5,
+          "score": 11.0,
           "sent": true
         },
         {
@@ -116,7 +200,7 @@
           "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The…",
           "published": "2026-12-24T17:00:00Z",
           "published_kst": "2026-12-25 02:00",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -153,90 +237,6 @@
           "published": "2026-12-24T16:12:32Z",
           "published_kst": "2026-12-25 01:12",
           "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "827a2bf0b113",
-          "cat": "coin",
-          "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-          "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-          "source": "Decrypt",
-          "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-          "published": "2026-12-24T16:01:02Z",
-          "published_kst": "2026-12-25 01:01",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "aed21c6ee6a6",
-          "cat": "coin",
-          "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
-          "link": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
-          "source": "CryptoSlate",
-          "summary": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlate U…",
-          "published": "2026-12-24T16:00:43Z",
-          "published_kst": "2026-12-25 01:00",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "af68996cd2ce",
-          "cat": "coin",
-          "title": "TRM 랩스 “북한 해킹 자금 59만 달러, 러시아 결제망 통해 세탁”",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRb1FQRUVicHZ5eHVGamxGeUlYekFoYm1yUVBRSUF2WGNwSVdEcThrR29qTHVGQ3U4Znc4NHB0NGpxajlfSnpnN3hrcU9VWXZtQTgyVkN6QV82MVpFLW93c2FSN1l5NFJXMU9pWNIBb0FVX3lxTE5wN0lFY1pZVGExX3pCQldMLURoeDZqaktZbURZMXZTR21EUWx4N3pJMDM2Z0otekZMNWgxZlFxaXZEQU5IdUtPb29uZEMyZ2Y1Y0ltMzZYX2EyVERuME1OSWhNVm5ET1VRTWxKdEhxbw?oc=5",
-          "source": "VOA 한국어 홈페이지",
-          "summary": "",
-          "published": "2026-12-24T15:54:41Z",
-          "published_kst": "2026-12-25 00:54",
-          "score": 3.5,
-          "sent": false
-        },
-        {
-          "id": "b971739de980",
-          "cat": "coin",
-          "title": "올해 미 대북 제재 19건, 지난해의 절반…표적은 IT·가상화폐로 이동",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVSGduV1d4d0x4NGV1Ni14M2xqNW5ZZXhaajl0TGtvTjBQbjVqaGc5RjQ3SG5Oa1VaSkVmNkhZa0lGWHV5NjhnWW1CWVJYV1IweUpZRGc2M0tyekppTzM2Mjk3b3BWa3BSbjlGRTBpX1RON1HSAXZBVV95cUxPcHF3TmtYMFc3Y3N4b2ZnRkNCVWFlc3d5YVNYMVZLUkZ1ZjNxX0V6cFE3cXEyWElMYk84alpfTkJldFo3YVduajJpQVItOG1FeUZpT0JmZng4eGo4LXZuRmhseXYyY1R5cUFDVTNDemFYX19fVUJn?oc=5",
-          "source": "VOA 한국어 홈페이지",
-          "summary": "",
-          "published": "2026-12-24T15:46:25Z",
-          "published_kst": "2026-12-25 00:46",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "f1f486a226d0",
-          "cat": "coin",
-          "title": "비트코인, 5만달러 재도전…대형 투자자 8만BTC 매집에도 ETF 수요 부진",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVnhnTERFN21odHktME5QamZFSzVYYmE5S2lPZlAzaFd3elJuOW4wLUlUcEtiZjRlUm9yR3UtSTFLS21UVW5rc2sxb21GSzJS?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-24T15:20:09Z",
-          "published_kst": "2026-12-25 00:20",
-          "score": 11.5,
-          "sent": true
-        },
-        {
-          "id": "76be60e88a0a",
-          "cat": "coin",
-          "title": "비트코인 채굴 난이도 5.54% 하락 전망…동일 전력으로 채굴량 6% 증가",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cVZQX0lPdWtHOGRKQURIaXJzQjFIWUVqYU1haFBKczVNS0htcEhGaWJnSlpLQlo3QnZ6dmZGLURjUlgtczN4X1VjUkxOTjU0?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-24T15:10:30Z",
-          "published_kst": "2026-12-25 00:10",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "4f41fd5c79b4",
-          "cat": "coin",
-          "title": "[속보] 비트코인 4만9000달러 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAySV83R2Y2RkJvUFJiSVZScTNsdzVmUENYSk1iQ0NVVzlWYXRpSHVqandNcFdZSTlSU3FRX1hqSW5iU0RFcndFYjczWmJHbThFVnFieFZHd00?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-24T15:09:47Z",
-          "published_kst": "2026-12-25 00:09",
-          "score": 11.0,
           "sent": false
         }
       ]
@@ -280,7 +280,7 @@
           "summary": "▶▶▶ 박소운의 ▶ 후보 제논 비에이치 노타 ▶ 박소운의 공략주 낮은 사양 반도체에 고성능 AI 구현 기술 보유 정부 무료 AI 서비스 '모두의 AI' 출시 주도 3분기 누적 매출 전년비 233%, 수주 263억 독자 AI 모델 개발 중 ▶▶▶ 급등왕의 AI생활가전·전장 사업 성장, TV사업 수익성 회복 CES서 이족보…",
           "published": "2026-12-24T15:08:59Z",
           "published_kst": "2026-12-25 00:08",
-          "score": 9.0,
+          "score": 7.5,
           "sent": true
         },
         {
@@ -424,98 +424,86 @@
       "count": 14,
       "items": [
         {
-          "id": "64b9547ff18f",
+          "id": "a23ff8addcc9",
           "cat": "us",
-          "title": "New Berkshire buys push its Delta stake above 10%",
-          "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-          "source": "CNBC Markets",
-          "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
-          "published": "2026-12-24T17:34:08Z",
-          "published_kst": "2026-12-25 02:34",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "34ff963fd999",
-          "cat": "us",
-          "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-          "link": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+          "title": "Midcap defense stocks: valuations and outlook for 2027",
+          "link": "https://www.investing.com/news/stock-market-news/midcap-defense-stocks-valuations-and-outlook-for-2027-93CH-5104009",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T17:13:14Z",
-          "published_kst": "2026-12-25 02:13",
+          "published": "2026-12-24T18:20:02Z",
+          "published_kst": "2026-12-25 03:20",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "a29c9669dd3b",
+          "cat": "us",
+          "title": "Weekly earnings review: Dec 20–24 results and what they signaled",
+          "link": "https://www.investing.com/news/stock-market-news/weekly-earnings-review-dec-2024-results-and-what-they-signaled-93CH-5104007",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T18:14:54Z",
+          "published_kst": "2026-12-25 03:14",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "31e20ed3f14d",
+          "id": "2626dc9b0ced",
           "cat": "us",
-          "title": "Why is MARA Holdings stock gaining today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-gaining-today-93CH-5103982",
+          "title": "Canadian aerospace valuations, earnings and peer multiples compared",
+          "link": "https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T17:11:47Z",
-          "published_kst": "2026-12-25 02:11",
+          "published": "2026-12-24T18:14:31Z",
+          "published_kst": "2026-12-25 03:14",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "5a880a5175cb",
+          "id": "3732741e2fcb",
           "cat": "us",
-          "title": "Why is CoreWeave stock climbing today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-climbing-today-93CH-5103981",
+          "title": "Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T17:06:57Z",
-          "published_kst": "2026-12-25 02:06",
+          "published": "2026-12-24T18:10:46Z",
+          "published_kst": "2026-12-25 03:10",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "c96fa81be775",
+          "id": "12dc3a952ce2",
           "cat": "us",
-          "title": "Why is Resources Connection stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-resources-connection-stock-surging-today-93CH-5103980",
+          "title": "Toyota vs Hyundai: valuation verdict for global auto stocks",
+          "link": "https://www.investing.com/news/stock-market-news/toyota-vs-hyundai-valuation-verdict-for-global-auto-stocks-93CH-5104003",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T17:06:43Z",
-          "published_kst": "2026-12-25 02:06",
-          "score": 8.5,
+          "published": "2026-12-24T18:09:54Z",
+          "published_kst": "2026-12-25 03:09",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "c3ed8c332b99",
+          "cat": "us",
+          "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+          "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+          "published": "2026-12-24T18:08:00Z",
+          "published_kst": "2026-12-25 03:08",
+          "score": 10.5,
           "sent": false
         },
         {
-          "id": "021c58fd14ce",
+          "id": "993ef26ae33c",
           "cat": "us",
-          "title": "Why is Relmada Therapeutics stock rallying today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-relmada-therapeutics-stock-rallying-today-93CH-5103978",
+          "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-24T17:06:33Z",
-          "published_kst": "2026-12-25 02:06",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "5782339d52eb",
-          "cat": "us",
-          "title": "Why is Energy Fuels stock climbing today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-climbing-today-93CH-5103977",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-24T17:06:22Z",
-          "published_kst": "2026-12-25 02:06",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "acdbf6f6a4d3",
-          "cat": "us",
-          "title": "Why is WhiteFiber stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-whitefiber-stock-sliding-today-93CH-5103976",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-24T17:06:12Z",
-          "published_kst": "2026-12-25 02:06",
+          "published": "2026-12-24T18:06:36Z",
+          "published_kst": "2026-12-25 03:06",
           "score": 8.5,
           "sent": false
         },
@@ -526,9 +514,33 @@
           "link": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
           "source": "CNBC Markets",
           "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
-          "published": "2026-12-24T16:55:14Z",
-          "published_kst": "2026-12-25 01:55",
+          "published": "2026-12-24T17:56:23Z",
+          "published_kst": "2026-12-25 02:56",
           "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "c097fce0b138",
+          "cat": "us",
+          "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+          "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+          "source": "CNBC Markets",
+          "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
+          "published": "2026-12-24T17:46:45Z",
+          "published_kst": "2026-12-25 02:46",
+          "score": 9.0,
+          "sent": true
+        },
+        {
+          "id": "64b9547ff18f",
+          "cat": "us",
+          "title": "New Berkshire buys push its Delta stake above 10%",
+          "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+          "source": "CNBC Markets",
+          "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+          "published": "2026-12-24T17:34:08Z",
+          "published_kst": "2026-12-25 02:34",
+          "score": 3.5,
           "sent": false
         },
         {
@@ -540,7 +552,7 @@
           "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
           "published": "2026-12-24T16:45:00Z",
           "published_kst": "2026-12-25 01:45",
-          "score": 10.5,
+          "score": 9.0,
           "sent": true
         },
         {
@@ -552,7 +564,7 @@
           "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
           "published": "2026-12-24T16:44:04Z",
           "published_kst": "2026-12-25 01:44",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -568,27 +580,15 @@
           "sent": false
         },
         {
-          "id": "c097fce0b138",
+          "id": "5a847daed332",
           "cat": "us",
-          "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-          "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-          "source": "CNBC Markets",
-          "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
-          "published": "2026-12-24T16:05:04Z",
-          "published_kst": "2026-12-25 01:05",
-          "score": 7.5,
-          "sent": true
-        },
-        {
-          "id": "97c49bd3fc3c",
-          "cat": "us",
-          "title": "엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩'",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxUlRpNmhobG5sVk5zcTE4dzB5Snl1Y1FoS1ZTZjdWdS1RMy1PT2taWW82OThyY2ZYdV9jZUFiRFg1VDY5MVI4NmgtXzV3Uy1fTnk4WmxGUVVqQQ?oc=5",
-          "source": "한국경제",
-          "summary": "",
-          "published": "2026-12-24T16:01:00Z",
-          "published_kst": "2026-12-25 01:01",
-          "score": 7.0,
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "published": "2026-12-24T15:28:06Z",
+          "published_kst": "2026-12-25 00:28",
+          "score": 6.0,
           "sent": false
         }
       ]
@@ -620,6 +620,174 @@
       "sent": true
     },
     {
+      "id": "a23ff8addcc9",
+      "cat": "us",
+      "title": "Midcap defense stocks: valuations and outlook for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/midcap-defense-stocks-valuations-and-outlook-for-2027-93CH-5104009",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T18:20:02Z",
+      "published_kst": "2026-12-25 03:20",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "a29c9669dd3b",
+      "cat": "us",
+      "title": "Weekly earnings review: Dec 20–24 results and what they signaled",
+      "link": "https://www.investing.com/news/stock-market-news/weekly-earnings-review-dec-2024-results-and-what-they-signaled-93CH-5104007",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T18:14:54Z",
+      "published_kst": "2026-12-25 03:14",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "2626dc9b0ced",
+      "cat": "us",
+      "title": "Canadian aerospace valuations, earnings and peer multiples compared",
+      "link": "https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T18:14:31Z",
+      "published_kst": "2026-12-25 03:14",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "a17dcc48f9a7",
+      "cat": "coin",
+      "title": "[뉴욕증시 마감] 미·중 무역휴전 연장에 다우 433포인트↑…산타 랠리 기대",
+      "link": "https://www.blockmedia.co.kr/archives/1183551?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 24일(현지시각) 뉴욕증시 3대 지수가 미국과 중국의 무역휴전 연장에 힘입어 일제히 상승 마감했다. 전날 반도체주가 이끈 반등이 대형 기술주와 사이버보안주로 이어지면서 다우지수와 S&P500지수는 2주 연속 올랐다. 월가의 ‘산타 랠리’ 기간도 상승세로 출발했다. 다우 5만500선 돌파…나스닥…",
+      "published": "2026-12-24T18:10:49Z",
+      "published_kst": "2026-12-25 03:10",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "3732741e2fcb",
+      "cat": "us",
+      "title": "Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T18:10:46Z",
+      "published_kst": "2026-12-25 03:10",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "2ed2805f194a",
+      "cat": "coin",
+      "title": "'코인 시세조종=사기' 첫 유죄...퀸비 실운영자 징역 6년(종합)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTaXV0XzF3OUVmRWJCQ0drVGlLQWQ0TlJ3Zmp1RW1kZ1JNb2tLZzdRU2pqOVYweno5em9BV1BJRWp0Szd1NWZlTjBEYXd4T0t2MmJ0bHJrbXk2Y1Z4cWhmUmI0RlZPLU5raTR2Y2RHU0xxZw?oc=5",
+      "source": "디지털애셋",
+      "summary": "",
+      "published": "2026-12-24T18:10:35Z",
+      "published_kst": "2026-12-25 03:10",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "12dc3a952ce2",
+      "cat": "us",
+      "title": "Toyota vs Hyundai: valuation verdict for global auto stocks",
+      "link": "https://www.investing.com/news/stock-market-news/toyota-vs-hyundai-valuation-verdict-for-global-auto-stocks-93CH-5104003",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T18:09:54Z",
+      "published_kst": "2026-12-25 03:09",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "c3ed8c332b99",
+      "cat": "us",
+      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+      "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+      "published": "2026-12-24T18:08:00Z",
+      "published_kst": "2026-12-25 03:08",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "993ef26ae33c",
+      "cat": "us",
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T18:06:36Z",
+      "published_kst": "2026-12-25 03:06",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "59a2d9eb39f8",
+      "cat": "coin",
+      "title": "The Best AI Large Language Models of 2026",
+      "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "source": "Decrypt",
+      "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternativ…",
+      "published": "2026-12-24T18:01:03Z",
+      "published_kst": "2026-12-25 03:01",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "b695cc4718bc",
+      "cat": "coin",
+      "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
+      "link": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+      "source": "CryptoSlate",
+      "summary": "Through Dec. 23, a wallet with an unchanged balance saw its share of total ETH supply shrink by just 0.81%. Read the full story on CryptoSlate Understand the crypto stories that m…",
+      "published": "2026-12-24T18:00:31Z",
+      "published_kst": "2026-12-25 03:00",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "14ea28b3a8a6",
+      "cat": "coin",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+      "published": "2026-12-24T18:00:00Z",
+      "published_kst": "2026-12-25 03:00",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "35ace5c53ae8",
+      "cat": "us",
+      "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+      "link": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
+      "source": "CNBC Markets",
+      "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
+      "published": "2026-12-24T17:56:23Z",
+      "published_kst": "2026-12-25 02:56",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "c097fce0b138",
+      "cat": "us",
+      "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+      "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+      "source": "CNBC Markets",
+      "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
+      "published": "2026-12-24T17:46:45Z",
+      "published_kst": "2026-12-25 02:46",
+      "score": 9.0,
+      "sent": true
+    },
+    {
       "id": "64b9547ff18f",
       "cat": "us",
       "title": "New Berkshire buys push its Delta stake above 10%",
@@ -628,8 +796,20 @@
       "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
       "published": "2026-12-24T17:34:08Z",
       "published_kst": "2026-12-25 02:34",
-      "score": 5.0,
+      "score": 3.5,
       "sent": false
+    },
+    {
+      "id": "add5a60ff7de",
+      "cat": "coin",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+      "published": "2026-12-24T17:31:54Z",
+      "published_kst": "2026-12-25 02:31",
+      "score": 9.0,
+      "sent": true
     },
     {
       "id": "d0afb2400199",
@@ -640,7 +820,19 @@
       "summary": "[멕시코=심영재 특파원] 인공지능(AI) 개발기업 앤트로픽(앤스로픽·ANT)이 사상 최고가를 경신하며 일론 머스크의 스페이스X를 제치고 글로벌 시가총액 6위에 올라섰다. AI 관련주에 대한 투자 열기가 되살아나면서 최근 한 달간 주가가 94% 가까이 급등했다. 24일(현지시각) 야후파이낸스에 따르면 미국 동부시간 낮 1…",
       "published": "2026-12-24T17:31:01Z",
       "published_kst": "2026-12-25 02:31",
-      "score": 6.5,
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "a029294d267e",
+      "cat": "coin",
+      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+      "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+      "source": "Bitcoin Magazine",
+      "summary": "▶ Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investor…",
+      "published": "2026-12-24T17:30:07Z",
+      "published_kst": "2026-12-25 02:30",
+      "score": 5.5,
       "sent": false
     },
     {
@@ -652,92 +844,8 @@
       "summary": "",
       "published": "2026-12-24T17:13:20Z",
       "published_kst": "2026-12-25 02:13",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
-    },
-    {
-      "id": "34ff963fd999",
-      "cat": "us",
-      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-      "link": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T17:13:14Z",
-      "published_kst": "2026-12-25 02:13",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "31e20ed3f14d",
-      "cat": "us",
-      "title": "Why is MARA Holdings stock gaining today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-gaining-today-93CH-5103982",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T17:11:47Z",
-      "published_kst": "2026-12-25 02:11",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "5a880a5175cb",
-      "cat": "us",
-      "title": "Why is CoreWeave stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-climbing-today-93CH-5103981",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T17:06:57Z",
-      "published_kst": "2026-12-25 02:06",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "c96fa81be775",
-      "cat": "us",
-      "title": "Why is Resources Connection stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-resources-connection-stock-surging-today-93CH-5103980",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T17:06:43Z",
-      "published_kst": "2026-12-25 02:06",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "021c58fd14ce",
-      "cat": "us",
-      "title": "Why is Relmada Therapeutics stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-relmada-therapeutics-stock-rallying-today-93CH-5103978",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T17:06:33Z",
-      "published_kst": "2026-12-25 02:06",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "5782339d52eb",
-      "cat": "us",
-      "title": "Why is Energy Fuels stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-climbing-today-93CH-5103977",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T17:06:22Z",
-      "published_kst": "2026-12-25 02:06",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "acdbf6f6a4d3",
-      "cat": "us",
-      "title": "Why is WhiteFiber stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-whitefiber-stock-sliding-today-93CH-5103976",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T17:06:12Z",
-      "published_kst": "2026-12-25 02:06",
-      "score": 8.5,
-      "sent": false
     },
     {
       "id": "f98338f2238c",
@@ -748,7 +856,7 @@
       "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
       "published": "2026-12-24T17:01:02Z",
       "published_kst": "2026-12-25 02:01",
-      "score": 12.5,
+      "score": 11.0,
       "sent": true
     },
     {
@@ -760,19 +868,7 @@
       "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The…",
       "published": "2026-12-24T17:00:00Z",
       "published_kst": "2026-12-25 02:00",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "35ace5c53ae8",
-      "cat": "us",
-      "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
-      "link": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
-      "source": "CNBC Markets",
-      "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
-      "published": "2026-12-24T16:55:14Z",
-      "published_kst": "2026-12-25 01:55",
-      "score": 11.0,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -784,7 +880,7 @@
       "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
       "published": "2026-12-24T16:45:00Z",
       "published_kst": "2026-12-25 01:45",
-      "score": 10.5,
+      "score": 9.0,
       "sent": true
     },
     {
@@ -796,7 +892,7 @@
       "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "published": "2026-12-24T16:44:04Z",
       "published_kst": "2026-12-25 01:44",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -848,111 +944,15 @@
       "sent": false
     },
     {
-      "id": "c097fce0b138",
+      "id": "5a847daed332",
       "cat": "us",
-      "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-      "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-      "source": "CNBC Markets",
-      "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
-      "published": "2026-12-24T16:05:04Z",
-      "published_kst": "2026-12-25 01:05",
-      "score": 7.5,
-      "sent": true
-    },
-    {
-      "id": "827a2bf0b113",
-      "cat": "coin",
-      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-      "source": "Decrypt",
-      "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-      "published": "2026-12-24T16:01:02Z",
-      "published_kst": "2026-12-25 01:01",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "97c49bd3fc3c",
-      "cat": "us",
-      "title": "엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩'",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxUlRpNmhobG5sVk5zcTE4dzB5Snl1Y1FoS1ZTZjdWdS1RMy1PT2taWW82OThyY2ZYdV9jZUFiRFg1VDY5MVI4NmgtXzV3Uy1fTnk4WmxGUVVqQQ?oc=5",
-      "source": "한국경제",
-      "summary": "",
-      "published": "2026-12-24T16:01:00Z",
-      "published_kst": "2026-12-25 01:01",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "aed21c6ee6a6",
-      "cat": "coin",
-      "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
-      "link": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
-      "source": "CryptoSlate",
-      "summary": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlate U…",
-      "published": "2026-12-24T16:00:43Z",
-      "published_kst": "2026-12-25 01:00",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "af68996cd2ce",
-      "cat": "coin",
-      "title": "TRM 랩스 “북한 해킹 자금 59만 달러, 러시아 결제망 통해 세탁”",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRb1FQRUVicHZ5eHVGamxGeUlYekFoYm1yUVBRSUF2WGNwSVdEcThrR29qTHVGQ3U4Znc4NHB0NGpxajlfSnpnN3hrcU9VWXZtQTgyVkN6QV82MVpFLW93c2FSN1l5NFJXMU9pWNIBb0FVX3lxTE5wN0lFY1pZVGExX3pCQldMLURoeDZqaktZbURZMXZTR21EUWx4N3pJMDM2Z0otekZMNWgxZlFxaXZEQU5IdUtPb29uZEMyZ2Y1Y0ltMzZYX2EyVERuME1OSWhNVm5ET1VRTWxKdEhxbw?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "summary": "",
-      "published": "2026-12-24T15:54:41Z",
-      "published_kst": "2026-12-25 00:54",
-      "score": 3.5,
-      "sent": false
-    },
-    {
-      "id": "b971739de980",
-      "cat": "coin",
-      "title": "올해 미 대북 제재 19건, 지난해의 절반…표적은 IT·가상화폐로 이동",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVSGduV1d4d0x4NGV1Ni14M2xqNW5ZZXhaajl0TGtvTjBQbjVqaGc5RjQ3SG5Oa1VaSkVmNkhZa0lGWHV5NjhnWW1CWVJYV1IweUpZRGc2M0tyekppTzM2Mjk3b3BWa3BSbjlGRTBpX1RON1HSAXZBVV95cUxPcHF3TmtYMFc3Y3N4b2ZnRkNCVWFlc3d5YVNYMVZLUkZ1ZjNxX0V6cFE3cXEyWElMYk84alpfTkJldFo3YVduajJpQVItOG1FeUZpT0JmZng4eGo4LXZuRmhseXYyY1R5cUFDVTNDemFYX19fVUJn?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "summary": "",
-      "published": "2026-12-24T15:46:25Z",
-      "published_kst": "2026-12-25 00:46",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "f1f486a226d0",
-      "cat": "coin",
-      "title": "비트코인, 5만달러 재도전…대형 투자자 8만BTC 매집에도 ETF 수요 부진",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVnhnTERFN21odHktME5QamZFSzVYYmE5S2lPZlAzaFd3elJuOW4wLUlUcEtiZjRlUm9yR3UtSTFLS21UVW5rc2sxb21GSzJS?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-24T15:20:09Z",
-      "published_kst": "2026-12-25 00:20",
-      "score": 11.5,
-      "sent": true
-    },
-    {
-      "id": "76be60e88a0a",
-      "cat": "coin",
-      "title": "비트코인 채굴 난이도 5.54% 하락 전망…동일 전력으로 채굴량 6% 증가",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cVZQX0lPdWtHOGRKQURIaXJzQjFIWUVqYU1haFBKczVNS0htcEhGaWJnSlpLQlo3QnZ6dmZGLURjUlgtczN4X1VjUkxOTjU0?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-24T15:10:30Z",
-      "published_kst": "2026-12-25 00:10",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "4f41fd5c79b4",
-      "cat": "coin",
-      "title": "[속보] 비트코인 4만9000달러 돌파",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAySV83R2Y2RkJvUFJiSVZScTNsdzVmUENYSk1iQ0NVVzlWYXRpSHVqandNcFdZSTlSU3FRX1hqSW5iU0RFcndFYjczWmJHbThFVnFieFZHd00?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-24T15:09:47Z",
-      "published_kst": "2026-12-25 00:09",
-      "score": 11.0,
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "published": "2026-12-24T15:28:06Z",
+      "published_kst": "2026-12-25 00:28",
+      "score": 6.0,
       "sent": false
     },
     {
@@ -964,7 +964,7 @@
       "summary": "▶▶▶ 박소운의 ▶ 후보 제논 비에이치 노타 ▶ 박소운의 공략주 낮은 사양 반도체에 고성능 AI 구현 기술 보유 정부 무료 AI 서비스 '모두의 AI' 출시 주도 3분기 누적 매출 전년비 233%, 수주 263억 독자 AI 모델 개발 중 ▶▶▶ 급등왕의 AI생활가전·전장 사업 성장, TV사업 수익성 회복 CES서 이족보…",
       "published": "2026-12-24T15:08:59Z",
       "published_kst": "2026-12-25 00:08",
-      "score": 9.0,
+      "score": 7.5,
       "sent": true
     },
     {
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 5,
-    "candidates": 5,
+    "sent_this_run": 4,
+    "candidates": 4,
     "first_run": false,
     "errors": []
   }
