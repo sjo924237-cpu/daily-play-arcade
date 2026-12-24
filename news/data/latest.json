@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-24T14:42:08Z",
-  "generated_at_kst": "2026-12-24 23:42",
+  "generated_at": "2026-12-24T15:40:43Z",
+  "generated_at_kst": "2026-12-25 00:40",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48392.0,
-        "krw": 64560569,
-        "change_24h": 4.24
+        "usd": 49289.0,
+        "krw": 65735821,
+        "change_24h": 6.48
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1563.46,
-        "krw": 2085827,
-        "change_24h": 4.98
+        "usd": 1581.27,
+        "krw": 2108892,
+        "change_24h": 6.26
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.39,
-        "krw": 80561,
-        "change_24h": 3.59
+        "usd": 61.38,
+        "krw": 81860,
+        "change_24h": 5.7
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.8,
-        "krw": 1063,
-        "change_24h": 5.38
+        "usd": 0.82,
+        "krw": 1088,
+        "change_24h": 7.79
       }
     ],
     "fx": {
-      "usd_krw": 1333.61,
-      "change_pct": -0.25
+      "usd_krw": 1333.69,
+      "change_pct": -0.24
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7420.13,
-        "change_pct": 0.56
+        "value": 7428.11,
+        "change_pct": 0.67
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 25194.36,
-        "change_pct": 0.66
+        "value": 25211.63,
+        "change_pct": 0.73
       }
     ],
-    "updated_at": "2026-12-24T14:42:32Z"
+    "updated_at": "2026-12-24T15:41:16Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,66 @@
       "count": 14,
       "items": [
         {
+          "id": "f1f486a226d0",
+          "cat": "coin",
+          "title": "비트코인, 5만달러 재도전…대형 투자자 8만BTC 매집에도 ETF 수요 부진",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVnhnTERFN21odHktME5QamZFSzVYYmE5S2lPZlAzaFd3elJuOW4wLUlUcEtiZjRlUm9yR3UtSTFLS21UVW5rc2sxb21GSzJS?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-24T15:20:09Z",
+          "published_kst": "2026-12-25 00:20",
+          "score": 13.0,
+          "sent": true
+        },
+        {
+          "id": "76be60e88a0a",
+          "cat": "coin",
+          "title": "비트코인 채굴 난이도 5.54% 하락 전망…동일 전력으로 채굴량 6% 증가",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cVZQX0lPdWtHOGRKQURIaXJzQjFIWUVqYU1haFBKczVNS0htcEhGaWJnSlpLQlo3QnZ6dmZGLURjUlgtczN4X1VjUkxOTjU0?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-24T15:10:30Z",
+          "published_kst": "2026-12-25 00:10",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "4f41fd5c79b4",
+          "cat": "coin",
+          "title": "[속보] 비트코인 4만9000달러 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAySV83R2Y2RkJvUFJiSVZScTNsdzVmUENYSk1iQ0NVVzlWYXRpSHVqandNcFdZSTlSU3FRX1hqSW5iU0RFcndFYjczWmJHbThFVnFieFZHd00?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-24T15:09:47Z",
+          "published_kst": "2026-12-25 00:09",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "c2aaf131854a",
+          "cat": "coin",
+          "title": "[자정 시세브리핑] 암호화폐 시장 상승세… 비트코인 49,028달러, 이더리움 1,573달러",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05ME94VU5QVXBTWTB0Y1E3akJOS1AtZ2VFYjV2Q3RBZk9DZEhFdzVnWkwyMFpDeW5HY1JhT0M1Nkx1Q3J4djdFeWdzdUV5RmctWG9IWE9HZ2bSAV5BVV95cUxPcTgxWEZGM3dMYlZMVlFiRXVzTExsTm9WTFRQMi1aS1RQYVpyMk84ejIyQTVVcmFkUy1pWTZBbWtVQmZOazg5SzMzTUlUUEd2U3NhRHFuLUc4dWNPNlRB?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-24T15:03:07Z",
+          "published_kst": "2026-12-25 00:03",
+          "score": 15.0,
+          "sent": true
+        },
+        {
+          "id": "e79efe25f05d",
+          "cat": "coin",
+          "title": "커지는 산타랠리 기대감…비트코인 4만9000달러 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCb1IxOU1xWXJmYkw2RGlZRm1GTnNCdUtQYy15MVBmNkFhNXNCSFlMOUNHbm9yS195THl1RUVJa2x0czhGNE5kMzVQYTZEV0kt?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-24T14:57:22Z",
+          "published_kst": "2026-12-24 23:57",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "bb6587b029f8",
           "cat": "coin",
           "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
@@ -80,7 +140,7 @@
           "summary": "A second difficulty cut around Dec. 26 would give miners a better chance of winning the fixed 3.125 BTC subsidy. Read the full story on CryptoSlate Understand the crypto stories t…",
           "published": "2026-12-24T14:40:34Z",
           "published_kst": "2026-12-24 23:40",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +152,7 @@
           "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
           "published": "2026-12-24T14:01:03Z",
           "published_kst": "2026-12-24 23:01",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
           "published": "2026-12-24T14:01:02Z",
           "published_kst": "2026-12-24 23:01",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -116,7 +176,7 @@
           "summary": "",
           "published": "2026-12-24T14:00:04Z",
           "published_kst": "2026-12-24 23:00",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -128,7 +188,7 @@
           "summary": "",
           "published": "2026-12-24T13:55:03Z",
           "published_kst": "2026-12-24 22:55",
-          "score": 16.5,
+          "score": 15.0,
           "sent": false
         },
         {
@@ -140,7 +200,7 @@
           "summary": "",
           "published": "2026-12-24T13:44:00Z",
           "published_kst": "2026-12-24 22:44",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -159,12 +219,12 @@
           "id": "176022f0dccf",
           "cat": "coin",
           "title": "비트코인 4만8000달러 회복…미중 휴전 연장·양자 우려 완화",
-          "link": "https://www.blockmedia.co.kr/archives/1183457?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9INHNEbm9JMjI0U2JHRGYtVTQtN05CbFNVLW5Wb3A2YmZ1dm44MGluRWViN1lfUW1vNEJmbktKX3Jmak1wWHZYZG1NUU5zc2t5MS1oYWxLM1M?oc=5",
           "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 미국과 중국의 무역휴전 연장과 국제유가 하락, 인공지능(AI) 관련주 반등에 힘입어 4만8000달러를 돌파했다. 이달 초 급락을 촉발했던 양자컴퓨팅 보안 위협에 대한 우려도 완화하면서 위험자산 투자심리가 개선됐다. 24일(현지시각) 블룸버그에 따르면 비트코인은 이날 장중 최대…",
+          "summary": "",
           "published": "2026-12-24T13:37:52Z",
           "published_kst": "2026-12-24 22:37",
-          "score": 13.0,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -178,66 +238,6 @@
           "published_kst": "2026-12-24 22:37",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "82be068ac9e2",
-          "cat": "coin",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "published": "2026-12-24T13:25:01Z",
-          "published_kst": "2026-12-24 22:25",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "1e96231463e9",
-          "cat": "coin",
-          "title": "비트코인 양자내성 딜레마…\"20달러 송금에 수수료 1.4달러 낼수도\"",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUGxjVEl5cnlwdEhDRlV0RmJqajlLUG94SDhxTTdvbERSN1NORFpoMkh6TEN5RFFzZlJfZVh0cks0NHA4UnhPODduQzVqRnZyeVFRVmI3a19hNlVJblpsQnk4UzlyVmlMY0dJSkVid29xOVlVb3Mwdy1IQmNwSGM2NQ?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-24T13:00:58Z",
-          "published_kst": "2026-12-24 22:00",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "6c0349ee8741",
-          "cat": "coin",
-          "title": "Figure wants robots to learn around the clock but humans may remain the limiting factor",
-          "link": "https://cryptoslate.com/figure-wants-robots-to-learn-around-the-clock-but-humans-may-remain-the-limiting-factor/",
-          "source": "CryptoSlate",
-          "summary": "A separate 700-attempt cube trial shows how a workspace can reset itself after success and when a person still has to step in. Read the full story on CryptoSlate Understand the cr…",
-          "published": "2026-12-24T12:40:44Z",
-          "published_kst": "2026-12-24 21:40",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "5571a625aa00",
-          "cat": "coin",
-          "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-          "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-          "published": "2026-12-24T12:24:16Z",
-          "published_kst": "2026-12-24 21:24",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "9c7efe9bcd10",
-          "cat": "coin",
-          "title": "[마켓톡스]비트코인, 사상 첫 2년 연속 하락 전망…2027년 ‘4년 주기’ 시험대",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd2ZlSXhFeVVKS1ltNmV3XzlSSzVKYWdKOUI5MXRfV3hmSmxKMXdfbE5mdlpWNkFEVFFfMzJTQUVhTEZXZ0EzY3dqaEtUOWxjUGdOUmhsRnRzYUxNQ19TbERUNDVWVWQ3TW1RNDMxZUoyS0VENEVpWVpXYjl1NmtSSg?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-24T12:20:13Z",
-          "published_kst": "2026-12-24 21:20",
-          "score": 9.5,
-          "sent": false
         }
       ]
     },
@@ -247,6 +247,30 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "b2ce5448ae92",
+          "cat": "kr",
+          "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
+          "link": "https://www.mk.co.kr/news/economy/12242659",
+          "source": "매일경제",
+          "summary": "국민연금이 내년 1월부터 국내 주식 투자 비중의 허용범위를 축소한다. 환율 변동에 따른 투자 손실을 줄이기 위한 한시적 전략적 환헤지 조치는 내년 말까지 1년 더 연장한다. 국민연..",
+          "published": "2026-12-24T21:13:55Z",
+          "published_kst": "2026-12-25 06:13",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "c53a7b92f493",
+          "cat": "kr",
+          "title": "[적중! 대박 예감] '노타, 현대차, LG전자' 내일장 예감 좋은 대박 종목?",
+          "link": "https://www.mt.co.kr/stock/2026/12/25/2026122423257014805",
+          "source": "머니투데이",
+          "summary": "▶▶▶ 박소운의 ▶ 후보 제논 비에이치 노타 ▶ 박소운의 공략주 낮은 사양 반도체에 고성능 AI 구현 기술 보유 정부 무료 AI 서비스 '모두의 AI' 출시 주도 3분기 누적 매출 전년비 233%, 수주 263억 독자 AI 모델 개발 중 ▶▶▶ 급등왕의 AI생활가전·전장 사업 성장, TV사업 수익성 회복 CES서 이족보…",
+          "published": "2026-12-24T15:08:59Z",
+          "published_kst": "2026-12-25 00:08",
+          "score": 10.5,
+          "sent": true
+        },
         {
           "id": "256b7b6c0a70",
           "cat": "kr",
@@ -340,7 +364,7 @@
           "summary": "",
           "published": "2026-12-24T08:57:07Z",
           "published_kst": "2026-12-24 17:57",
-          "score": 8.0,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -390,30 +414,6 @@
           "published_kst": "2026-12-24 17:00",
           "score": 7.0,
           "sent": false
-        },
-        {
-          "id": "9617769c56d3",
-          "cat": "kr",
-          "title": "기관 1.5조원 순매수에 코스피 이틀 연속 상승…5246.43 마감",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80OExHUzN0ZFBSbDd6b295S0ZWamM2X0dMYURValhkWFFGTHhxaE4yczVyR1YtczA2b2dVWEtiX3FBSlNab0JaZmh3c2RUa2FHbW9DWjAwLUVkb29LR0ZMWg?oc=5",
-          "source": "https://www.theconnectmoney.com/",
-          "summary": "",
-          "published": "2026-12-24T07:59:00Z",
-          "published_kst": "2026-12-24 16:59",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "fd0200f648d3",
-          "cat": "kr",
-          "title": "[클로징 벨] 코스피, 5,300선 눈앞서 밀려 5,246 마감…기관 1.5조 순매수",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCYV9xdm5ZcXlubTVCck1vSUFheXY4SjM5TENPX2UwVjVEZUNuY3c2ZldPb1BaLTRQQm9MUTREZkxWWWExRm55MnFSM0hNZkVHdng0YTEzOFNxelNmUTBPanNQU0ZjX0tlOEZn?oc=5",
-          "source": "https://www.standingout.kr/",
-          "summary": "",
-          "published": "2026-12-24T07:50:16Z",
-          "published_kst": "2026-12-24 16:50",
-          "score": 7.0,
-          "sent": false
         }
       ]
     },
@@ -424,15 +424,159 @@
       "count": 14,
       "items": [
         {
-          "id": "77e2556d443f",
+          "id": "2d12e6b66d86",
           "cat": "us",
-          "title": "Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
+          "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – business live",
           "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
           "source": "The Guardian Business",
-          "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading toward…",
-          "published": "2026-12-24T14:20:58Z",
-          "published_kst": "2026-12-24 23:20",
+          "summary": "Rolling coverage of the latest economic and financial news What is a Santa rally and why does it happen? US and China agree to extend trade truce for another six months Today’s Sa…",
+          "published": "2026-12-24T15:31:09Z",
+          "published_kst": "2026-12-25 00:31",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "5a847daed332",
+          "cat": "us",
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "published": "2026-12-24T15:28:06Z",
+          "published_kst": "2026-12-25 00:28",
           "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "2897b3ec8aa5",
+          "cat": "us",
+          "title": "Wall Street stocks rise as trade truce lifts sentiment in Christmas Eve trading",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T15:17:09Z",
+          "published_kst": "2026-12-25 00:17",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "5b5e9a128a5a",
+          "cat": "us",
+          "title": "Why is Agility Robotics stock surging today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T15:14:27Z",
+          "published_kst": "2026-12-25 00:14",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "14801083ad9d",
+          "cat": "us",
+          "title": "Why is Critical Metals stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-critical-metals-stock-sliding-today-93CH-5103922",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T15:11:57Z",
+          "published_kst": "2026-12-25 00:11",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "3e0420236816",
+          "cat": "us",
+          "title": "Why is X Energy stock rallying today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-x-energy-stock-rallying-today-93CH-5103919",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T15:10:29Z",
+          "published_kst": "2026-12-25 00:10",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "a18bd95a7346",
+          "cat": "us",
+          "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.20%",
+          "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-020-5103918",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T15:10:03Z",
+          "published_kst": "2026-12-25 00:10",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "d5e294a4d71f",
+          "cat": "us",
+          "title": "엔비디아 주가, 오늘 상승하는 이유는?",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNS1h1dUg1Yk1QMGV5Q3plNjJnSnBObGpveGlObWUycW1nRk5ldFQ0LWVhdkJKUzAwSUR5RGg2cHVuSEg1QVdFMkJkYmFhZEhuTV81bjQxdFQyWTdDNnFwS3VvWW5PQ1ZkZW5nYVlRMjV4aHJoNEdB?oc=5",
+          "source": "Investing.com 한국어",
+          "summary": "",
+          "published": "2026-12-24T15:09:00Z",
+          "published_kst": "2026-12-25 00:09",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "fe0876589ad4",
+          "cat": "us",
+          "title": "Why is NVIDIA stock gaining today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-gaining-today-93CH-5103917",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T15:08:38Z",
+          "published_kst": "2026-12-25 00:08",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "59a3b4ea0ea7",
+          "cat": "us",
+          "title": "Why is Dell Technologies stock rallying today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-rallying-today-93CH-5103916",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T15:06:38Z",
+          "published_kst": "2026-12-25 00:06",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "e6b1462a1d05",
+          "cat": "us",
+          "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+          "link": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+          "source": "CNBC Markets",
+          "summary": "Kelly Evans breaks down the long-term return story for Williams Sonoma. Investors tell her they are sticking with it despite a down year.",
+          "published": "2026-12-24T15:05:11Z",
+          "published_kst": "2026-12-25 00:05",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "0525dd0cc0b0",
+          "cat": "us",
+          "title": "Why is Oracle stock climbing today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-climbing-today-93CH-5103915",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-24T15:05:10Z",
+          "published_kst": "2026-12-25 00:05",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "ca268221d603",
+          "cat": "us",
+          "title": "미중 무역휴전 연장에 뉴욕증시 주요 주가지수 상승",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zcWZZRFN5c2NTR2tIcktQYXJJcU9LLUkxVUYtVFNPd2dlb1ROazg4OVZNaG9iWU55ZElQNWczalFhamE0LXR1VV9URQ?oc=5",
+          "source": "재경일보",
+          "summary": "",
+          "published": "2026-12-24T15:00:00Z",
+          "published_kst": "2026-12-25 00:00",
+          "score": 7.0,
           "sent": false
         },
         {
@@ -444,157 +588,253 @@
           "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
           "published": "2026-12-24T14:19:17Z",
           "published_kst": "2026-12-24 23:19",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "308f7820c364",
-          "cat": "us",
-          "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
-          "link": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
-          "source": "CNBC Markets",
-          "summary": "Josh and Sean look at the technical set-up in Estee Lauder companies.",
-          "published": "2026-12-24T14:04:31Z",
-          "published_kst": "2026-12-24 23:04",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "b7ca4d83e535",
-          "cat": "us",
-          "title": "Why is XPLR Infrastructure stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-xplr-infrastructure-stock-surging-today-93CH-5103873",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-24T13:53:43Z",
-          "published_kst": "2026-12-24 22:53",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "2d450909ba7c",
-          "cat": "us",
-          "title": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
-          "link": "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-24T13:41:22Z",
-          "published_kst": "2026-12-24 22:41",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "836ffbb270e9",
-          "cat": "us",
-          "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-          "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-          "published": "2026-12-24T13:15:00Z",
-          "published_kst": "2026-12-24 22:15",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "a8724a047f35",
-          "cat": "us",
-          "title": "What is a Santa rally and why does it happen?",
-          "link": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
-          "source": "The Guardian Business",
-          "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live – latest updates A “Santa rally” drove the UK’s stock market towards a recor…",
-          "published": "2026-12-24T13:09:06Z",
-          "published_kst": "2026-12-24 22:09",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "c3ed8c332b99",
-          "cat": "us",
-          "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-          "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
-          "published": "2026-12-24T12:55:00Z",
-          "published_kst": "2026-12-24 21:55",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "374a84176e46",
-          "cat": "us",
-          "title": "[美특징주]스페이스X, 2027년 엔비디아 칩 2500억 달러 구매설…개장 전 주가 엇갈려",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN01vUjBfWDVBZGZyR0tWT0ZPRUpTRjEya29hcDdBOTh0UE0yWjBQU3dHbUdaeEF2akxSeS1zRmlkVV9YSUl0UFNDY1ZEbEdHaGtpWFh3Q2lBR3hnUmt4R0gxMllVdldreU04MEFENXZoaTBPNEgxVm82Xy1UWDVvQg?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-24T12:44:04Z",
-          "published_kst": "2026-12-24 21:44",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "8c19637b2ed2",
-          "cat": "us",
-          "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
-          "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break f…",
-          "published": "2026-12-24T12:06:00Z",
-          "published_kst": "2026-12-24 21:06",
-          "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "b0eb35c835ff",
-          "cat": "us",
-          "title": "Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
-          "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
-          "published": "2026-12-24T12:05:00Z",
-          "published_kst": "2026-12-24 21:05",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "6ee9a3d29fe1",
-          "cat": "us",
-          "title": "[서학개미 레이더] 테슬라 텍사스서 웨이모 제쳤다…하루 416대 등록",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xZXJPU09BejQ1MWJnZ3F1aUN3dm1WUUJWcHdkQlpnVTF2Zk5NaXY2MjZibG4tZDRKR21IY1gyX3VxcURXT3lqZ1pR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-24T12:02:58Z",
-          "published_kst": "2026-12-24 21:02",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "5a847daed332",
-          "cat": "us",
-          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-          "published": "2026-12-24T11:59:46Z",
-          "published_kst": "2026-12-24 20:59",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "db20b5fb43f6",
-          "cat": "us",
-          "title": "월가, 2027년 다우 유망주 주목…엔비디아·MS·세일즈포스 부각",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcVVLTUgzbVc5UW5tcWhpN3B5T0MxcklsTkFvUjFTTmJldnhiTXFWU1hlMzlqTkVOYk5lWkNzeEdsZ2VvODlyVkMzM09mTGZIVzJfT0xTVWpJX3YwaHgyOERzd1BNYzZldWlTMzQ4bm_SAXRBVV95cUxNWEZabEhJWnZGRVNmZEZfODJfbkR5NjI3cVlBYS1PMVBmaDhLNF9CclhtOG51Ujk2UnkyeTE2M2xkZDlYaGZZYTQtNDBCT0FSLVJhZlZlaFk2NXduTC1hdjFndGhqMUxvR1NWZTl2N0I5bkpMXw?oc=5",
-          "source": "더페어",
-          "summary": "",
-          "published": "2026-12-24T11:30:00Z",
-          "published_kst": "2026-12-24 20:30",
-          "score": 8.0,
+          "score": 9.5,
           "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "b2ce5448ae92",
+      "cat": "kr",
+      "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
+      "link": "https://www.mk.co.kr/news/economy/12242659",
+      "source": "매일경제",
+      "summary": "국민연금이 내년 1월부터 국내 주식 투자 비중의 허용범위를 축소한다. 환율 변동에 따른 투자 손실을 줄이기 위한 한시적 전략적 환헤지 조치는 내년 말까지 1년 더 연장한다. 국민연..",
+      "published": "2026-12-24T21:13:55Z",
+      "published_kst": "2026-12-25 06:13",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "2d12e6b66d86",
+      "cat": "us",
+      "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "source": "The Guardian Business",
+      "summary": "Rolling coverage of the latest economic and financial news What is a Santa rally and why does it happen? US and China agree to extend trade truce for another six months Today’s Sa…",
+      "published": "2026-12-24T15:31:09Z",
+      "published_kst": "2026-12-25 00:31",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "5a847daed332",
+      "cat": "us",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "published": "2026-12-24T15:28:06Z",
+      "published_kst": "2026-12-25 00:28",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "f1f486a226d0",
+      "cat": "coin",
+      "title": "비트코인, 5만달러 재도전…대형 투자자 8만BTC 매집에도 ETF 수요 부진",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVnhnTERFN21odHktME5QamZFSzVYYmE5S2lPZlAzaFd3elJuOW4wLUlUcEtiZjRlUm9yR3UtSTFLS21UVW5rc2sxb21GSzJS?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-24T15:20:09Z",
+      "published_kst": "2026-12-25 00:20",
+      "score": 13.0,
+      "sent": true
+    },
+    {
+      "id": "2897b3ec8aa5",
+      "cat": "us",
+      "title": "Wall Street stocks rise as trade truce lifts sentiment in Christmas Eve trading",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T15:17:09Z",
+      "published_kst": "2026-12-25 00:17",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "5b5e9a128a5a",
+      "cat": "us",
+      "title": "Why is Agility Robotics stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T15:14:27Z",
+      "published_kst": "2026-12-25 00:14",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "14801083ad9d",
+      "cat": "us",
+      "title": "Why is Critical Metals stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-critical-metals-stock-sliding-today-93CH-5103922",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T15:11:57Z",
+      "published_kst": "2026-12-25 00:11",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "76be60e88a0a",
+      "cat": "coin",
+      "title": "비트코인 채굴 난이도 5.54% 하락 전망…동일 전력으로 채굴량 6% 증가",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cVZQX0lPdWtHOGRKQURIaXJzQjFIWUVqYU1haFBKczVNS0htcEhGaWJnSlpLQlo3QnZ6dmZGLURjUlgtczN4X1VjUkxOTjU0?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-24T15:10:30Z",
+      "published_kst": "2026-12-25 00:10",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "3e0420236816",
+      "cat": "us",
+      "title": "Why is X Energy stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-x-energy-stock-rallying-today-93CH-5103919",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T15:10:29Z",
+      "published_kst": "2026-12-25 00:10",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "a18bd95a7346",
+      "cat": "us",
+      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.20%",
+      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-020-5103918",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T15:10:03Z",
+      "published_kst": "2026-12-25 00:10",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "4f41fd5c79b4",
+      "cat": "coin",
+      "title": "[속보] 비트코인 4만9000달러 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAySV83R2Y2RkJvUFJiSVZScTNsdzVmUENYSk1iQ0NVVzlWYXRpSHVqandNcFdZSTlSU3FRX1hqSW5iU0RFcndFYjczWmJHbThFVnFieFZHd00?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-24T15:09:47Z",
+      "published_kst": "2026-12-25 00:09",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "d5e294a4d71f",
+      "cat": "us",
+      "title": "엔비디아 주가, 오늘 상승하는 이유는?",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNS1h1dUg1Yk1QMGV5Q3plNjJnSnBObGpveGlObWUycW1nRk5ldFQ0LWVhdkJKUzAwSUR5RGg2cHVuSEg1QVdFMkJkYmFhZEhuTV81bjQxdFQyWTdDNnFwS3VvWW5PQ1ZkZW5nYVlRMjV4aHJoNEdB?oc=5",
+      "source": "Investing.com 한국어",
+      "summary": "",
+      "published": "2026-12-24T15:09:00Z",
+      "published_kst": "2026-12-25 00:09",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "c53a7b92f493",
+      "cat": "kr",
+      "title": "[적중! 대박 예감] '노타, 현대차, LG전자' 내일장 예감 좋은 대박 종목?",
+      "link": "https://www.mt.co.kr/stock/2026/12/25/2026122423257014805",
+      "source": "머니투데이",
+      "summary": "▶▶▶ 박소운의 ▶ 후보 제논 비에이치 노타 ▶ 박소운의 공략주 낮은 사양 반도체에 고성능 AI 구현 기술 보유 정부 무료 AI 서비스 '모두의 AI' 출시 주도 3분기 누적 매출 전년비 233%, 수주 263억 독자 AI 모델 개발 중 ▶▶▶ 급등왕의 AI생활가전·전장 사업 성장, TV사업 수익성 회복 CES서 이족보…",
+      "published": "2026-12-24T15:08:59Z",
+      "published_kst": "2026-12-25 00:08",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "fe0876589ad4",
+      "cat": "us",
+      "title": "Why is NVIDIA stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-gaining-today-93CH-5103917",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T15:08:38Z",
+      "published_kst": "2026-12-25 00:08",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "59a3b4ea0ea7",
+      "cat": "us",
+      "title": "Why is Dell Technologies stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-rallying-today-93CH-5103916",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T15:06:38Z",
+      "published_kst": "2026-12-25 00:06",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "e6b1462a1d05",
+      "cat": "us",
+      "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+      "link": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+      "source": "CNBC Markets",
+      "summary": "Kelly Evans breaks down the long-term return story for Williams Sonoma. Investors tell her they are sticking with it despite a down year.",
+      "published": "2026-12-24T15:05:11Z",
+      "published_kst": "2026-12-25 00:05",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "0525dd0cc0b0",
+      "cat": "us",
+      "title": "Why is Oracle stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-climbing-today-93CH-5103915",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-24T15:05:10Z",
+      "published_kst": "2026-12-25 00:05",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "c2aaf131854a",
+      "cat": "coin",
+      "title": "[자정 시세브리핑] 암호화폐 시장 상승세… 비트코인 49,028달러, 이더리움 1,573달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05ME94VU5QVXBTWTB0Y1E3akJOS1AtZ2VFYjV2Q3RBZk9DZEhFdzVnWkwyMFpDeW5HY1JhT0M1Nkx1Q3J4djdFeWdzdUV5RmctWG9IWE9HZ2bSAV5BVV95cUxPcTgxWEZGM3dMYlZMVlFiRXVzTExsTm9WTFRQMi1aS1RQYVpyMk84ejIyQTVVcmFkUy1pWTZBbWtVQmZOazg5SzMzTUlUUEd2U3NhRHFuLUc4dWNPNlRB?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-24T15:03:07Z",
+      "published_kst": "2026-12-25 00:03",
+      "score": 15.0,
+      "sent": true
+    },
+    {
+      "id": "ca268221d603",
+      "cat": "us",
+      "title": "미중 무역휴전 연장에 뉴욕증시 주요 주가지수 상승",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zcWZZRFN5c2NTR2tIcktQYXJJcU9LLUkxVUYtVFNPd2dlb1ROazg4OVZNaG9iWU55ZElQNWczalFhamE0LXR1VV9URQ?oc=5",
+      "source": "재경일보",
+      "summary": "",
+      "published": "2026-12-24T15:00:00Z",
+      "published_kst": "2026-12-25 00:00",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "e79efe25f05d",
+      "cat": "coin",
+      "title": "커지는 산타랠리 기대감…비트코인 4만9000달러 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCb1IxOU1xWXJmYkw2RGlZRm1GTnNCdUtQYy15MVBmNkFhNXNCSFlMOUNHbm9yS195THl1RUVJa2x0czhGNE5kMzVQYTZEV0kt?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-24T14:57:22Z",
+      "published_kst": "2026-12-24 23:57",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "bb6587b029f8",
       "cat": "coin",
@@ -604,19 +844,7 @@
       "summary": "A second difficulty cut around Dec. 26 would give miners a better chance of winning the fixed 3.125 BTC subsidy. Read the full story on CryptoSlate Understand the crypto stories t…",
       "published": "2026-12-24T14:40:34Z",
       "published_kst": "2026-12-24 23:40",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "77e2556d443f",
-      "cat": "us",
-      "title": "Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-      "source": "The Guardian Business",
-      "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading toward…",
-      "published": "2026-12-24T14:20:58Z",
-      "published_kst": "2026-12-24 23:20",
-      "score": 9.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,19 +856,7 @@
       "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
       "published": "2026-12-24T14:19:17Z",
       "published_kst": "2026-12-24 23:19",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "308f7820c364",
-      "cat": "us",
-      "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
-      "link": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
-      "source": "CNBC Markets",
-      "summary": "Josh and Sean look at the technical set-up in Estee Lauder companies.",
-      "published": "2026-12-24T14:04:31Z",
-      "published_kst": "2026-12-24 23:04",
-      "score": 9.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -652,7 +868,7 @@
       "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
       "published": "2026-12-24T14:01:03Z",
       "published_kst": "2026-12-24 23:01",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -664,7 +880,7 @@
       "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
       "published": "2026-12-24T14:01:02Z",
       "published_kst": "2026-12-24 23:01",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -676,7 +892,7 @@
       "summary": "",
       "published": "2026-12-24T14:00:04Z",
       "published_kst": "2026-12-24 23:00",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -688,19 +904,7 @@
       "summary": "",
       "published": "2026-12-24T13:55:03Z",
       "published_kst": "2026-12-24 22:55",
-      "score": 16.5,
-      "sent": false
-    },
-    {
-      "id": "b7ca4d83e535",
-      "cat": "us",
-      "title": "Why is XPLR Infrastructure stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-xplr-infrastructure-stock-surging-today-93CH-5103873",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T13:53:43Z",
-      "published_kst": "2026-12-24 22:53",
-      "score": 8.5,
+      "score": 15.0,
       "sent": false
     },
     {
@@ -712,19 +916,7 @@
       "summary": "",
       "published": "2026-12-24T13:44:00Z",
       "published_kst": "2026-12-24 22:44",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "2d450909ba7c",
-      "cat": "us",
-      "title": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
-      "link": "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-24T13:41:22Z",
-      "published_kst": "2026-12-24 22:41",
-      "score": 7.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -743,12 +935,12 @@
       "id": "176022f0dccf",
       "cat": "coin",
       "title": "비트코인 4만8000달러 회복…미중 휴전 연장·양자 우려 완화",
-      "link": "https://www.blockmedia.co.kr/archives/1183457?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9INHNEbm9JMjI0U2JHRGYtVTQtN05CbFNVLW5Wb3A2YmZ1dm44MGluRWViN1lfUW1vNEJmbktKX3Jmak1wWHZYZG1NUU5zc2t5MS1oYWxLM1M?oc=5",
       "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 미국과 중국의 무역휴전 연장과 국제유가 하락, 인공지능(AI) 관련주 반등에 힘입어 4만8000달러를 돌파했다. 이달 초 급락을 촉발했던 양자컴퓨팅 보안 위협에 대한 우려도 완화하면서 위험자산 투자심리가 개선됐다. 24일(현지시각) 블룸버그에 따르면 비트코인은 이날 장중 최대…",
+      "summary": "",
       "published": "2026-12-24T13:37:52Z",
       "published_kst": "2026-12-24 22:37",
-      "score": 13.0,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -764,66 +956,6 @@
       "sent": false
     },
     {
-      "id": "82be068ac9e2",
-      "cat": "coin",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "2026-12-24T13:25:01Z",
-      "published_kst": "2026-12-24 22:25",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "836ffbb270e9",
-      "cat": "us",
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-      "published": "2026-12-24T13:15:00Z",
-      "published_kst": "2026-12-24 22:15",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "a8724a047f35",
-      "cat": "us",
-      "title": "What is a Santa rally and why does it happen?",
-      "link": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
-      "source": "The Guardian Business",
-      "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live – latest updates A “Santa rally” drove the UK’s stock market towards a recor…",
-      "published": "2026-12-24T13:09:06Z",
-      "published_kst": "2026-12-24 22:09",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "1e96231463e9",
-      "cat": "coin",
-      "title": "비트코인 양자내성 딜레마…\"20달러 송금에 수수료 1.4달러 낼수도\"",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUGxjVEl5cnlwdEhDRlV0RmJqajlLUG94SDhxTTdvbERSN1NORFpoMkh6TEN5RFFzZlJfZVh0cks0NHA4UnhPODduQzVqRnZyeVFRVmI3a19hNlVJblpsQnk4UzlyVmlMY0dJSkVid29xOVlVb3Mwdy1IQmNwSGM2NQ?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-24T13:00:58Z",
-      "published_kst": "2026-12-24 22:00",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "c3ed8c332b99",
-      "cat": "us",
-      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-      "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
-      "published": "2026-12-24T12:55:00Z",
-      "published_kst": "2026-12-24 21:55",
-      "score": 9.0,
-      "sent": false
-    },
-    {
       "id": "256b7b6c0a70",
       "cat": "kr",
       "title": "국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8%",
@@ -836,102 +968,6 @@
       "sent": false
     },
     {
-      "id": "374a84176e46",
-      "cat": "us",
-      "title": "[美특징주]스페이스X, 2027년 엔비디아 칩 2500억 달러 구매설…개장 전 주가 엇갈려",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN01vUjBfWDVBZGZyR0tWT0ZPRUpTRjEya29hcDdBOTh0UE0yWjBQU3dHbUdaeEF2akxSeS1zRmlkVV9YSUl0UFNDY1ZEbEdHaGtpWFh3Q2lBR3hnUmt4R0gxMllVdldreU04MEFENXZoaTBPNEgxVm82Xy1UWDVvQg?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-24T12:44:04Z",
-      "published_kst": "2026-12-24 21:44",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "6c0349ee8741",
-      "cat": "coin",
-      "title": "Figure wants robots to learn around the clock but humans may remain the limiting factor",
-      "link": "https://cryptoslate.com/figure-wants-robots-to-learn-around-the-clock-but-humans-may-remain-the-limiting-factor/",
-      "source": "CryptoSlate",
-      "summary": "A separate 700-attempt cube trial shows how a workspace can reset itself after success and when a person still has to step in. Read the full story on CryptoSlate Understand the cr…",
-      "published": "2026-12-24T12:40:44Z",
-      "published_kst": "2026-12-24 21:40",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "5571a625aa00",
-      "cat": "coin",
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-      "published": "2026-12-24T12:24:16Z",
-      "published_kst": "2026-12-24 21:24",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "9c7efe9bcd10",
-      "cat": "coin",
-      "title": "[마켓톡스]비트코인, 사상 첫 2년 연속 하락 전망…2027년 ‘4년 주기’ 시험대",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd2ZlSXhFeVVKS1ltNmV3XzlSSzVKYWdKOUI5MXRfV3hmSmxKMXdfbE5mdlpWNkFEVFFfMzJTQUVhTEZXZ0EzY3dqaEtUOWxjUGdOUmhsRnRzYUxNQ19TbERUNDVWVWQ3TW1RNDMxZUoyS0VENEVpWVpXYjl1NmtSSg?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-24T12:20:13Z",
-      "published_kst": "2026-12-24 21:20",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "8c19637b2ed2",
-      "cat": "us",
-      "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
-      "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break f…",
-      "published": "2026-12-24T12:06:00Z",
-      "published_kst": "2026-12-24 21:06",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "b0eb35c835ff",
-      "cat": "us",
-      "title": "Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
-      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
-      "published": "2026-12-24T12:05:00Z",
-      "published_kst": "2026-12-24 21:05",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "6ee9a3d29fe1",
-      "cat": "us",
-      "title": "[서학개미 레이더] 테슬라 텍사스서 웨이모 제쳤다…하루 416대 등록",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xZXJPU09BejQ1MWJnZ3F1aUN3dm1WUUJWcHdkQlpnVTF2Zk5NaXY2MjZibG4tZDRKR21IY1gyX3VxcURXT3lqZ1pR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-24T12:02:58Z",
-      "published_kst": "2026-12-24 21:02",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "5a847daed332",
-      "cat": "us",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "published": "2026-12-24T11:59:46Z",
-      "published_kst": "2026-12-24 20:59",
-      "score": 7.5,
-      "sent": false
-    },
-    {
       "id": "3009610789fb",
       "cat": "kr",
       "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
@@ -941,18 +977,6 @@
       "published": "2026-12-24T11:32:36Z",
       "published_kst": "2026-12-24 20:32",
       "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "db20b5fb43f6",
-      "cat": "us",
-      "title": "월가, 2027년 다우 유망주 주목…엔비디아·MS·세일즈포스 부각",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NcVVLTUgzbVc5UW5tcWhpN3B5T0MxcklsTkFvUjFTTmJldnhiTXFWU1hlMzlqTkVOYk5lWkNzeEdsZ2VvODlyVkMzM09mTGZIVzJfT0xTVWpJX3YwaHgyOERzd1BNYzZldWlTMzQ4bm_SAXRBVV95cUxNWEZabEhJWnZGRVNmZEZfODJfbkR5NjI3cVlBYS1PMVBmaDhLNF9CclhtOG51Ujk2UnkyeTE2M2xkZDlYaGZZYTQtNDBCT0FSLVJhZlZlaFk2NXduTC1hdjFndGhqMUxvR1NWZTl2N0I5bkpMXw?oc=5",
-      "source": "더페어",
-      "summary": "",
-      "published": "2026-12-24T11:30:00Z",
-      "published_kst": "2026-12-24 20:30",
-      "score": 8.0,
       "sent": false
     },
     {
@@ -1024,7 +1048,7 @@
       "summary": "",
       "published": "2026-12-24T08:57:07Z",
       "published_kst": "2026-12-24 17:57",
-      "score": 8.0,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -1074,30 +1098,6 @@
       "published_kst": "2026-12-24 17:00",
       "score": 7.0,
       "sent": false
-    },
-    {
-      "id": "9617769c56d3",
-      "cat": "kr",
-      "title": "기관 1.5조원 순매수에 코스피 이틀 연속 상승…5246.43 마감",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80OExHUzN0ZFBSbDd6b295S0ZWamM2X0dMYURValhkWFFGTHhxaE4yczVyR1YtczA2b2dVWEtiX3FBSlNab0JaZmh3c2RUa2FHbW9DWjAwLUVkb29LR0ZMWg?oc=5",
-      "source": "https://www.theconnectmoney.com/",
-      "summary": "",
-      "published": "2026-12-24T07:59:00Z",
-      "published_kst": "2026-12-24 16:59",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "fd0200f648d3",
-      "cat": "kr",
-      "title": "[클로징 벨] 코스피, 5,300선 눈앞서 밀려 5,246 마감…기관 1.5조 순매수",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCYV9xdm5ZcXlubTVCck1vSUFheXY4SjM5TENPX2UwVjVEZUNuY3c2ZldPb1BaLTRQQm9MUTREZkxWWWExRm55MnFSM0hNZkVHdng0YTEzOFNxelNmUTBPanNQU0ZjX0tlOEZn?oc=5",
-      "source": "https://www.standingout.kr/",
-      "summary": "",
-      "published": "2026-12-24T07:50:16Z",
-      "published_kst": "2026-12-24 16:50",
-      "score": 7.0,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 0,
-    "candidates": 0,
+    "sent_this_run": 6,
+    "candidates": 6,
     "first_run": false,
     "errors": []
   }
