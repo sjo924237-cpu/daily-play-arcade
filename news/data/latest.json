@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-25T19:37:54Z",
-  "generated_at_kst": "2026-12-26 04:37",
+  "generated_at": "2026-12-25T20:29:39Z",
+  "generated_at_kst": "2026-12-26 05:29",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49460.0,
-        "krw": 65967962,
-        "change_24h": 2.04
+        "usd": 49396.0,
+        "krw": 65881955,
+        "change_24h": 2.18
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1576.52,
-        "krw": 2102691,
-        "change_24h": 2.49
+        "usd": 1575.49,
+        "krw": 2101320,
+        "change_24h": 2.43
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.99,
-        "krw": 81345,
-        "change_24h": 1.81
+        "usd": 60.91,
+        "krw": 81242,
+        "change_24h": 1.65
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.82,
-        "krw": 1087,
-        "change_24h": 2.32
+        "usd": 0.81,
+        "krw": 1086,
+        "change_24h": 2.44
       }
     ],
     "fx": {
-      "usd_krw": 1335.52,
-      "change_pct": 0.19
+      "usd_krw": 1332.86,
+      "change_pct": -0.01
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-25T19:38:21Z"
+    "updated_at": "2026-12-25T20:30:05Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,42 @@
       "count": 14,
       "items": [
         {
+          "id": "7493302afc03",
+          "cat": "coin",
+          "title": "[뉴욕 코인시황/마감]비트코인 코인베이스 해킹 소식에 4만9000달러대 후퇴",
+          "link": "https://www.blockmedia.co.kr/archives/1183796?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "비트코인이 25일 5만달러를 돌파한 뒤 코인베이스의 해킹 소식이 전해진 뒤 4만9000달러대로 밀렸다. 상승분을 일부 반납했지만 24시간 전보다 2% 이상 상승했다. 비트코인 시가총액 1조달러 눈앞 26일 오전 5시께 코인마켓캡에 따르면 비트코인(BTC)은 24시간 전보다 2.24% 오른 4만9430.90달러에 거래됐다…",
+          "published": "2026-12-25T20:27:34Z",
+          "published_kst": "2026-12-26 05:27",
+          "score": 14.5,
+          "sent": true
+        },
+        {
+          "id": "da760742dbe7",
+          "cat": "coin",
+          "title": "이더리움(ETH) 1,610달러 반등…1,630~1,650달러 저항대 뚫을 수 있을까",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRDVfYjYtTmVuUGxHV3g0YktpWHFDd09vSEp6aFBlNUhTNnZXbTRjclZ1MVREYVFEODY0NmEtQVhPNkJwdWZqNnRXbjVJQlQ0dmhXM1EwVzF0TGhnWlNwTGJNSS02ek0?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-25T20:18:58Z",
+          "published_kst": "2026-12-26 05:18",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "2f9b0d29382a",
+          "cat": "coin",
+          "title": "[요즘투자] 비트맥스는 왜 비트코인 551.5개를 청산하고 테더로 갈아탔을까?",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04UHhkNUg0NnhFTDZ2c3MxR1c4YmpxTFY3QXpVeXQxV0lwMjlfblliYVVqMGtJOHVKQ25PUjlSYkJGR09DTXktbEhZeXlvNk8xU0FOWExWN0IzZEYtXzhN?oc=5",
+          "source": "저스트 이코노믹스",
+          "summary": "",
+          "published": "2026-12-25T19:51:00Z",
+          "published_kst": "2026-12-26 04:51",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "2af7f58688bb",
           "cat": "coin",
           "title": "이더리움(ETH) 스테이킹 리도, 런치노드 인프라 침해에 검증인 전량 선제 종료",
@@ -80,7 +116,7 @@
           "summary": "",
           "published": "2026-12-25T19:11:34Z",
           "published_kst": "2026-12-26 04:11",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -92,7 +128,7 @@
           "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
           "published": "2026-12-25T19:01:02Z",
           "published_kst": "2026-12-26 04:01",
-          "score": 16.5,
+          "score": 15.0,
           "sent": true
         },
         {
@@ -104,7 +140,7 @@
           "summary": "The exchange said customer funds were unaffected and it was working to recover the money. Read the full story on CryptoSlate Understand the crypto stories that matter and what to…",
           "published": "2026-12-25T19:00:16Z",
           "published_kst": "2026-12-26 04:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -116,7 +152,7 @@
           "summary": "",
           "published": "2026-12-25T18:38:29Z",
           "published_kst": "2026-12-26 03:38",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -202,42 +238,6 @@
           "published_kst": "2026-12-26 02:30",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "a80c430b9ce6",
-          "cat": "coin",
-          "title": "Crypto won the White House but its biggest political battle is moving to Congress",
-          "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
-          "source": "CryptoSlate",
-          "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot…",
-          "published": "2026-12-25T16:30:37Z",
-          "published_kst": "2026-12-26 01:30",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "d269e4fe1880",
-          "cat": "coin",
-          "title": "비트코인, 2주 만에 5만달러 회복…글래스노드 \"신저점 가능성 여전\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Zek9lLVBVOXFkUmpOMHVWamx0X2ctWlM2WW43MnVVYno4NzhnOWFuZGdIZ2ZrWmF6a0FERGV0RWJmLU9LTHFMY1FlOVlGV0NF?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-25T16:26:54Z",
-          "published_kst": "2026-12-26 01:26",
-          "score": 8.0,
-          "sent": true
-        },
-        {
-          "id": "13736aa68cf2",
-          "cat": "coin",
-          "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-          "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-          "published": "2026-12-25T16:04:58Z",
-          "published_kst": "2026-12-26 01:04",
-          "score": 5.5,
-          "sent": false
         }
       ]
     },
@@ -257,30 +257,6 @@
           "published": "2026-12-25T17:46:10Z",
           "published_kst": "2026-12-26 02:46",
           "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "1362b65da661",
-          "cat": "kr",
-          "title": "[표] 외국환율고시표",
-          "link": "https://www.mk.co.kr/news/economy/12243001",
-          "source": "매일경제",
-          "summary": "",
-          "published": "2026-12-25T17:15:33Z",
-          "published_kst": "2026-12-26 02:15",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "6b38a8c136b7",
-          "cat": "kr",
-          "title": "코스닥 살리기 1년 '헛바퀴'… 시장 체질개선 못해",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBeHRfcW83S1lHc25ORWd3ZnVnWTRqVG10S0pOaWd0VEVNWVNlbHZIc1EtVndQQzl4M05fYlpCTGtTV0IxczR5cUZySE5jWVlqb2c?oc=5",
-          "source": "매일경제 마켓",
-          "summary": "",
-          "published": "2026-12-25T08:09:12Z",
-          "published_kst": "2026-12-25 17:09",
-          "score": 3.0,
           "sent": false
         },
         {
@@ -414,6 +390,30 @@
           "published_kst": "2026-12-24 16:59",
           "score": 6.0,
           "sent": false
+        },
+        {
+          "id": "653b8bf25991",
+          "cat": "kr",
+          "title": "금양그린파워 \"강동그린에너지 주식 156억원에 추가취득\"",
+          "link": "https://www.yna.co.kr/view/AKR20261224144100008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 코스닥 상장사 금양그린파워[282720]는 수소연료전지 관련 사업 업체 강동그린에너지의 주식 311만8천865주를 약 156억...",
+          "published": "2026-12-24T07:45:43Z",
+          "published_kst": "2026-12-24 16:45",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "1f469054bb51",
+          "cat": "kr",
+          "title": "국고채 금리 대체로 하락…3년물 연 3.456%",
+          "link": "https://www.yna.co.kr/view/AKR20261224142400008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 24일 국고채 금리가 대체로 하락했다.",
+          "published": "2026-12-24T07:40:31Z",
+          "published_kst": "2026-12-24 16:40",
+          "score": 4.0,
+          "sent": false
         }
       ]
     },
@@ -492,7 +492,7 @@
           "summary": "",
           "published": "2026-12-25T08:02:47Z",
           "published_kst": "2026-12-25 17:02",
-          "score": 5.0,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -544,18 +544,6 @@
           "sent": false
         },
         {
-          "id": "1a6e68eed4a2",
-          "cat": "us",
-          "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-          "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-          "published": "2026-12-24T19:08:00Z",
-          "published_kst": "2026-12-25 04:08",
-          "score": 5.5,
-          "sent": true
-        },
-        {
           "id": "35ace5c53ae8",
           "cat": "us",
           "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
@@ -590,11 +578,59 @@
           "published_kst": "2026-12-25 02:34",
           "score": 0.0,
           "sent": false
+        },
+        {
+          "id": "bbcdc2e77812",
+          "cat": "us",
+          "title": "엔비디아, 규제 리스크에 목표가 하향에도 월가 최고 목표가 유지…'매수'-타이그리스",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVFPOWowYi1TVF95emdPbGZrNVNGa184REl0R0dKckljc083eWUtRGt4eHN5R3otekNhRzM2cHhVdDdJZU1xMmJUQXRVVXgwaVRCUU0wR01pZ1dkS2VSZUNWTDlRNmx2bGEtYkFFVmJGOVNaSnR6WEswR3AyUUpoNg?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-24T16:47:32Z",
+          "published_kst": "2026-12-25 01:47",
+          "score": 4.0,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "7493302afc03",
+      "cat": "coin",
+      "title": "[뉴욕 코인시황/마감]비트코인 코인베이스 해킹 소식에 4만9000달러대 후퇴",
+      "link": "https://www.blockmedia.co.kr/archives/1183796?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "비트코인이 25일 5만달러를 돌파한 뒤 코인베이스의 해킹 소식이 전해진 뒤 4만9000달러대로 밀렸다. 상승분을 일부 반납했지만 24시간 전보다 2% 이상 상승했다. 비트코인 시가총액 1조달러 눈앞 26일 오전 5시께 코인마켓캡에 따르면 비트코인(BTC)은 24시간 전보다 2.24% 오른 4만9430.90달러에 거래됐다…",
+      "published": "2026-12-25T20:27:34Z",
+      "published_kst": "2026-12-26 05:27",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "da760742dbe7",
+      "cat": "coin",
+      "title": "이더리움(ETH) 1,610달러 반등…1,630~1,650달러 저항대 뚫을 수 있을까",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRDVfYjYtTmVuUGxHV3g0YktpWHFDd09vSEp6aFBlNUhTNnZXbTRjclZ1MVREYVFEODY0NmEtQVhPNkJwdWZqNnRXbjVJQlQ0dmhXM1EwVzF0TGhnWlNwTGJNSS02ek0?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-25T20:18:58Z",
+      "published_kst": "2026-12-26 05:18",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "2f9b0d29382a",
+      "cat": "coin",
+      "title": "[요즘투자] 비트맥스는 왜 비트코인 551.5개를 청산하고 테더로 갈아탔을까?",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04UHhkNUg0NnhFTDZ2c3MxR1c4YmpxTFY3QXpVeXQxV0lwMjlfblliYVVqMGtJOHVKQ25PUjlSYkJGR09DTXktbEhZeXlvNk8xU0FOWExWN0IzZEYtXzhN?oc=5",
+      "source": "저스트 이코노믹스",
+      "summary": "",
+      "published": "2026-12-25T19:51:00Z",
+      "published_kst": "2026-12-26 04:51",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "2af7f58688bb",
       "cat": "coin",
@@ -604,7 +640,7 @@
       "summary": "",
       "published": "2026-12-25T19:11:34Z",
       "published_kst": "2026-12-26 04:11",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -616,7 +652,7 @@
       "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
       "published": "2026-12-25T19:01:02Z",
       "published_kst": "2026-12-26 04:01",
-      "score": 16.5,
+      "score": 15.0,
       "sent": true
     },
     {
@@ -628,7 +664,7 @@
       "summary": "The exchange said customer funds were unaffected and it was working to recover the money. Read the full story on CryptoSlate Understand the crypto stories that matter and what to…",
       "published": "2026-12-25T19:00:16Z",
       "published_kst": "2026-12-26 04:00",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -640,7 +676,7 @@
       "summary": "",
       "published": "2026-12-25T18:38:29Z",
       "published_kst": "2026-12-26 03:38",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -740,54 +776,6 @@
       "sent": false
     },
     {
-      "id": "1362b65da661",
-      "cat": "kr",
-      "title": "[표] 외국환율고시표",
-      "link": "https://www.mk.co.kr/news/economy/12243001",
-      "source": "매일경제",
-      "summary": "",
-      "published": "2026-12-25T17:15:33Z",
-      "published_kst": "2026-12-26 02:15",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "a80c430b9ce6",
-      "cat": "coin",
-      "title": "Crypto won the White House but its biggest political battle is moving to Congress",
-      "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
-      "source": "CryptoSlate",
-      "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot…",
-      "published": "2026-12-25T16:30:37Z",
-      "published_kst": "2026-12-26 01:30",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "d269e4fe1880",
-      "cat": "coin",
-      "title": "비트코인, 2주 만에 5만달러 회복…글래스노드 \"신저점 가능성 여전\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Zek9lLVBVOXFkUmpOMHVWamx0X2ctWlM2WW43MnVVYno4NzhnOWFuZGdIZ2ZrWmF6a0FERGV0RWJmLU9LTHFMY1FlOVlGV0NF?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-25T16:26:54Z",
-      "published_kst": "2026-12-26 01:26",
-      "score": 8.0,
-      "sent": true
-    },
-    {
-      "id": "13736aa68cf2",
-      "cat": "coin",
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-      "published": "2026-12-25T16:04:58Z",
-      "published_kst": "2026-12-26 01:04",
-      "score": 5.5,
-      "sent": false
-    },
-    {
       "id": "91ae0599a5da",
       "cat": "us",
       "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
@@ -848,18 +836,6 @@
       "sent": false
     },
     {
-      "id": "6b38a8c136b7",
-      "cat": "kr",
-      "title": "코스닥 살리기 1년 '헛바퀴'… 시장 체질개선 못해",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBeHRfcW83S1lHc25ORWd3ZnVnWTRqVG10S0pOaWd0VEVNWVNlbHZIc1EtVndQQzl4M05fYlpCTGtTV0IxczR5cUZySE5jWVlqb2c?oc=5",
-      "source": "매일경제 마켓",
-      "summary": "",
-      "published": "2026-12-25T08:09:12Z",
-      "published_kst": "2026-12-25 17:09",
-      "score": 3.0,
-      "sent": false
-    },
-    {
       "id": "fce56ef577fa",
       "cat": "us",
       "title": "[서학개미 레이더] 브로드컴 주가, 버리가 담았지만 EPS 40달러 ‘벽’",
@@ -868,7 +844,7 @@
       "summary": "",
       "published": "2026-12-25T08:02:47Z",
       "published_kst": "2026-12-25 17:02",
-      "score": 5.0,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -968,18 +944,6 @@
       "sent": false
     },
     {
-      "id": "1a6e68eed4a2",
-      "cat": "us",
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-      "published": "2026-12-24T19:08:00Z",
-      "published_kst": "2026-12-25 04:08",
-      "score": 5.5,
-      "sent": true
-    },
-    {
       "id": "35ace5c53ae8",
       "cat": "us",
       "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
@@ -1013,6 +977,18 @@
       "published": "2026-12-24T17:34:08Z",
       "published_kst": "2026-12-25 02:34",
       "score": 0.0,
+      "sent": false
+    },
+    {
+      "id": "bbcdc2e77812",
+      "cat": "us",
+      "title": "엔비디아, 규제 리스크에 목표가 하향에도 월가 최고 목표가 유지…'매수'-타이그리스",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVFPOWowYi1TVF95emdPbGZrNVNGa184REl0R0dKckljc083eWUtRGt4eHN5R3otekNhRzM2cHhVdDdJZU1xMmJUQXRVVXgwaVRCUU0wR01pZ1dkS2VSZUNWTDlRNmx2bGEtYkFFVmJGOVNaSnR6WEswR3AyUUpoNg?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-24T16:47:32Z",
+      "published_kst": "2026-12-25 01:47",
+      "score": 4.0,
       "sent": false
     },
     {
@@ -1097,6 +1073,30 @@
       "published": "2026-12-24T07:59:00Z",
       "published_kst": "2026-12-24 16:59",
       "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "653b8bf25991",
+      "cat": "kr",
+      "title": "금양그린파워 \"강동그린에너지 주식 156억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224144100008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 금양그린파워[282720]는 수소연료전지 관련 사업 업체 강동그린에너지의 주식 311만8천865주를 약 156억...",
+      "published": "2026-12-24T07:45:43Z",
+      "published_kst": "2026-12-24 16:45",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "1f469054bb51",
+      "cat": "kr",
+      "title": "국고채 금리 대체로 하락…3년물 연 3.456%",
+      "link": "https://www.yna.co.kr/view/AKR20261224142400008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 24일 국고채 금리가 대체로 하락했다.",
+      "published": "2026-12-24T07:40:31Z",
+      "published_kst": "2026-12-24 16:40",
+      "score": 4.0,
       "sent": false
     }
   ],
