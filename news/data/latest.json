@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-25T20:29:39Z",
-  "generated_at_kst": "2026-12-26 05:29",
+  "generated_at": "2026-12-25T21:10:01Z",
+  "generated_at_kst": "2026-12-26 06:10",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49396.0,
-        "krw": 65881955,
-        "change_24h": 2.18
+        "usd": 49423.0,
+        "krw": 65918052,
+        "change_24h": 2.09
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1575.49,
-        "krw": 2101320,
-        "change_24h": 2.43
+        "usd": 1574.3,
+        "krw": 2099741,
+        "change_24h": 2.04
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.91,
-        "krw": 81242,
-        "change_24h": 1.65
+        "usd": 60.89,
+        "krw": 81209,
+        "change_24h": 1.29
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.81,
-        "krw": 1086,
-        "change_24h": 2.44
+        "krw": 1084,
+        "change_24h": 2.03
       }
     ],
     "fx": {
-      "usd_krw": 1332.86,
-      "change_pct": -0.01
+      "usd_krw": 1332.76,
+      "change_pct": -0.02
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-25T20:30:05Z"
+    "updated_at": "2026-12-25T21:10:29Z"
   },
   "categories": {
     "coin": {
@@ -72,15 +72,39 @@
       "count": 14,
       "items": [
         {
+          "id": "1081688dd560",
+          "cat": "coin",
+          "title": "비트코인 ETF 자금 이탈·예측시장 급성장…2026년 가상자산 시장 5대 변화",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDX2ttTHlZWG5BY1Q4aUJNQS0wQWVEaVVPT2pLN29CczB6NlJobUJTdl9yb1VObnFlbkVNWkNfZElOUE5pOTlQVmlFa1RLVF9G?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-25T20:52:14Z",
+          "published_kst": "2026-12-26 05:52",
+          "score": 13.0,
+          "sent": true
+        },
+        {
+          "id": "45c5af4cb654",
+          "cat": "coin",
+          "title": "Finland’s plan to automate crypto taxes has one big problem",
+          "link": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+          "source": "CryptoSlate",
+          "summary": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new report…",
+          "published": "2026-12-25T20:30:24Z",
+          "published_kst": "2026-12-26 05:30",
+          "score": 7.0,
+          "sent": true
+        },
+        {
           "id": "7493302afc03",
           "cat": "coin",
           "title": "[뉴욕 코인시황/마감]비트코인 코인베이스 해킹 소식에 4만9000달러대 후퇴",
-          "link": "https://www.blockmedia.co.kr/archives/1183796?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zdHhzUTk5Q2JNQS1YTFZFMDl3azVZalFBbjk1RllacVU1THZHUk5GSzNpSS03UDBpY1FfTkxYbjJZRHl4a1Q2ZEI3TTRCMUtHQ1Z6eHlCTFc?oc=5",
           "source": "블록미디어",
-          "summary": "비트코인이 25일 5만달러를 돌파한 뒤 코인베이스의 해킹 소식이 전해진 뒤 4만9000달러대로 밀렸다. 상승분을 일부 반납했지만 24시간 전보다 2% 이상 상승했다. 비트코인 시가총액 1조달러 눈앞 26일 오전 5시께 코인마켓캡에 따르면 비트코인(BTC)은 24시간 전보다 2.24% 오른 4만9430.90달러에 거래됐다…",
+          "summary": "",
           "published": "2026-12-25T20:27:34Z",
           "published_kst": "2026-12-26 05:27",
-          "score": 14.5,
+          "score": 12.5,
           "sent": true
         },
         {
@@ -104,7 +128,7 @@
           "summary": "",
           "published": "2026-12-25T19:51:00Z",
           "published_kst": "2026-12-26 04:51",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -156,18 +180,6 @@
           "sent": false
         },
         {
-          "id": "2fc1ed620820",
-          "cat": "coin",
-          "title": "비트코인 ETF, 전문투자자 보유 26.5%…자기 보관과 별개",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wOVVlbk9oazZ4Y1ktZmFUVERRWWRpaTdRbkRsd1I5Sl9lSFUtQ2FYcHBNWWxfekZYQzRLeHhpYVJaS2ZBZ0VMVnN2bkdlYVl1ei1hWGl4b19MYWo2ZmtlQdIBZkFVX3lxTFBvaUdnTUVkTHc0UWFGVXpTR3p6Y2R3dFFpNU4wR3FBUFBEYWY4YlIzTHdFSjBPbGxGbHZtZ0E1b1hENzVVZnRlRFloVDRNSzMwTUNEUFc5VWJZWXJOTWZBTTlOX3M1QQ?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-25T18:22:28Z",
-          "published_kst": "2026-12-26 03:22",
-          "score": 9.5,
-          "sent": true
-        },
-        {
           "id": "55d16ae516ea",
           "cat": "coin",
           "title": "이더리움, 1600달러대 저항 직면…돌파 실패 시 1300달러 재하락 가능성",
@@ -188,7 +200,7 @@
           "summary": "",
           "published": "2026-12-25T18:08:16Z",
           "published_kst": "2026-12-26 03:08",
-          "score": 9.5,
+          "score": 8.0,
           "sent": true
         },
         {
@@ -200,7 +212,7 @@
           "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme co…",
           "published": "2026-12-25T18:01:02Z",
           "published_kst": "2026-12-26 03:01",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -212,7 +224,7 @@
           "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
           "published": "2026-12-25T18:00:00Z",
           "published_kst": "2026-12-26 03:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -224,19 +236,7 @@
           "summary": "",
           "published": "2026-12-25T17:34:03Z",
           "published_kst": "2026-12-26 02:34",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "3aa503e7f303",
-          "cat": "coin",
-          "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
-          "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-          "source": "CryptoSlate",
-          "summary": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old. Read the full story on CryptoSlate Understand the crypto stories that matter and wh…",
-          "published": "2026-12-25T17:30:19Z",
-          "published_kst": "2026-12-26 02:30",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         }
       ]
@@ -256,7 +256,7 @@
           "summary": "올해 한국주식시장은 개인투자자들의 대규모 시장 참여에도 불구하고 차익실현에 나선 외국인(약 260조원) 순매도로 큰 폭의 하락을 보였다. 이중 삼성전자와 SK하이닉스의 매도 금액 ..",
           "published": "2026-12-25T17:46:10Z",
           "published_kst": "2026-12-26 02:46",
-          "score": 15.0,
+          "score": 13.5,
           "sent": false
         },
         {
@@ -468,7 +468,7 @@
           "summary": "",
           "published": "2026-12-25T14:45:05Z",
           "published_kst": "2026-12-25 23:45",
-          "score": 6.0,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -596,15 +596,39 @@
   },
   "items": [
     {
+      "id": "1081688dd560",
+      "cat": "coin",
+      "title": "비트코인 ETF 자금 이탈·예측시장 급성장…2026년 가상자산 시장 5대 변화",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDX2ttTHlZWG5BY1Q4aUJNQS0wQWVEaVVPT2pLN29CczB6NlJobUJTdl9yb1VObnFlbkVNWkNfZElOUE5pOTlQVmlFa1RLVF9G?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-25T20:52:14Z",
+      "published_kst": "2026-12-26 05:52",
+      "score": 13.0,
+      "sent": true
+    },
+    {
+      "id": "45c5af4cb654",
+      "cat": "coin",
+      "title": "Finland’s plan to automate crypto taxes has one big problem",
+      "link": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+      "source": "CryptoSlate",
+      "summary": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new report…",
+      "published": "2026-12-25T20:30:24Z",
+      "published_kst": "2026-12-26 05:30",
+      "score": 7.0,
+      "sent": true
+    },
+    {
       "id": "7493302afc03",
       "cat": "coin",
       "title": "[뉴욕 코인시황/마감]비트코인 코인베이스 해킹 소식에 4만9000달러대 후퇴",
-      "link": "https://www.blockmedia.co.kr/archives/1183796?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zdHhzUTk5Q2JNQS1YTFZFMDl3azVZalFBbjk1RllacVU1THZHUk5GSzNpSS03UDBpY1FfTkxYbjJZRHl4a1Q2ZEI3TTRCMUtHQ1Z6eHlCTFc?oc=5",
       "source": "블록미디어",
-      "summary": "비트코인이 25일 5만달러를 돌파한 뒤 코인베이스의 해킹 소식이 전해진 뒤 4만9000달러대로 밀렸다. 상승분을 일부 반납했지만 24시간 전보다 2% 이상 상승했다. 비트코인 시가총액 1조달러 눈앞 26일 오전 5시께 코인마켓캡에 따르면 비트코인(BTC)은 24시간 전보다 2.24% 오른 4만9430.90달러에 거래됐다…",
+      "summary": "",
       "published": "2026-12-25T20:27:34Z",
       "published_kst": "2026-12-26 05:27",
-      "score": 14.5,
+      "score": 12.5,
       "sent": true
     },
     {
@@ -628,7 +652,7 @@
       "summary": "",
       "published": "2026-12-25T19:51:00Z",
       "published_kst": "2026-12-26 04:51",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -680,18 +704,6 @@
       "sent": false
     },
     {
-      "id": "2fc1ed620820",
-      "cat": "coin",
-      "title": "비트코인 ETF, 전문투자자 보유 26.5%…자기 보관과 별개",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wOVVlbk9oazZ4Y1ktZmFUVERRWWRpaTdRbkRsd1I5Sl9lSFUtQ2FYcHBNWWxfekZYQzRLeHhpYVJaS2ZBZ0VMVnN2bkdlYVl1ei1hWGl4b19MYWo2ZmtlQdIBZkFVX3lxTFBvaUdnTUVkTHc0UWFGVXpTR3p6Y2R3dFFpNU4wR3FBUFBEYWY4YlIzTHdFSjBPbGxGbHZtZ0E1b1hENzVVZnRlRFloVDRNSzMwTUNEUFc5VWJZWXJOTWZBTTlOX3M1QQ?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-25T18:22:28Z",
-      "published_kst": "2026-12-26 03:22",
-      "score": 9.5,
-      "sent": true
-    },
-    {
       "id": "55d16ae516ea",
       "cat": "coin",
       "title": "이더리움, 1600달러대 저항 직면…돌파 실패 시 1300달러 재하락 가능성",
@@ -712,7 +724,7 @@
       "summary": "",
       "published": "2026-12-25T18:08:16Z",
       "published_kst": "2026-12-26 03:08",
-      "score": 9.5,
+      "score": 8.0,
       "sent": true
     },
     {
@@ -724,7 +736,7 @@
       "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme co…",
       "published": "2026-12-25T18:01:02Z",
       "published_kst": "2026-12-26 03:01",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -736,7 +748,7 @@
       "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
       "published": "2026-12-25T18:00:00Z",
       "published_kst": "2026-12-26 03:00",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -748,7 +760,7 @@
       "summary": "올해 한국주식시장은 개인투자자들의 대규모 시장 참여에도 불구하고 차익실현에 나선 외국인(약 260조원) 순매도로 큰 폭의 하락을 보였다. 이중 삼성전자와 SK하이닉스의 매도 금액 ..",
       "published": "2026-12-25T17:46:10Z",
       "published_kst": "2026-12-26 02:46",
-      "score": 15.0,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -760,19 +772,7 @@
       "summary": "",
       "published": "2026-12-25T17:34:03Z",
       "published_kst": "2026-12-26 02:34",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "3aa503e7f303",
-      "cat": "coin",
-      "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
-      "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-      "source": "CryptoSlate",
-      "summary": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old. Read the full story on CryptoSlate Understand the crypto stories that matter and wh…",
-      "published": "2026-12-25T17:30:19Z",
-      "published_kst": "2026-12-26 02:30",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -820,7 +820,7 @@
       "summary": "",
       "published": "2026-12-25T14:45:05Z",
       "published_kst": "2026-12-25 23:45",
-      "score": 6.0,
+      "score": 5.0,
       "sent": false
     },
     {
