@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-25T00:57:02Z",
-  "generated_at_kst": "2026-12-25 09:57",
+  "generated_at": "2026-12-25T01:55:49Z",
+  "generated_at_kst": "2026-12-25 10:55",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49315.0,
-        "krw": 65774141,
-        "change_24h": 5.12
+        "usd": 49494.0,
+        "krw": 66013448,
+        "change_24h": 5.08
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1559.85,
-        "krw": 2080465,
-        "change_24h": 2.42
+        "usd": 1567.21,
+        "krw": 2090282,
+        "change_24h": 2.46
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 61.29,
-        "krw": 81746,
-        "change_24h": 4.11
+        "usd": 61.4,
+        "krw": 81893,
+        "change_24h": 3.94
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.81,
-        "krw": 1082,
-        "change_24h": 5.12
+        "krw": 1087,
+        "change_24h": 5.2
       }
     ],
     "fx": {
-      "usd_krw": 1333.02,
-      "change_pct": 0.0
+      "usd_krw": 1333.06,
+      "change_pct": 0.01
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-25T00:57:30Z"
+    "updated_at": "2026-12-25T01:56:15Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,102 @@
       "count": 14,
       "items": [
         {
+          "id": "9a20f0e66d74",
+          "cat": "coin",
+          "title": "6 of the biggest crypto security questions this year",
+          "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+          "published": "2026-12-25T01:49:00Z",
+          "published_kst": "2026-12-25 10:49",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "9fb11cd774d6",
+          "cat": "coin",
+          "title": "아서 헤이즈 \"비트코인, 내년 1분기 9만달러까지 반등",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pR3RxQmdwNTNPWEJIQ3c1WE15VlZpd0NSUll3VzdUR3NUWW95S0dDRW5HdTlsNlpUX1VCYm5JbzFhYU5rVTFMTzFHalRlazFE?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-25T01:41:42Z",
+          "published_kst": "2026-12-25 10:41",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "9c9566e21068",
+          "cat": "coin",
+          "title": "비트코인(BTC) 네트워크 수수료 1년에 1,036 BTC…2010년 이후 최저",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVmMwYVk4NkQ4WHF3eWpfRWJBVFpQaEtMSzRKZEpITWg2N3IzU1Z1aUtWa3ZZY1ZyWlVwLXlTaENieUktNjJ0S250bkZ5eWRZcjBhMmlMZVpFajRiSmFlOFNOOVFlNGs?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-25T01:19:37Z",
+          "published_kst": "2026-12-25 10:19",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "26c9f3a11c6f",
+          "cat": "coin",
+          "title": "이더리움 스테이블코인 38조 빠졌는데…RLUSD는 2.3배",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10YThQb25IUGFySnpMVVVxa2gtMWJaWVdMY3ZQSXNtM19NdENBM3VhaWFtTFNVZkN5MDE0Nnl5Wm90ZkRtdklRMXNn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-25T01:18:38Z",
+          "published_kst": "2026-12-25 10:18",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "285ab420bce6",
+          "cat": "coin",
+          "title": "천재적 투자냐 광기 어린 도박이냐…비트코인 폭락에도 스트래티지 사들이는 이유",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbDg2Umk1bUphdDNuOWNiLWJzdU5GSll2R1pzQmNvQVhFaWsxcHFDbjVmc2JOTk91ZWJWZEgwekN2ZVFBQ3BaU0h3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-25T01:17:00Z",
+          "published_kst": "2026-12-25 10:17",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "ff22c9fea4a3",
+          "cat": "coin",
+          "title": "비트코인 5만달러 공략, 산타 랠리 기대감 고조(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSWlTNGtteUZMN0gxNFJ6ZUFJZG94aWxaUENoQlN2R2VrWFRXY1J5cVF5c0xPZWdCcU9sc2xGSVJ4RU10elpIN2JlcUtpWE1TaGlHcUtQaU8?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-25T01:12:45Z",
+          "published_kst": "2026-12-25 10:12",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "cf56e3b1d15d",
+          "cat": "coin",
+          "title": "[코인뉴스] 비트코인 2년 연속 하락 눈앞…손절매 쏟아졌다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEZTctejhRSjgyVmFFaHdzc2pqanhXTTB6MktZRVNuRVNQZXZqczNMQ2M0R2Z5YlBHWGcxUTFMRlM0TlhucHU5SG9GQ3BpdUJzeEliVThuR2xuZ3JoMFZiNlIxc29Ec1Vj?oc=5",
+          "source": "자본시장뉴스",
+          "summary": "",
+          "published": "2026-12-25T01:09:47Z",
+          "published_kst": "2026-12-25 10:09",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "7170581ec97d",
+          "cat": "coin",
+          "title": "비트코인 25만 달러 외친 기요사키, 왜 9만 달러에 팔았을까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IYXVJX3A5R3BXMUtFcmJzLVJkUzBTMWNsSmMzaVVWeGtLTVgwYW1fRTRlYjJzMUhDbmdlSW1KZE8yTEV6QndOVS1n?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-25T01:09:00Z",
+          "published_kst": "2026-12-25 10:09",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "1adf39248862",
           "cat": "coin",
           "title": "오리진트레일(TRAC), 뉴로웹 ‘1,810만 개’ 이더리움 긴급 이전…거버넌스 공격 3건·양자보안 대응",
@@ -80,7 +176,7 @@
           "summary": "",
           "published": "2026-12-25T00:31:46Z",
           "published_kst": "2026-12-25 09:31",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -92,7 +188,7 @@
           "summary": "비트코인 가격이 4만9000달러를 다시 회복했다. 25일 오후 3시까지 약 90억달러의 옵션만기가 해소되는 과정에서 숏커버링 매수세가 유입될 조짐이다.",
           "published": "2026-12-25T00:21:24Z",
           "published_kst": "2026-12-25 09:21",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "",
           "published": "2026-12-25T00:17:39Z",
           "published_kst": "2026-12-25 09:17",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -116,7 +212,7 @@
           "summary": "",
           "published": "2026-12-25T00:16:32Z",
           "published_kst": "2026-12-25 09:16",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -128,7 +224,7 @@
           "summary": "",
           "published": "2026-12-25T00:07:49Z",
           "published_kst": "2026-12-25 09:07",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -140,102 +236,6 @@
           "summary": "",
           "published": "2026-12-25T00:07:23Z",
           "published_kst": "2026-12-25 09:07",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "1ddf5c9dd04a",
-          "cat": "coin",
-          "title": "[시세] 비트코인(BTC) 4만 9,173달러…숏 털리며 4.62% 반등",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GQUFVR2xtRFNDR0ZCUXU0RGZ3aGg1bGZoa3RlQmZWM3FYSkNnZkNjRmp0aHdabEt2SmY2eHRVSXdNQ3ZnSGFud05n?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-25T00:03:03Z",
-          "published_kst": "2026-12-25 09:03",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "48dab778032f",
-          "cat": "coin",
-          "title": "12만달러에서 4만달러대로… 비트코인, 잔인한 크리스마스",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ja2NqTVY2LTRLeW1pUlpybHVOU3dOVkVkNmdvUXV1MDBtS2lRLThwYm1NNHk5RlRvWVpmNkFVTm1FQ3RkVzlFVEc1VWdodl9mck9HdlJCbGJ0V2ZteV9V?oc=5",
-          "source": "조세일보",
-          "summary": "",
-          "published": "2026-12-25T00:00:57Z",
-          "published_kst": "2026-12-25 09:00",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "9133cde03f19",
-          "cat": "coin",
-          "title": "확신보다 중요한 가상화폐 전문가의 책임",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51LUJlZVh2OWpJNHF1RUxGeUo3N2tKV01WZkxBNFdjNzVKOWc3WmYzY3FxOU5JSEJSajA5Q3lWeGRvNkJLS0Y4OTA2VTlsR1IyZ0xrQUpockp3TWpTcWdYX0k0bElvbzZOQkdzeA?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-25T00:00:00Z",
-          "published_kst": "2026-12-25 09:00",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "9269c8a292e1",
-          "cat": "coin",
-          "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
-          "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
-          "source": "CryptoSlate",
-          "summary": "A six-asset study found the same median rise in 12-hour volatility on Fridays with larger and smaller shares of gamma expiring. Read the full story on CryptoSlate Understand the c…",
-          "published": "2026-12-24T23:50:54Z",
-          "published_kst": "2026-12-25 08:50",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "d776a320ece6",
-          "cat": "coin",
-          "title": "크라켄 랩트비트코인(kBTC), 에이브 상장 관문 ‘타임락’…무제한 발행 권한·브리지 틈새 지적",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tOEtsV2VMS2pzcjAtMnhtQjdSYllxc21hb3pvMzNvSnA1ai1CR25CWmV6ZU02T3V2cFBrTk81NUxVNjhiU083Yy1US3VuZGZ5bTBxOVJyOWxHZVUtVWpVWDQzZEJtelk?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-24T23:24:43Z",
-          "published_kst": "2026-12-25 08:24",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "3e77163e8a81",
-          "cat": "coin",
-          "title": "[서학개미 생존공식] 비트코인 4만 9,000달러 반등…100억 달러 옵션 만기 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xeVpUcTZXSXh6VFRiWjZwdjBULVlONDVtWkJuLWlaeEZ1MWZEeXBXRGJNYnYzZVJOOEpqRTBleUVITDRsZDhKZVRn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-24T23:20:22Z",
-          "published_kst": "2026-12-25 08:20",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "5abb725c678b",
-          "cat": "coin",
-          "title": "[비트코인·리플 시세] 성탄절 4%대 상승…극심한 공포 속 5만 달러 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzby02Y2VBYlo4VG93cl9pdXQzenMzLVZobnBuN2lqMmRmcV95eExRbkYxWkM2c1pnbGZudmFWb09TSC1wOGtjd3gyU25HeldPRGpuME5CbW9ONTNZal9jbFNRcmlaSUxsS1B4cXlPN1JoUQ?oc=5",
-          "source": "톱스타뉴스",
-          "summary": "",
-          "published": "2026-12-24T22:56:21Z",
-          "published_kst": "2026-12-25 07:56",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "487dd27c9abf",
-          "cat": "coin",
-          "title": "비트코인 반등에 거래소 관련주 주목…우리기술투자·티사이언티픽 수혜 기대",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tYlg5WXBJUV94TTZDLUdrYnBpWW9VTGt5T0dRTGUwYkk0dUlFejVVQkhYQ0tYLVZQY0NvMzJSMlF3LUlnelRTUWs1b1huQ1dWcEEzYlROelA4c2lfMGE0UDJwSDloakx4RXNJM29zemtjVFnSAXdBVV95cUxNTFR0Umg2YkZDZ0hWQ3VDS1NESG9FNmgyb0FCampIUE9qSjdXYmxaa2hwdno1ZlpwaW0tRmgwSm41ZHQwdWtfa280WmRyNzdLaDlxajNXV29PZUpvSmlnVkw2R0I1WlVCVS1OUnZpVC1GSmhuY1dIWQ?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-24T22:55:34Z",
-          "published_kst": "2026-12-25 07:55",
           "score": 9.5,
           "sent": false
         }
@@ -268,7 +268,7 @@
           "summary": "",
           "published": "2026-12-24T22:37:59Z",
           "published_kst": "2026-12-25 07:37",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -318,18 +318,6 @@
           "published_kst": "2026-12-24 23:09",
           "score": 11.0,
           "sent": true
-        },
-        {
-          "id": "256b7b6c0a70",
-          "cat": "kr",
-          "title": "국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8%",
-          "link": "https://www.mt.co.kr/stock/2026/12/24/2026122421204326991",
-          "source": "머니투데이",
-          "summary": "SAA ±4%p 조정·환헤지 1년 연장 국민연금이 국내주식에 적용했던 한시적 비중확대 조치를 종료하고 전략적자산배분(SAA) 허용범위를 축소키로 결정했다. 전략적 환헤지는 내년 말까지로 연장했다. 국민연금 기금운용위원회는 24일 오후 정부서울청사에서 정은경 보건복지부 장관 주재로 제9차 회의를 열고 이 같은 내용의 조정…",
-          "published": "2026-12-24T12:47:52Z",
-          "published_kst": "2026-12-24 21:47",
-          "score": 3.5,
-          "sent": false
         },
         {
           "id": "3009610789fb",
@@ -414,6 +402,18 @@
           "published_kst": "2026-12-24 17:05",
           "score": 6.0,
           "sent": false
+        },
+        {
+          "id": "8cad665b2270",
+          "cat": "kr",
+          "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261224142451008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 김태종 기자 = 24일 국고채 금리가 대체로 하락했다.",
+          "published": "2026-12-24T08:00:35Z",
+          "published_kst": "2026-12-24 17:00",
+          "score": 6.0,
+          "sent": false
         }
       ]
     },
@@ -444,7 +444,7 @@
           "summary": "",
           "published": "2026-12-24T22:11:11Z",
           "published_kst": "2026-12-25 07:11",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -508,18 +508,6 @@
           "sent": false
         },
         {
-          "id": "82ba81bc084c",
-          "cat": "us",
-          "title": "뉴욕증시 일제 상승…다우 주가 5만 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zWHd5dUhXX1N0dGw3eWVRc2tZeEE5N1JTT3JxNWdEcUdUVGYxeUtYRFIxTWtSNU5VdG8zRlZYTDhkSXFWN2RhRHVMbw?oc=5",
-          "source": "재경일보",
-          "summary": "",
-          "published": "2026-12-24T19:10:00Z",
-          "published_kst": "2026-12-25 04:10",
-          "score": 6.0,
-          "sent": false
-        },
-        {
           "id": "1a6e68eed4a2",
           "cat": "us",
           "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -528,7 +516,7 @@
           "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
           "published": "2026-12-24T19:08:00Z",
           "published_kst": "2026-12-25 04:08",
-          "score": 7.5,
+          "score": 6.5,
           "sent": true
         },
         {
@@ -590,11 +578,119 @@
           "published_kst": "2026-12-25 01:44",
           "score": 7.0,
           "sent": true
+        },
+        {
+          "id": "ffb75c9fdc72",
+          "cat": "us",
+          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+          "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+          "source": "CNBC Top News",
+          "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+          "published": "2026-12-24T16:11:59Z",
+          "published_kst": "2026-12-25 01:11",
+          "score": 9.0,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "9a20f0e66d74",
+      "cat": "coin",
+      "title": "6 of the biggest crypto security questions this year",
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+      "published": "2026-12-25T01:49:00Z",
+      "published_kst": "2026-12-25 10:49",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "9fb11cd774d6",
+      "cat": "coin",
+      "title": "아서 헤이즈 \"비트코인, 내년 1분기 9만달러까지 반등",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pR3RxQmdwNTNPWEJIQ3c1WE15VlZpd0NSUll3VzdUR3NUWW95S0dDRW5HdTlsNlpUX1VCYm5JbzFhYU5rVTFMTzFHalRlazFE?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-25T01:41:42Z",
+      "published_kst": "2026-12-25 10:41",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "9c9566e21068",
+      "cat": "coin",
+      "title": "비트코인(BTC) 네트워크 수수료 1년에 1,036 BTC…2010년 이후 최저",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVmMwYVk4NkQ4WHF3eWpfRWJBVFpQaEtMSzRKZEpITWg2N3IzU1Z1aUtWa3ZZY1ZyWlVwLXlTaENieUktNjJ0S250bkZ5eWRZcjBhMmlMZVpFajRiSmFlOFNOOVFlNGs?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-25T01:19:37Z",
+      "published_kst": "2026-12-25 10:19",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "26c9f3a11c6f",
+      "cat": "coin",
+      "title": "이더리움 스테이블코인 38조 빠졌는데…RLUSD는 2.3배",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10YThQb25IUGFySnpMVVVxa2gtMWJaWVdMY3ZQSXNtM19NdENBM3VhaWFtTFNVZkN5MDE0Nnl5Wm90ZkRtdklRMXNn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-25T01:18:38Z",
+      "published_kst": "2026-12-25 10:18",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "285ab420bce6",
+      "cat": "coin",
+      "title": "천재적 투자냐 광기 어린 도박이냐…비트코인 폭락에도 스트래티지 사들이는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbDg2Umk1bUphdDNuOWNiLWJzdU5GSll2R1pzQmNvQVhFaWsxcHFDbjVmc2JOTk91ZWJWZEgwekN2ZVFBQ3BaU0h3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-25T01:17:00Z",
+      "published_kst": "2026-12-25 10:17",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "ff22c9fea4a3",
+      "cat": "coin",
+      "title": "비트코인 5만달러 공략, 산타 랠리 기대감 고조(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSWlTNGtteUZMN0gxNFJ6ZUFJZG94aWxaUENoQlN2R2VrWFRXY1J5cVF5c0xPZWdCcU9sc2xGSVJ4RU10elpIN2JlcUtpWE1TaGlHcUtQaU8?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-25T01:12:45Z",
+      "published_kst": "2026-12-25 10:12",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "cf56e3b1d15d",
+      "cat": "coin",
+      "title": "[코인뉴스] 비트코인 2년 연속 하락 눈앞…손절매 쏟아졌다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEZTctejhRSjgyVmFFaHdzc2pqanhXTTB6MktZRVNuRVNQZXZqczNMQ2M0R2Z5YlBHWGcxUTFMRlM0TlhucHU5SG9GQ3BpdUJzeEliVThuR2xuZ3JoMFZiNlIxc29Ec1Vj?oc=5",
+      "source": "자본시장뉴스",
+      "summary": "",
+      "published": "2026-12-25T01:09:47Z",
+      "published_kst": "2026-12-25 10:09",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7170581ec97d",
+      "cat": "coin",
+      "title": "비트코인 25만 달러 외친 기요사키, 왜 9만 달러에 팔았을까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IYXVJX3A5R3BXMUtFcmJzLVJkUzBTMWNsSmMzaVVWeGtLTVgwYW1fRTRlYjJzMUhDbmdlSW1KZE8yTEV6QndOVS1n?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-25T01:09:00Z",
+      "published_kst": "2026-12-25 10:09",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "1adf39248862",
       "cat": "coin",
@@ -604,7 +700,7 @@
       "summary": "",
       "published": "2026-12-25T00:31:46Z",
       "published_kst": "2026-12-25 09:31",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -616,7 +712,7 @@
       "summary": "비트코인 가격이 4만9000달러를 다시 회복했다. 25일 오후 3시까지 약 90억달러의 옵션만기가 해소되는 과정에서 숏커버링 매수세가 유입될 조짐이다.",
       "published": "2026-12-25T00:21:24Z",
       "published_kst": "2026-12-25 09:21",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -628,7 +724,7 @@
       "summary": "",
       "published": "2026-12-25T00:17:39Z",
       "published_kst": "2026-12-25 09:17",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -640,7 +736,7 @@
       "summary": "",
       "published": "2026-12-25T00:16:32Z",
       "published_kst": "2026-12-25 09:16",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -652,7 +748,7 @@
       "summary": "",
       "published": "2026-12-25T00:07:49Z",
       "published_kst": "2026-12-25 09:07",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,55 +760,7 @@
       "summary": "",
       "published": "2026-12-25T00:07:23Z",
       "published_kst": "2026-12-25 09:07",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "1ddf5c9dd04a",
-      "cat": "coin",
-      "title": "[시세] 비트코인(BTC) 4만 9,173달러…숏 털리며 4.62% 반등",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GQUFVR2xtRFNDR0ZCUXU0RGZ3aGg1bGZoa3RlQmZWM3FYSkNnZkNjRmp0aHdabEt2SmY2eHRVSXdNQ3ZnSGFud05n?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-25T00:03:03Z",
-      "published_kst": "2026-12-25 09:03",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "48dab778032f",
-      "cat": "coin",
-      "title": "12만달러에서 4만달러대로… 비트코인, 잔인한 크리스마스",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ja2NqTVY2LTRLeW1pUlpybHVOU3dOVkVkNmdvUXV1MDBtS2lRLThwYm1NNHk5RlRvWVpmNkFVTm1FQ3RkVzlFVEc1VWdodl9mck9HdlJCbGJ0V2ZteV9V?oc=5",
-      "source": "조세일보",
-      "summary": "",
-      "published": "2026-12-25T00:00:57Z",
-      "published_kst": "2026-12-25 09:00",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "9133cde03f19",
-      "cat": "coin",
-      "title": "확신보다 중요한 가상화폐 전문가의 책임",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51LUJlZVh2OWpJNHF1RUxGeUo3N2tKV01WZkxBNFdjNzVKOWc3WmYzY3FxOU5JSEJSajA5Q3lWeGRvNkJLS0Y4OTA2VTlsR1IyZ0xrQUpockp3TWpTcWdYX0k0bElvbzZOQkdzeA?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-25T00:00:00Z",
-      "published_kst": "2026-12-25 09:00",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "9269c8a292e1",
-      "cat": "coin",
-      "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
-      "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
-      "source": "CryptoSlate",
-      "summary": "A six-asset study found the same median rise in 12-hour volatility on Fridays with larger and smaller shares of gamma expiring. Read the full story on CryptoSlate Understand the c…",
-      "published": "2026-12-24T23:50:54Z",
-      "published_kst": "2026-12-25 08:50",
-      "score": 7.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -728,30 +776,6 @@
       "sent": false
     },
     {
-      "id": "d776a320ece6",
-      "cat": "coin",
-      "title": "크라켄 랩트비트코인(kBTC), 에이브 상장 관문 ‘타임락’…무제한 발행 권한·브리지 틈새 지적",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tOEtsV2VMS2pzcjAtMnhtQjdSYllxc21hb3pvMzNvSnA1ai1CR25CWmV6ZU02T3V2cFBrTk81NUxVNjhiU083Yy1US3VuZGZ5bTBxOVJyOWxHZVUtVWpVWDQzZEJtelk?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-24T23:24:43Z",
-      "published_kst": "2026-12-25 08:24",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "3e77163e8a81",
-      "cat": "coin",
-      "title": "[서학개미 생존공식] 비트코인 4만 9,000달러 반등…100억 달러 옵션 만기 눈앞",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xeVpUcTZXSXh6VFRiWjZwdjBULVlONDVtWkJuLWlaeEZ1MWZEeXBXRGJNYnYzZVJOOEpqRTBleUVITDRsZDhKZVRn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-24T23:20:22Z",
-      "published_kst": "2026-12-25 08:20",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "96d918d4c290",
       "cat": "kr",
       "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
@@ -764,30 +788,6 @@
       "sent": true
     },
     {
-      "id": "5abb725c678b",
-      "cat": "coin",
-      "title": "[비트코인·리플 시세] 성탄절 4%대 상승…극심한 공포 속 5만 달러 눈앞",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzby02Y2VBYlo4VG93cl9pdXQzenMzLVZobnBuN2lqMmRmcV95eExRbkYxWkM2c1pnbGZudmFWb09TSC1wOGtjd3gyU25HeldPRGpuME5CbW9ONTNZal9jbFNRcmlaSUxsS1B4cXlPN1JoUQ?oc=5",
-      "source": "톱스타뉴스",
-      "summary": "",
-      "published": "2026-12-24T22:56:21Z",
-      "published_kst": "2026-12-25 07:56",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "487dd27c9abf",
-      "cat": "coin",
-      "title": "비트코인 반등에 거래소 관련주 주목…우리기술투자·티사이언티픽 수혜 기대",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tYlg5WXBJUV94TTZDLUdrYnBpWW9VTGt5T0dRTGUwYkk0dUlFejVVQkhYQ0tYLVZQY0NvMzJSMlF3LUlnelRTUWs1b1huQ1dWcEEzYlROelA4c2lfMGE0UDJwSDloakx4RXNJM29zemtjVFnSAXdBVV95cUxNTFR0Umg2YkZDZ0hWQ3VDS1NESG9FNmgyb0FCampIUE9qSjdXYmxaa2hwdno1ZlpwaW0tRmgwSm41ZHQwdWtfa280WmRyNzdLaDlxajNXV29PZUpvSmlnVkw2R0I1WlVCVS1OUnZpVC1GSmhuY1dIWQ?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-24T22:55:34Z",
-      "published_kst": "2026-12-25 07:55",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "4de10e3dc545",
       "cat": "kr",
       "title": "코스피 5246.43 이틀째 상승…기관 1.5조 순매수, 장중 오름폭은 반납",
@@ -796,7 +796,7 @@
       "summary": "",
       "published": "2026-12-24T22:37:59Z",
       "published_kst": "2026-12-25 07:37",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -808,7 +808,7 @@
       "summary": "",
       "published": "2026-12-24T22:11:11Z",
       "published_kst": "2026-12-25 07:11",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -896,18 +896,6 @@
       "sent": false
     },
     {
-      "id": "82ba81bc084c",
-      "cat": "us",
-      "title": "뉴욕증시 일제 상승…다우 주가 5만 돌파",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zWHd5dUhXX1N0dGw3eWVRc2tZeEE5N1JTT3JxNWdEcUdUVGYxeUtYRFIxTWtSNU5VdG8zRlZYTDhkSXFWN2RhRHVMbw?oc=5",
-      "source": "재경일보",
-      "summary": "",
-      "published": "2026-12-24T19:10:00Z",
-      "published_kst": "2026-12-25 04:10",
-      "score": 6.0,
-      "sent": false
-    },
-    {
       "id": "1a6e68eed4a2",
       "cat": "us",
       "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -916,7 +904,7 @@
       "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
       "published": "2026-12-24T19:08:00Z",
       "published_kst": "2026-12-25 04:08",
-      "score": 7.5,
+      "score": 6.5,
       "sent": true
     },
     {
@@ -980,6 +968,18 @@
       "sent": true
     },
     {
+      "id": "ffb75c9fdc72",
+      "cat": "us",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "source": "CNBC Top News",
+      "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "published": "2026-12-24T16:11:59Z",
+      "published_kst": "2026-12-25 01:11",
+      "score": 9.0,
+      "sent": false
+    },
+    {
       "id": "c53a7b92f493",
       "cat": "kr",
       "title": "[적중! 대박 예감] '노타, 현대차, LG전자' 내일장 예감 좋은 대박 종목?",
@@ -1002,18 +1002,6 @@
       "published_kst": "2026-12-24 23:09",
       "score": 11.0,
       "sent": true
-    },
-    {
-      "id": "256b7b6c0a70",
-      "cat": "kr",
-      "title": "국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8%",
-      "link": "https://www.mt.co.kr/stock/2026/12/24/2026122421204326991",
-      "source": "머니투데이",
-      "summary": "SAA ±4%p 조정·환헤지 1년 연장 국민연금이 국내주식에 적용했던 한시적 비중확대 조치를 종료하고 전략적자산배분(SAA) 허용범위를 축소키로 결정했다. 전략적 환헤지는 내년 말까지로 연장했다. 국민연금 기금운용위원회는 24일 오후 정부서울청사에서 정은경 보건복지부 장관 주재로 제9차 회의를 열고 이 같은 내용의 조정…",
-      "published": "2026-12-24T12:47:52Z",
-      "published_kst": "2026-12-24 21:47",
-      "score": 3.5,
-      "sent": false
     },
     {
       "id": "3009610789fb",
@@ -1096,6 +1084,18 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 육일씨엔에쓰[191410]는 에듀테크 사업 주요 종속회사 컴버스테크의 주식 27만8천776주를 약 28억원에 추...",
       "published": "2026-12-24T08:05:30Z",
       "published_kst": "2026-12-24 17:05",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "8cad665b2270",
+      "cat": "kr",
+      "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261224142451008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 김태종 기자 = 24일 국고채 금리가 대체로 하락했다.",
+      "published": "2026-12-24T08:00:35Z",
+      "published_kst": "2026-12-24 17:00",
       "score": 6.0,
       "sent": false
     }
