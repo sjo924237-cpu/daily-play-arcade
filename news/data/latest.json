@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-25T15:36:11Z",
-  "generated_at_kst": "2026-12-26 00:36",
+  "generated_at": "2026-12-25T16:37:01Z",
+  "generated_at_kst": "2026-12-26 01:37",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49261.0,
-        "krw": 65702652,
-        "change_24h": -0.46
+        "usd": 49372.0,
+        "krw": 65849940,
+        "change_24h": -0.77
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1568.35,
-        "krw": 2091796,
-        "change_24h": -1.34
+        "usd": 1574.75,
+        "krw": 2100340,
+        "change_24h": -0.38
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.92,
-        "krw": 81252,
-        "change_24h": -1.19
+        "usd": 60.9,
+        "krw": 81230,
+        "change_24h": -0.99
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.81,
-        "krw": 1079,
-        "change_24h": -1.36
+        "krw": 1081,
+        "change_24h": -0.32
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-25T15:36:35Z"
+    "updated_at": "2026-12-25T16:37:33Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,90 @@
       "count": 14,
       "items": [
         {
+          "id": "a80c430b9ce6",
+          "cat": "coin",
+          "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+          "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+          "source": "CryptoSlate",
+          "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot…",
+          "published": "2026-12-25T16:30:37Z",
+          "published_kst": "2026-12-26 01:30",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "d269e4fe1880",
+          "cat": "coin",
+          "title": "비트코인, 2주 만에 5만달러 회복…글래스노드 \"신저점 가능성 여전\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Zek9lLVBVOXFkUmpOMHVWamx0X2ctWlM2WW43MnVVYno4NzhnOWFuZGdIZ2ZrWmF6a0FERGV0RWJmLU9LTHFMY1FlOVlGV0NF?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-25T16:26:54Z",
+          "published_kst": "2026-12-26 01:26",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "13736aa68cf2",
+          "cat": "coin",
+          "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+          "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+          "published": "2026-12-25T16:04:58Z",
+          "published_kst": "2026-12-26 01:04",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "8c92a6fb22f9",
+          "cat": "coin",
+          "title": "비트코인 어찌하오리까…60% 폭락에 큰손들 셈법도 엇갈려",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oc1pEQndRU0wyQkkzYzgwal9fZmp5OUx1M1dubEg1d2NETG5IZ2hyY3BWTFF3T3o1VE9RcjB6U25yUWZTV3FIbHVRSXp5bWh5YXQzcGxR?oc=5",
+          "source": "중앙일보",
+          "summary": "",
+          "published": "2026-12-25T16:03:42Z",
+          "published_kst": "2026-12-26 01:03",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "6a4cc2668f2d",
+          "cat": "coin",
+          "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+          "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+          "source": "Decrypt",
+          "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+          "published": "2026-12-25T16:01:04Z",
+          "published_kst": "2026-12-26 01:01",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "28569f41d4fc",
+          "cat": "coin",
+          "title": "엑스알피·솔라나, 알트코인 ETF 자금 유입 주도…지캐시·하이퍼리퀴드도 급부상",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5U2c3cmpsakVNT2psZmluQ25BYlo3R2kxTnlpU0FmcFc3NUJsNUtOTmZyRzFtbFp3bHRzdVgzeE5jUUNMMXVwc2F3Um1wT1Rk?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-25T15:52:08Z",
+          "published_kst": "2026-12-26 00:52",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "ddfe325e49c9",
+          "cat": "coin",
+          "title": "비트코인 세금 2029년으로 2년 유예 확정: 국회 통과 내용과 결손금 3년 이월공제 총정리",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96ODBHTEtxSjg2V1Q3TllGTkxkUFJzVEhVb2NENzhWQmVDWEtOUWJZcHd6TzE2N2NrZFpmVzRaUEVTT2d0X3RNNTlJVUZ4TXBPdVJ4MDNR?oc=5",
+          "source": "고향사랑기부제 위기브",
+          "summary": "",
+          "published": "2026-12-25T15:37:28Z",
+          "published_kst": "2026-12-26 00:37",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "ed5ebf563e49",
           "cat": "coin",
           "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,439달러, 이더리움 1,574달러",
@@ -80,8 +164,20 @@
           "summary": "",
           "published": "2026-12-25T15:04:35Z",
           "published_kst": "2026-12-26 00:04",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
+        },
+        {
+          "id": "ceeb4ba916c9",
+          "cat": "coin",
+          "title": "크리스마스의 '악몽'…코인 시장 해킹 잇따라",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5obVE1Rncwc0pjcV84dmhTN2R0eWpMMVNhRkJtdWpFSFhMam5qeXVKZ2V5UEMyX2k1NWx1dUVHSXFsMEVCaDNaaWpUaXVqanpV?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-25T15:02:30Z",
+          "published_kst": "2026-12-26 00:02",
+          "score": 5.5,
+          "sent": false
         },
         {
           "id": "cf03bb3b7eb9",
@@ -92,7 +188,7 @@
           "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
           "published": "2026-12-25T15:01:03Z",
           "published_kst": "2026-12-26 00:01",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "Coins that recent buyers moved on Dec. 24 showed a small average gain, even as most of their holdings sat below cost. Read the full story on CryptoSlate Understand the crypto stor…",
           "published": "2026-12-25T15:00:50Z",
           "published_kst": "2026-12-26 00:00",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -116,7 +212,7 @@
           "summary": "",
           "published": "2026-12-25T15:00:00Z",
           "published_kst": "2026-12-26 00:00",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -140,102 +236,6 @@
           "summary": "",
           "published": "2026-12-25T14:01:00Z",
           "published_kst": "2026-12-25 23:01",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "aab446976b08",
-          "cat": "coin",
-          "title": "Bitcoin: The Fed Stole Christmas",
-          "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-          "source": "Bitcoin Magazine",
-          "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin…",
-          "published": "2026-12-25T14:00:05Z",
-          "published_kst": "2026-12-25 23:00",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "82be068ac9e2",
-          "cat": "coin",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "published": "2026-12-25T13:33:38Z",
-          "published_kst": "2026-12-25 22:33",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "702aa213f094",
-          "cat": "coin",
-          "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-          "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
-          "published": "2026-12-25T13:31:41Z",
-          "published_kst": "2026-12-25 22:31",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "a35d8aa28b8c",
-          "cat": "coin",
-          "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
-          "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
-          "source": "CryptoSlate",
-          "summary": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate…",
-          "published": "2026-12-25T13:30:13Z",
-          "published_kst": "2026-12-25 22:30",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "81feadc30d91",
-          "cat": "coin",
-          "title": "비트코인 5만 달러 찍었는데…최근 산 투자자는 왜 아직 20% 손실일까",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tc040b0wwcDhzcGZCUXVQLUswVkRqZ3k5bld1MndkSll2YlRmZVZILUxvMHhaeUlHNFhUbWUzZzRUOE5kdlctdnZn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-25T13:29:49Z",
-          "published_kst": "2026-12-25 22:29",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "81d51f654b0c",
-          "cat": "coin",
-          "title": "비트코인 5만 달러 밟았지만…세일러 평단까진 아직 52% 남았다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VOXV6cVpBNk5xZlJHTTEzcVRkcUVfRWlOeXdsRExiR1FHMm1QM29xMXhwckg2azV4X3M3aU9MbHVSeEJvenFwWVdB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-25T13:28:51Z",
-          "published_kst": "2026-12-25 22:28",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "448447208711",
-          "cat": "coin",
-          "title": "2026년12월25일(금) 비트코인 시황 및 주말 시황",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWloRVA5UWkyenFtZ2tEM0drMzFwUnlBc3IwVENoSDBHUnNhMVZhR19xeXdROUpneDBYNXkzaEZCc1luYTFQWmItdFhlSVZVbjEwZ1hNbFdWRjZMUHp6V1ZkbVhXNWl6Z0pmQ2dueWNWSTdvYVFlRVY4RTduN2o4N0hB?oc=5",
-          "source": "네이버 프리미엄콘텐츠",
-          "summary": "",
-          "published": "2026-12-25T13:19:00Z",
-          "published_kst": "2026-12-25 22:19",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "f5d7df2209b6",
-          "cat": "coin",
-          "title": "비트코인 최대 미스터리 풀리나…500억 달러 사토시 지갑이 움직인다면",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RN2p6cGh2ajVTMkUteHpLbjh5N2lTdVZtSzFBcGYyaDJPSWJQUDY4dHhiMkliSU1jY2o1Q1BkdEthbXlJY0kybEN3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-25T13:15:00Z",
-          "published_kst": "2026-12-25 22:15",
           "score": 9.5,
           "sent": false
         }
@@ -304,7 +304,7 @@
           "summary": "",
           "published": "2026-12-25T03:52:07Z",
           "published_kst": "2026-12-25 12:52",
-          "score": 7.0,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "91ae0599a5da",
+          "cat": "us",
+          "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
+          "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-25T15:55:04Z",
+          "published_kst": "2026-12-26 00:55",
+          "score": 10.5,
+          "sent": true
+        },
+        {
           "id": "f8af20f74433",
           "cat": "us",
           "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
@@ -432,7 +444,7 @@
           "summary": "",
           "published": "2026-12-25T15:30:03Z",
           "published_kst": "2026-12-26 00:30",
-          "score": 10.5,
+          "score": 9.0,
           "sent": true
         },
         {
@@ -444,7 +456,7 @@
           "summary": "",
           "published": "2026-12-25T15:10:03Z",
           "published_kst": "2026-12-26 00:10",
-          "score": 10.5,
+          "score": 9.0,
           "sent": true
         },
         {
@@ -468,7 +480,7 @@
           "summary": "",
           "published": "2026-12-25T13:17:38Z",
           "published_kst": "2026-12-25 22:17",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -504,18 +516,6 @@
           "summary": "",
           "published": "2026-12-25T05:32:11Z",
           "published_kst": "2026-12-25 14:32",
-          "score": 4.5,
-          "sent": false
-        },
-        {
-          "id": "b33d32d4659e",
-          "cat": "us",
-          "title": "Why is Toyo Engineering stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-25T05:31:07Z",
-          "published_kst": "2026-12-25 14:31",
           "score": 4.5,
           "sent": false
         },
@@ -620,6 +620,102 @@
       "sent": false
     },
     {
+      "id": "a80c430b9ce6",
+      "cat": "coin",
+      "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+      "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+      "source": "CryptoSlate",
+      "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot…",
+      "published": "2026-12-25T16:30:37Z",
+      "published_kst": "2026-12-26 01:30",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "d269e4fe1880",
+      "cat": "coin",
+      "title": "비트코인, 2주 만에 5만달러 회복…글래스노드 \"신저점 가능성 여전\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Zek9lLVBVOXFkUmpOMHVWamx0X2ctWlM2WW43MnVVYno4NzhnOWFuZGdIZ2ZrWmF6a0FERGV0RWJmLU9LTHFMY1FlOVlGV0NF?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-25T16:26:54Z",
+      "published_kst": "2026-12-26 01:26",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "13736aa68cf2",
+      "cat": "coin",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "published": "2026-12-25T16:04:58Z",
+      "published_kst": "2026-12-26 01:04",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "8c92a6fb22f9",
+      "cat": "coin",
+      "title": "비트코인 어찌하오리까…60% 폭락에 큰손들 셈법도 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oc1pEQndRU0wyQkkzYzgwal9fZmp5OUx1M1dubEg1d2NETG5IZ2hyY3BWTFF3T3o1VE9RcjB6U25yUWZTV3FIbHVRSXp5bWh5YXQzcGxR?oc=5",
+      "source": "중앙일보",
+      "summary": "",
+      "published": "2026-12-25T16:03:42Z",
+      "published_kst": "2026-12-26 01:03",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "6a4cc2668f2d",
+      "cat": "coin",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "source": "Decrypt",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+      "published": "2026-12-25T16:01:04Z",
+      "published_kst": "2026-12-26 01:01",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "91ae0599a5da",
+      "cat": "us",
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
+      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-25T15:55:04Z",
+      "published_kst": "2026-12-26 00:55",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "28569f41d4fc",
+      "cat": "coin",
+      "title": "엑스알피·솔라나, 알트코인 ETF 자금 유입 주도…지캐시·하이퍼리퀴드도 급부상",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5U2c3cmpsakVNT2psZmluQ25BYlo3R2kxTnlpU0FmcFc3NUJsNUtOTmZyRzFtbFp3bHRzdVgzeE5jUUNMMXVwc2F3Um1wT1Rk?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-25T15:52:08Z",
+      "published_kst": "2026-12-26 00:52",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "ddfe325e49c9",
+      "cat": "coin",
+      "title": "비트코인 세금 2029년으로 2년 유예 확정: 국회 통과 내용과 결손금 3년 이월공제 총정리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96ODBHTEtxSjg2V1Q3TllGTkxkUFJzVEhVb2NENzhWQmVDWEtOUWJZcHd6TzE2N2NrZFpmVzRaUEVTT2d0X3RNNTlJVUZ4TXBPdVJ4MDNR?oc=5",
+      "source": "고향사랑기부제 위기브",
+      "summary": "",
+      "published": "2026-12-25T15:37:28Z",
+      "published_kst": "2026-12-26 00:37",
+      "score": 11.0,
+      "sent": false
+    },
+    {
       "id": "f8af20f74433",
       "cat": "us",
       "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
@@ -628,7 +724,7 @@
       "summary": "",
       "published": "2026-12-25T15:30:03Z",
       "published_kst": "2026-12-26 00:30",
-      "score": 10.5,
+      "score": 9.0,
       "sent": true
     },
     {
@@ -640,7 +736,7 @@
       "summary": "",
       "published": "2026-12-25T15:10:03Z",
       "published_kst": "2026-12-26 00:10",
-      "score": 10.5,
+      "score": 9.0,
       "sent": true
     },
     {
@@ -652,8 +748,20 @@
       "summary": "",
       "published": "2026-12-25T15:04:35Z",
       "published_kst": "2026-12-26 00:04",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
+    },
+    {
+      "id": "ceeb4ba916c9",
+      "cat": "coin",
+      "title": "크리스마스의 '악몽'…코인 시장 해킹 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5obVE1Rncwc0pjcV84dmhTN2R0eWpMMVNhRkJtdWpFSFhMam5qeXVKZ2V5UEMyX2k1NWx1dUVHSXFsMEVCaDNaaWpUaXVqanpV?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-25T15:02:30Z",
+      "published_kst": "2026-12-26 00:02",
+      "score": 5.5,
+      "sent": false
     },
     {
       "id": "cf03bb3b7eb9",
@@ -664,7 +772,7 @@
       "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
       "published": "2026-12-25T15:01:03Z",
       "published_kst": "2026-12-26 00:01",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -676,7 +784,7 @@
       "summary": "Coins that recent buyers moved on Dec. 24 showed a small average gain, even as most of their holdings sat below cost. Read the full story on CryptoSlate Understand the crypto stor…",
       "published": "2026-12-25T15:00:50Z",
       "published_kst": "2026-12-26 00:00",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -688,7 +796,7 @@
       "summary": "",
       "published": "2026-12-25T15:00:00Z",
       "published_kst": "2026-12-26 00:00",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -728,90 +836,6 @@
       "sent": false
     },
     {
-      "id": "aab446976b08",
-      "cat": "coin",
-      "title": "Bitcoin: The Fed Stole Christmas",
-      "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-      "source": "Bitcoin Magazine",
-      "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin…",
-      "published": "2026-12-25T14:00:05Z",
-      "published_kst": "2026-12-25 23:00",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "82be068ac9e2",
-      "cat": "coin",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "2026-12-25T13:33:38Z",
-      "published_kst": "2026-12-25 22:33",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "702aa213f094",
-      "cat": "coin",
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
-      "published": "2026-12-25T13:31:41Z",
-      "published_kst": "2026-12-25 22:31",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "a35d8aa28b8c",
-      "cat": "coin",
-      "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
-      "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
-      "source": "CryptoSlate",
-      "summary": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate…",
-      "published": "2026-12-25T13:30:13Z",
-      "published_kst": "2026-12-25 22:30",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "81feadc30d91",
-      "cat": "coin",
-      "title": "비트코인 5만 달러 찍었는데…최근 산 투자자는 왜 아직 20% 손실일까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tc040b0wwcDhzcGZCUXVQLUswVkRqZ3k5bld1MndkSll2YlRmZVZILUxvMHhaeUlHNFhUbWUzZzRUOE5kdlctdnZn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-25T13:29:49Z",
-      "published_kst": "2026-12-25 22:29",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "81d51f654b0c",
-      "cat": "coin",
-      "title": "비트코인 5만 달러 밟았지만…세일러 평단까진 아직 52% 남았다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VOXV6cVpBNk5xZlJHTTEzcVRkcUVfRWlOeXdsRExiR1FHMm1QM29xMXhwckg2azV4X3M3aU9MbHVSeEJvenFwWVdB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-25T13:28:51Z",
-      "published_kst": "2026-12-25 22:28",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "448447208711",
-      "cat": "coin",
-      "title": "2026년12월25일(금) 비트코인 시황 및 주말 시황",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWloRVA5UWkyenFtZ2tEM0drMzFwUnlBc3IwVENoSDBHUnNhMVZhR19xeXdROUpneDBYNXkzaEZCc1luYTFQWmItdFhlSVZVbjEwZ1hNbFdWRjZMUHp6V1ZkbVhXNWl6Z0pmQ2dueWNWSTdvYVFlRVY4RTduN2o4N0hB?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "summary": "",
-      "published": "2026-12-25T13:19:00Z",
-      "published_kst": "2026-12-25 22:19",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "79ad6c3fd40a",
       "cat": "us",
       "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
@@ -820,19 +844,7 @@
       "summary": "",
       "published": "2026-12-25T13:17:38Z",
       "published_kst": "2026-12-25 22:17",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "f5d7df2209b6",
-      "cat": "coin",
-      "title": "비트코인 최대 미스터리 풀리나…500억 달러 사토시 지갑이 움직인다면",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RN2p6cGh2ajVTMkUteHpLbjh5N2lTdVZtSzFBcGYyaDJPSWJQUDY4dHhiMkliSU1jY2o1Q1BkdEthbXlJY0kybEN3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-25T13:15:00Z",
-      "published_kst": "2026-12-25 22:15",
-      "score": 9.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -896,18 +908,6 @@
       "sent": false
     },
     {
-      "id": "b33d32d4659e",
-      "cat": "us",
-      "title": "Why is Toyo Engineering stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-25T05:31:07Z",
-      "published_kst": "2026-12-25 14:31",
-      "score": 4.5,
-      "sent": false
-    },
-    {
       "id": "dd2f08abea8d",
       "cat": "kr",
       "title": "외국인 日 주식 순매수 13년 만에 최대…‘아베노믹스’ 이후 최고｜Global Money Club",
@@ -916,7 +916,7 @@
       "summary": "",
       "published": "2026-12-25T03:52:07Z",
       "published_kst": "2026-12-25 12:52",
-      "score": 7.0,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 4,
-    "candidates": 4,
+    "sent_this_run": 3,
+    "candidates": 3,
     "first_run": false,
     "errors": []
   }
