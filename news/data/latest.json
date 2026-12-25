@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-24T23:10:14Z",
-  "generated_at_kst": "2026-12-25 08:10",
+  "generated_at": "2026-12-24T23:59:54Z",
+  "generated_at_kst": "2026-12-25 08:59",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49119.0,
-        "krw": 65512736,
-        "change_24h": 4.53
+        "usd": 49250.0,
+        "krw": 65688204,
+        "change_24h": 4.78
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1560.06,
-        "krw": 2080747,
-        "change_24h": 2.68
+        "usd": 1561.71,
+        "krw": 2082944,
+        "change_24h": 2.45
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 61.06,
-        "krw": 81438,
-        "change_24h": 3.66
+        "usd": 61.25,
+        "krw": 81691,
+        "change_24h": 3.58
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.81,
-        "krw": 1081,
-        "change_24h": 4.94
+        "krw": 1083,
+        "change_24h": 4.9
       }
     ],
     "fx": {
-      "usd_krw": 1332.97,
+      "usd_krw": 1332.98,
       "change_pct": -0.29
     },
     "indices": [
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-24T23:10:41Z"
+    "updated_at": "2026-12-25T00:00:17Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "9269c8a292e1",
+          "cat": "coin",
+          "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
+          "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
+          "source": "CryptoSlate",
+          "summary": "A six-asset study found the same median rise in 12-hour volatility on Fridays with larger and smaller shares of gamma expiring. Read the full story on CryptoSlate Understand the c…",
+          "published": "2026-12-24T23:50:54Z",
+          "published_kst": "2026-12-25 08:50",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "d776a320ece6",
+          "cat": "coin",
+          "title": "크라켄 랩트비트코인(kBTC), 에이브 상장 관문 ‘타임락’…무제한 발행 권한·브리지 틈새 지적",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tOEtsV2VMS2pzcjAtMnhtQjdSYllxc21hb3pvMzNvSnA1ai1CR25CWmV6ZU02T3V2cFBrTk81NUxVNjhiU083Yy1US3VuZGZ5bTBxOVJyOWxHZVUtVWpVWDQzZEJtelk?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-24T23:24:43Z",
+          "published_kst": "2026-12-25 08:24",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "3e77163e8a81",
+          "cat": "coin",
+          "title": "[서학개미 생존공식] 비트코인 4만 9,000달러 반등…100억 달러 옵션 만기 눈앞",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xeVpUcTZXSXh6VFRiWjZwdjBULVlONDVtWkJuLWlaeEZ1MWZEeXBXRGJNYnYzZVJOOEpqRTBleUVITDRsZDhKZVRn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-24T23:20:22Z",
+          "published_kst": "2026-12-25 08:20",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "5abb725c678b",
+          "cat": "coin",
+          "title": "[비트코인·리플 시세] 성탄절 4%대 상승…극심한 공포 속 5만 달러 눈앞",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzby02Y2VBYlo4VG93cl9pdXQzenMzLVZobnBuN2lqMmRmcV95eExRbkYxWkM2c1pnbGZudmFWb09TSC1wOGtjd3gyU25HeldPRGpuME5CbW9ONTNZal9jbFNRcmlaSUxsS1B4cXlPN1JoUQ?oc=5",
+          "source": "톱스타뉴스",
+          "summary": "",
+          "published": "2026-12-24T22:56:21Z",
+          "published_kst": "2026-12-25 07:56",
+          "score": 11.5,
+          "sent": false
+        },
+        {
           "id": "487dd27c9abf",
           "cat": "coin",
           "title": "비트코인 반등에 거래소 관련주 주목…우리기술투자·티사이언티픽 수혜 기대",
@@ -80,7 +128,7 @@
           "summary": "",
           "published": "2026-12-24T22:55:34Z",
           "published_kst": "2026-12-25 07:55",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +140,7 @@
           "summary": "",
           "published": "2026-12-24T22:51:27Z",
           "published_kst": "2026-12-25 07:51",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +152,7 @@
           "summary": "",
           "published": "2026-12-24T22:47:26Z",
           "published_kst": "2026-12-25 07:47",
-          "score": 15.0,
+          "score": 13.5,
           "sent": false
         },
         {
@@ -116,7 +164,7 @@
           "summary": "",
           "published": "2026-12-24T22:45:00Z",
           "published_kst": "2026-12-25 07:45",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +176,7 @@
           "summary": "",
           "published": "2026-12-24T22:43:06Z",
           "published_kst": "2026-12-25 07:43",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -140,7 +188,7 @@
           "summary": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth after fees, versus 1.26% for Mini. Read the full story on Crypt…",
           "published": "2026-12-24T22:40:48Z",
           "published_kst": "2026-12-25 07:40",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -152,7 +200,7 @@
           "summary": "",
           "published": "2026-12-24T22:35:30Z",
           "published_kst": "2026-12-25 07:35",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -164,7 +212,7 @@
           "summary": "",
           "published": "2026-12-24T22:23:27Z",
           "published_kst": "2026-12-25 07:23",
-          "score": 15.0,
+          "score": 13.5,
           "sent": false
         },
         {
@@ -190,54 +238,6 @@
           "published_kst": "2026-12-25 06:54",
           "score": 9.0,
           "sent": false
-        },
-        {
-          "id": "d02e6ed58930",
-          "cat": "coin",
-          "title": "‘빅쇼트’ 마이클 버리, 영국 주택시장 회복에 베팅",
-          "link": "https://www.blockmedia.co.kr/archives/1183593?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 2008년 글로벌 금융위기 직전 미국 주택시장 붕괴에 베팅해 명성을 얻은 투자자 마이클 버리가 이번에는 영국 주택건설 경기 회복에 베팅했다. 고금리와 건설비 상승으로 영국 주택건설주에 대한 비관론이 확산하는 가운데 저평가된 건설기업의 주식을 매입했다. 24일(현지시각) 블룸버그에 따르면 버리는…",
-          "published": "2026-12-24T21:35:55Z",
-          "published_kst": "2026-12-25 06:35",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "7c06affffcdc",
-          "cat": "coin",
-          "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
-          "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-          "source": "CryptoSlate",
-          "summary": "US rules stripped a $284.3 million gain on convertible debt from Bitdeer’s 2025 earnings, while other adjustments softened the impact. Read the full story on CryptoSlate Understan…",
-          "published": "2026-12-24T21:30:14Z",
-          "published_kst": "2026-12-25 06:30",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "80371eb81046",
-          "cat": "coin",
-          "title": "[오전 브리핑] 비트코인 6,524만원…오닉스·버터네트워크 해킹 잇따라",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsYndKNXBqUEMyLVpEUlZNNktGMVVERDdHc0l5Rk1LMS1OWEYzX2lpNC1JLWJPSzk1cWM0QWNSSnNlZWNUdTF2bVFn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-24T21:25:15Z",
-          "published_kst": "2026-12-25 06:25",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "99ff174d03cf",
-          "cat": "coin",
-          "title": "러시아 다크웹, 국제 단속에도 비트코인 4억8000만달러 거래",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hZVFEZVd6Q2RhVDlVcmFUU1VfLWUweldTcWtlUnRReVNOUlprTkt6ZEtZSmVncVdKZEU5MkFUWDJuWUtJWlNZR0xvNFYzZWtIWkJiNGV2ZnA?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-24T21:21:26Z",
-          "published_kst": "2026-12-25 06:21",
-          "score": 11.0,
-          "sent": false
         }
       ]
     },
@@ -256,7 +256,7 @@
           "summary": "국민연금이 지난 5월 일시적으로 높였던 국내주식 보유 상한을 다시 낮춘다. 하반기 코스피가 급락하자 국내주식 비중이 줄어들었고, 대량 매도의 압력이 자연스레 사라져서다. 한때 '기..",
           "published": "2026-12-24T22:59:47Z",
           "published_kst": "2026-12-25 07:59",
-          "score": 12.5,
+          "score": 11.0,
           "sent": true
         },
         {
@@ -268,7 +268,7 @@
           "summary": "",
           "published": "2026-12-24T22:37:59Z",
           "published_kst": "2026-12-25 07:37",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -340,7 +340,7 @@
           "summary": "",
           "published": "2026-12-24T11:32:36Z",
           "published_kst": "2026-12-24 20:32",
-          "score": 5.0,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -424,18 +424,6 @@
       "count": 14,
       "items": [
         {
-          "id": "e821c2f104d2",
-          "cat": "us",
-          "title": "나스닥100 편입 후 급락 딛고 반등…앤트로픽의 질주 어디까지",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYnpRMzItR3FrUlRKMUdXVko0UGZURFRoXzZlRzNBdi1WdmdBN1RvXzBCTlZjeGNMNkQtLUdMSVhxdEp1RXVBU1hVYzRELVNPa2VEQTBCZENQUDN3N1B4Wk04d2cxNFVaWXA3RklGOFNaQkXSAXdBVV95cUxNOExuQzktOURabmxKS0UzTVhZSlh3X3paVlY2YjdfbF8wc1NjRlVzVmxuY3RpVW9FaHl3U3Y2N250UFhYc2pfa2FiekFHbWV5aFRzdWp3ejBCZzl3YVVzcEJXd2pfUGFqZG9SS1lqNGYxeE1tYlY2aw?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-24T22:11:11Z",
-          "published_kst": "2026-12-25 07:11",
-          "score": 9.0,
-          "sent": false
-        },
-        {
           "id": "993ef26ae33c",
           "cat": "us",
           "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
@@ -496,18 +484,6 @@
           "sent": false
         },
         {
-          "id": "82ba81bc084c",
-          "cat": "us",
-          "title": "뉴욕증시 일제 상승…다우 주가 5만 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zWHd5dUhXX1N0dGw3eWVRc2tZeEE5N1JTT3JxNWdEcUdUVGYxeUtYRFIxTWtSNU5VdG8zRlZYTDhkSXFWN2RhRHVMbw?oc=5",
-          "source": "재경일보",
-          "summary": "",
-          "published": "2026-12-24T19:10:00Z",
-          "published_kst": "2026-12-25 04:10",
-          "score": 6.0,
-          "sent": false
-        },
-        {
           "id": "1a6e68eed4a2",
           "cat": "us",
           "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -528,7 +504,7 @@
           "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
           "published": "2026-12-24T17:56:23Z",
           "published_kst": "2026-12-25 02:56",
-          "score": 8.0,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -540,7 +516,7 @@
           "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
           "published": "2026-12-24T17:46:45Z",
           "published_kst": "2026-12-25 02:46",
-          "score": 6.0,
+          "score": 5.0,
           "sent": true
         },
         {
@@ -552,19 +528,7 @@
           "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
           "published": "2026-12-24T17:34:08Z",
           "published_kst": "2026-12-25 02:34",
-          "score": 2.0,
-          "sent": false
-        },
-        {
-          "id": "bbcdc2e77812",
-          "cat": "us",
-          "title": "엔비디아, 규제 리스크에 목표가 하향에도 월가 최고 목표가 유지…'매수'-타이그리스",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVFPOWowYi1TVF95emdPbGZrNVNGa184REl0R0dKckljc083eWUtRGt4eHN5R3otekNhRzM2cHhVdDdJZU1xMmJUQXRVVXgwaVRCUU0wR01pZ1dkS2VSZUNWTDlRNmx2bGEtYkFFVmJGOVNaSnR6WEswR3AyUUpoNg?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-24T16:47:32Z",
-          "published_kst": "2026-12-25 01:47",
-          "score": 5.0,
+          "score": 1.0,
           "sent": false
         },
         {
@@ -590,11 +554,83 @@
           "published_kst": "2026-12-25 01:11",
           "score": 9.0,
           "sent": false
+        },
+        {
+          "id": "5a847daed332",
+          "cat": "us",
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "published": "2026-12-24T15:28:06Z",
+          "published_kst": "2026-12-25 00:28",
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "e6b1462a1d05",
+          "cat": "us",
+          "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+          "link": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+          "source": "CNBC Markets",
+          "summary": "Kelly Evans breaks down the long-term return story for Williams Sonoma. Investors tell her they are sticking with it despite a down year.",
+          "published": "2026-12-24T15:05:11Z",
+          "published_kst": "2026-12-25 00:05",
+          "score": 3.0,
+          "sent": false
+        },
+        {
+          "id": "308f7820c364",
+          "cat": "us",
+          "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
+          "link": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
+          "source": "CNBC Markets",
+          "summary": "Josh and Sean look at the technical set-up in Estee Lauder companies.",
+          "published": "2026-12-24T14:04:31Z",
+          "published_kst": "2026-12-24 23:04",
+          "score": 5.0,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "9269c8a292e1",
+      "cat": "coin",
+      "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
+      "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
+      "source": "CryptoSlate",
+      "summary": "A six-asset study found the same median rise in 12-hour volatility on Fridays with larger and smaller shares of gamma expiring. Read the full story on CryptoSlate Understand the c…",
+      "published": "2026-12-24T23:50:54Z",
+      "published_kst": "2026-12-25 08:50",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "d776a320ece6",
+      "cat": "coin",
+      "title": "크라켄 랩트비트코인(kBTC), 에이브 상장 관문 ‘타임락’…무제한 발행 권한·브리지 틈새 지적",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tOEtsV2VMS2pzcjAtMnhtQjdSYllxc21hb3pvMzNvSnA1ai1CR25CWmV6ZU02T3V2cFBrTk81NUxVNjhiU083Yy1US3VuZGZ5bTBxOVJyOWxHZVUtVWpVWDQzZEJtelk?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-24T23:24:43Z",
+      "published_kst": "2026-12-25 08:24",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "3e77163e8a81",
+      "cat": "coin",
+      "title": "[서학개미 생존공식] 비트코인 4만 9,000달러 반등…100억 달러 옵션 만기 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xeVpUcTZXSXh6VFRiWjZwdjBULVlONDVtWkJuLWlaeEZ1MWZEeXBXRGJNYnYzZVJOOEpqRTBleUVITDRsZDhKZVRn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-24T23:20:22Z",
+      "published_kst": "2026-12-25 08:20",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "96d918d4c290",
       "cat": "kr",
@@ -604,8 +640,20 @@
       "summary": "국민연금이 지난 5월 일시적으로 높였던 국내주식 보유 상한을 다시 낮춘다. 하반기 코스피가 급락하자 국내주식 비중이 줄어들었고, 대량 매도의 압력이 자연스레 사라져서다. 한때 '기..",
       "published": "2026-12-24T22:59:47Z",
       "published_kst": "2026-12-25 07:59",
-      "score": 12.5,
+      "score": 11.0,
       "sent": true
+    },
+    {
+      "id": "5abb725c678b",
+      "cat": "coin",
+      "title": "[비트코인·리플 시세] 성탄절 4%대 상승…극심한 공포 속 5만 달러 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzby02Y2VBYlo4VG93cl9pdXQzenMzLVZobnBuN2lqMmRmcV95eExRbkYxWkM2c1pnbGZudmFWb09TSC1wOGtjd3gyU25HeldPRGpuME5CbW9ONTNZal9jbFNRcmlaSUxsS1B4cXlPN1JoUQ?oc=5",
+      "source": "톱스타뉴스",
+      "summary": "",
+      "published": "2026-12-24T22:56:21Z",
+      "published_kst": "2026-12-25 07:56",
+      "score": 11.5,
+      "sent": false
     },
     {
       "id": "487dd27c9abf",
@@ -616,7 +664,7 @@
       "summary": "",
       "published": "2026-12-24T22:55:34Z",
       "published_kst": "2026-12-25 07:55",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,7 +676,7 @@
       "summary": "",
       "published": "2026-12-24T22:51:27Z",
       "published_kst": "2026-12-25 07:51",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -640,7 +688,7 @@
       "summary": "",
       "published": "2026-12-24T22:47:26Z",
       "published_kst": "2026-12-25 07:47",
-      "score": 15.0,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -652,7 +700,7 @@
       "summary": "",
       "published": "2026-12-24T22:45:00Z",
       "published_kst": "2026-12-25 07:45",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +712,7 @@
       "summary": "",
       "published": "2026-12-24T22:43:06Z",
       "published_kst": "2026-12-25 07:43",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -676,7 +724,7 @@
       "summary": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth after fees, versus 1.26% for Mini. Read the full story on Crypt…",
       "published": "2026-12-24T22:40:48Z",
       "published_kst": "2026-12-25 07:40",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,7 +736,7 @@
       "summary": "",
       "published": "2026-12-24T22:37:59Z",
       "published_kst": "2026-12-25 07:37",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -700,7 +748,7 @@
       "summary": "",
       "published": "2026-12-24T22:35:30Z",
       "published_kst": "2026-12-25 07:35",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -712,19 +760,7 @@
       "summary": "",
       "published": "2026-12-24T22:23:27Z",
       "published_kst": "2026-12-25 07:23",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "e821c2f104d2",
-      "cat": "us",
-      "title": "나스닥100 편입 후 급락 딛고 반등…앤트로픽의 질주 어디까지",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOYnpRMzItR3FrUlRKMUdXVko0UGZURFRoXzZlRzNBdi1WdmdBN1RvXzBCTlZjeGNMNkQtLUdMSVhxdEp1RXVBU1hVYzRELVNPa2VEQTBCZENQUDN3N1B4Wk04d2cxNFVaWXA3RklGOFNaQkXSAXdBVV95cUxNOExuQzktOURabmxKS0UzTVhZSlh3X3paVlY2YjdfbF8wc1NjRlVzVmxuY3RpVW9FaHl3U3Y2N250UFhYc2pfa2FiekFHbWV5aFRzdWp3ejBCZzl3YVVzcEJXd2pfUGFqZG9SS1lqNGYxeE1tYlY2aw?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-24T22:11:11Z",
-      "published_kst": "2026-12-25 07:11",
-      "score": 9.0,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -776,30 +812,6 @@
       "sent": false
     },
     {
-      "id": "d02e6ed58930",
-      "cat": "coin",
-      "title": "‘빅쇼트’ 마이클 버리, 영국 주택시장 회복에 베팅",
-      "link": "https://www.blockmedia.co.kr/archives/1183593?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 2008년 글로벌 금융위기 직전 미국 주택시장 붕괴에 베팅해 명성을 얻은 투자자 마이클 버리가 이번에는 영국 주택건설 경기 회복에 베팅했다. 고금리와 건설비 상승으로 영국 주택건설주에 대한 비관론이 확산하는 가운데 저평가된 건설기업의 주식을 매입했다. 24일(현지시각) 블룸버그에 따르면 버리는…",
-      "published": "2026-12-24T21:35:55Z",
-      "published_kst": "2026-12-25 06:35",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "7c06affffcdc",
-      "cat": "coin",
-      "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
-      "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-      "source": "CryptoSlate",
-      "summary": "US rules stripped a $284.3 million gain on convertible debt from Bitdeer’s 2025 earnings, while other adjustments softened the impact. Read the full story on CryptoSlate Understan…",
-      "published": "2026-12-24T21:30:14Z",
-      "published_kst": "2026-12-25 06:30",
-      "score": 7.5,
-      "sent": false
-    },
-    {
       "id": "a5d1a7fffbfe",
       "cat": "us",
       "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%",
@@ -812,18 +824,6 @@
       "sent": false
     },
     {
-      "id": "80371eb81046",
-      "cat": "coin",
-      "title": "[오전 브리핑] 비트코인 6,524만원…오닉스·버터네트워크 해킹 잇따라",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsYndKNXBqUEMyLVpEUlZNNktGMVVERDdHc0l5Rk1LMS1OWEYzX2lpNC1JLWJPSzk1cWM0QWNSSnNlZWNUdTF2bVFn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-24T21:25:15Z",
-      "published_kst": "2026-12-25 06:25",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "76d9d0c4b2d2",
       "cat": "us",
       "title": "Colombia stocks higher at close of trade; COLCAP up 1.02%",
@@ -833,18 +833,6 @@
       "published": "2026-12-24T21:25:06Z",
       "published_kst": "2026-12-25 06:25",
       "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "99ff174d03cf",
-      "cat": "coin",
-      "title": "러시아 다크웹, 국제 단속에도 비트코인 4억8000만달러 거래",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hZVFEZVd6Q2RhVDlVcmFUU1VfLWUweldTcWtlUnRReVNOUlprTkt6ZEtZSmVncVdKZEU5MkFUWDJuWUtJWlNZR0xvNFYzZWtIWkJiNGV2ZnA?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-24T21:21:26Z",
-      "published_kst": "2026-12-25 06:21",
-      "score": 11.0,
       "sent": false
     },
     {
@@ -884,18 +872,6 @@
       "sent": false
     },
     {
-      "id": "82ba81bc084c",
-      "cat": "us",
-      "title": "뉴욕증시 일제 상승…다우 주가 5만 돌파",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zWHd5dUhXX1N0dGw3eWVRc2tZeEE5N1JTT3JxNWdEcUdUVGYxeUtYRFIxTWtSNU5VdG8zRlZYTDhkSXFWN2RhRHVMbw?oc=5",
-      "source": "재경일보",
-      "summary": "",
-      "published": "2026-12-24T19:10:00Z",
-      "published_kst": "2026-12-25 04:10",
-      "score": 6.0,
-      "sent": false
-    },
-    {
       "id": "1a6e68eed4a2",
       "cat": "us",
       "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -916,7 +892,7 @@
       "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
       "published": "2026-12-24T17:56:23Z",
       "published_kst": "2026-12-25 02:56",
-      "score": 8.0,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -928,7 +904,7 @@
       "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
       "published": "2026-12-24T17:46:45Z",
       "published_kst": "2026-12-25 02:46",
-      "score": 6.0,
+      "score": 5.0,
       "sent": true
     },
     {
@@ -940,19 +916,7 @@
       "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
       "published": "2026-12-24T17:34:08Z",
       "published_kst": "2026-12-25 02:34",
-      "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "bbcdc2e77812",
-      "cat": "us",
-      "title": "엔비디아, 규제 리스크에 목표가 하향에도 월가 최고 목표가 유지…'매수'-타이그리스",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVFPOWowYi1TVF95emdPbGZrNVNGa184REl0R0dKckljc083eWUtRGt4eHN5R3otekNhRzM2cHhVdDdJZU1xMmJUQXRVVXgwaVRCUU0wR01pZ1dkS2VSZUNWTDlRNmx2bGEtYkFFVmJGOVNaSnR6WEswR3AyUUpoNg?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-24T16:47:32Z",
-      "published_kst": "2026-12-25 01:47",
-      "score": 5.0,
+      "score": 1.0,
       "sent": false
     },
     {
@@ -980,6 +944,18 @@
       "sent": false
     },
     {
+      "id": "5a847daed332",
+      "cat": "us",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "published": "2026-12-24T15:28:06Z",
+      "published_kst": "2026-12-25 00:28",
+      "score": 5.0,
+      "sent": false
+    },
+    {
       "id": "c53a7b92f493",
       "cat": "kr",
       "title": "[적중! 대박 예감] '노타, 현대차, LG전자' 내일장 예감 좋은 대박 종목?",
@@ -992,6 +968,18 @@
       "sent": true
     },
     {
+      "id": "e6b1462a1d05",
+      "cat": "us",
+      "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+      "link": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+      "source": "CNBC Markets",
+      "summary": "Kelly Evans breaks down the long-term return story for Williams Sonoma. Investors tell her they are sticking with it despite a down year.",
+      "published": "2026-12-24T15:05:11Z",
+      "published_kst": "2026-12-25 00:05",
+      "score": 3.0,
+      "sent": false
+    },
+    {
       "id": "061eec05855b",
       "cat": "kr",
       "title": "코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어",
@@ -1002,6 +990,18 @@
       "published_kst": "2026-12-24 23:09",
       "score": 11.0,
       "sent": true
+    },
+    {
+      "id": "308f7820c364",
+      "cat": "us",
+      "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
+      "link": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
+      "source": "CNBC Markets",
+      "summary": "Josh and Sean look at the technical set-up in Estee Lauder companies.",
+      "published": "2026-12-24T14:04:31Z",
+      "published_kst": "2026-12-24 23:04",
+      "score": 5.0,
+      "sent": false
     },
     {
       "id": "256b7b6c0a70",
@@ -1024,7 +1024,7 @@
       "summary": "",
       "published": "2026-12-24T11:32:36Z",
       "published_kst": "2026-12-24 20:32",
-      "score": 5.0,
+      "score": 4.0,
       "sent": false
     },
     {
