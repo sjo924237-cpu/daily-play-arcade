@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-25T11:34:00Z",
-  "generated_at_kst": "2026-12-25 20:34",
+  "generated_at": "2026-12-25T12:39:59Z",
+  "generated_at_kst": "2026-12-25 21:39",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 50211.0,
-        "krw": 66969048,
+        "usd": 50347.0,
+        "krw": 67150986,
         "change_24h": 4.01
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1604.41,
-        "krw": 2139899,
-        "change_24h": 2.68
+        "usd": 1609.39,
+        "krw": 2146536,
+        "change_24h": 2.82
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 62.26,
-        "krw": 83034,
-        "change_24h": 3.11
+        "usd": 62.34,
+        "krw": 83142,
+        "change_24h": 3.05
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.83,
-        "krw": 1101,
-        "change_24h": 4.81
+        "krw": 1109,
+        "change_24h": 5.71
       }
     ],
     "fx": {
-      "usd_krw": 1334.24,
-      "change_pct": 0.09
+      "usd_krw": 1342.13,
+      "change_pct": 0.69
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-25T11:34:28Z"
+    "updated_at": "2026-12-25T12:40:27Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "d4840487c40c",
+          "cat": "coin",
+          "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+          "link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+          "source": "CryptoSlate",
+          "summary": "The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other bu…",
+          "published": "2026-12-25T12:30:46Z",
+          "published_kst": "2026-12-25 21:30",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "fb3d2bd2634d",
+          "cat": "coin",
+          "title": "\"비트코인 주면 풀어줄게\"…국제 공조로 7년 만에 한국 끌려왔다",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0bVZBT3k0Vl8wbWdVSW1aQWlNSTZiMmNKSFNxUE53VVpqRXBPZWVhN0JGQVVST2NPU2dNTmdRZGVZVWFoQWRpZmdWazJqajVzd0tNZQ?oc=5",
+          "source": "JTBC",
+          "summary": "",
+          "published": "2026-12-25T11:51:03Z",
+          "published_kst": "2026-12-25 20:51",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "a2a814a205ec",
+          "cat": "coin",
+          "title": "[야간 브리핑] 옵션 만기 끝나자 비트코인 5만 달러 뚫었다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lalhaSjkwQi1qQ05mTUwySmpWaGdVQ2R2MTE0N2ZVczZUZzJxUnlQNGlmMi13SWRLRkRJR0RadkRWNWliNUYyN1Bn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-25T11:46:31Z",
+          "published_kst": "2026-12-25 20:46",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "ea313814c2ce",
+          "cat": "coin",
+          "title": "대학·기업 해킹해 비트코인 65개 갈취...랜섬웨어 조직원 송환",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CUEN4WTRjMzc3amxuc2t0bWYzbWVkay14aDRjRGZ6RTRWSHMxc2dlTV91aV96QmNZdGhFZ0JSX3pfMlQxZ1p5d1l3S0hWaUdtNHVvX3pEX2dsQm5fNFE?oc=5",
+          "source": "YTN",
+          "summary": "",
+          "published": "2026-12-25T11:16:00Z",
+          "published_kst": "2026-12-25 20:16",
+          "score": 9.5,
+          "sent": false
+        },
+        {
           "id": "87ca23fd8cb9",
           "cat": "coin",
           "title": "비트코인 양자 불안 꺾이며 4만 9,756달러 반등…ETF 유입은 1,980만 달러에 그쳐",
@@ -80,7 +128,7 @@
           "summary": "",
           "published": "2026-12-25T11:00:00Z",
           "published_kst": "2026-12-25 20:00",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +140,7 @@
           "summary": "",
           "published": "2026-12-25T10:46:43Z",
           "published_kst": "2026-12-25 19:46",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -190,54 +238,6 @@
           "published_kst": "2026-12-25 18:46",
           "score": 9.0,
           "sent": false
-        },
-        {
-          "id": "0922d118bd55",
-          "cat": "coin",
-          "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-          "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-          "published": "2026-12-25T09:42:25Z",
-          "published_kst": "2026-12-25 18:42",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "ddfe325e49c9",
-          "cat": "coin",
-          "title": "비트코인 세금 2029년으로 2년 유예 확정: 국회 통과 내용과 결손금 3년 이월공제 총정리",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96ODBHTEtxSjg2V1Q3TllGTkxkUFJzVEhVb2NENzhWQmVDWEtOUWJZcHd6TzE2N2NrZFpmVzRaUEVTT2d0X3RNNTlJVUZ4TXBPdVJ4MDNR?oc=5",
-          "source": "고향사랑기부제 위기브",
-          "summary": "",
-          "published": "2026-12-25T09:35:36Z",
-          "published_kst": "2026-12-25 18:35",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "a9389237257a",
-          "cat": "coin",
-          "title": "비트코인 5만달러 돌파…옵션만기 이후 매수세 유입(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSGg3NFlra0RET3BrdDI1X1U5aHdHS05aT3BuTFJDSDZJWkUyZ0NqMXlwQzhxV2ZEbkxPUTBnYlhfMGsyNUZvNEE2bmt3WVBtUW5ia1FLYlA?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-25T09:24:10Z",
-          "published_kst": "2026-12-25 18:24",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "64622024ebea",
-          "cat": "coin",
-          "title": "비트코인, 만기 직전 5만달러 돌파…데리빗 정산가는 49,697달러",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4QXh6eDlEcy16MGFSdW1zak02T2YtbGduemVSdGdiRWV0d29lNi1Za08tZk12M2VzaW8yWkZrV1dWeWZQTlFHekZVcG5rY3RyTVZuN3hxMEstY1FVMkZHZ2VUNzJSeDQ?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-25T09:17:40Z",
-          "published_kst": "2026-12-25 18:17",
-          "score": 9.5,
-          "sent": false
         }
       ]
     },
@@ -247,6 +247,18 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "357b31a24fd4",
+          "cat": "kr",
+          "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
+          "link": "https://www.mk.co.kr/news/stock/12243051",
+          "source": "매일경제",
+          "summary": "올해 한국주식시장은 개인투자자들의 대규모 시장 참여에도 불구하고 차익실현에 나선 외국인(약 260조원) 순매도로 큰 폭의 하락을 보였다. 이중 삼성전자와 SK하이닉스의 매도 금액 ..",
+          "published": "2026-12-25T17:46:10Z",
+          "published_kst": "2026-12-26 02:46",
+          "score": 16.5,
+          "sent": false
+        },
         {
           "id": "1362b65da661",
           "cat": "kr",
@@ -401,18 +413,6 @@
           "published": "2026-12-24T07:45:43Z",
           "published_kst": "2026-12-24 16:45",
           "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "1f469054bb51",
-          "cat": "kr",
-          "title": "국고채 금리 대체로 하락…3년물 연 3.456%",
-          "link": "https://www.yna.co.kr/view/AKR20261224142400008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 24일 국고채 금리가 대체로 하락했다.",
-          "published": "2026-12-24T07:40:31Z",
-          "published_kst": "2026-12-24 16:40",
-          "score": 4.0,
           "sent": false
         }
       ]
@@ -596,6 +596,18 @@
   },
   "items": [
     {
+      "id": "357b31a24fd4",
+      "cat": "kr",
+      "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
+      "link": "https://www.mk.co.kr/news/stock/12243051",
+      "source": "매일경제",
+      "summary": "올해 한국주식시장은 개인투자자들의 대규모 시장 참여에도 불구하고 차익실현에 나선 외국인(약 260조원) 순매도로 큰 폭의 하락을 보였다. 이중 삼성전자와 SK하이닉스의 매도 금액 ..",
+      "published": "2026-12-25T17:46:10Z",
+      "published_kst": "2026-12-26 02:46",
+      "score": 16.5,
+      "sent": false
+    },
+    {
       "id": "1362b65da661",
       "cat": "kr",
       "title": "[표] 외국환율고시표",
@@ -608,6 +620,54 @@
       "sent": false
     },
     {
+      "id": "d4840487c40c",
+      "cat": "coin",
+      "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+      "link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+      "source": "CryptoSlate",
+      "summary": "The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other bu…",
+      "published": "2026-12-25T12:30:46Z",
+      "published_kst": "2026-12-25 21:30",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "fb3d2bd2634d",
+      "cat": "coin",
+      "title": "\"비트코인 주면 풀어줄게\"…국제 공조로 7년 만에 한국 끌려왔다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0bVZBT3k0Vl8wbWdVSW1aQWlNSTZiMmNKSFNxUE53VVpqRXBPZWVhN0JGQVVST2NPU2dNTmdRZGVZVWFoQWRpZmdWazJqajVzd0tNZQ?oc=5",
+      "source": "JTBC",
+      "summary": "",
+      "published": "2026-12-25T11:51:03Z",
+      "published_kst": "2026-12-25 20:51",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "a2a814a205ec",
+      "cat": "coin",
+      "title": "[야간 브리핑] 옵션 만기 끝나자 비트코인 5만 달러 뚫었다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lalhaSjkwQi1qQ05mTUwySmpWaGdVQ2R2MTE0N2ZVczZUZzJxUnlQNGlmMi13SWRLRkRJR0RadkRWNWliNUYyN1Bn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-25T11:46:31Z",
+      "published_kst": "2026-12-25 20:46",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "ea313814c2ce",
+      "cat": "coin",
+      "title": "대학·기업 해킹해 비트코인 65개 갈취...랜섬웨어 조직원 송환",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CUEN4WTRjMzc3amxuc2t0bWYzbWVkay14aDRjRGZ6RTRWSHMxc2dlTV91aV96QmNZdGhFZ0JSX3pfMlQxZ1p5d1l3S0hWaUdtNHVvX3pEX2dsQm5fNFE?oc=5",
+      "source": "YTN",
+      "summary": "",
+      "published": "2026-12-25T11:16:00Z",
+      "published_kst": "2026-12-25 20:16",
+      "score": 9.5,
+      "sent": false
+    },
+    {
       "id": "87ca23fd8cb9",
       "cat": "coin",
       "title": "비트코인 양자 불안 꺾이며 4만 9,756달러 반등…ETF 유입은 1,980만 달러에 그쳐",
@@ -616,7 +676,7 @@
       "summary": "",
       "published": "2026-12-25T11:00:00Z",
       "published_kst": "2026-12-25 20:00",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,7 +688,7 @@
       "summary": "",
       "published": "2026-12-25T10:46:43Z",
       "published_kst": "2026-12-25 19:46",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -725,54 +785,6 @@
       "published": "2026-12-25T09:46:33Z",
       "published_kst": "2026-12-25 18:46",
       "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "0922d118bd55",
-      "cat": "coin",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "published": "2026-12-25T09:42:25Z",
-      "published_kst": "2026-12-25 18:42",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "ddfe325e49c9",
-      "cat": "coin",
-      "title": "비트코인 세금 2029년으로 2년 유예 확정: 국회 통과 내용과 결손금 3년 이월공제 총정리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96ODBHTEtxSjg2V1Q3TllGTkxkUFJzVEhVb2NENzhWQmVDWEtOUWJZcHd6TzE2N2NrZFpmVzRaUEVTT2d0X3RNNTlJVUZ4TXBPdVJ4MDNR?oc=5",
-      "source": "고향사랑기부제 위기브",
-      "summary": "",
-      "published": "2026-12-25T09:35:36Z",
-      "published_kst": "2026-12-25 18:35",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "a9389237257a",
-      "cat": "coin",
-      "title": "비트코인 5만달러 돌파…옵션만기 이후 매수세 유입(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSGg3NFlra0RET3BrdDI1X1U5aHdHS05aT3BuTFJDSDZJWkUyZ0NqMXlwQzhxV2ZEbkxPUTBnYlhfMGsyNUZvNEE2bmt3WVBtUW5ia1FLYlA?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-25T09:24:10Z",
-      "published_kst": "2026-12-25 18:24",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "64622024ebea",
-      "cat": "coin",
-      "title": "비트코인, 만기 직전 5만달러 돌파…데리빗 정산가는 49,697달러",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4QXh6eDlEcy16MGFSdW1zak02T2YtbGduemVSdGdiRWV0d29lNi1Za08tZk12M2VzaW8yWkZrV1dWeWZQTlFHekZVcG5rY3RyTVZuN3hxMEstY1FVMkZHZ2VUNzJSeDQ?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-25T09:17:40Z",
-      "published_kst": "2026-12-25 18:17",
-      "score": 9.5,
       "sent": false
     },
     {
@@ -1085,18 +1097,6 @@
       "published": "2026-12-24T07:45:43Z",
       "published_kst": "2026-12-24 16:45",
       "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "1f469054bb51",
-      "cat": "kr",
-      "title": "국고채 금리 대체로 하락…3년물 연 3.456%",
-      "link": "https://www.yna.co.kr/view/AKR20261224142400008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 24일 국고채 금리가 대체로 하락했다.",
-      "published": "2026-12-24T07:40:31Z",
-      "published_kst": "2026-12-24 16:40",
-      "score": 4.0,
       "sent": false
     }
   ],
