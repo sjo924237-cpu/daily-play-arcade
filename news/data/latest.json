@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T03:37:24Z",
-  "generated_at_kst": "2026-12-26 12:37",
+  "generated_at": "2026-12-26T04:38:58Z",
+  "generated_at_kst": "2026-12-26 13:38",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49455.0,
-        "krw": 65931935,
-        "change_24h": 0.4
+        "usd": 48949.0,
+        "krw": 65256862,
+        "change_24h": -0.7
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1571.7,
-        "krw": 2095345,
-        "change_24h": 0.63
+        "usd": 1557.77,
+        "krw": 2076774,
+        "change_24h": -0.41
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.5,
-        "krw": 80663,
-        "change_24h": -1.2
+        "usd": 59.78,
+        "krw": 79696,
+        "change_24h": -2.73
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.81,
-        "krw": 1079,
-        "change_24h": 0.03
+        "usd": 0.8,
+        "krw": 1070,
+        "change_24h": -1.06
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-26T03:37:52Z"
+    "updated_at": "2026-12-26T04:39:24Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "a1a09a47c96d",
+          "cat": "coin",
+          "title": "이더리움 현물 ETF, 올해 운용자산 58% 급감",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmcHVydzR1YS1kUW9QQnlWenJrM1QtTGpvYmhYeGFUZVZLd1FHeTFBSVVldlF0Q0NCZWFmam14RUJZTjVrNF8xOFkyVnRyVzMz?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-26T04:26:55Z",
+          "published_kst": "2026-12-26 13:26",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "a3892c4ab61e",
+          "cat": "coin",
+          "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
+          "link": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "북한 해커들이 지난 10월 바이낸스에서 60억달러를 탈취하기 이전부터 바이낸스 임직원들의 컴퓨터에 침투했던 것으로 드러났다. 북한 해커들은 구글 제미나이와 오픈AI 챗GPT 등 미국의 인공지능(AI) 서비스를 범죄에 광범위하게 활용했다. 25일(현지시각) 월스트리트저널(WSJ)은 북한 해킹 조직의 서버 데이터를 입수해…",
+          "published": "2026-12-26T04:19:26Z",
+          "published_kst": "2026-12-26 13:19",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "df4916848570",
+          "cat": "coin",
+          "title": "[코인 예측] 비트코인(BTC) 5만 달러 넘고도 5만 2,500달러 도달 확률 35%…4%p↓",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qZjFWNTJYYTl6QnBnQ3VyOGk4ejNHdHZ3OTNoUG1qdDR3SjZzNWhMMV96aWlGTE03RTlWZ1V1MTdfTUQxZjZ0NlhB?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-26T04:02:17Z",
+          "published_kst": "2026-12-26 13:02",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "2336ee4f870a",
+          "cat": "coin",
+          "title": "아하토큰(AHT) 거래대금 446억원 몰려…업비트 75% 종목 하락",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sYTR1V0NKem1BQ1ZORGxMMzEwT1FtYkJlUmJ6djdmRjZXcjNTTFhWbUJjWmI1UUxJM2V3V0tWeGVQUFl0NU8xcUhn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-26T04:01:14Z",
+          "published_kst": "2026-12-26 13:01",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "086f08b29322",
           "cat": "coin",
           "title": "日 도쿄전력, 비트코인(BTC) 채굴 자회사 매각…온천 가스로 재도전",
@@ -80,7 +128,19 @@
           "summary": "",
           "published": "2026-12-26T03:12:48Z",
           "published_kst": "2026-12-26 12:12",
-          "score": 13.0,
+          "score": 11.5,
+          "sent": false
+        },
+        {
+          "id": "662807ccc8ad",
+          "cat": "coin",
+          "title": "[오후 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,522달러, 이더리움 1,571달러",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Hel9ZYWRfQnJKeEVHN3VsVHZ0STBaMGRSYnZOTW5jZnJtOVV2eUZ5NFVBLVBDazV1TzlHWW1HaXRkbm1sM0ZpZmg2YkJDYzJMdXZoUC1KUTLSAV5BVV95cUxNamU5ak11TzU2TGxSOXBILV9xYW8ydTd4XzM0VjBJYkJMeWxrUFZzSU41SGp0UGZ5Wmx5QTBkeFdPdzlCZFZzNmdXcEtPY3lLcjBfWnR5eDRvMmIxSy1n?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-26T03:02:10Z",
+          "published_kst": "2026-12-26 12:02",
+          "score": 13.5,
           "sent": false
         },
         {
@@ -92,7 +152,7 @@
           "summary": "",
           "published": "2026-12-26T03:00:55Z",
           "published_kst": "2026-12-26 12:00",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -178,66 +238,6 @@
           "published_kst": "2026-12-26 10:55",
           "score": 13.0,
           "sent": false
-        },
-        {
-          "id": "cd913bb12034",
-          "cat": "coin",
-          "title": "비트맥스, 비트코인 전량 매각에 주가 급등…DAT 사업 모델 한계 부각",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtakNmNWgzOGxWRXZETUE2UW04YWstX3M1OTNDODktRHZVTGl0eEZBX3BUNnc0T1VXanVYMmpQZVB0cUhtY2t3NkI2STAwZ3dTanJYeFZ6U3UzSF9XczhxQmhlTG5UOFl0VDlZR2tWRXnSAXRBVV95cUxPWDBXYVFqODJaQTNibmQ2Z0NiR19SeERqX3pLN0VKRERoUHVFWDJpTjRiUDhwSkRiYVNBUzVwbXZDaE40R0FrUVB6N2hDeWkzUWotM0pUR25oaEU5VU5LWk53d0ViTHFnYndLbXFaOGJBUzNyOQ?oc=5",
-          "source": "산경투데이",
-          "summary": "",
-          "published": "2026-12-26T01:53:24Z",
-          "published_kst": "2026-12-26 10:53",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "1e29638d1795",
-          "cat": "coin",
-          "title": "[속보] 비트코인 5만 달러 돌파…장중 5만651달러 찍고 5만 달러선 등락, 이더리움 1.7%↑",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USVRmNndkUGdDOS1JM2ZDREoxN3V2ZXlMS3lxSzFHbmFBM3FqeFE1TEEtd0pZVVVqYU9UdjloX2k2U3E3YjNNNmY0LWZtZ3ZUeUh1UGhjNlV4NGxCZ2V5UzViTExCWVky?oc=5",
-          "source": "CBC뉴스",
-          "summary": "",
-          "published": "2026-12-26T01:52:03Z",
-          "published_kst": "2026-12-26 10:52",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "94e8c1c7e61d",
-          "cat": "coin",
-          "title": "北 해킹 59만 달러, 러 ‘A7’ 결제망 세탁…가상화폐 제재 70%↑",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZWlPS3czNDNTU3lSTGNuemxTRWZfY1hqREhORHpZZ1JiR3hxUml3ZXBRZ25VOUlJeTFBZ0l4aFVlbzJBMGt5SWZrTG14blNBVHNSb3pLcXZsdjdrVmJxODVIcElWZnJrMVE?oc=5",
-          "source": "https://www.sisaworld.kr/",
-          "summary": "",
-          "published": "2026-12-26T01:24:56Z",
-          "published_kst": "2026-12-26 10:24",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "52b91ee3fc1e",
-          "cat": "coin",
-          "title": "비트코인 전량 팔겠다는 비트맥스, 이틀 연속 상한가…무슨 일이?",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzN3gxNVlZV090WVFNUGJ5VW5vTE0yT05DTDh1MVk5MDVDRVNadFBvN01sZjNBaTBiNG55cDBXN0czOWpNeU9kUW1sOWVXVFJLNnFmR2s2eWVXdGhfbzZhUDNuc25qRnhOc0RZa0t2amJhRk3SAXdBVV95cUxPb19wVHdMOUpBR3NwVllMekk3bjJpWVRkbms4SENHYzhRcmJRc2xxUFhsQ3hXeEZ6RzBENUlPb1FHMEhPUFdlR0VEMld0N3E2VENpeWE3WDdOdFlsbnpyc25UQVNLcTJkXzVfcmxrMUpZSTVnM1VZUQ?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-26T01:20:53Z",
-          "published_kst": "2026-12-26 10:20",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "aee3f2f8feda",
-          "cat": "coin",
-          "title": "비트코인(BTC) 5만달러 탈환 뒤 등락…'1만달러' 경고와 회복 신호 엇갈려",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLMmktMUtDaW01VXpXS1JoejgyZGVTVlRTdF9yeXFkVzFuS1VmZlVzMFJ5VkdpWWRkVnQ4S3B4ZFkxTWVtQnF3dWhxVWlwdjR2emdhX1ZTOFp0WHZQNVBOWnBuWEtxelk?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-26T01:19:55Z",
-          "published_kst": "2026-12-26 10:19",
-          "score": 11.5,
-          "sent": false
         }
       ]
     },
@@ -247,6 +247,18 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "6623b6a60c92",
+          "cat": "kr",
+          "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
+          "link": "https://www.mk.co.kr/news/stock/12243136",
+          "source": "매일경제",
+          "summary": "이달 들어 외국인이 국내 주식을 연일 순매도하면서 코스피 시장의 외국인 보유 비중이 8개월 만에 최저 수준으로 떨어졌다. 외국인 매도세는 삼성전자와 SK하이닉스 등 반도체 종목이 ..",
+          "published": "2026-12-26T10:27:08Z",
+          "published_kst": "2026-12-26 19:27",
+          "score": 16.5,
+          "sent": false
+        },
         {
           "id": "92ba3d29629a",
           "cat": "kr",
@@ -268,7 +280,7 @@
           "summary": "",
           "published": "2026-12-26T00:55:00Z",
           "published_kst": "2026-12-26 09:55",
-          "score": 11.5,
+          "score": 10.0,
           "sent": false
         },
         {
@@ -368,6 +380,18 @@
           "sent": false
         },
         {
+          "id": "3009610789fb",
+          "cat": "kr",
+          "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBneTRzeWtDZTEyT2NHLXlyckxXdHhCTkF3bXpCRk5FYzFJWkhZTEdYbV8zbVc5cFoxdlB4MHNJekVoNHVhQTdQMGFUTjFpMkJL?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-24T11:32:36Z",
+          "published_kst": "2026-12-24 20:32",
+          "score": 4.0,
+          "sent": false
+        },
+        {
           "id": "51950ffa562a",
           "cat": "kr",
           "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
@@ -390,30 +414,6 @@
           "published_kst": "2026-12-24 17:30",
           "score": 4.0,
           "sent": false
-        },
-        {
-          "id": "159fb666a387",
-          "cat": "kr",
-          "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
-          "link": "https://www.yna.co.kr/view/AKR20261224153100002",
-          "source": "연합뉴스 경제",
-          "summary": "(세종=연합뉴스) 안채원 기자 = 재정경제부는 내년 1월 15조5천억원 규모 국고채를 전문딜러(PD)가 참여하는 경쟁입찰 방식으로 발행한다고 2...",
-          "published": "2026-12-24T08:29:28Z",
-          "published_kst": "2026-12-24 17:29",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "ce2c3c9e7edf",
-          "cat": "kr",
-          "title": "육일씨엔에쓰 \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
-          "link": "https://www.yna.co.kr/view/AKR20261224148900008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스닥 상장사 육일씨엔에쓰[191410]는 에듀테크 사업 주요 종속회사 컴버스테크의 주식 27만8천776주를 약 28억원에 추...",
-          "published": "2026-12-24T08:05:30Z",
-          "published_kst": "2026-12-24 17:05",
-          "score": 6.0,
-          "sent": false
         }
       ]
     },
@@ -423,6 +423,18 @@
       "emoji": "🇺🇸",
       "count": 14,
       "items": [
+        {
+          "id": "260e768c38d4",
+          "cat": "us",
+          "title": "엔비디아 주식 매각 후 마이클 배리, 브로드컴 매수",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQRFg5c1hGVnFsV3VtSGhuUXlBRjZMXzcwVWNOU2NMampJeWRGdzJqRTZGQjIwS2V5M3hNak5XSDZBWHZIYWpxeVlmVHJxV1B5bFRSb3M5RFV3clZlV3MwQVFfNVRKSlpsT1VUOXZLM2d6VDI3WFl3bVZVQ0JhMmVSQ1l5RWRJd2NvSGl5MDRjMXJIaXhfZUZPbnlfSEhsOVdmcm1CZWdCUmQtaElrZ0gxcXIwX2ZUWHlpRWFXV1JxVG9VS1FLLWVUTjJTaW40WGR1N0k2M0w3aGdtUWFySHlKVHRWMWxubGdpNDRkUkRYUE5jUlNjb3JBOGxKdWVtaXlZUlJOYnBGOVhWd0tSeUh5aGRXVXh2SXhMYl9JUjBVSmctZ0ZJX3hjNm83bWdCWEpIZFVuamY3UXEyTnJ1eDY5X2FfREtNemlPQjNPY0s4bkI?oc=5",
+          "source": "IDNFinancials",
+          "summary": "",
+          "published": "2026-12-26T04:00:00Z",
+          "published_kst": "2026-12-26 13:00",
+          "score": 9.0,
+          "sent": false
+        },
         {
           "id": "8a52936af571",
           "cat": "us",
@@ -468,7 +480,7 @@
           "summary": "",
           "published": "2026-12-25T15:55:04Z",
           "published_kst": "2026-12-26 00:55",
-          "score": 6.5,
+          "score": 5.5,
           "sent": true
         },
         {
@@ -517,18 +529,6 @@
           "published": "2026-12-25T13:17:38Z",
           "published_kst": "2026-12-25 22:17",
           "score": 3.5,
-          "sent": false
-        },
-        {
-          "id": "fce56ef577fa",
-          "cat": "us",
-          "title": "[서학개미 레이더] 브로드컴 주가, 버리가 담았지만 EPS 40달러 ‘벽’",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50c096MVhMSHZ6N2VfYnF2bk9CZU1TdVdOaEdHY2hVbTZCdGRleEFlSkxGc0Y4c2RrZzVLMm1ETEhDVnRFVXJiUC1R?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-25T08:02:47Z",
-          "published_kst": "2026-12-25 17:02",
-          "score": 4.0,
           "sent": false
         },
         {
@@ -596,6 +596,18 @@
   },
   "items": [
     {
+      "id": "6623b6a60c92",
+      "cat": "kr",
+      "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
+      "link": "https://www.mk.co.kr/news/stock/12243136",
+      "source": "매일경제",
+      "summary": "이달 들어 외국인이 국내 주식을 연일 순매도하면서 코스피 시장의 외국인 보유 비중이 8개월 만에 최저 수준으로 떨어졌다. 외국인 매도세는 삼성전자와 SK하이닉스 등 반도체 종목이 ..",
+      "published": "2026-12-26T10:27:08Z",
+      "published_kst": "2026-12-26 19:27",
+      "score": 16.5,
+      "sent": false
+    },
+    {
       "id": "92ba3d29629a",
       "cat": "kr",
       "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
@@ -608,6 +620,66 @@
       "sent": false
     },
     {
+      "id": "a1a09a47c96d",
+      "cat": "coin",
+      "title": "이더리움 현물 ETF, 올해 운용자산 58% 급감",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmcHVydzR1YS1kUW9QQnlWenJrM1QtTGpvYmhYeGFUZVZLd1FHeTFBSVVldlF0Q0NCZWFmam14RUJZTjVrNF8xOFkyVnRyVzMz?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-26T04:26:55Z",
+      "published_kst": "2026-12-26 13:26",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "a3892c4ab61e",
+      "cat": "coin",
+      "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
+      "link": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "북한 해커들이 지난 10월 바이낸스에서 60억달러를 탈취하기 이전부터 바이낸스 임직원들의 컴퓨터에 침투했던 것으로 드러났다. 북한 해커들은 구글 제미나이와 오픈AI 챗GPT 등 미국의 인공지능(AI) 서비스를 범죄에 광범위하게 활용했다. 25일(현지시각) 월스트리트저널(WSJ)은 북한 해킹 조직의 서버 데이터를 입수해…",
+      "published": "2026-12-26T04:19:26Z",
+      "published_kst": "2026-12-26 13:19",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "df4916848570",
+      "cat": "coin",
+      "title": "[코인 예측] 비트코인(BTC) 5만 달러 넘고도 5만 2,500달러 도달 확률 35%…4%p↓",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qZjFWNTJYYTl6QnBnQ3VyOGk4ejNHdHZ3OTNoUG1qdDR3SjZzNWhMMV96aWlGTE03RTlWZ1V1MTdfTUQxZjZ0NlhB?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-26T04:02:17Z",
+      "published_kst": "2026-12-26 13:02",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "2336ee4f870a",
+      "cat": "coin",
+      "title": "아하토큰(AHT) 거래대금 446억원 몰려…업비트 75% 종목 하락",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sYTR1V0NKem1BQ1ZORGxMMzEwT1FtYkJlUmJ6djdmRjZXcjNTTFhWbUJjWmI1UUxJM2V3V0tWeGVQUFl0NU8xcUhn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-26T04:01:14Z",
+      "published_kst": "2026-12-26 13:01",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "260e768c38d4",
+      "cat": "us",
+      "title": "엔비디아 주식 매각 후 마이클 배리, 브로드컴 매수",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQRFg5c1hGVnFsV3VtSGhuUXlBRjZMXzcwVWNOU2NMampJeWRGdzJqRTZGQjIwS2V5M3hNak5XSDZBWHZIYWpxeVlmVHJxV1B5bFRSb3M5RFV3clZlV3MwQVFfNVRKSlpsT1VUOXZLM2d6VDI3WFl3bVZVQ0JhMmVSQ1l5RWRJd2NvSGl5MDRjMXJIaXhfZUZPbnlfSEhsOVdmcm1CZWdCUmQtaElrZ0gxcXIwX2ZUWHlpRWFXV1JxVG9VS1FLLWVUTjJTaW40WGR1N0k2M0w3aGdtUWFySHlKVHRWMWxubGdpNDRkUkRYUE5jUlNjb3JBOGxKdWVtaXlZUlJOYnBGOVhWd0tSeUh5aGRXVXh2SXhMYl9JUjBVSmctZ0ZJX3hjNm83bWdCWEpIZFVuamY3UXEyTnJ1eDY5X2FfREtNemlPQjNPY0s4bkI?oc=5",
+      "source": "IDNFinancials",
+      "summary": "",
+      "published": "2026-12-26T04:00:00Z",
+      "published_kst": "2026-12-26 13:00",
+      "score": 9.0,
+      "sent": false
+    },
+    {
       "id": "086f08b29322",
       "cat": "coin",
       "title": "日 도쿄전력, 비트코인(BTC) 채굴 자회사 매각…온천 가스로 재도전",
@@ -616,7 +688,19 @@
       "summary": "",
       "published": "2026-12-26T03:12:48Z",
       "published_kst": "2026-12-26 12:12",
-      "score": 13.0,
+      "score": 11.5,
+      "sent": false
+    },
+    {
+      "id": "662807ccc8ad",
+      "cat": "coin",
+      "title": "[오후 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,522달러, 이더리움 1,571달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Hel9ZYWRfQnJKeEVHN3VsVHZ0STBaMGRSYnZOTW5jZnJtOVV2eUZ5NFVBLVBDazV1TzlHWW1HaXRkbm1sM0ZpZmg2YkJDYzJMdXZoUC1KUTLSAV5BVV95cUxNamU5ak11TzU2TGxSOXBILV9xYW8ydTd4XzM0VjBJYkJMeWxrUFZzSU41SGp0UGZ5Wmx5QTBkeFdPdzlCZFZzNmdXcEtPY3lLcjBfWnR5eDRvMmIxSy1n?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-26T03:02:10Z",
+      "published_kst": "2026-12-26 12:02",
+      "score": 13.5,
       "sent": false
     },
     {
@@ -628,7 +712,7 @@
       "summary": "",
       "published": "2026-12-26T03:00:55Z",
       "published_kst": "2026-12-26 12:00",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -716,66 +800,6 @@
       "sent": false
     },
     {
-      "id": "cd913bb12034",
-      "cat": "coin",
-      "title": "비트맥스, 비트코인 전량 매각에 주가 급등…DAT 사업 모델 한계 부각",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtakNmNWgzOGxWRXZETUE2UW04YWstX3M1OTNDODktRHZVTGl0eEZBX3BUNnc0T1VXanVYMmpQZVB0cUhtY2t3NkI2STAwZ3dTanJYeFZ6U3UzSF9XczhxQmhlTG5UOFl0VDlZR2tWRXnSAXRBVV95cUxPWDBXYVFqODJaQTNibmQ2Z0NiR19SeERqX3pLN0VKRERoUHVFWDJpTjRiUDhwSkRiYVNBUzVwbXZDaE40R0FrUVB6N2hDeWkzUWotM0pUR25oaEU5VU5LWk53d0ViTHFnYndLbXFaOGJBUzNyOQ?oc=5",
-      "source": "산경투데이",
-      "summary": "",
-      "published": "2026-12-26T01:53:24Z",
-      "published_kst": "2026-12-26 10:53",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "1e29638d1795",
-      "cat": "coin",
-      "title": "[속보] 비트코인 5만 달러 돌파…장중 5만651달러 찍고 5만 달러선 등락, 이더리움 1.7%↑",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USVRmNndkUGdDOS1JM2ZDREoxN3V2ZXlMS3lxSzFHbmFBM3FqeFE1TEEtd0pZVVVqYU9UdjloX2k2U3E3YjNNNmY0LWZtZ3ZUeUh1UGhjNlV4NGxCZ2V5UzViTExCWVky?oc=5",
-      "source": "CBC뉴스",
-      "summary": "",
-      "published": "2026-12-26T01:52:03Z",
-      "published_kst": "2026-12-26 10:52",
-      "score": 13.5,
-      "sent": false
-    },
-    {
-      "id": "94e8c1c7e61d",
-      "cat": "coin",
-      "title": "北 해킹 59만 달러, 러 ‘A7’ 결제망 세탁…가상화폐 제재 70%↑",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZWlPS3czNDNTU3lSTGNuemxTRWZfY1hqREhORHpZZ1JiR3hxUml3ZXBRZ25VOUlJeTFBZ0l4aFVlbzJBMGt5SWZrTG14blNBVHNSb3pLcXZsdjdrVmJxODVIcElWZnJrMVE?oc=5",
-      "source": "https://www.sisaworld.kr/",
-      "summary": "",
-      "published": "2026-12-26T01:24:56Z",
-      "published_kst": "2026-12-26 10:24",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "52b91ee3fc1e",
-      "cat": "coin",
-      "title": "비트코인 전량 팔겠다는 비트맥스, 이틀 연속 상한가…무슨 일이?",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzN3gxNVlZV090WVFNUGJ5VW5vTE0yT05DTDh1MVk5MDVDRVNadFBvN01sZjNBaTBiNG55cDBXN0czOWpNeU9kUW1sOWVXVFJLNnFmR2s2eWVXdGhfbzZhUDNuc25qRnhOc0RZa0t2amJhRk3SAXdBVV95cUxPb19wVHdMOUpBR3NwVllMekk3bjJpWVRkbms4SENHYzhRcmJRc2xxUFhsQ3hXeEZ6RzBENUlPb1FHMEhPUFdlR0VEMld0N3E2VENpeWE3WDdOdFlsbnpyc25UQVNLcTJkXzVfcmxrMUpZSTVnM1VZUQ?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-26T01:20:53Z",
-      "published_kst": "2026-12-26 10:20",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "aee3f2f8feda",
-      "cat": "coin",
-      "title": "비트코인(BTC) 5만달러 탈환 뒤 등락…'1만달러' 경고와 회복 신호 엇갈려",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLMmktMUtDaW01VXpXS1JoejgyZGVTVlRTdF9yeXFkVzFuS1VmZlVzMFJ5VkdpWWRkVnQ4S3B4ZFkxTWVtQnF3dWhxVWlwdjR2emdhX1ZTOFp0WHZQNVBOWnBuWEtxelk?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-26T01:19:55Z",
-      "published_kst": "2026-12-26 10:19",
-      "score": 11.5,
-      "sent": false
-    },
-    {
       "id": "693a89a5863b",
       "cat": "kr",
       "title": "코스피 고점 후 매수 위축된 개인, ETF 시장선 ‘S&P500’ 최다 순매수",
@@ -784,7 +808,7 @@
       "summary": "",
       "published": "2026-12-26T00:55:00Z",
       "published_kst": "2026-12-26 09:55",
-      "score": 11.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -880,7 +904,7 @@
       "summary": "",
       "published": "2026-12-25T15:55:04Z",
       "published_kst": "2026-12-26 00:55",
-      "score": 6.5,
+      "score": 5.5,
       "sent": true
     },
     {
@@ -929,18 +953,6 @@
       "published": "2026-12-25T13:17:38Z",
       "published_kst": "2026-12-25 22:17",
       "score": 3.5,
-      "sent": false
-    },
-    {
-      "id": "fce56ef577fa",
-      "cat": "us",
-      "title": "[서학개미 레이더] 브로드컴 주가, 버리가 담았지만 EPS 40달러 ‘벽’",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50c096MVhMSHZ6N2VfYnF2bk9CZU1TdVdOaEdHY2hVbTZCdGRleEFlSkxGc0Y4c2RrZzVLMm1ETEhDVnRFVXJiUC1R?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-25T08:02:47Z",
-      "published_kst": "2026-12-25 17:02",
-      "score": 4.0,
       "sent": false
     },
     {
@@ -1052,6 +1064,18 @@
       "sent": true
     },
     {
+      "id": "3009610789fb",
+      "cat": "kr",
+      "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBneTRzeWtDZTEyT2NHLXlyckxXdHhCTkF3bXpCRk5FYzFJWkhZTEdYbV8zbVc5cFoxdlB4MHNJekVoNHVhQTdQMGFUTjFpMkJL?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-24T11:32:36Z",
+      "published_kst": "2026-12-24 20:32",
+      "score": 4.0,
+      "sent": false
+    },
+    {
       "id": "51950ffa562a",
       "cat": "kr",
       "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
@@ -1073,30 +1097,6 @@
       "published": "2026-12-24T08:30:00Z",
       "published_kst": "2026-12-24 17:30",
       "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "159fb666a387",
-      "cat": "kr",
-      "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
-      "link": "https://www.yna.co.kr/view/AKR20261224153100002",
-      "source": "연합뉴스 경제",
-      "summary": "(세종=연합뉴스) 안채원 기자 = 재정경제부는 내년 1월 15조5천억원 규모 국고채를 전문딜러(PD)가 참여하는 경쟁입찰 방식으로 발행한다고 2...",
-      "published": "2026-12-24T08:29:28Z",
-      "published_kst": "2026-12-24 17:29",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "ce2c3c9e7edf",
-      "cat": "kr",
-      "title": "육일씨엔에쓰 \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224148900008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 육일씨엔에쓰[191410]는 에듀테크 사업 주요 종속회사 컴버스테크의 주식 27만8천776주를 약 28억원에 추...",
-      "published": "2026-12-24T08:05:30Z",
-      "published_kst": "2026-12-24 17:05",
-      "score": 6.0,
       "sent": false
     }
   ],
