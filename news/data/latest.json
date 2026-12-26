@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T21:00:05Z",
-  "generated_at_kst": "2026-12-27 06:00",
+  "generated_at": "2026-12-26T21:32:02Z",
+  "generated_at_kst": "2026-12-27 06:32",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49396.0,
-        "krw": 65855464,
-        "change_24h": 0.05
+        "usd": 49162.0,
+        "krw": 65542696,
+        "change_24h": -1.12
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1578.64,
-        "krw": 2104661,
-        "change_24h": 0.35
+        "usd": 1569.13,
+        "krw": 2091978,
+        "change_24h": -0.88
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.27,
-        "krw": 80349,
-        "change_24h": -0.97
+        "usd": 59.72,
+        "krw": 79622,
+        "change_24h": -2.37
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.81,
-        "krw": 1075,
-        "change_24h": -0.75
+        "usd": 0.8,
+        "krw": 1067,
+        "change_24h": -1.97
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-26T21:00:28Z"
+    "updated_at": "2026-12-26T21:32:28Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,54 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "f59f4ca0c4a2",
+          "cat": "coin",
+          "title": "[오전 브리핑] 비트코인 6,658만원대…5만달러 밑돌아, 연준 의사록 주시",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CZ1p2QVRoMTV4QUFieDJybWN0cTRsYWJMV1k0R1ZueWMwQ3QzMFh5QTVBd1ZLUWpTVVJLQk9rUTBSTXJFSnFtMWJ3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-26T21:25:14Z",
+          "published_kst": "2026-12-27 06:25",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "185d4b7f43c8",
+          "cat": "coin",
+          "title": "스트래티지, BTC 평가손실 224억달러…1월 주가 변수 3가지",
+          "link": "https://www.blockmedia.co.kr/archives/1183955?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "세계 최대 비트코인(BTC) 보유 상장사 스트래티지(MSTR)의 주가가 올해 들어 56% 하락한 가운데 내년 1월 변동성이 더욱 확대될 수 있다는 분석이 나왔다. 26일(현지시각) 코인게이프는 스트래티지의 내년 1월 주가를 좌우할 핵심 변수로 △신임 최고재무책임자(CFO) 취임 △우선주 일일 배당 확대 △미국 기준금리…",
+          "published": "2026-12-26T21:23:17Z",
+          "published_kst": "2026-12-27 06:23",
+          "score": 14.5,
+          "sent": true
+        },
+        {
+          "id": "e92ab06a5cf0",
+          "cat": "coin",
+          "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+          "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+          "source": "The Block",
+          "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+          "published": "2026-12-26T21:23:08Z",
+          "published_kst": "2026-12-27 06:23",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "8c02e63c5b12",
+          "cat": "coin",
+          "title": "리플은 은행 됐지만 XRP는 79% 폭락…엇갈린 운명",
+          "link": "https://www.blockmedia.co.kr/archives/1183953?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 리플이 올해 미국 연방 신탁은행 인가를 획득하고 스테이블코인 사업을 확대하며 제도권 금융시장 진입에 성공했다. 반면 엑스알피(XRP)는 사상 최고가 대비 79% 하락하며 1달러선을 내줬다. 26일(현지시각) 디크립트에 따르면 엑스알피는 지난 18일 기준 0.77달러에 거래됐다. 지난해 7월 기록…",
+          "published": "2026-12-26T21:10:43Z",
+          "published_kst": "2026-12-27 06:10",
+          "score": 14.5,
+          "sent": true
+        },
         {
           "id": "c386fb69fb80",
           "cat": "coin",
@@ -92,7 +140,7 @@
           "summary": "",
           "published": "2026-12-26T20:20:39Z",
           "published_kst": "2026-12-27 05:20",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +152,7 @@
           "summary": "",
           "published": "2026-12-26T20:16:03Z",
           "published_kst": "2026-12-27 05:16",
-          "score": 13.0,
+          "score": 11.5,
           "sent": true
         },
         {
@@ -116,7 +164,7 @@
           "summary": "",
           "published": "2026-12-26T20:15:05Z",
           "published_kst": "2026-12-27 05:15",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -128,7 +176,7 @@
           "summary": "",
           "published": "2026-12-26T20:03:01Z",
           "published_kst": "2026-12-27 05:03",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -140,7 +188,7 @@
           "summary": "",
           "published": "2026-12-26T20:02:05Z",
           "published_kst": "2026-12-27 05:02",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
         },
         {
@@ -190,54 +238,6 @@
           "published_kst": "2026-12-27 04:17",
           "score": 11.5,
           "sent": true
-        },
-        {
-          "id": "741907d214a9",
-          "cat": "coin",
-          "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-          "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-          "source": "The Block",
-          "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-          "published": "2026-12-26T19:09:56Z",
-          "published_kst": "2026-12-27 04:09",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "a8b47776cc5e",
-          "cat": "coin",
-          "title": "비트코인 큰손 수익권 진입…중형 고래 손실률 2%로 축소",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyZzVGSUo3eS1rQ2p4NG42YWhPelFWQUNyNFkwVWswMzYwdTMtOURVSjZqM3otMDlyaUdOZXc5eXZka25zU2thNk5DcDRaMjdYT2EwNHFCVW8?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-26T19:09:47Z",
-          "published_kst": "2026-12-27 04:09",
-          "score": 11.0,
-          "sent": true
-        },
-        {
-          "id": "d7704ab476c7",
-          "cat": "coin",
-          "title": "이더리움(ETH), 비트코인(BTC)보다 변동성 커",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lSExVOWtvUDlMQWZYZ19XSlkweUkzams2cG5vcGZtdElJWnNEUzFXUXMwREQ4Sm9OWjB1WWVIVlR4a2dkTi1IcDNCSWl6MUYwM0NZTTdwaHZXNmNTdnFCa9IBZkFVX3lxTFB4OFdCNktQWWpKUUo0M2YtckRQQ1E2aTJ4Z0ZIaWNwamlacmNXdnJrMFlqeE9Fci1SREFRalh5S1EwWGIyTzd4aU55cnJ5dzVaX0NXYk9uQmhWOEhxdTlQazh3cmlUQQ?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-26T18:46:35Z",
-          "published_kst": "2026-12-27 03:46",
-          "score": 13.5,
-          "sent": true
-        },
-        {
-          "id": "56409e3af4bd",
-          "cat": "coin",
-          "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-          "link": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
-          "source": "CryptoSlate",
-          "summary": "Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec. 25 simulation. Read the full story on CryptoSlate Understand the crypto stories that matter and w…",
-          "published": "2026-12-26T18:30:29Z",
-          "published_kst": "2026-12-27 03:30",
-          "score": 11.5,
-          "sent": true
         }
       ]
     },
@@ -247,6 +247,42 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "ad6e03938061",
+          "cat": "kr",
+          "title": "'10년중 7번 상승' 증시 1월효과 내년에도?…\"美연준·반도체는 변수\"",
+          "link": "https://www.yna.co.kr/view/AKR20261225054600008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 김유아 기자 = 최근 10년 중 7번에 걸쳐 1월에 증시 수익률이 높아지는 이른바 '1월 효과'가 나타났던 전례에 따라 연초 ...",
+          "published": "2026-12-26T21:15:01Z",
+          "published_kst": "2026-12-27 06:15",
+          "score": 9.0,
+          "sent": true
+        },
+        {
+          "id": "6a1f3feee18a",
+          "cat": "kr",
+          "title": "'불장'에 급증했던 자녀 주식계좌, 증시폭락으로 하반기 개설 둔화",
+          "link": "https://www.yna.co.kr/view/AKR20261225042200008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 조현영 기자 = 올해 상반기 뜨거웠던 증시에서 자녀 명의 주식계좌 개설이 크게 늘었지만, 하반기 들어 증시가 폭락하면서 개설 ...",
+          "published": "2026-12-26T21:05:01Z",
+          "published_kst": "2026-12-27 06:05",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "35917d33eaa9",
+          "cat": "kr",
+          "title": "[마켓인사이트] 가시지 않는 美中 반도체 전운…코스피 향배는",
+          "link": "https://www.yna.co.kr/view/AKR20261226031300008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 황철환 기자 = 지난 한 주 국내 주식시장은 '산타 랠리'에 대한 기대감이 무색하게 지지부진한 흐름을 이어갔다.",
+          "published": "2026-12-26T21:00:02Z",
+          "published_kst": "2026-12-27 06:00",
+          "score": 11.0,
+          "sent": true
+        },
         {
           "id": "a65216c8250f",
           "cat": "kr",
@@ -377,42 +413,6 @@
           "published": "2026-12-24T08:30:00Z",
           "published_kst": "2026-12-24 17:30",
           "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "159fb666a387",
-          "cat": "kr",
-          "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
-          "link": "https://www.yna.co.kr/view/AKR20261224153100002",
-          "source": "연합뉴스 경제",
-          "summary": "(세종=연합뉴스) 안채원 기자 = 재정경제부는 내년 1월 15조5천억원 규모 국고채를 전문딜러(PD)가 참여하는 경쟁입찰 방식으로 발행한다고 2...",
-          "published": "2026-12-24T08:29:28Z",
-          "published_kst": "2026-12-24 17:29",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "ce2c3c9e7edf",
-          "cat": "kr",
-          "title": "육일씨엔에쓰 \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
-          "link": "https://www.yna.co.kr/view/AKR20261224148900008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스닥 상장사 육일씨엔에쓰[191410]는 에듀테크 사업 주요 종속회사 컴버스테크의 주식 27만8천776주를 약 28억원에 추...",
-          "published": "2026-12-24T08:05:30Z",
-          "published_kst": "2026-12-24 17:05",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "8cad665b2270",
-          "cat": "kr",
-          "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261224142451008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 김태종 기자 = 24일 국고채 금리가 대체로 하락했다.",
-          "published": "2026-12-24T08:00:35Z",
-          "published_kst": "2026-12-24 17:00",
-          "score": 6.0,
           "sent": false
         }
       ]
@@ -556,18 +556,6 @@
           "sent": true
         },
         {
-          "id": "818e00a90e13",
-          "cat": "us",
-          "title": "스페이스X 주가 155달러: 엔비디아 보고서 상승 크리스마스까지 유지",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cnhqdUswOVVxYkFHNld6R3hCZWZqNmNzLWcwbnAycVBlTXR6Qnd3UG1rZFJDb2NXQ0RlLWhMYWlvZW9oN1ZnRFJJSjBZd0d6UlB4ZmtRS041VVJZbVhJa040ZnBlZGhMc1RCWXc3RzYxSGRISkhxcA?oc=5",
-          "source": "FinanceFeeds",
-          "summary": "",
-          "published": "2026-12-25T14:45:05Z",
-          "published_kst": "2026-12-25 23:45",
-          "score": 4.0,
-          "sent": false
-        },
-        {
           "id": "79ad6c3fd40a",
           "cat": "us",
           "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
@@ -590,11 +578,107 @@
           "published_kst": "2026-12-25 20:33",
           "score": 8.0,
           "sent": false
+        },
+        {
+          "id": "4a07f6977685",
+          "cat": "us",
+          "title": "크리스마스 앞두고 월가 상승, 기술주가 지수 반등 견인",
+          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQRDdZa2dQX0RQYnpINVVGY29GMEdRNko1Z0lXLXhsUzNKZm1jVFhqLUstczdNZm96VzdFQnRXanhES2YzQ1QxS2VGMHJTa2JqeTk3dmc1b3BzU19CZHU1WjM0T3l6Y3luWl8yN2ZaOGc5OW5xUzAtZTNpc2xLb0M3RFF3T05DNzE1MmtSNXkyekJHTkZ3eGtLQWJTOG8wME95Ym10dHc1WmY4bjFwekkyZHRXR2RvcHg0UnZobWRCdG4zUU00TzhPbkNVemFZOVoyUHdtWVpyZ1FVRnh3WnZpdnVubVNEQXVvTWlNRm1CSFhKZllYQU9ubEdoc3dwdExWYXo5aWM2NERtLU92c25rQnZDejdQbC1pSGVOeGY5QUo1UkFsMjZrTEt2Uk05VlpRRExCSk9kTnd3cGltMkFiTVEtUUJhTE5lb0J0Z1FwUmotTlpoanM1OWlTbWFPZWtLNU5CRHpZcnI?oc=5",
+          "source": "IDNFinancials",
+          "summary": "",
+          "published": "2026-12-24T23:30:33Z",
+          "published_kst": "2026-12-25 08:30",
+          "score": 2.0,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "f59f4ca0c4a2",
+      "cat": "coin",
+      "title": "[오전 브리핑] 비트코인 6,658만원대…5만달러 밑돌아, 연준 의사록 주시",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CZ1p2QVRoMTV4QUFieDJybWN0cTRsYWJMV1k0R1ZueWMwQ3QzMFh5QTVBd1ZLUWpTVVJLQk9rUTBSTXJFSnFtMWJ3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-26T21:25:14Z",
+      "published_kst": "2026-12-27 06:25",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "185d4b7f43c8",
+      "cat": "coin",
+      "title": "스트래티지, BTC 평가손실 224억달러…1월 주가 변수 3가지",
+      "link": "https://www.blockmedia.co.kr/archives/1183955?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "세계 최대 비트코인(BTC) 보유 상장사 스트래티지(MSTR)의 주가가 올해 들어 56% 하락한 가운데 내년 1월 변동성이 더욱 확대될 수 있다는 분석이 나왔다. 26일(현지시각) 코인게이프는 스트래티지의 내년 1월 주가를 좌우할 핵심 변수로 △신임 최고재무책임자(CFO) 취임 △우선주 일일 배당 확대 △미국 기준금리…",
+      "published": "2026-12-26T21:23:17Z",
+      "published_kst": "2026-12-27 06:23",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "e92ab06a5cf0",
+      "cat": "coin",
+      "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+      "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+      "source": "The Block",
+      "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+      "published": "2026-12-26T21:23:08Z",
+      "published_kst": "2026-12-27 06:23",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "ad6e03938061",
+      "cat": "kr",
+      "title": "'10년중 7번 상승' 증시 1월효과 내년에도?…\"美연준·반도체는 변수\"",
+      "link": "https://www.yna.co.kr/view/AKR20261225054600008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 김유아 기자 = 최근 10년 중 7번에 걸쳐 1월에 증시 수익률이 높아지는 이른바 '1월 효과'가 나타났던 전례에 따라 연초 ...",
+      "published": "2026-12-26T21:15:01Z",
+      "published_kst": "2026-12-27 06:15",
+      "score": 9.0,
+      "sent": true
+    },
+    {
+      "id": "8c02e63c5b12",
+      "cat": "coin",
+      "title": "리플은 은행 됐지만 XRP는 79% 폭락…엇갈린 운명",
+      "link": "https://www.blockmedia.co.kr/archives/1183953?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 리플이 올해 미국 연방 신탁은행 인가를 획득하고 스테이블코인 사업을 확대하며 제도권 금융시장 진입에 성공했다. 반면 엑스알피(XRP)는 사상 최고가 대비 79% 하락하며 1달러선을 내줬다. 26일(현지시각) 디크립트에 따르면 엑스알피는 지난 18일 기준 0.77달러에 거래됐다. 지난해 7월 기록…",
+      "published": "2026-12-26T21:10:43Z",
+      "published_kst": "2026-12-27 06:10",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "6a1f3feee18a",
+      "cat": "kr",
+      "title": "'불장'에 급증했던 자녀 주식계좌, 증시폭락으로 하반기 개설 둔화",
+      "link": "https://www.yna.co.kr/view/AKR20261225042200008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 조현영 기자 = 올해 상반기 뜨거웠던 증시에서 자녀 명의 주식계좌 개설이 크게 늘었지만, 하반기 들어 증시가 폭락하면서 개설 ...",
+      "published": "2026-12-26T21:05:01Z",
+      "published_kst": "2026-12-27 06:05",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "35917d33eaa9",
+      "cat": "kr",
+      "title": "[마켓인사이트] 가시지 않는 美中 반도체 전운…코스피 향배는",
+      "link": "https://www.yna.co.kr/view/AKR20261226031300008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 황철환 기자 = 지난 한 주 국내 주식시장은 '산타 랠리'에 대한 기대감이 무색하게 지지부진한 흐름을 이어갔다.",
+      "published": "2026-12-26T21:00:02Z",
+      "published_kst": "2026-12-27 06:00",
+      "score": 11.0,
+      "sent": true
+    },
     {
       "id": "c386fb69fb80",
       "cat": "coin",
@@ -628,7 +712,7 @@
       "summary": "",
       "published": "2026-12-26T20:20:39Z",
       "published_kst": "2026-12-27 05:20",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -640,7 +724,7 @@
       "summary": "",
       "published": "2026-12-26T20:16:03Z",
       "published_kst": "2026-12-27 05:16",
-      "score": 13.0,
+      "score": 11.5,
       "sent": true
     },
     {
@@ -652,7 +736,7 @@
       "summary": "",
       "published": "2026-12-26T20:15:05Z",
       "published_kst": "2026-12-27 05:15",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -664,7 +748,7 @@
       "summary": "",
       "published": "2026-12-26T20:03:01Z",
       "published_kst": "2026-12-27 05:03",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +760,7 @@
       "summary": "",
       "published": "2026-12-26T20:02:05Z",
       "published_kst": "2026-12-27 05:02",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
     },
     {
@@ -724,54 +808,6 @@
       "summary": "",
       "published": "2026-12-26T19:17:20Z",
       "published_kst": "2026-12-27 04:17",
-      "score": 11.5,
-      "sent": true
-    },
-    {
-      "id": "741907d214a9",
-      "cat": "coin",
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "source": "The Block",
-      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-      "published": "2026-12-26T19:09:56Z",
-      "published_kst": "2026-12-27 04:09",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "a8b47776cc5e",
-      "cat": "coin",
-      "title": "비트코인 큰손 수익권 진입…중형 고래 손실률 2%로 축소",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyZzVGSUo3eS1rQ2p4NG42YWhPelFWQUNyNFkwVWswMzYwdTMtOURVSjZqM3otMDlyaUdOZXc5eXZka25zU2thNk5DcDRaMjdYT2EwNHFCVW8?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-26T19:09:47Z",
-      "published_kst": "2026-12-27 04:09",
-      "score": 11.0,
-      "sent": true
-    },
-    {
-      "id": "d7704ab476c7",
-      "cat": "coin",
-      "title": "이더리움(ETH), 비트코인(BTC)보다 변동성 커",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lSExVOWtvUDlMQWZYZ19XSlkweUkzams2cG5vcGZtdElJWnNEUzFXUXMwREQ4Sm9OWjB1WWVIVlR4a2dkTi1IcDNCSWl6MUYwM0NZTTdwaHZXNmNTdnFCa9IBZkFVX3lxTFB4OFdCNktQWWpKUUo0M2YtckRQQ1E2aTJ4Z0ZIaWNwamlacmNXdnJrMFlqeE9Fci1SREFRalh5S1EwWGIyTzd4aU55cnJ5dzVaX0NXYk9uQmhWOEhxdTlQazh3cmlUQQ?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-26T18:46:35Z",
-      "published_kst": "2026-12-27 03:46",
-      "score": 13.5,
-      "sent": true
-    },
-    {
-      "id": "56409e3af4bd",
-      "cat": "coin",
-      "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-      "link": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
-      "source": "CryptoSlate",
-      "summary": "Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec. 25 simulation. Read the full story on CryptoSlate Understand the crypto stories that matter and w…",
-      "published": "2026-12-26T18:30:29Z",
-      "published_kst": "2026-12-27 03:30",
       "score": 11.5,
       "sent": true
     },
@@ -944,18 +980,6 @@
       "sent": true
     },
     {
-      "id": "818e00a90e13",
-      "cat": "us",
-      "title": "스페이스X 주가 155달러: 엔비디아 보고서 상승 크리스마스까지 유지",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cnhqdUswOVVxYkFHNld6R3hCZWZqNmNzLWcwbnAycVBlTXR6Qnd3UG1rZFJDb2NXQ0RlLWhMYWlvZW9oN1ZnRFJJSjBZd0d6UlB4ZmtRS041VVJZbVhJa040ZnBlZGhMc1RCWXc3RzYxSGRISkhxcA?oc=5",
-      "source": "FinanceFeeds",
-      "summary": "",
-      "published": "2026-12-25T14:45:05Z",
-      "published_kst": "2026-12-25 23:45",
-      "score": 4.0,
-      "sent": false
-    },
-    {
       "id": "79ad6c3fd40a",
       "cat": "us",
       "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
@@ -1016,6 +1040,18 @@
       "sent": false
     },
     {
+      "id": "4a07f6977685",
+      "cat": "us",
+      "title": "크리스마스 앞두고 월가 상승, 기술주가 지수 반등 견인",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQRDdZa2dQX0RQYnpINVVGY29GMEdRNko1Z0lXLXhsUzNKZm1jVFhqLUstczdNZm96VzdFQnRXanhES2YzQ1QxS2VGMHJTa2JqeTk3dmc1b3BzU19CZHU1WjM0T3l6Y3luWl8yN2ZaOGc5OW5xUzAtZTNpc2xLb0M3RFF3T05DNzE1MmtSNXkyekJHTkZ3eGtLQWJTOG8wME95Ym10dHc1WmY4bjFwekkyZHRXR2RvcHg0UnZobWRCdG4zUU00TzhPbkNVemFZOVoyUHdtWVpyZ1FVRnh3WnZpdnVubVNEQXVvTWlNRm1CSFhKZllYQU9ubEdoc3dwdExWYXo5aWM2NERtLU92c25rQnZDejdQbC1pSGVOeGY5QUo1UkFsMjZrTEt2Uk05VlpRRExCSk9kTnd3cGltMkFiTVEtUUJhTE5lb0J0Z1FwUmotTlpoanM1OWlTbWFPZWtLNU5CRHpZcnI?oc=5",
+      "source": "IDNFinancials",
+      "summary": "",
+      "published": "2026-12-24T23:30:33Z",
+      "published_kst": "2026-12-25 08:30",
+      "score": 2.0,
+      "sent": false
+    },
+    {
       "id": "4de10e3dc545",
       "cat": "kr",
       "title": "코스피 5246.43 이틀째 상승…기관 1.5조 순매수, 장중 오름폭은 반납",
@@ -1062,42 +1098,6 @@
       "published_kst": "2026-12-24 17:30",
       "score": 4.0,
       "sent": false
-    },
-    {
-      "id": "159fb666a387",
-      "cat": "kr",
-      "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
-      "link": "https://www.yna.co.kr/view/AKR20261224153100002",
-      "source": "연합뉴스 경제",
-      "summary": "(세종=연합뉴스) 안채원 기자 = 재정경제부는 내년 1월 15조5천억원 규모 국고채를 전문딜러(PD)가 참여하는 경쟁입찰 방식으로 발행한다고 2...",
-      "published": "2026-12-24T08:29:28Z",
-      "published_kst": "2026-12-24 17:29",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "ce2c3c9e7edf",
-      "cat": "kr",
-      "title": "육일씨엔에쓰 \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224148900008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 육일씨엔에쓰[191410]는 에듀테크 사업 주요 종속회사 컴버스테크의 주식 27만8천776주를 약 28억원에 추...",
-      "published": "2026-12-24T08:05:30Z",
-      "published_kst": "2026-12-24 17:05",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "8cad665b2270",
-      "cat": "kr",
-      "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261224142451008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 김태종 기자 = 24일 국고채 금리가 대체로 하락했다.",
-      "published": "2026-12-24T08:00:35Z",
-      "published_kst": "2026-12-24 17:00",
-      "score": 6.0,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 3,
-    "candidates": 3,
+    "sent_this_run": 4,
+    "candidates": 4,
     "first_run": false,
     "errors": []
   }
