@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T22:25:41Z",
-  "generated_at_kst": "2026-12-27 07:25",
+  "generated_at": "2026-12-26T22:58:08Z",
+  "generated_at_kst": "2026-12-27 07:58",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49140.0,
-        "krw": 65514058,
-        "change_24h": -1.94
+        "usd": 49227.0,
+        "krw": 65629805,
+        "change_24h": -1.3
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1571.42,
-        "krw": 2095037,
-        "change_24h": -1.63
+        "usd": 1574.43,
+        "krw": 2099044,
+        "change_24h": -0.81
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.85,
-        "krw": 79797,
-        "change_24h": -2.98
+        "usd": 59.89,
+        "krw": 79849,
+        "change_24h": -2.31
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.8,
-        "krw": 1069,
-        "change_24h": -2.34
+        "krw": 1071,
+        "change_24h": -1.58
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-26T22:26:03Z"
+    "updated_at": "2026-12-26T22:58:34Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,42 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "3d8384c792df",
+          "cat": "coin",
+          "title": "미국 비트코인 현물 ETF, 출시 후 첫 연간 순유출…74억5,000만 달러 이탈",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BazZkaGplQ2VTOFE0WlJnel9KT20ydGJwMVRSMHFhT3RFYzU2bFJuUWd1LTRSQlpVNXlseEhteXFkdnZQRkQzQ0lNQ1V6Skp6VVp6THdFLTNjaUk2djd2Rm01MXBkSXJSWjRPZFk4UW0?oc=5",
+          "source": "블록체인투데이",
+          "summary": "",
+          "published": "2026-12-26T22:49:09Z",
+          "published_kst": "2026-12-27 07:49",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "f1c698831c94",
+          "cat": "coin",
+          "title": "비트코인(BTC) ETF 2.8억 달러 몰렸는데…5만 달러 왜 못 지켰나",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZcGJ4S0VCbUx1TW02VUxZb1A1RTlVOU94Q2hVem5qbUhSMnF4YTRTdUw0WFBGdDVqaVdYTnY2eUxzT2VwbjNmWklR?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-26T22:43:04Z",
+          "published_kst": "2026-12-27 07:43",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "cb0acb8f30b2",
+          "cat": "coin",
+          "title": "비트코인(BTC) 불법 지갑 탐지 AI, 표준 데이터셋에 '미래 정보' 누출…F1 0.846→0.291",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfUUtoSEUyT0ExUU5ZS3dPYUJ4S2h3VERYeWpNaGJCc0Q5ZHdFMWJYYzlQQXFwdFpEVmZmVHdXSXFyVTVZVnRoRnR4bk5VU0ZJeGtQY09udWhFTmhtNDJIWU5SR3hUSTA?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-26T22:18:10Z",
+          "published_kst": "2026-12-27 07:18",
+          "score": 13.0,
+          "sent": false
+        },
         {
           "id": "da3ea01aa720",
           "cat": "coin",
@@ -104,7 +140,7 @@
           "summary": "[멕시코=심영재 특파원] 유럽연합(EU)의 디지털자산(가상자산) 규제법 미카(MiCA)가 전면 시행된 지 2년 만에 공식 등록 시스템의 신뢰성 문제가 불거졌다. 등록된 백서 10건 중 1건꼴로 링크 오류가 발견됐으며 정식 인가를 받은 기업이 명단에서 누락되는 사례도 확인됐다. 26일(현지시각) 코인텔레그래프에 따르면 유…",
           "published": "2026-12-26T21:49:17Z",
           "published_kst": "2026-12-27 06:49",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -116,7 +152,7 @@
           "summary": "",
           "published": "2026-12-26T21:42:16Z",
           "published_kst": "2026-12-27 06:42",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -202,42 +238,6 @@
           "published_kst": "2026-12-27 05:20",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "84a499ab6a2c",
-          "cat": "coin",
-          "title": "비트코인(BTC) 중형 고래 미실현 손실 2%까지…'사이클 저점' 신호일까",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EeERsejk3QVpkQktUYTlaRDJsTnk3bHI0WTI3cHJxRVNUN1R4SUdTTnJ5WEhHcF80SzJVdGV3Y2E2U0xTa0Z2ZDNIX1V4RTB3bEhvekFVTGUwRXRRZWx0eml1bDNLOFE?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-26T20:16:03Z",
-          "published_kst": "2026-12-27 05:16",
-          "score": 11.5,
-          "sent": true
-        },
-        {
-          "id": "1506234523d5",
-          "cat": "coin",
-          "title": "비트코인 19%↓·하이퍼리퀴드 11%↑…내년 호재 5가지",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93dUFMcl9xcVNMRUVxa0E1bFRTak5rNUdkMHQ2RC10RlIwZm1JUzg4Q3ZnMW1MRXI2V0lqU1d1OEdFRG9wTTBEWDNIbGozZG5FRVhvUU5xVUk?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-26T20:15:05Z",
-          "published_kst": "2026-12-27 05:15",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "6647bf84dbf9",
-          "cat": "coin",
-          "title": "[모닝 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,428달러, 이더리움 1,579달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QMFdNZE9jZVVEbGR6czNXNVR1SWlYeFZuVDBNWkpEa2ptUFlhSkhWNDRRVldVTTcweGN6Z1R0NDJ6T3lJOXg4a0FKU1NNcnl0LTlyQUJKZjLSAV5BVV95cUxPLTdRQUh5bzNUT2NJdmJMZGNPR1JxMHBnMzh5cWlnQ2hOYVNKVWhheU9iWDNKbWRUQXY4Z2dZbFI4TUUzQWZfaDhRUS1rTWZyRjlXZ3dTMzJpaEFfajlB?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-26T20:02:05Z",
-          "published_kst": "2026-12-27 05:02",
-          "score": 13.5,
-          "sent": true
         }
       ]
     },
@@ -596,6 +596,42 @@
   },
   "items": [
     {
+      "id": "3d8384c792df",
+      "cat": "coin",
+      "title": "미국 비트코인 현물 ETF, 출시 후 첫 연간 순유출…74억5,000만 달러 이탈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BazZkaGplQ2VTOFE0WlJnel9KT20ydGJwMVRSMHFhT3RFYzU2bFJuUWd1LTRSQlpVNXlseEhteXFkdnZQRkQzQ0lNQ1V6Skp6VVp6THdFLTNjaUk2djd2Rm01MXBkSXJSWjRPZFk4UW0?oc=5",
+      "source": "블록체인투데이",
+      "summary": "",
+      "published": "2026-12-26T22:49:09Z",
+      "published_kst": "2026-12-27 07:49",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "f1c698831c94",
+      "cat": "coin",
+      "title": "비트코인(BTC) ETF 2.8억 달러 몰렸는데…5만 달러 왜 못 지켰나",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZcGJ4S0VCbUx1TW02VUxZb1A1RTlVOU94Q2hVem5qbUhSMnF4YTRTdUw0WFBGdDVqaVdYTnY2eUxzT2VwbjNmWklR?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-26T22:43:04Z",
+      "published_kst": "2026-12-27 07:43",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "cb0acb8f30b2",
+      "cat": "coin",
+      "title": "비트코인(BTC) 불법 지갑 탐지 AI, 표준 데이터셋에 '미래 정보' 누출…F1 0.846→0.291",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfUUtoSEUyT0ExUU5ZS3dPYUJ4S2h3VERYeWpNaGJCc0Q5ZHdFMWJYYzlQQXFwdFpEVmZmVHdXSXFyVTVZVnRoRnR4bk5VU0ZJeGtQY09udWhFTmhtNDJIWU5SR3hUSTA?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-26T22:18:10Z",
+      "published_kst": "2026-12-27 07:18",
+      "score": 13.0,
+      "sent": false
+    },
+    {
       "id": "da3ea01aa720",
       "cat": "coin",
       "title": "[비트코인·리플 시세] 거래대금 22.5% 감소…무브먼트 30% 급등",
@@ -652,7 +688,7 @@
       "summary": "[멕시코=심영재 특파원] 유럽연합(EU)의 디지털자산(가상자산) 규제법 미카(MiCA)가 전면 시행된 지 2년 만에 공식 등록 시스템의 신뢰성 문제가 불거졌다. 등록된 백서 10건 중 1건꼴로 링크 오류가 발견됐으며 정식 인가를 받은 기업이 명단에서 누락되는 사례도 확인됐다. 26일(현지시각) 코인텔레그래프에 따르면 유…",
       "published": "2026-12-26T21:49:17Z",
       "published_kst": "2026-12-27 06:49",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -664,7 +700,7 @@
       "summary": "",
       "published": "2026-12-26T21:42:16Z",
       "published_kst": "2026-12-27 06:42",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -810,42 +846,6 @@
       "published_kst": "2026-12-27 05:20",
       "score": 9.5,
       "sent": false
-    },
-    {
-      "id": "84a499ab6a2c",
-      "cat": "coin",
-      "title": "비트코인(BTC) 중형 고래 미실현 손실 2%까지…'사이클 저점' 신호일까",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EeERsejk3QVpkQktUYTlaRDJsTnk3bHI0WTI3cHJxRVNUN1R4SUdTTnJ5WEhHcF80SzJVdGV3Y2E2U0xTa0Z2ZDNIX1V4RTB3bEhvekFVTGUwRXRRZWx0eml1bDNLOFE?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-26T20:16:03Z",
-      "published_kst": "2026-12-27 05:16",
-      "score": 11.5,
-      "sent": true
-    },
-    {
-      "id": "1506234523d5",
-      "cat": "coin",
-      "title": "비트코인 19%↓·하이퍼리퀴드 11%↑…내년 호재 5가지",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93dUFMcl9xcVNMRUVxa0E1bFRTak5rNUdkMHQ2RC10RlIwZm1JUzg4Q3ZnMW1MRXI2V0lqU1d1OEdFRG9wTTBEWDNIbGozZG5FRVhvUU5xVUk?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-26T20:15:05Z",
-      "published_kst": "2026-12-27 05:15",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "6647bf84dbf9",
-      "cat": "coin",
-      "title": "[모닝 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,428달러, 이더리움 1,579달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QMFdNZE9jZVVEbGR6czNXNVR1SWlYeFZuVDBNWkpEa2ptUFlhSkhWNDRRVldVTTcweGN6Z1R0NDJ6T3lJOXg4a0FKU1NNcnl0LTlyQUJKZjLSAV5BVV95cUxPLTdRQUh5bzNUT2NJdmJMZGNPR1JxMHBnMzh5cWlnQ2hOYVNKVWhheU9iWDNKbWRUQXY4Z2dZbFI4TUUzQWZfaDhRUS1rTWZyRjlXZ3dTMzJpaEFfajlB?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-26T20:02:05Z",
-      "published_kst": "2026-12-27 05:02",
-      "score": 13.5,
-      "sent": true
     },
     {
       "id": "8784035128e8",
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 1,
-    "candidates": 1,
+    "sent_this_run": 0,
+    "candidates": 0,
     "first_run": false,
     "errors": []
   }
