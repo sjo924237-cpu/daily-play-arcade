@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T17:04:55Z",
-  "generated_at_kst": "2026-12-27 02:04",
+  "generated_at": "2026-12-26T17:56:41Z",
+  "generated_at_kst": "2026-12-27 02:56",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
         "usd": 49336.0,
-        "krw": 65775462,
-        "change_24h": -0.31
+        "krw": 65775781,
+        "change_24h": 0.03
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1576.89,
-        "krw": 2102323,
-        "change_24h": 0.04
+        "usd": 1576.59,
+        "krw": 2101931,
+        "change_24h": 0.51
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.11,
-        "krw": 80142,
-        "change_24h": -1.4
+        "usd": 60.03,
+        "krw": 80032,
+        "change_24h": -1.23
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.8,
-        "krw": 1071,
-        "change_24h": -1.14
+        "krw": 1070,
+        "change_24h": -0.7
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-26T17:06:14Z"
+    "updated_at": "2026-12-26T17:57:08Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,30 @@
       "count": 14,
       "items": [
         {
+          "id": "623b57281b12",
+          "cat": "coin",
+          "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+          "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+          "source": "CryptoSlate",
+          "summary": "XRP/XAH and XRP/EVR led the fee rankings, but a 93.79% drop in EVR against XRP changed what providers could withdraw. Read the full story on CryptoSlate Understand the crypto stor…",
+          "published": "2026-12-26T17:30:27Z",
+          "published_kst": "2026-12-27 02:30",
+          "score": 9.0,
+          "sent": true
+        },
+        {
+          "id": "715cd5a0bee8",
+          "cat": "coin",
+          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+          "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+          "source": "Decrypt",
+          "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+          "published": "2026-12-26T17:01:03Z",
+          "published_kst": "2026-12-27 02:01",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "33e0b8d55c5b",
           "cat": "coin",
           "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
@@ -80,7 +104,7 @@
           "summary": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that ma…",
           "published": "2026-12-26T16:30:55Z",
           "published_kst": "2026-12-27 01:30",
-          "score": 13.0,
+          "score": 11.5,
           "sent": true
         },
         {
@@ -92,13 +116,13 @@
           "summary": "",
           "published": "2026-12-26T16:22:53Z",
           "published_kst": "2026-12-27 01:22",
-          "score": 13.0,
+          "score": 11.5,
           "sent": true
         },
         {
-          "id": "d6aed71c27f6",
+          "id": "2e492533ab59",
           "cat": "coin",
-          "title": "비트코인 ETF 12월24일 2.817억 달러 유입",
+          "title": "비트코인 ETF 크리스마스 이브에 2.817억 달러 유입, 12월 순유출 17억 달러 근접",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGVxWU8yUm00TDdLLXBTclFPalR2RHIzbGZCUVY1b3FPb21aMXhWeldpSDdBZV9EeF9JLW0xSHd5MjlXdkF0MWNkQnNiVWo5VnkxMHVoa0xkdVlVMGVPcGczM3liNFItUDNlSHd3Nk1GdFU0MDV1VlpfbVhGN0FJa0llamdMTUNh?oc=5",
           "source": "FinanceFeeds",
           "summary": "",
@@ -168,6 +192,18 @@
           "sent": false
         },
         {
+          "id": "db31bfa51303",
+          "cat": "coin",
+          "title": "Every AI Tool You Need in 2027",
+          "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+          "source": "Decrypt",
+          "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+          "published": "2026-12-26T15:01:03Z",
+          "published_kst": "2026-12-27 00:01",
+          "score": 5.0,
+          "sent": false
+        },
+        {
           "id": "e3e2bdb2b548",
           "cat": "coin",
           "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
@@ -176,7 +212,7 @@
           "summary": "The Dec. 31 cutoff leaves firms on the hook for Thursday’s margin without the collateral they transfer for the weekend. Read the full story on CryptoSlate Understand the crypto st…",
           "published": "2026-12-26T14:06:51Z",
           "published_kst": "2026-12-26 23:06",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -200,42 +236,6 @@
           "summary": "",
           "published": "2026-12-26T13:29:26Z",
           "published_kst": "2026-12-26 22:29",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "fc9fdb1416d7",
-          "cat": "coin",
-          "title": "\"AI로 얼굴까지 훔친 북한 해커들...영상통화 유도해 가상화폐 탈취\"",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUWUZ1a1ZnR0tJanRyYjBsVzViWmkzRzNGTzRzMElsQmVwT3RTVklwYmttVFF5MmhpNFZaWUtsQlJla1VpVlRaWEgwdHZhUkRJVXAwWDZhRm1DbDlqNWFiTDBuWWR2ZGxlWGFYVDRIUQ?oc=5",
-          "source": "YTN",
-          "summary": "",
-          "published": "2026-12-26T13:15:00Z",
-          "published_kst": "2026-12-26 22:15",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "5700f34a1ad6",
-          "cat": "coin",
-          "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
-          "link": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
-          "source": "CryptoSlate",
-          "summary": "Short-term holders gained $45 million on Christmas Day, offsetting only a fifth of the losses on older coins. Read the full story on CryptoSlate Understand the crypto stories that…",
-          "published": "2026-12-26T13:06:15Z",
-          "published_kst": "2026-12-26 22:06",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "18fbc70909f6",
-          "cat": "coin",
-          "title": "[분석] \"비트코인 장기 보유자, 움직임 역대 가장 활발\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwalc1NllEQ2hBMlZ6T0hCQXhTZktsaGhEOXgwQzc0UGNUN0RJMXhXbzZrSldLU1M2cGVoR3J1VEpPa05GTDJvY0dZWTBNRkFO?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-26T12:37:06Z",
-          "published_kst": "2026-12-26 21:37",
           "score": 8.0,
           "sent": false
         }
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "09eb63d85e54",
+          "cat": "us",
+          "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+          "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+          "published": "2026-12-26T17:10:00Z",
+          "published_kst": "2026-12-27 02:10",
+          "score": 10.5,
+          "sent": false
+        },
+        {
           "id": "8784035128e8",
           "cat": "us",
           "title": "엔비디아, AI 칩 임대사업 승부수…월가 목표주가 상향",
@@ -578,23 +590,47 @@
           "published_kst": "2026-12-26 00:30",
           "score": 5.5,
           "sent": true
-        },
-        {
-          "id": "79ad6c3fd40a",
-          "cat": "us",
-          "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
-          "source": "머니투데이",
-          "summary": "",
-          "published": "2026-12-25T13:17:38Z",
-          "published_kst": "2026-12-25 22:17",
-          "score": 3.5,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "623b57281b12",
+      "cat": "coin",
+      "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+      "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+      "source": "CryptoSlate",
+      "summary": "XRP/XAH and XRP/EVR led the fee rankings, but a 93.79% drop in EVR against XRP changed what providers could withdraw. Read the full story on CryptoSlate Understand the crypto stor…",
+      "published": "2026-12-26T17:30:27Z",
+      "published_kst": "2026-12-27 02:30",
+      "score": 9.0,
+      "sent": true
+    },
+    {
+      "id": "09eb63d85e54",
+      "cat": "us",
+      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+      "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+      "published": "2026-12-26T17:10:00Z",
+      "published_kst": "2026-12-27 02:10",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "715cd5a0bee8",
+      "cat": "coin",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "source": "Decrypt",
+      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+      "published": "2026-12-26T17:01:03Z",
+      "published_kst": "2026-12-27 02:01",
+      "score": 8.5,
+      "sent": false
+    },
     {
       "id": "33e0b8d55c5b",
       "cat": "coin",
@@ -604,7 +640,7 @@
       "summary": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that ma…",
       "published": "2026-12-26T16:30:55Z",
       "published_kst": "2026-12-27 01:30",
-      "score": 13.0,
+      "score": 11.5,
       "sent": true
     },
     {
@@ -616,13 +652,13 @@
       "summary": "",
       "published": "2026-12-26T16:22:53Z",
       "published_kst": "2026-12-27 01:22",
-      "score": 13.0,
+      "score": 11.5,
       "sent": true
     },
     {
-      "id": "d6aed71c27f6",
+      "id": "2e492533ab59",
       "cat": "coin",
-      "title": "비트코인 ETF 12월24일 2.817억 달러 유입",
+      "title": "비트코인 ETF 크리스마스 이브에 2.817억 달러 유입, 12월 순유출 17억 달러 근접",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGVxWU8yUm00TDdLLXBTclFPalR2RHIzbGZCUVY1b3FPb21aMXhWeldpSDdBZV9EeF9JLW0xSHd5MjlXdkF0MWNkQnNiVWo5VnkxMHVoa0xkdVlVMGVPcGczM3liNFItUDNlSHd3Nk1GdFU0MDV1VlpfbVhGN0FJa0llamdMTUNh?oc=5",
       "source": "FinanceFeeds",
       "summary": "",
@@ -692,6 +728,18 @@
       "sent": false
     },
     {
+      "id": "db31bfa51303",
+      "cat": "coin",
+      "title": "Every AI Tool You Need in 2027",
+      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "source": "Decrypt",
+      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+      "published": "2026-12-26T15:01:03Z",
+      "published_kst": "2026-12-27 00:01",
+      "score": 5.0,
+      "sent": false
+    },
+    {
       "id": "8784035128e8",
       "cat": "us",
       "title": "엔비디아, AI 칩 임대사업 승부수…월가 목표주가 상향",
@@ -712,7 +760,7 @@
       "summary": "The Dec. 31 cutoff leaves firms on the hook for Thursday’s margin without the collateral they transfer for the weekend. Read the full story on CryptoSlate Understand the crypto st…",
       "published": "2026-12-26T14:06:51Z",
       "published_kst": "2026-12-26 23:06",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -776,30 +824,6 @@
       "sent": false
     },
     {
-      "id": "fc9fdb1416d7",
-      "cat": "coin",
-      "title": "\"AI로 얼굴까지 훔친 북한 해커들...영상통화 유도해 가상화폐 탈취\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUWUZ1a1ZnR0tJanRyYjBsVzViWmkzRzNGTzRzMElsQmVwT3RTVklwYmttVFF5MmhpNFZaWUtsQlJla1VpVlRaWEgwdHZhUkRJVXAwWDZhRm1DbDlqNWFiTDBuWWR2ZGxlWGFYVDRIUQ?oc=5",
-      "source": "YTN",
-      "summary": "",
-      "published": "2026-12-26T13:15:00Z",
-      "published_kst": "2026-12-26 22:15",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "5700f34a1ad6",
-      "cat": "coin",
-      "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
-      "link": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
-      "source": "CryptoSlate",
-      "summary": "Short-term holders gained $45 million on Christmas Day, offsetting only a fifth of the losses on older coins. Read the full story on CryptoSlate Understand the crypto stories that…",
-      "published": "2026-12-26T13:06:15Z",
-      "published_kst": "2026-12-26 22:06",
-      "score": 6.0,
-      "sent": false
-    },
-    {
       "id": "8fa1122a017a",
       "cat": "us",
       "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
@@ -809,18 +833,6 @@
       "published": "2026-12-26T13:01:00Z",
       "published_kst": "2026-12-26 22:01",
       "score": 13.5,
-      "sent": false
-    },
-    {
-      "id": "18fbc70909f6",
-      "cat": "coin",
-      "title": "[분석] \"비트코인 장기 보유자, 움직임 역대 가장 활발\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwalc1NllEQ2hBMlZ6T0hCQXhTZktsaGhEOXgwQzc0UGNUN0RJMXhXbzZrSldLU1M2cGVoR3J1VEpPa05GTDJvY0dZWTBNRkFO?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-26T12:37:06Z",
-      "published_kst": "2026-12-26 21:37",
-      "score": 8.0,
       "sent": false
     },
     {
@@ -978,18 +990,6 @@
       "published_kst": "2026-12-26 00:30",
       "score": 5.5,
       "sent": true
-    },
-    {
-      "id": "79ad6c3fd40a",
-      "cat": "us",
-      "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
-      "source": "머니투데이",
-      "summary": "",
-      "published": "2026-12-25T13:17:38Z",
-      "published_kst": "2026-12-25 22:17",
-      "score": 3.5,
-      "sent": false
     },
     {
       "id": "8f07d41443b3",
