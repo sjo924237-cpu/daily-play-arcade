@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T04:38:58Z",
-  "generated_at_kst": "2026-12-26 13:38",
+  "generated_at": "2026-12-26T05:33:21Z",
+  "generated_at_kst": "2026-12-26 14:33",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48949.0,
-        "krw": 65256862,
-        "change_24h": -0.7
+        "usd": 48927.0,
+        "krw": 65228264,
+        "change_24h": -1.48
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1557.77,
-        "krw": 2076774,
-        "change_24h": -0.41
+        "usd": 1558.38,
+        "krw": 2077589,
+        "change_24h": -0.87
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
         "usd": 59.78,
-        "krw": 79696,
-        "change_24h": -2.73
+        "krw": 79692,
+        "change_24h": -3.02
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.8,
-        "krw": 1070,
-        "change_24h": -1.06
+        "krw": 1068,
+        "change_24h": -1.87
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-26T04:39:24Z"
+    "updated_at": "2026-12-26T05:33:45Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,18 @@
       "count": 14,
       "items": [
         {
+          "id": "fcd6341ed846",
+          "cat": "coin",
+          "title": "스트라이브 CEO \"지금이 비트코인 역대 최고의 매수 기회\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-26T05:17:49Z",
+          "published_kst": "2026-12-26 14:17",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "a1a09a47c96d",
           "cat": "coin",
           "title": "이더리움 현물 ETF, 올해 운용자산 58% 급감",
@@ -80,7 +92,7 @@
           "summary": "",
           "published": "2026-12-26T04:26:55Z",
           "published_kst": "2026-12-26 13:26",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -92,7 +104,19 @@
           "summary": "북한 해커들이 지난 10월 바이낸스에서 60억달러를 탈취하기 이전부터 바이낸스 임직원들의 컴퓨터에 침투했던 것으로 드러났다. 북한 해커들은 구글 제미나이와 오픈AI 챗GPT 등 미국의 인공지능(AI) 서비스를 범죄에 광범위하게 활용했다. 25일(현지시각) 월스트리트저널(WSJ)은 북한 해킹 조직의 서버 데이터를 입수해…",
           "published": "2026-12-26T04:19:26Z",
           "published_kst": "2026-12-26 13:19",
-          "score": 6.5,
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "6bff9269c3b2",
+          "cat": "coin",
+          "title": "비트코인(BTC) 옵션, 풋옵션·콜옵션 프리미엄 격차 70% 축소…단기 공포 완화·중기 경계",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBOHdHeklibzd6NlNwZ0JsMUlIYkVHeVktMWpjdGxJWjQ4aU1fejdZcVBxNE5YTFIwRkJ5WGxwemlpV2h2Zk94X213WDdjMkpaN0JwV3pSa1o3S3N1MTVlZXNRWFZPc1U?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-26T04:15:15Z",
+          "published_kst": "2026-12-26 13:15",
+          "score": 11.5,
           "sent": false
         },
         {
@@ -104,7 +128,7 @@
           "summary": "",
           "published": "2026-12-26T04:02:17Z",
           "published_kst": "2026-12-26 13:02",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -116,7 +140,7 @@
           "summary": "",
           "published": "2026-12-26T04:01:14Z",
           "published_kst": "2026-12-26 13:01",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -129,18 +153,6 @@
           "published": "2026-12-26T03:12:48Z",
           "published_kst": "2026-12-26 12:12",
           "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "662807ccc8ad",
-          "cat": "coin",
-          "title": "[오후 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,522달러, 이더리움 1,571달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Hel9ZYWRfQnJKeEVHN3VsVHZ0STBaMGRSYnZOTW5jZnJtOVV2eUZ5NFVBLVBDazV1TzlHWW1HaXRkbm1sM0ZpZmg2YkJDYzJMdXZoUC1KUTLSAV5BVV95cUxNamU5ak11TzU2TGxSOXBILV9xYW8ydTd4XzM0VjBJYkJMeWxrUFZzSU41SGp0UGZ5Wmx5QTBkeFdPdzlCZFZzNmdXcEtPY3lLcjBfWnR5eDRvMmIxSy1n?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-26T03:02:10Z",
-          "published_kst": "2026-12-26 12:02",
-          "score": 13.5,
           "sent": false
         },
         {
@@ -164,7 +176,7 @@
           "summary": "",
           "published": "2026-12-26T02:33:04Z",
           "published_kst": "2026-12-26 11:33",
-          "score": 11.5,
+          "score": 10.0,
           "sent": false
         },
         {
@@ -176,7 +188,7 @@
           "summary": "",
           "published": "2026-12-26T02:31:14Z",
           "published_kst": "2026-12-26 11:31",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -188,7 +200,7 @@
           "summary": "",
           "published": "2026-12-26T02:22:32Z",
           "published_kst": "2026-12-26 11:22",
-          "score": 11.5,
+          "score": 10.0,
           "sent": false
         },
         {
@@ -200,7 +212,7 @@
           "summary": "",
           "published": "2026-12-26T02:04:12Z",
           "published_kst": "2026-12-26 11:04",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -212,7 +224,7 @@
           "summary": "",
           "published": "2026-12-26T02:00:00Z",
           "published_kst": "2026-12-26 11:00",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -224,19 +236,7 @@
           "summary": "",
           "published": "2026-12-26T01:58:27Z",
           "published_kst": "2026-12-26 10:58",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "bcd0241fc21a",
-          "cat": "coin",
-          "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
-          "link": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "인공지능(AI) 서비스 기업 베니스(Venice)의 가파른 성장이 디지털자산 시장의 주목을 받고 있다. 비트코인 초기 투자자 에릭 부어히스가 설립한 베니스는 기업가치 10억달러의 유니콘으로 성장했다. 그러나 베니스의 자본 조달 구조에는 어디서 본 듯한 문제가 숨어 있다. 회사의 주식과 자체 발행 코인인 베니스토큰(VVV…",
-          "published": "2026-12-26T01:55:42Z",
-          "published_kst": "2026-12-26 10:55",
-          "score": 13.0,
+          "score": 8.0,
           "sent": false
         }
       ]
@@ -247,6 +247,30 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "7ba1fe311187",
+          "cat": "kr",
+          "title": "크리스마스날에…편의점서 쓰러진 외국인, 점주가 살렸다",
+          "link": "https://www.mk.co.kr/news/business/12243152",
+          "source": "매일경제",
+          "summary": "CU 점주, 신속한 심폐소생술로 구조 점포 안 고객들 119 신고로 함께 도와크리스마스 저녁 편의점에서 의식을 잃고 쓰러진 외국인 여성을 점주가 신속하게 심폐소생술을 실시해 구했다..",
+          "published": "2026-12-26T11:25:35Z",
+          "published_kst": "2026-12-26 20:25",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "721eb31b8e16",
+          "cat": "kr",
+          "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
+          "link": "https://www.mk.co.kr/news/stock/12243148",
+          "source": "매일경제",
+          "summary": "국내 증권사 8곳 7500~9000선 제시 반도체 이익 성장·밸류에이션 정상화 관건 PER 회복하면 상승…AI 투자 수익성 변수올해 상반기 코스피 1만 시대를 기대했던 증권가의 눈..",
+          "published": "2026-12-26T11:06:00Z",
+          "published_kst": "2026-12-26 20:06",
+          "score": 12.5,
+          "sent": false
+        },
         {
           "id": "6623b6a60c92",
           "cat": "kr",
@@ -316,7 +340,7 @@
           "summary": "",
           "published": "2026-12-25T22:47:59Z",
           "published_kst": "2026-12-26 07:47",
-          "score": 4.0,
+          "score": 3.0,
           "sent": true
         },
         {
@@ -390,30 +414,6 @@
           "published_kst": "2026-12-24 20:32",
           "score": 4.0,
           "sent": false
-        },
-        {
-          "id": "51950ffa562a",
-          "cat": "kr",
-          "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5",
-          "source": "한국경제",
-          "summary": "",
-          "published": "2026-12-24T08:37:50Z",
-          "published_kst": "2026-12-24 17:37",
-          "score": 3.5,
-          "sent": false
-        },
-        {
-          "id": "5b8a765184de",
-          "cat": "kr",
-          "title": "[마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaF8zTUJUdURWX08tMk5wV0JOcDFwamZIUUd3Y083VnR3NXdXZmZRcElOc0tfd0xWTTE1VUo0cXQ1R3FidjNTbzl2VERDLVBRcGdhOEV2NGJxbjRsa1FoRG1uOGdXNERW?oc=5",
-          "source": "자본시장뉴스",
-          "summary": "",
-          "published": "2026-12-24T08:30:00Z",
-          "published_kst": "2026-12-24 17:30",
-          "score": 4.0,
-          "sent": false
         }
       ]
     },
@@ -432,7 +432,7 @@
           "summary": "",
           "published": "2026-12-26T04:00:00Z",
           "published_kst": "2026-12-26 13:00",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -532,6 +532,18 @@
           "sent": false
         },
         {
+          "id": "6da696b8b849",
+          "cat": "us",
+          "title": "[미국주식 심층분석] S&P 500 상위 10개 기업의 2031년 실적 전망, 지금 사지 말아야 할 이유",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa25qS2EyVkRyWmxpLVR2UC1tSDZ1dFJ5ajN3SEdWSmVicHNIak8zci11UWctS281aEdQMl9KZ0FUTmFra0cyblo2NlBVQUVpUEg3QTlQZlk4aHE1Qnk0aFhTdUVVWWMxSnZCaXI0T3ZpZXB4XzFoZF9jdlBtWEk2QUtSM0pPSERFcGdkaEtxM0tNdw?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "summary": "",
+          "published": "2026-12-25T11:33:00Z",
+          "published_kst": "2026-12-25 20:33",
+          "score": 8.0,
+          "sent": false
+        },
+        {
           "id": "4a07f6977685",
           "cat": "us",
           "title": "크리스마스 앞두고 월가 상승, 기술주가 지수 반등 견인",
@@ -578,23 +590,35 @@
           "published_kst": "2026-12-25 02:56",
           "score": 6.0,
           "sent": false
-        },
-        {
-          "id": "c097fce0b138",
-          "cat": "us",
-          "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-          "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-          "source": "CNBC Markets",
-          "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
-          "published": "2026-12-24T17:46:45Z",
-          "published_kst": "2026-12-25 02:46",
-          "score": 4.0,
-          "sent": true
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "7ba1fe311187",
+      "cat": "kr",
+      "title": "크리스마스날에…편의점서 쓰러진 외국인, 점주가 살렸다",
+      "link": "https://www.mk.co.kr/news/business/12243152",
+      "source": "매일경제",
+      "summary": "CU 점주, 신속한 심폐소생술로 구조 점포 안 고객들 119 신고로 함께 도와크리스마스 저녁 편의점에서 의식을 잃고 쓰러진 외국인 여성을 점주가 신속하게 심폐소생술을 실시해 구했다..",
+      "published": "2026-12-26T11:25:35Z",
+      "published_kst": "2026-12-26 20:25",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "721eb31b8e16",
+      "cat": "kr",
+      "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
+      "link": "https://www.mk.co.kr/news/stock/12243148",
+      "source": "매일경제",
+      "summary": "국내 증권사 8곳 7500~9000선 제시 반도체 이익 성장·밸류에이션 정상화 관건 PER 회복하면 상승…AI 투자 수익성 변수올해 상반기 코스피 1만 시대를 기대했던 증권가의 눈..",
+      "published": "2026-12-26T11:06:00Z",
+      "published_kst": "2026-12-26 20:06",
+      "score": 12.5,
+      "sent": false
+    },
     {
       "id": "6623b6a60c92",
       "cat": "kr",
@@ -620,6 +644,18 @@
       "sent": false
     },
     {
+      "id": "fcd6341ed846",
+      "cat": "coin",
+      "title": "스트라이브 CEO \"지금이 비트코인 역대 최고의 매수 기회\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-26T05:17:49Z",
+      "published_kst": "2026-12-26 14:17",
+      "score": 11.0,
+      "sent": false
+    },
+    {
       "id": "a1a09a47c96d",
       "cat": "coin",
       "title": "이더리움 현물 ETF, 올해 운용자산 58% 급감",
@@ -628,7 +664,7 @@
       "summary": "",
       "published": "2026-12-26T04:26:55Z",
       "published_kst": "2026-12-26 13:26",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -640,7 +676,19 @@
       "summary": "북한 해커들이 지난 10월 바이낸스에서 60억달러를 탈취하기 이전부터 바이낸스 임직원들의 컴퓨터에 침투했던 것으로 드러났다. 북한 해커들은 구글 제미나이와 오픈AI 챗GPT 등 미국의 인공지능(AI) 서비스를 범죄에 광범위하게 활용했다. 25일(현지시각) 월스트리트저널(WSJ)은 북한 해킹 조직의 서버 데이터를 입수해…",
       "published": "2026-12-26T04:19:26Z",
       "published_kst": "2026-12-26 13:19",
-      "score": 6.5,
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "6bff9269c3b2",
+      "cat": "coin",
+      "title": "비트코인(BTC) 옵션, 풋옵션·콜옵션 프리미엄 격차 70% 축소…단기 공포 완화·중기 경계",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBOHdHeklibzd6NlNwZ0JsMUlIYkVHeVktMWpjdGxJWjQ4aU1fejdZcVBxNE5YTFIwRkJ5WGxwemlpV2h2Zk94X213WDdjMkpaN0JwV3pSa1o3S3N1MTVlZXNRWFZPc1U?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-26T04:15:15Z",
+      "published_kst": "2026-12-26 13:15",
+      "score": 11.5,
       "sent": false
     },
     {
@@ -652,7 +700,7 @@
       "summary": "",
       "published": "2026-12-26T04:02:17Z",
       "published_kst": "2026-12-26 13:02",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -664,7 +712,7 @@
       "summary": "",
       "published": "2026-12-26T04:01:14Z",
       "published_kst": "2026-12-26 13:01",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -676,7 +724,7 @@
       "summary": "",
       "published": "2026-12-26T04:00:00Z",
       "published_kst": "2026-12-26 13:00",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -689,18 +737,6 @@
       "published": "2026-12-26T03:12:48Z",
       "published_kst": "2026-12-26 12:12",
       "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "662807ccc8ad",
-      "cat": "coin",
-      "title": "[오후 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,522달러, 이더리움 1,571달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Hel9ZYWRfQnJKeEVHN3VsVHZ0STBaMGRSYnZOTW5jZnJtOVV2eUZ5NFVBLVBDazV1TzlHWW1HaXRkbm1sM0ZpZmg2YkJDYzJMdXZoUC1KUTLSAV5BVV95cUxNamU5ak11TzU2TGxSOXBILV9xYW8ydTd4XzM0VjBJYkJMeWxrUFZzSU41SGp0UGZ5Wmx5QTBkeFdPdzlCZFZzNmdXcEtPY3lLcjBfWnR5eDRvMmIxSy1n?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-26T03:02:10Z",
-      "published_kst": "2026-12-26 12:02",
-      "score": 13.5,
       "sent": false
     },
     {
@@ -724,7 +760,7 @@
       "summary": "",
       "published": "2026-12-26T02:33:04Z",
       "published_kst": "2026-12-26 11:33",
-      "score": 11.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -736,7 +772,7 @@
       "summary": "",
       "published": "2026-12-26T02:31:14Z",
       "published_kst": "2026-12-26 11:31",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -748,7 +784,7 @@
       "summary": "",
       "published": "2026-12-26T02:22:32Z",
       "published_kst": "2026-12-26 11:22",
-      "score": 11.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -760,7 +796,7 @@
       "summary": "",
       "published": "2026-12-26T02:04:12Z",
       "published_kst": "2026-12-26 11:04",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -772,7 +808,7 @@
       "summary": "",
       "published": "2026-12-26T02:00:00Z",
       "published_kst": "2026-12-26 11:00",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -784,19 +820,7 @@
       "summary": "",
       "published": "2026-12-26T01:58:27Z",
       "published_kst": "2026-12-26 10:58",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "bcd0241fc21a",
-      "cat": "coin",
-      "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
-      "link": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "인공지능(AI) 서비스 기업 베니스(Venice)의 가파른 성장이 디지털자산 시장의 주목을 받고 있다. 비트코인 초기 투자자 에릭 부어히스가 설립한 베니스는 기업가치 10억달러의 유니콘으로 성장했다. 그러나 베니스의 자본 조달 구조에는 어디서 본 듯한 문제가 숨어 있다. 회사의 주식과 자체 발행 코인인 베니스토큰(VVV…",
-      "published": "2026-12-26T01:55:42Z",
-      "published_kst": "2026-12-26 10:55",
-      "score": 13.0,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -868,7 +892,7 @@
       "summary": "",
       "published": "2026-12-25T22:47:59Z",
       "published_kst": "2026-12-26 07:47",
-      "score": 4.0,
+      "score": 3.0,
       "sent": true
     },
     {
@@ -953,6 +977,18 @@
       "published": "2026-12-25T13:17:38Z",
       "published_kst": "2026-12-25 22:17",
       "score": 3.5,
+      "sent": false
+    },
+    {
+      "id": "6da696b8b849",
+      "cat": "us",
+      "title": "[미국주식 심층분석] S&P 500 상위 10개 기업의 2031년 실적 전망, 지금 사지 말아야 할 이유",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa25qS2EyVkRyWmxpLVR2UC1tSDZ1dFJ5ajN3SEdWSmVicHNIak8zci11UWctS281aEdQMl9KZ0FUTmFra0cyblo2NlBVQUVpUEg3QTlQZlk4aHE1Qnk0aFhTdUVVWWMxSnZCaXI0T3ZpZXB4XzFoZF9jdlBtWEk2QUtSM0pPSERFcGdkaEtxM0tNdw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "summary": "",
+      "published": "2026-12-25T11:33:00Z",
+      "published_kst": "2026-12-25 20:33",
+      "score": 8.0,
       "sent": false
     },
     {
@@ -1052,18 +1088,6 @@
       "sent": false
     },
     {
-      "id": "c097fce0b138",
-      "cat": "us",
-      "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-      "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-      "source": "CNBC Markets",
-      "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
-      "published": "2026-12-24T17:46:45Z",
-      "published_kst": "2026-12-25 02:46",
-      "score": 4.0,
-      "sent": true
-    },
-    {
       "id": "3009610789fb",
       "cat": "kr",
       "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
@@ -1072,30 +1096,6 @@
       "summary": "",
       "published": "2026-12-24T11:32:36Z",
       "published_kst": "2026-12-24 20:32",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "51950ffa562a",
-      "cat": "kr",
-      "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5",
-      "source": "한국경제",
-      "summary": "",
-      "published": "2026-12-24T08:37:50Z",
-      "published_kst": "2026-12-24 17:37",
-      "score": 3.5,
-      "sent": false
-    },
-    {
-      "id": "5b8a765184de",
-      "cat": "kr",
-      "title": "[마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaF8zTUJUdURWX08tMk5wV0JOcDFwamZIUUd3Y083VnR3NXdXZmZRcElOc0tfd0xWTTE1VUo0cXQ1R3FidjNTbzl2VERDLVBRcGdhOEV2NGJxbjRsa1FoRG1uOGdXNERW?oc=5",
-      "source": "자본시장뉴스",
-      "summary": "",
-      "published": "2026-12-24T08:30:00Z",
-      "published_kst": "2026-12-24 17:30",
       "score": 4.0,
       "sent": false
     }
