@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T18:33:17Z",
-  "generated_at_kst": "2026-12-27 03:33",
+  "generated_at": "2026-12-26T19:29:48Z",
+  "generated_at_kst": "2026-12-27 04:29",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49582.0,
-        "krw": 66102599,
-        "change_24h": 0.26
+        "usd": 49446.0,
+        "krw": 65921394,
+        "change_24h": 0.12
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1582.62,
-        "krw": 2109967,
-        "change_24h": 0.46
+        "usd": 1579.06,
+        "krw": 2105219,
+        "change_24h": 0.28
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.25,
-        "krw": 80332,
-        "change_24h": -1.37
+        "usd": 60.22,
+        "krw": 80285,
+        "change_24h": -1.19
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.81,
         "krw": 1075,
-        "change_24h": -0.96
+        "change_24h": -1.01
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-26T18:33:40Z"
+    "updated_at": "2026-12-26T19:30:16Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,54 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "d8e1bafbc0af",
+          "cat": "coin",
+          "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hT0NYOGpsSHpaRUU0RTY0Q01lQnktN2huQ3V5LWVQd0JCcWJ6a2VTbUZ3anhYbU9TbnVLeGFERllnRmI5TTZlYzlTRWlRMjhNTkE?oc=5",
+          "source": "매일경제 마켓",
+          "summary": "",
+          "published": "2026-12-26T19:24:50Z",
+          "published_kst": "2026-12-27 04:24",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "741907d214a9",
+          "cat": "coin",
+          "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+          "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+          "source": "The Block",
+          "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+          "published": "2026-12-26T19:09:56Z",
+          "published_kst": "2026-12-27 04:09",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "a8b47776cc5e",
+          "cat": "coin",
+          "title": "비트코인 큰손 수익권 진입…중형 고래 손실률 2%로 축소",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyZzVGSUo3eS1rQ2p4NG42YWhPelFWQUNyNFkwVWswMzYwdTMtOURVSjZqM3otMDlyaUdOZXc5eXZka25zU2thNk5DcDRaMjdYT2EwNHFCVW8?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-26T19:09:47Z",
+          "published_kst": "2026-12-27 04:09",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "d7704ab476c7",
+          "cat": "coin",
+          "title": "이더리움(ETH), 비트코인(BTC)보다 변동성 커",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lSExVOWtvUDlMQWZYZ19XSlkweUkzams2cG5vcGZtdElJWnNEUzFXUXMwREQ4Sm9OWjB1WWVIVlR4a2dkTi1IcDNCSWl6MUYwM0NZTTdwaHZXNmNTdnFCa9IBZkFVX3lxTFB4OFdCNktQWWpKUUo0M2YtckRQQ1E2aTJ4Z0ZIaWNwamlacmNXdnJrMFlqeE9Fci1SREFRalh5S1EwWGIyTzd4aU55cnJ5dzVaX0NXYk9uQmhWOEhxdTlQazh3cmlUQQ?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-26T18:46:35Z",
+          "published_kst": "2026-12-27 03:46",
+          "score": 15.0,
+          "sent": true
+        },
         {
           "id": "56409e3af4bd",
           "cat": "coin",
@@ -92,7 +140,7 @@
           "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
           "published": "2026-12-26T18:12:39Z",
           "published_kst": "2026-12-27 03:12",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -104,8 +152,20 @@
           "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
           "published": "2026-12-26T18:00:00Z",
           "published_kst": "2026-12-27 03:00",
-          "score": 10.5,
+          "score": 9.0,
           "sent": true
+        },
+        {
+          "id": "716b74ccce68",
+          "cat": "coin",
+          "title": "카사시우스 수집품, 비트코인 이동량 51.6% 12월 집중",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EU1hvc0lES1N6Y25xdVZwR0hkYWxSWE1sLWVSXzNhTXRCSHV5ODI2TXRlWUNyZEtIdmdVeVV0S3lhd3BubVV0eUxZelVUVDNwbHd2eDJsWS1keDJBS2IxNNIBZkFVX3lxTE5STHEtbVI5MXdXWElPRzI4aG14Tlp5TXJiMkNvN085cUV2MDdqNTJ2NUtWWWhZdGp1NDRLOWQxdnZwV3NyZ2xoVlJVRHRPeFpaR285cTNLSE8xNUZxYkVWN1dHdkpidw?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-26T17:51:40Z",
+          "published_kst": "2026-12-27 02:51",
+          "score": 9.5,
+          "sent": false
         },
         {
           "id": "623b57281b12",
@@ -118,6 +178,18 @@
           "published_kst": "2026-12-27 02:30",
           "score": 7.5,
           "sent": true
+        },
+        {
+          "id": "56d55b9b8095",
+          "cat": "coin",
+          "title": "비트코인, 성탄절 5만달러선 안착 실패",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JUXFpbTRab0NxbWtfUElYWDRzLUZNbjNGdlFDQTV3LV9OYUhXMTlkOWtHbGFyM3daSFdsUlk1bGxIb0hHYUxTalBaWllvdVJoX0RxNk4wRTdjX1B1UktFTtIBZkFVX3lxTE5STHNtY2pMQUxvQ1Q3MklQOE5FMkp4NTd3TF9wNm9UTjZUTDNlWVFJdWpvd0I5Vm9tTWVJZjhmMHAycm9SYUxHdm5KSTFmRTBNZjBTN3YweXdLNllPZzZnNURraHJmdw?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-26T17:19:31Z",
+          "published_kst": "2026-12-27 02:19",
+          "score": 9.5,
+          "sent": false
         },
         {
           "id": "715cd5a0bee8",
@@ -152,7 +224,7 @@
           "summary": "",
           "published": "2026-12-26T16:22:53Z",
           "published_kst": "2026-12-27 01:22",
-          "score": 11.5,
+          "score": 10.0,
           "sent": true
         },
         {
@@ -166,78 +238,6 @@
           "published_kst": "2026-12-27 00:26",
           "score": 8.0,
           "sent": true
-        },
-        {
-          "id": "a08e80cbb6c9",
-          "cat": "coin",
-          "title": "비트코인(BTC) 5,105개→이더리움(ETH) 16만4,145개 바꾼 고래…74%는 스테이킹",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-26T15:14:06Z",
-          "published_kst": "2026-12-27 00:14",
-          "score": 12.0,
-          "sent": true
-        },
-        {
-          "id": "fdb484ad5676",
-          "cat": "coin",
-          "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
-          "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
-          "source": "CryptoSlate",
-          "summary": "Crypto's ten biggest token-buyback programs spent $1.17 billion in 2026, yet six of their tokens declined in value. Hyperliquid led with $643 million in repurchases, followed by m…",
-          "published": "2026-12-26T15:06:44Z",
-          "published_kst": "2026-12-27 00:06",
-          "score": 8.0,
-          "sent": true
-        },
-        {
-          "id": "7c42e8476b4a",
-          "cat": "coin",
-          "title": "이더리움 헤고타, 양자내성 키 등록 수수료 없앤다…스테이킹 운영사 준비 점검 필요",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50V0lkcEI1NDZIYms0ZkUwRTl6UWxlT2Y4NmJfVkdLUXEwYUJrbXpVdENLTWpCV3g1cWdLWXFZTDgzWmZodTE3YldORzhkMWlUYXdtWFJn?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2026-12-26T15:05:00Z",
-          "published_kst": "2026-12-27 00:05",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "ad30bab17ab2",
-          "cat": "coin",
-          "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,279달러, 이더리움 1,574달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LczB5ZnlFN2JtV3VNby0xRWx4bE1ZakhBOTl0Sk0xd3RsZWJ5SHY0aDlDcTdTeXhWOHgtbTI2eGpjY3d1QTRvVVNhNFE0Z0NDQmJYOUFhVFfSAV5BVV95cUxQQURJeTRZVDNfbGdiN3VCWjkzOTV5a1hMTnVCS1dDQURMaGVVeTdyTmZYYTQ4a3czQjZ5Z3ZIQzVrejNzWGs2SS12TElmZFAyVFo4VzVmVkZmcUVnTzBn?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-26T15:04:00Z",
-          "published_kst": "2026-12-27 00:04",
-          "score": 12.0,
-          "sent": true
-        },
-        {
-          "id": "6afc27dfbae9",
-          "cat": "coin",
-          "title": "맥글론 \"비트코인, 2027년 금 대비 가치 10온스 아래로 하락 가능\"",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXUlhhQVhIUlhjTVpxUXBkU2VSRGtTMFhXaXBFSzNOODQ3ZVowTzJzY09xMmNhWHk5dGVybFNMSVZOYVRPcUh6Sndvb2hGbDBGdW9UZTlsWklOaTlRQVUyak40WGJqRl9pdm81YzVoUQ?oc=5",
-          "source": "프리진뉴스",
-          "summary": "",
-          "published": "2026-12-26T15:02:31Z",
-          "published_kst": "2026-12-27 00:02",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "db31bfa51303",
-          "cat": "coin",
-          "title": "Every AI Tool You Need in 2027",
-          "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-          "source": "Decrypt",
-          "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
-          "published": "2026-12-26T15:01:03Z",
-          "published_kst": "2026-12-27 00:01",
-          "score": 3.5,
-          "sent": false
         }
       ]
     },
@@ -282,18 +282,6 @@
           "published_kst": "2026-12-26 09:00",
           "score": 6.0,
           "sent": false
-        },
-        {
-          "id": "7bfe5aa1853d",
-          "cat": "kr",
-          "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QQUduRkhTNzhpbFQwR2hXbDN1MlF6anl4NUJLRWU3dlFocHJCOFNXY1hlSWhGck9TSDZIZEJVR3JCWHdsaXhkMkRMUVhvdVN0Y0VGWXJmMEE4QVZET3FNZEtzbGRacDZFYTNR0gFvQVVfeXFMUGJ2MnRsZDJVSk11a1BWcEpYYzVzRnluYWx6bW1XWHkzd0NGdkNPRlF5eGZ2TXpsVDIzWUwwRl9uNTRXUjBLMXZEQ3hZc2lMVWdHVmRxU01OLW9NbGluc1duQk9zYkF3TjlBY1lsUzNN?oc=5",
-          "source": "더퍼블릭",
-          "summary": "",
-          "published": "2026-12-25T22:47:59Z",
-          "published_kst": "2026-12-26 07:47",
-          "score": 2.0,
-          "sent": true
         },
         {
           "id": "076c29d0287e",
@@ -414,6 +402,18 @@
           "published_kst": "2026-12-24 17:05",
           "score": 6.0,
           "sent": false
+        },
+        {
+          "id": "8cad665b2270",
+          "cat": "kr",
+          "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261224142451008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 김태종 기자 = 24일 국고채 금리가 대체로 하락했다.",
+          "published": "2026-12-24T08:00:35Z",
+          "published_kst": "2026-12-24 17:00",
+          "score": 6.0,
+          "sent": false
         }
       ]
     },
@@ -484,18 +484,6 @@
           "sent": true
         },
         {
-          "id": "8fa1122a017a",
-          "cat": "us",
-          "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-          "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-          "published": "2026-12-26T13:01:00Z",
-          "published_kst": "2026-12-26 22:01",
-          "score": 13.5,
-          "sent": false
-        },
-        {
           "id": "9948a3a56764",
           "cat": "us",
           "title": "엔비디아 주가 $141.83: 칩 수출 법안 서명 마감 1월 1일",
@@ -516,7 +504,7 @@
           "summary": "",
           "published": "2026-12-26T06:53:01Z",
           "published_kst": "2026-12-26 15:53",
-          "score": 5.0,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -580,21 +568,81 @@
           "sent": true
         },
         {
-          "id": "f8af20f74433",
+          "id": "79ad6c3fd40a",
           "cat": "us",
-          "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-          "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-          "source": "Investing.com",
+          "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
+          "source": "머니투데이",
           "summary": "",
-          "published": "2026-12-25T15:30:03Z",
-          "published_kst": "2026-12-26 00:30",
-          "score": 5.5,
-          "sent": true
+          "published": "2026-12-25T13:17:38Z",
+          "published_kst": "2026-12-25 22:17",
+          "score": 3.5,
+          "sent": false
+        },
+        {
+          "id": "6da696b8b849",
+          "cat": "us",
+          "title": "[미국주식 심층분석] S&P 500 상위 10개 기업의 2031년 실적 전망, 지금 사지 말아야 할 이유",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa25qS2EyVkRyWmxpLVR2UC1tSDZ1dFJ5ajN3SEdWSmVicHNIak8zci11UWctS281aEdQMl9KZ0FUTmFra0cyblo2NlBVQUVpUEg3QTlQZlk4aHE1Qnk0aFhTdUVVWWMxSnZCaXI0T3ZpZXB4XzFoZF9jdlBtWEk2QUtSM0pPSERFcGdkaEtxM0tNdw?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "summary": "",
+          "published": "2026-12-25T11:33:00Z",
+          "published_kst": "2026-12-25 20:33",
+          "score": 8.0,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "d8e1bafbc0af",
+      "cat": "coin",
+      "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hT0NYOGpsSHpaRUU0RTY0Q01lQnktN2huQ3V5LWVQd0JCcWJ6a2VTbUZ3anhYbU9TbnVLeGFERllnRmI5TTZlYzlTRWlRMjhNTkE?oc=5",
+      "source": "매일경제 마켓",
+      "summary": "",
+      "published": "2026-12-26T19:24:50Z",
+      "published_kst": "2026-12-27 04:24",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "741907d214a9",
+      "cat": "coin",
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "source": "The Block",
+      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+      "published": "2026-12-26T19:09:56Z",
+      "published_kst": "2026-12-27 04:09",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "a8b47776cc5e",
+      "cat": "coin",
+      "title": "비트코인 큰손 수익권 진입…중형 고래 손실률 2%로 축소",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyZzVGSUo3eS1rQ2p4NG42YWhPelFWQUNyNFkwVWswMzYwdTMtOURVSjZqM3otMDlyaUdOZXc5eXZka25zU2thNk5DcDRaMjdYT2EwNHFCVW8?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-26T19:09:47Z",
+      "published_kst": "2026-12-27 04:09",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "d7704ab476c7",
+      "cat": "coin",
+      "title": "이더리움(ETH), 비트코인(BTC)보다 변동성 커",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lSExVOWtvUDlMQWZYZ19XSlkweUkzams2cG5vcGZtdElJWnNEUzFXUXMwREQ4Sm9OWjB1WWVIVlR4a2dkTi1IcDNCSWl6MUYwM0NZTTdwaHZXNmNTdnFCa9IBZkFVX3lxTFB4OFdCNktQWWpKUUo0M2YtckRQQ1E2aTJ4Z0ZIaWNwamlacmNXdnJrMFlqeE9Fci1SREFRalh5S1EwWGIyTzd4aU55cnJ5dzVaX0NXYk9uQmhWOEhxdTlQazh3cmlUQQ?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-26T18:46:35Z",
+      "published_kst": "2026-12-27 03:46",
+      "score": 15.0,
+      "sent": true
+    },
     {
       "id": "56409e3af4bd",
       "cat": "coin",
@@ -616,7 +664,7 @@
       "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
       "published": "2026-12-26T18:12:39Z",
       "published_kst": "2026-12-27 03:12",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -628,8 +676,20 @@
       "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
       "published": "2026-12-26T18:00:00Z",
       "published_kst": "2026-12-27 03:00",
-      "score": 10.5,
+      "score": 9.0,
       "sent": true
+    },
+    {
+      "id": "716b74ccce68",
+      "cat": "coin",
+      "title": "카사시우스 수집품, 비트코인 이동량 51.6% 12월 집중",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EU1hvc0lES1N6Y25xdVZwR0hkYWxSWE1sLWVSXzNhTXRCSHV5ODI2TXRlWUNyZEtIdmdVeVV0S3lhd3BubVV0eUxZelVUVDNwbHd2eDJsWS1keDJBS2IxNNIBZkFVX3lxTE5STHEtbVI5MXdXWElPRzI4aG14Tlp5TXJiMkNvN085cUV2MDdqNTJ2NUtWWWhZdGp1NDRLOWQxdnZwV3NyZ2xoVlJVRHRPeFpaR285cTNLSE8xNUZxYkVWN1dHdkpidw?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-26T17:51:40Z",
+      "published_kst": "2026-12-27 02:51",
+      "score": 9.5,
+      "sent": false
     },
     {
       "id": "623b57281b12",
@@ -642,6 +702,18 @@
       "published_kst": "2026-12-27 02:30",
       "score": 7.5,
       "sent": true
+    },
+    {
+      "id": "56d55b9b8095",
+      "cat": "coin",
+      "title": "비트코인, 성탄절 5만달러선 안착 실패",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JUXFpbTRab0NxbWtfUElYWDRzLUZNbjNGdlFDQTV3LV9OYUhXMTlkOWtHbGFyM3daSFdsUlk1bGxIb0hHYUxTalBaWllvdVJoX0RxNk4wRTdjX1B1UktFTtIBZkFVX3lxTE5STHNtY2pMQUxvQ1Q3MklQOE5FMkp4NTd3TF9wNm9UTjZUTDNlWVFJdWpvd0I5Vm9tTWVJZjhmMHAycm9SYUxHdm5KSTFmRTBNZjBTN3YweXdLNllPZzZnNURraHJmdw?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-26T17:19:31Z",
+      "published_kst": "2026-12-27 02:19",
+      "score": 9.5,
+      "sent": false
     },
     {
       "id": "09eb63d85e54",
@@ -688,7 +760,7 @@
       "summary": "",
       "published": "2026-12-26T16:22:53Z",
       "published_kst": "2026-12-27 01:22",
-      "score": 11.5,
+      "score": 10.0,
       "sent": true
     },
     {
@@ -702,78 +774,6 @@
       "published_kst": "2026-12-27 00:26",
       "score": 8.0,
       "sent": true
-    },
-    {
-      "id": "a08e80cbb6c9",
-      "cat": "coin",
-      "title": "비트코인(BTC) 5,105개→이더리움(ETH) 16만4,145개 바꾼 고래…74%는 스테이킹",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-26T15:14:06Z",
-      "published_kst": "2026-12-27 00:14",
-      "score": 12.0,
-      "sent": true
-    },
-    {
-      "id": "fdb484ad5676",
-      "cat": "coin",
-      "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
-      "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
-      "source": "CryptoSlate",
-      "summary": "Crypto's ten biggest token-buyback programs spent $1.17 billion in 2026, yet six of their tokens declined in value. Hyperliquid led with $643 million in repurchases, followed by m…",
-      "published": "2026-12-26T15:06:44Z",
-      "published_kst": "2026-12-27 00:06",
-      "score": 8.0,
-      "sent": true
-    },
-    {
-      "id": "7c42e8476b4a",
-      "cat": "coin",
-      "title": "이더리움 헤고타, 양자내성 키 등록 수수료 없앤다…스테이킹 운영사 준비 점검 필요",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50V0lkcEI1NDZIYms0ZkUwRTl6UWxlT2Y4NmJfVkdLUXEwYUJrbXpVdENLTWpCV3g1cWdLWXFZTDgzWmZodTE3YldORzhkMWlUYXdtWFJn?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2026-12-26T15:05:00Z",
-      "published_kst": "2026-12-27 00:05",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "ad30bab17ab2",
-      "cat": "coin",
-      "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,279달러, 이더리움 1,574달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LczB5ZnlFN2JtV3VNby0xRWx4bE1ZakhBOTl0Sk0xd3RsZWJ5SHY0aDlDcTdTeXhWOHgtbTI2eGpjY3d1QTRvVVNhNFE0Z0NDQmJYOUFhVFfSAV5BVV95cUxQQURJeTRZVDNfbGdiN3VCWjkzOTV5a1hMTnVCS1dDQURMaGVVeTdyTmZYYTQ4a3czQjZ5Z3ZIQzVrejNzWGs2SS12TElmZFAyVFo4VzVmVkZmcUVnTzBn?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-26T15:04:00Z",
-      "published_kst": "2026-12-27 00:04",
-      "score": 12.0,
-      "sent": true
-    },
-    {
-      "id": "6afc27dfbae9",
-      "cat": "coin",
-      "title": "맥글론 \"비트코인, 2027년 금 대비 가치 10온스 아래로 하락 가능\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXUlhhQVhIUlhjTVpxUXBkU2VSRGtTMFhXaXBFSzNOODQ3ZVowTzJzY09xMmNhWHk5dGVybFNMSVZOYVRPcUh6Sndvb2hGbDBGdW9UZTlsWklOaTlRQVUyak40WGJqRl9pdm81YzVoUQ?oc=5",
-      "source": "프리진뉴스",
-      "summary": "",
-      "published": "2026-12-26T15:02:31Z",
-      "published_kst": "2026-12-27 00:02",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "db31bfa51303",
-      "cat": "coin",
-      "title": "Every AI Tool You Need in 2027",
-      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-      "source": "Decrypt",
-      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
-      "published": "2026-12-26T15:01:03Z",
-      "published_kst": "2026-12-27 00:01",
-      "score": 3.5,
-      "sent": false
     },
     {
       "id": "8784035128e8",
@@ -824,18 +824,6 @@
       "sent": true
     },
     {
-      "id": "8fa1122a017a",
-      "cat": "us",
-      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-      "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-      "published": "2026-12-26T13:01:00Z",
-      "published_kst": "2026-12-26 22:01",
-      "score": 13.5,
-      "sent": false
-    },
-    {
       "id": "9948a3a56764",
       "cat": "us",
       "title": "엔비디아 주가 $141.83: 칩 수출 법안 서명 마감 1월 1일",
@@ -856,7 +844,7 @@
       "summary": "",
       "published": "2026-12-26T06:53:01Z",
       "published_kst": "2026-12-26 15:53",
-      "score": 5.0,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -932,18 +920,6 @@
       "sent": false
     },
     {
-      "id": "7bfe5aa1853d",
-      "cat": "kr",
-      "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QQUduRkhTNzhpbFQwR2hXbDN1MlF6anl4NUJLRWU3dlFocHJCOFNXY1hlSWhGck9TSDZIZEJVR3JCWHdsaXhkMkRMUVhvdVN0Y0VGWXJmMEE4QVZET3FNZEtzbGRacDZFYTNR0gFvQVVfeXFMUGJ2MnRsZDJVSk11a1BWcEpYYzVzRnluYWx6bW1XWHkzd0NGdkNPRlF5eGZ2TXpsVDIzWUwwRl9uNTRXUjBLMXZEQ3hZc2lMVWdHVmRxU01OLW9NbGluc1duQk9zYkF3TjlBY1lsUzNN?oc=5",
-      "source": "더퍼블릭",
-      "summary": "",
-      "published": "2026-12-25T22:47:59Z",
-      "published_kst": "2026-12-26 07:47",
-      "score": 2.0,
-      "sent": true
-    },
-    {
       "id": "076c29d0287e",
       "cat": "kr",
       "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
@@ -980,16 +956,28 @@
       "sent": true
     },
     {
-      "id": "f8af20f74433",
+      "id": "79ad6c3fd40a",
       "cat": "us",
-      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-      "source": "Investing.com",
+      "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5",
+      "source": "머니투데이",
       "summary": "",
-      "published": "2026-12-25T15:30:03Z",
-      "published_kst": "2026-12-26 00:30",
-      "score": 5.5,
-      "sent": true
+      "published": "2026-12-25T13:17:38Z",
+      "published_kst": "2026-12-25 22:17",
+      "score": 3.5,
+      "sent": false
+    },
+    {
+      "id": "6da696b8b849",
+      "cat": "us",
+      "title": "[미국주식 심층분석] S&P 500 상위 10개 기업의 2031년 실적 전망, 지금 사지 말아야 할 이유",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa25qS2EyVkRyWmxpLVR2UC1tSDZ1dFJ5ajN3SEdWSmVicHNIak8zci11UWctS281aEdQMl9KZ0FUTmFra0cyblo2NlBVQUVpUEg3QTlQZlk4aHE1Qnk0aFhTdUVVWWMxSnZCaXI0T3ZpZXB4XzFoZF9jdlBtWEk2QUtSM0pPSERFcGdkaEtxM0tNdw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "summary": "",
+      "published": "2026-12-25T11:33:00Z",
+      "published_kst": "2026-12-25 20:33",
+      "score": 8.0,
+      "sent": false
     },
     {
       "id": "8f07d41443b3",
@@ -1096,6 +1084,18 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 육일씨엔에쓰[191410]는 에듀테크 사업 주요 종속회사 컴버스테크의 주식 27만8천776주를 약 28억원에 추...",
       "published": "2026-12-24T08:05:30Z",
       "published_kst": "2026-12-24 17:05",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "8cad665b2270",
+      "cat": "kr",
+      "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261224142451008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 김태종 기자 = 24일 국고채 금리가 대체로 하락했다.",
+      "published": "2026-12-24T08:00:35Z",
+      "published_kst": "2026-12-24 17:00",
       "score": 6.0,
       "sent": false
     }
