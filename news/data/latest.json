@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T01:50:04Z",
-  "generated_at_kst": "2026-12-26 10:50",
+  "generated_at": "2026-12-26T02:39:31Z",
+  "generated_at_kst": "2026-12-26 11:39",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 50020.0,
-        "krw": 66685686,
-        "change_24h": 1.14
+        "usd": 50039.0,
+        "krw": 66711138,
+        "change_24h": 1.02
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1591.44,
-        "krw": 2121666,
-        "change_24h": 1.64
+        "usd": 1589.03,
+        "krw": 2118446,
+        "change_24h": 1.34
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 61.46,
-        "krw": 81931,
-        "change_24h": 0.11
+        "usd": 61.2,
+        "krw": 81586,
+        "change_24h": -0.56
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.82,
-        "krw": 1093,
-        "change_24h": 0.68
+        "krw": 1090,
+        "change_24h": 0.17
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-26T01:50:31Z"
+    "updated_at": "2026-12-26T02:39:59Z"
   },
   "categories": {
     "coin": {
@@ -72,15 +72,111 @@
       "count": 14,
       "items": [
         {
+          "id": "d5b64db57e2e",
+          "cat": "coin",
+          "title": "비트코인(BTC) 휴전에 뛰었지만…국채 5% 벽에 막혔다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xV01SbVJTd0RpR3RlWnNHaXpBNDd6cGpTaWd4ZFZIOXk4aUxISnBldk1nVEZfck8xN0wtZWRFZHZvNVRPMUJPSURn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-26T02:33:04Z",
+          "published_kst": "2026-12-26 11:33",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "e3d02e955539",
+          "cat": "coin",
+          "title": "日 도쿄전력, 비트코인 채굴 자회사 매각…설립 4년 만",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OYWJTY3JSTUdjUTNoNS1ja2VJRnBDZW5ReVNveDhXS3JOREplRTNaUmhYbFhPWWFmYy1sZjFlbWZoN0hZTmxnaDN2Sy1SbHNk?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-26T02:31:14Z",
+          "published_kst": "2026-12-26 11:31",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "afb9b9004997",
+          "cat": "coin",
+          "title": "암호기술 SHA-256 42단계 축약판 돌파...비트코인 완전판엔 영향 없어",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3VVZ0bFJ0YUVkVVJKRlhGZnBxcGswZ3JSRE1SSFNZdjVDQjJURmdEbWM0WmhPdllVWnhPNExsQkVPdDRhYWFjNFZVVW1rSVRfNl84T0JIUllvRjgydmVwbWI4VDZhd1REcG53dkFNOTVZVVk?oc=5",
+          "source": "디지털투데이",
+          "summary": "",
+          "published": "2026-12-26T02:04:12Z",
+          "published_kst": "2026-12-26 11:04",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "7d58b8847d19",
+          "cat": "coin",
+          "title": "[2027시장전망①] 비트코인 반토막에도 성장한 시장",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtbmd2czlvVWhlaUhDUjU4S0xHX0J2d1RPSXBOZWhsY19oNW5FTnA0d3REcE51LUV3NmRlS0pUU1JVN242NlFxT2xYMnRMTV9GUGstQnQ2NmtnTGJsLS13S19rTWgzVURxMERwSFJzcWJEQQ?oc=5",
+          "source": "디지털애셋",
+          "summary": "",
+          "published": "2026-12-26T02:00:00Z",
+          "published_kst": "2026-12-26 11:00",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "dff20f451596",
+          "cat": "coin",
+          "title": "비트코인 5만달러 회복했지만…\"4만1000달러 다시 깨질 수도\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sRGZ5NkxIaTlOckRyd1NVcTI0eThuRG1qRUttS3Nia0VsQ25VUGdfWk83WVEweEJKMEJDUU9meWZfVFQyV05kWmtNVERWbmVI?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-26T01:58:27Z",
+          "published_kst": "2026-12-26 10:58",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "bcd0241fc21a",
+          "cat": "coin",
+          "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
+          "link": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "인공지능(AI) 서비스 기업 베니스(Venice)의 가파른 성장이 디지털자산 시장의 주목을 받고 있다. 비트코인 초기 투자자 에릭 부어히스가 설립한 베니스는 기업가치 10억달러의 유니콘으로 성장했다. 그러나 베니스의 자본 조달 구조에는 어디서 본 듯한 문제가 숨어 있다. 회사의 주식과 자체 발행 코인인 베니스토큰(VVV…",
+          "published": "2026-12-26T01:55:42Z",
+          "published_kst": "2026-12-26 10:55",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "cd913bb12034",
+          "cat": "coin",
+          "title": "비트맥스, 비트코인 전량 매각에 주가 급등…DAT 사업 모델 한계 부각",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtakNmNWgzOGxWRXZETUE2UW04YWstX3M1OTNDODktRHZVTGl0eEZBX3BUNnc0T1VXanVYMmpQZVB0cUhtY2t3NkI2STAwZ3dTanJYeFZ6U3UzSF9XczhxQmhlTG5UOFl0VDlZR2tWRXnSAXRBVV95cUxPWDBXYVFqODJaQTNibmQ2Z0NiR19SeERqX3pLN0VKRERoUHVFWDJpTjRiUDhwSkRiYVNBUzVwbXZDaE40R0FrUVB6N2hDeWkzUWotM0pUR25oaEU5VU5LWk53d0ViTHFnYndLbXFaOGJBUzNyOQ?oc=5",
+          "source": "산경투데이",
+          "summary": "",
+          "published": "2026-12-26T01:53:24Z",
+          "published_kst": "2026-12-26 10:53",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "1e29638d1795",
+          "cat": "coin",
+          "title": "[속보] 비트코인 5만 달러 돌파…장중 5만651달러 찍고 5만 달러선 등락, 이더리움 1.7%↑",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USVRmNndkUGdDOS1JM2ZDREoxN3V2ZXlMS3lxSzFHbmFBM3FqeFE1TEEtd0pZVVVqYU9UdjloX2k2U3E3YjNNNmY0LWZtZ3ZUeUh1UGhjNlV4NGxCZ2V5UzViTExCWVky?oc=5",
+          "source": "CBC뉴스",
+          "summary": "",
+          "published": "2026-12-26T01:52:03Z",
+          "published_kst": "2026-12-26 10:52",
+          "score": 15.0,
+          "sent": false
+        },
+        {
           "id": "94e8c1c7e61d",
           "cat": "coin",
           "title": "北 해킹 59만 달러, 러 ‘A7’ 결제망 세탁…가상화폐 제재 70%↑",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZWlPS3czNDNTU3lSTGNuemxTRWZfY1hqREhORHpZZ1JiR3hxUml3ZXBRZ25VOUlJeTFBZ0l4aFVlbzJBMGt5SWZrTG14blNBVHNSb3pLcXZsdjdrVmJxODVIcElWZnJrMVE?oc=5",
-          "source": "www.sisaworld.kr",
+          "source": "https://www.sisaworld.kr/",
           "summary": "",
           "published": "2026-12-26T01:24:56Z",
           "published_kst": "2026-12-26 10:24",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -92,7 +188,19 @@
           "summary": "",
           "published": "2026-12-26T01:20:53Z",
           "published_kst": "2026-12-26 10:20",
-          "score": 11.0,
+          "score": 9.5,
+          "sent": false
+        },
+        {
+          "id": "aee3f2f8feda",
+          "cat": "coin",
+          "title": "비트코인(BTC) 5만달러 탈환 뒤 등락…'1만달러' 경고와 회복 신호 엇갈려",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLMmktMUtDaW01VXpXS1JoejgyZGVTVlRTdF9yeXFkVzFuS1VmZlVzMFJ5VkdpWWRkVnQ4S3B4ZFkxTWVtQnF3dWhxVWlwdjR2emdhX1ZTOFp0WHZQNVBOWnBuWEtxelk?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-26T01:19:55Z",
+          "published_kst": "2026-12-26 10:19",
+          "score": 11.5,
           "sent": false
         },
         {
@@ -104,7 +212,7 @@
           "summary": "",
           "published": "2026-12-26T01:17:52Z",
           "published_kst": "2026-12-26 10:17",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +224,7 @@
           "summary": "",
           "published": "2026-12-26T01:16:21Z",
           "published_kst": "2026-12-26 10:16",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,115 +236,7 @@
           "summary": "엑스알피(XRP) 커뮤니티에서 리플랩스(Ripple Labs)가 보유한 308억개의 XRP를 강제로 소각하자는 제안이 나왔다. 리플의 동의 없이 검증인들의 투표로 블록체인 규칙을 변경해 자산을 영구적으로 없애자는 것이다. XRP의 잠재적 매도 물량을 제거하고 특정 기업에 대한 의존도를 낮추겠다는 취지다. 그러나 탈중앙화…",
           "published": "2026-12-26T01:11:39Z",
           "published_kst": "2026-12-26 10:11",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "2f9b0d29382a",
-          "cat": "coin",
-          "title": "[경제풍향계] 비트맥스는 왜 비트코인 551.5개를 청산하고 테더로 갈아탔을까?",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53TFl0YWdxam1TcHg5OTM1Y1h4SDFwZWt3QXFTNzdPOHVYSC1OS2VRWXF3eHYzejFhcG9LRUdhUXQycURSTmVwZG40WUIxemdfamk4dUV1VWlpX3lEZG1aWDc4UnozMHRTTWNDeQ?oc=5",
-          "source": "https://www.climatepol.com/",
-          "summary": "",
-          "published": "2026-12-26T01:00:24Z",
-          "published_kst": "2026-12-26 10:00",
           "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "2d0e94f2154e",
-          "cat": "coin",
-          "title": "[속보] “AI로 XRP 소각 프로그램 만들었다”",
-          "link": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "엑스알피(XRP) 소각 제안 프로그램을 깃허브에 등재한 제안자는 “이 프로그램은 클로드 페이블 5.2를 사용해 작성했다”고 밝힘. 코드 검토에는 오픈AI과 구글의 AI 모델도 활용함.",
-          "published": "2026-12-26T00:59:03Z",
-          "published_kst": "2026-12-26 09:59",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "b8ba8ef743e9",
-          "cat": "coin",
-          "title": "[속보] XRP 탈중앙화 전환 vs 재산권 침해 논란",
-          "link": "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "엑스알피(XRP) 소각 제안에 대해 제안자 자신도 재산권 침해 논란이 있을 수 있다고 인정. 그러나 XRP 커뮤니티의 탈중앙화 전환을 위해 검증인들의 행동을 촉구. 리플랩스는 현재까지 공식 입장 없어. 지난 11월 리플의 전 최고기술책임자 데이비드 슈워치는 이번 제안과 유사한 XRP 소각 주장에 대해 “검증인을 강제할…",
-          "published": "2026-12-26T00:53:44Z",
-          "published_kst": "2026-12-26 09:53",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "0ee4f23e3682",
-          "cat": "coin",
-          "title": "[속보] XRP 308억개 소각, 리플 동의 없이 검증인 투표로 가능",
-          "link": "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "엑스알피(XRP) 에스크로 계좌를 관리하는 리플랩스의 동의 없이도 검증인 투표로 XRP 소각 가능. 제안자는 깃허브에 기술적 방법 구체적으로 언급, 소객 대상 XRP가 들어있는 지갑 주소 20개로 특정.",
-          "published": "2026-12-26T00:47:20Z",
-          "published_kst": "2026-12-26 09:47",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "7db2c2acdeb7",
-          "cat": "coin",
-          "title": "[속보] “엑스알피 308억개 소각하자” 파격 제안 나왔다",
-          "link": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "지난 24일 깃허브에 에스크로번(EscrowBurn) 제안. 제안자는 XRP멤버스(@xrpmember-ship-it). 제안 이유는 “리플랩스가 XRP의 미래 유통량을 사실상 독점적으로 결정하는 구조를 영구적으로 해소하기 위해”",
-          "published": "2026-12-26T00:40:13Z",
-          "published_kst": "2026-12-26 09:40",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "2b150b7825d4",
-          "cat": "coin",
-          "title": "[주간코인뉴스] 비트코인 5만달러 공방…ETF 주간 순유입",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ING11U3FNY21uYnRCZ3U2Q2tsUVBtdWdmV0t2WmFUR3pVdFJDSndMS3V1dTRUcC1mMHJ1WnRvLUVKUzdkZFQ5RjhKZnBidFFNbFl1MEpYLTFiUjV1Y0twRm5kc2taZVcx?oc=5",
-          "source": "자본시장뉴스",
-          "summary": "",
-          "published": "2026-12-26T00:39:35Z",
-          "published_kst": "2026-12-26 09:39",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "ec17a9d9f5bd",
-          "cat": "coin",
-          "title": "비트코인 처분에 연이틀 상한가…DAT 기업의 역설",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUTk4cUM5RGhmUkFYUU5pTmlWZHpNd092Szg5TEhnQzdZTjJoYTR2TDl4bk1uUW1xR3ZZcmg2Y2FoZEtpZ0tWakZFTDRvNE9PZVM3dUFqc0RTdw?oc=5",
-          "source": "경북매일",
-          "summary": "",
-          "published": "2026-12-26T00:15:00Z",
-          "published_kst": "2026-12-26 09:15",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "1788ed6b1636",
-          "cat": "coin",
-          "title": "[시세] 비트코인(BTC) ETF에 2억 8,200만 달러 유입…5만 651달러 넘을까",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5mUUdsNXpWRjBGRjREdHhLMTVDczBUQTZHVEhoWndPT3BDbGYyVF85clc5Yk5wdm5GODNIWFFtb3JIUWFUbWlEUFp3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-26T00:03:15Z",
-          "published_kst": "2026-12-26 09:03",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "a5683bbfa806",
-          "cat": "coin",
-          "title": "[시세] 이더리움(ETH) 1,587달러 반등…ETF 자금 복귀",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pZGpoTUhsc3lzMUE2aTc2SE1PcTFYZEtCNXZIMFJfMGN3ckNMb3BUNG1NZEIwWVhuVm5iQjFuc0dEVTdEcHpGellR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-26T00:01:33Z",
-          "published_kst": "2026-12-26 09:01",
-          "score": 9.5,
           "sent": false
         }
       ]
@@ -268,7 +268,7 @@
           "summary": "",
           "published": "2026-12-26T00:55:00Z",
           "published_kst": "2026-12-26 09:55",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -608,15 +608,111 @@
       "sent": false
     },
     {
+      "id": "d5b64db57e2e",
+      "cat": "coin",
+      "title": "비트코인(BTC) 휴전에 뛰었지만…국채 5% 벽에 막혔다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xV01SbVJTd0RpR3RlWnNHaXpBNDd6cGpTaWd4ZFZIOXk4aUxISnBldk1nVEZfck8xN0wtZWRFZHZvNVRPMUJPSURn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-26T02:33:04Z",
+      "published_kst": "2026-12-26 11:33",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "e3d02e955539",
+      "cat": "coin",
+      "title": "日 도쿄전력, 비트코인 채굴 자회사 매각…설립 4년 만",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OYWJTY3JSTUdjUTNoNS1ja2VJRnBDZW5ReVNveDhXS3JOREplRTNaUmhYbFhPWWFmYy1sZjFlbWZoN0hZTmxnaDN2Sy1SbHNk?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-26T02:31:14Z",
+      "published_kst": "2026-12-26 11:31",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "afb9b9004997",
+      "cat": "coin",
+      "title": "암호기술 SHA-256 42단계 축약판 돌파...비트코인 완전판엔 영향 없어",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3VVZ0bFJ0YUVkVVJKRlhGZnBxcGswZ3JSRE1SSFNZdjVDQjJURmdEbWM0WmhPdllVWnhPNExsQkVPdDRhYWFjNFZVVW1rSVRfNl84T0JIUllvRjgydmVwbWI4VDZhd1REcG53dkFNOTVZVVk?oc=5",
+      "source": "디지털투데이",
+      "summary": "",
+      "published": "2026-12-26T02:04:12Z",
+      "published_kst": "2026-12-26 11:04",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7d58b8847d19",
+      "cat": "coin",
+      "title": "[2027시장전망①] 비트코인 반토막에도 성장한 시장",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtbmd2czlvVWhlaUhDUjU4S0xHX0J2d1RPSXBOZWhsY19oNW5FTnA0d3REcE51LUV3NmRlS0pUU1JVN242NlFxT2xYMnRMTV9GUGstQnQ2NmtnTGJsLS13S19rTWgzVURxMERwSFJzcWJEQQ?oc=5",
+      "source": "디지털애셋",
+      "summary": "",
+      "published": "2026-12-26T02:00:00Z",
+      "published_kst": "2026-12-26 11:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "dff20f451596",
+      "cat": "coin",
+      "title": "비트코인 5만달러 회복했지만…\"4만1000달러 다시 깨질 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sRGZ5NkxIaTlOckRyd1NVcTI0eThuRG1qRUttS3Nia0VsQ25VUGdfWk83WVEweEJKMEJDUU9meWZfVFQyV05kWmtNVERWbmVI?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-26T01:58:27Z",
+      "published_kst": "2026-12-26 10:58",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "bcd0241fc21a",
+      "cat": "coin",
+      "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
+      "link": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "인공지능(AI) 서비스 기업 베니스(Venice)의 가파른 성장이 디지털자산 시장의 주목을 받고 있다. 비트코인 초기 투자자 에릭 부어히스가 설립한 베니스는 기업가치 10억달러의 유니콘으로 성장했다. 그러나 베니스의 자본 조달 구조에는 어디서 본 듯한 문제가 숨어 있다. 회사의 주식과 자체 발행 코인인 베니스토큰(VVV…",
+      "published": "2026-12-26T01:55:42Z",
+      "published_kst": "2026-12-26 10:55",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "cd913bb12034",
+      "cat": "coin",
+      "title": "비트맥스, 비트코인 전량 매각에 주가 급등…DAT 사업 모델 한계 부각",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtakNmNWgzOGxWRXZETUE2UW04YWstX3M1OTNDODktRHZVTGl0eEZBX3BUNnc0T1VXanVYMmpQZVB0cUhtY2t3NkI2STAwZ3dTanJYeFZ6U3UzSF9XczhxQmhlTG5UOFl0VDlZR2tWRXnSAXRBVV95cUxPWDBXYVFqODJaQTNibmQ2Z0NiR19SeERqX3pLN0VKRERoUHVFWDJpTjRiUDhwSkRiYVNBUzVwbXZDaE40R0FrUVB6N2hDeWkzUWotM0pUR25oaEU5VU5LWk53d0ViTHFnYndLbXFaOGJBUzNyOQ?oc=5",
+      "source": "산경투데이",
+      "summary": "",
+      "published": "2026-12-26T01:53:24Z",
+      "published_kst": "2026-12-26 10:53",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "1e29638d1795",
+      "cat": "coin",
+      "title": "[속보] 비트코인 5만 달러 돌파…장중 5만651달러 찍고 5만 달러선 등락, 이더리움 1.7%↑",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USVRmNndkUGdDOS1JM2ZDREoxN3V2ZXlMS3lxSzFHbmFBM3FqeFE1TEEtd0pZVVVqYU9UdjloX2k2U3E3YjNNNmY0LWZtZ3ZUeUh1UGhjNlV4NGxCZ2V5UzViTExCWVky?oc=5",
+      "source": "CBC뉴스",
+      "summary": "",
+      "published": "2026-12-26T01:52:03Z",
+      "published_kst": "2026-12-26 10:52",
+      "score": 15.0,
+      "sent": false
+    },
+    {
       "id": "94e8c1c7e61d",
       "cat": "coin",
       "title": "北 해킹 59만 달러, 러 ‘A7’ 결제망 세탁…가상화폐 제재 70%↑",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZWlPS3czNDNTU3lSTGNuemxTRWZfY1hqREhORHpZZ1JiR3hxUml3ZXBRZ25VOUlJeTFBZ0l4aFVlbzJBMGt5SWZrTG14blNBVHNSb3pLcXZsdjdrVmJxODVIcElWZnJrMVE?oc=5",
-      "source": "www.sisaworld.kr",
+      "source": "https://www.sisaworld.kr/",
       "summary": "",
       "published": "2026-12-26T01:24:56Z",
       "published_kst": "2026-12-26 10:24",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -628,7 +724,19 @@
       "summary": "",
       "published": "2026-12-26T01:20:53Z",
       "published_kst": "2026-12-26 10:20",
-      "score": 11.0,
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "aee3f2f8feda",
+      "cat": "coin",
+      "title": "비트코인(BTC) 5만달러 탈환 뒤 등락…'1만달러' 경고와 회복 신호 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLMmktMUtDaW01VXpXS1JoejgyZGVTVlRTdF9yeXFkVzFuS1VmZlVzMFJ5VkdpWWRkVnQ4S3B4ZFkxTWVtQnF3dWhxVWlwdjR2emdhX1ZTOFp0WHZQNVBOWnBuWEtxelk?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-26T01:19:55Z",
+      "published_kst": "2026-12-26 10:19",
+      "score": 11.5,
       "sent": false
     },
     {
@@ -640,7 +748,7 @@
       "summary": "",
       "published": "2026-12-26T01:17:52Z",
       "published_kst": "2026-12-26 10:17",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -652,7 +760,7 @@
       "summary": "",
       "published": "2026-12-26T01:16:21Z",
       "published_kst": "2026-12-26 10:16",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,31 +772,7 @@
       "summary": "엑스알피(XRP) 커뮤니티에서 리플랩스(Ripple Labs)가 보유한 308억개의 XRP를 강제로 소각하자는 제안이 나왔다. 리플의 동의 없이 검증인들의 투표로 블록체인 규칙을 변경해 자산을 영구적으로 없애자는 것이다. XRP의 잠재적 매도 물량을 제거하고 특정 기업에 대한 의존도를 낮추겠다는 취지다. 그러나 탈중앙화…",
       "published": "2026-12-26T01:11:39Z",
       "published_kst": "2026-12-26 10:11",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "2f9b0d29382a",
-      "cat": "coin",
-      "title": "[경제풍향계] 비트맥스는 왜 비트코인 551.5개를 청산하고 테더로 갈아탔을까?",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53TFl0YWdxam1TcHg5OTM1Y1h4SDFwZWt3QXFTNzdPOHVYSC1OS2VRWXF3eHYzejFhcG9LRUdhUXQycURSTmVwZG40WUIxemdfamk4dUV1VWlpX3lEZG1aWDc4UnozMHRTTWNDeQ?oc=5",
-      "source": "https://www.climatepol.com/",
-      "summary": "",
-      "published": "2026-12-26T01:00:24Z",
-      "published_kst": "2026-12-26 10:00",
       "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "2d0e94f2154e",
-      "cat": "coin",
-      "title": "[속보] “AI로 XRP 소각 프로그램 만들었다”",
-      "link": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "엑스알피(XRP) 소각 제안 프로그램을 깃허브에 등재한 제안자는 “이 프로그램은 클로드 페이블 5.2를 사용해 작성했다”고 밝힘. 코드 검토에는 오픈AI과 구글의 AI 모델도 활용함.",
-      "published": "2026-12-26T00:59:03Z",
-      "published_kst": "2026-12-26 09:59",
-      "score": 8.5,
       "sent": false
     },
     {
@@ -700,55 +784,7 @@
       "summary": "",
       "published": "2026-12-26T00:55:00Z",
       "published_kst": "2026-12-26 09:55",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "b8ba8ef743e9",
-      "cat": "coin",
-      "title": "[속보] XRP 탈중앙화 전환 vs 재산권 침해 논란",
-      "link": "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "엑스알피(XRP) 소각 제안에 대해 제안자 자신도 재산권 침해 논란이 있을 수 있다고 인정. 그러나 XRP 커뮤니티의 탈중앙화 전환을 위해 검증인들의 행동을 촉구. 리플랩스는 현재까지 공식 입장 없어. 지난 11월 리플의 전 최고기술책임자 데이비드 슈워치는 이번 제안과 유사한 XRP 소각 주장에 대해 “검증인을 강제할…",
-      "published": "2026-12-26T00:53:44Z",
-      "published_kst": "2026-12-26 09:53",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "0ee4f23e3682",
-      "cat": "coin",
-      "title": "[속보] XRP 308억개 소각, 리플 동의 없이 검증인 투표로 가능",
-      "link": "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "엑스알피(XRP) 에스크로 계좌를 관리하는 리플랩스의 동의 없이도 검증인 투표로 XRP 소각 가능. 제안자는 깃허브에 기술적 방법 구체적으로 언급, 소객 대상 XRP가 들어있는 지갑 주소 20개로 특정.",
-      "published": "2026-12-26T00:47:20Z",
-      "published_kst": "2026-12-26 09:47",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "7db2c2acdeb7",
-      "cat": "coin",
-      "title": "[속보] “엑스알피 308억개 소각하자” 파격 제안 나왔다",
-      "link": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "지난 24일 깃허브에 에스크로번(EscrowBurn) 제안. 제안자는 XRP멤버스(@xrpmember-ship-it). 제안 이유는 “리플랩스가 XRP의 미래 유통량을 사실상 독점적으로 결정하는 구조를 영구적으로 해소하기 위해”",
-      "published": "2026-12-26T00:40:13Z",
-      "published_kst": "2026-12-26 09:40",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "2b150b7825d4",
-      "cat": "coin",
-      "title": "[주간코인뉴스] 비트코인 5만달러 공방…ETF 주간 순유입",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ING11U3FNY21uYnRCZ3U2Q2tsUVBtdWdmV0t2WmFUR3pVdFJDSndMS3V1dTRUcC1mMHJ1WnRvLUVKUzdkZFQ5RjhKZnBidFFNbFl1MEpYLTFiUjV1Y0twRm5kc2taZVcx?oc=5",
-      "source": "자본시장뉴스",
-      "summary": "",
-      "published": "2026-12-26T00:39:35Z",
-      "published_kst": "2026-12-26 09:39",
-      "score": 9.5,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -764,30 +800,6 @@
       "sent": false
     },
     {
-      "id": "ec17a9d9f5bd",
-      "cat": "coin",
-      "title": "비트코인 처분에 연이틀 상한가…DAT 기업의 역설",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUTk4cUM5RGhmUkFYUU5pTmlWZHpNd092Szg5TEhnQzdZTjJoYTR2TDl4bk1uUW1xR3ZZcmg2Y2FoZEtpZ0tWakZFTDRvNE9PZVM3dUFqc0RTdw?oc=5",
-      "source": "경북매일",
-      "summary": "",
-      "published": "2026-12-26T00:15:00Z",
-      "published_kst": "2026-12-26 09:15",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "1788ed6b1636",
-      "cat": "coin",
-      "title": "[시세] 비트코인(BTC) ETF에 2억 8,200만 달러 유입…5만 651달러 넘을까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5mUUdsNXpWRjBGRjREdHhLMTVDczBUQTZHVEhoWndPT3BDbGYyVF85clc5Yk5wdm5GODNIWFFtb3JIUWFUbWlEUFp3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-26T00:03:15Z",
-      "published_kst": "2026-12-26 09:03",
-      "score": 11.5,
-      "sent": false
-    },
-    {
       "id": "8a52936af571",
       "cat": "us",
       "title": "[서학개미 레이더] 브로드컴 주가 담은 버리…팔란티어엔 208달러 숏",
@@ -796,18 +808,6 @@
       "summary": "",
       "published": "2026-12-26T00:02:51Z",
       "published_kst": "2026-12-26 09:02",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "a5683bbfa806",
-      "cat": "coin",
-      "title": "[시세] 이더리움(ETH) 1,587달러 반등…ETF 자금 복귀",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pZGpoTUhsc3lzMUE2aTc2SE1PcTFYZEtCNXZIMFJfMGN3ckNMb3BUNG1NZEIwWVhuVm5iQjFuc0dEVTdEcHpGellR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-26T00:01:33Z",
-      "published_kst": "2026-12-26 09:01",
       "score": 9.5,
       "sent": false
     },
