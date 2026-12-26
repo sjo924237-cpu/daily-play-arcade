@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T06:40:00Z",
-  "generated_at_kst": "2026-12-26 15:40",
+  "generated_at": "2026-12-26T07:47:01Z",
+  "generated_at_kst": "2026-12-26 16:47",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48945.0,
-        "krw": 65252759,
-        "change_24h": -1.54
+        "usd": 49018.0,
+        "krw": 65348935,
+        "change_24h": -1.13
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1557.32,
-        "krw": 2076177,
-        "change_24h": -1.01
+        "usd": 1560.65,
+        "krw": 2080616,
+        "change_24h": -0.55
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.87,
-        "krw": 79821,
-        "change_24h": -3.08
+        "usd": 59.76,
+        "krw": 79667,
+        "change_24h": -2.75
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.8,
-        "krw": 1071,
-        "change_24h": -1.87
+        "krw": 1072,
+        "change_24h": -1.27
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-26T06:40:26Z"
+    "updated_at": "2026-12-26T07:47:25Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,102 @@
       "count": 14,
       "items": [
         {
+          "id": "e953cec44ab3",
+          "cat": "coin",
+          "title": "\"북한 해커, AI로 4억달러 가상화폐 탈취\"…'페이스스틸러' 작전 전모",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtQ2VFX21BS1VxbVFiSGNjMWZuOV9IXzd6MXJMY1FFZnkyMVl0VWEwbDZES085Z211cmdRTVd5VzFqN2xQMlI3RmZEenlIelZDOXd2Q3kwYnY5Zw?oc=5",
+          "source": "아주경제",
+          "summary": "",
+          "published": "2026-12-26T07:34:04Z",
+          "published_kst": "2026-12-26 16:34",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "15c9bae05c06",
+          "cat": "coin",
+          "title": "아담 백, 알트코인 비판…\"복잡한 기술을 혁신으로 포장\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZOUdHWkZuWVNSV2s0SHBDQklFN3BXbURfNkFyNkxqSlMyRHE4R1NHc2llaEIxcDZKMlplNXhUbncwTXVsZUVnSXY5U2FCNkcx?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-26T07:32:19Z",
+          "published_kst": "2026-12-26 16:32",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "fec3679c29f5",
+          "cat": "coin",
+          "title": "北 해커, 제미나이·챗GPT로 1400명 털었다…가상화폐 4억불 탈취",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWVRLSVAwbnpmRmdyeUdKdWREaXlqVWZDQU5WNXJaVF9XT1BmNnBOUkk5bHdKWnpDTmZHTXRsakRKSG1USmpkM0cwUGE1ZFhYSnlUSWJFTEdwMmViYUxXQTNJY3JKdmM?oc=5",
+          "source": "강원도민일보",
+          "summary": "",
+          "published": "2026-12-26T07:18:49Z",
+          "published_kst": "2026-12-26 16:18",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "284d91cdde74",
+          "cat": "coin",
+          "title": "마틴 슈크렐리의 세 줄과 비트코인, 소문은 빨랐고 검증은 5분이면 됐다",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFQVEpHUzFmU25KUEVLaGt4bEE4UUNVcXpuV3h5LVRrQXhiX0VsOV93VG1HUnhJQ2w1ZmMxNnhJaFZaUUxNcWtkeFR6QTlSZGpjMnJZSE84aWlKMGxBaDZRMnpBVmhmaU81VjJvOXlXaEZOc3FXNEZMakRNSXJIal82Q1pMNE1aeVJFZg?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "summary": "",
+          "published": "2026-12-26T07:08:00Z",
+          "published_kst": "2026-12-26 16:08",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "b66b4c4203be",
+          "cat": "coin",
+          "title": "AI로 얼굴 훔친 북한 해커들…4억달러 가상화폐 탈취",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZaUplSVgtcXQ5b010MEROcnNYMFhzYlJKUFhKRUJ4cV9sQ0RqdkZuOTlYT0hzRk1jckx5UFZvQjlzVy1EMXRlYTJlbHlKd3phX2otS19iU19hWFllQnB6bUJnQWMyMmM?oc=5",
+          "source": "연합뉴스TV",
+          "summary": "",
+          "published": "2026-12-26T07:08:00Z",
+          "published_kst": "2026-12-26 16:08",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "9dda0550891a",
+          "cat": "coin",
+          "title": "[저녁 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,948달러, 이더리움 1,558달러",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJSzBnc1gxM3dZM3g0QmE1M3N2TzZKOHQ5M0duUy1fWVdGdVEwQWIwX1lXRGJqRElySElMS2d1U05jXzlwQzViZUUza1gyY1g1NC1vV3pSMTXSAV5BVV95cUxQUWUzcnYtVG9jTjlVOEZ5SUxfWEM0SjF3cW1palNFbEFzNGptcFZfNkpGbEgySjZ6bm12cXhrdUFSOHZFTVJWNWIzRnZMUUVaMDlUWi1PMnpDVFI0UVNn?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-26T07:02:02Z",
+          "published_kst": "2026-12-26 16:02",
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "43e052f302a8",
+          "cat": "coin",
+          "title": "얼굴 훔치는 北해커들…AI로 영상통화 유도해 가상화폐 탈취",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1waXJ5QUZkTHhpNy1sdmRSYVQxbjFVQi1MeFYyVjNBUS1BN2J4a0hsY2thUjkwcWVKU2x4My1PejhEVG5GSmhOU1Y3cDY5V1o1ZmRsdWdpSXZIWDTSAWBBVV95cUxOdFA2ZXEzTVVGZS1KajZsRThXWjZRVmVHWU5aTzZybGRhZEJTVm1iM1JLWFE5VmQwVmhFdzRGUXNObVZFZDVQMHVfbFNycHFCUGNjblRMcmtNYzA4a3BJX1E?oc=5",
+          "source": "연합뉴스",
+          "summary": "",
+          "published": "2026-12-26T06:56:19Z",
+          "published_kst": "2026-12-26 15:56",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "6423f3a4a313",
+          "cat": "coin",
+          "title": "비트코인 전량 매각에 주가 60% 급등한 비트맥스...DAT 사업 모델 위기",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVjYwX0VQWmp0dVBsTTViWGxzY1Jub1Y1cWNuUjRDWlB3Tm9tTzhXUnhIOC11WDBERkJWRnVOYVlKeDhsdC1EUXNKZFB0akYyMngzbzRMLXdDNDJ0a0VxWjNUQlVDUzg?oc=5",
+          "source": "M이코노미뉴스",
+          "summary": "",
+          "published": "2026-12-26T06:48:52Z",
+          "published_kst": "2026-12-26 15:48",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "34192d986780",
           "cat": "coin",
           "title": "바이비트, 코인베이스 해킹 관련 자금 60만달러 동결",
@@ -80,7 +176,7 @@
           "summary": "",
           "published": "2026-12-26T06:22:49Z",
           "published_kst": "2026-12-26 15:22",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -92,7 +188,7 @@
           "summary": "",
           "published": "2026-12-26T06:10:00Z",
           "published_kst": "2026-12-26 15:10",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "",
           "published": "2026-12-26T06:08:39Z",
           "published_kst": "2026-12-26 15:08",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -116,7 +212,7 @@
           "summary": "",
           "published": "2026-12-26T06:08:37Z",
           "published_kst": "2026-12-26 15:08",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +224,7 @@
           "summary": "",
           "published": "2026-12-26T06:07:02Z",
           "published_kst": "2026-12-26 15:07",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -140,103 +236,7 @@
           "summary": "",
           "published": "2026-12-26T06:03:28Z",
           "published_kst": "2026-12-26 15:03",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "3fccd3c07434",
-          "cat": "coin",
-          "title": "비트코인 주춤하자 XRP 부각…기관 자금이 몰리는 이유",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1INkxULWJqRk5BQ1ZSSl9PZWRFV0RYaFAwd01aX1BrX1I3MHJvRnhYR1hNN2NXZTVySGJyVFRtWk1qVmNIa2kySUtMb1dENXpMUF84d1FuY0VMZWZtdEpYVnlfTXFzYVpvSEdHV2d3RFd1Wm_SAXdBVV95cUxOXzhwZjU0eGNsYTNiQ3NFVWRoelhiQjM2dTBfZmx6VDJZUTJsN3BpUTV4eXdhcm5iaS1Wd1dWb0hPZ0NtZjhmZWdzODJXeTZmbTFSR2VhMGtnMDU5Rmo3djBacmNfSW9uNzFtajVSUFBZWlZ1bXc0UQ?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-26T05:52:30Z",
-          "published_kst": "2026-12-26 14:52",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "385a001f7687",
-          "cat": "coin",
-          "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-26T05:45:14Z",
-          "published_kst": "2026-12-26 14:45",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "98c45a02c446",
-          "cat": "coin",
-          "title": "이더리움, 2027년 대형 업그레이드 예고…확장성과 보안 두 토끼 잡나",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kejlEZ0NTYWFodFIxWjQyMy1NUllhalFJSnNxZkN1ZlBKa2Q2RXREbWtpX1ZaZGVQdmNjTC1MWFVSYURkZnBjMXhWWFJGQ1g2WFFhTUpieXR0UkFFN3ZfZWFPT0Y3cE40ZVJSY1BmWmlYam_SAXdBVV95cUxPTGRxaWRzVk1oTHNkNHh3Nmh3UUtfbkpsTW9iSVQ5S2g5S2YzTVZxMHpUREhCRXNqUHh6MTZlZlVlWkNqajZYNmJucTRfVmx1YTNVSEVLdEMxREhsOWM5V0h3VUJkczdxQlpLZmxJTlUzckY2NjRiaw?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-26T05:38:22Z",
-          "published_kst": "2026-12-26 14:38",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "e9a3e7142168",
-          "cat": "coin",
-          "title": "비트코인 5만달러 회복…ETF 자금 유입에 연말 반등 기대 '솔솔'",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DTXdMbThaOEh6OFlEQVhLYlRFSDJ4aVJ4R3ZJeGRZYnZJN1F3VGtrMEx1X0d5UHNCS0VqUFBVRVl5TmVuN2l3OXNBdlIxNFMxTkdlaUoxRjFZMlB1QVp0Q1FRZmlmUVJ1ZEJlekdTVDM5RkHSAXdBVV95cUxOeG5uTXBTWDlGOU5XSWZlRW5aV1FxMXB2YUVnWWhOclE4SDVBNTJlWHRCOGU0eUpFOVdrLV9QNGlYVFNSYTJraVBrdEUyNDc3UkIya0NWdFBacUVVa09ZMmJWNjRoa0ctSl9wOHJ4UTlRWXBTQTJ3QQ?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-26T05:32:45Z",
-          "published_kst": "2026-12-26 14:32",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "19398b2badf3",
-          "cat": "coin",
-          "title": "암호화폐 시장 극심한 공포에도 일부 알트코인 급등…비트코인 ETF 자금 유입 주목",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkMHJFdnZkLVZaZVdlQmFCM1M0SXhUVFhPNkJlNVY4elJZeHVUYzlEUjNyN0tsa1RnRTdrOUlRZGR5X0ZHcU10a2pSbGpOOGQ1bVRlQVFsVUpmRFpwWmExcUN5Ym9wNDlSSEoyeEJSX1F5SUXSAXdBVV95cUxQMVBoQ1QwajRoa1paQmFlNm9DaWhpcmpaQUMxdDVyWXlmWkdJN2dVVl91WlRYdTdNWjU5c0lRSlItRmVralJUMVJXWUZmTENzMlItWDhtTDVsWURoZ0plZ3NzMGJ5VUZ0NjNVQnlSSGVDdHB3OWwzbw?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-26T05:29:02Z",
-          "published_kst": "2026-12-26 14:29",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "fcd6341ed846",
-          "cat": "coin",
-          "title": "스트라이브 CEO \"지금이 비트코인 역대 최고의 매수 기회\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-26T05:17:49Z",
-          "published_kst": "2026-12-26 14:17",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "a1a09a47c96d",
-          "cat": "coin",
-          "title": "이더리움 현물 ETF, 올해 운용자산 58% 급감",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmcHVydzR1YS1kUW9QQnlWenJrM1QtTGpvYmhYeGFUZVZLd1FHeTFBSVVldlF0Q0NCZWFmam14RUJZTjVrNF8xOFkyVnRyVzMz?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-26T04:26:55Z",
-          "published_kst": "2026-12-26 13:26",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "a3892c4ab61e",
-          "cat": "coin",
-          "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
-          "link": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "북한 해커들이 지난 10월 바이낸스에서 60억달러를 탈취하기 이전부터 바이낸스 임직원들의 컴퓨터에 침투했던 것으로 드러났다. 북한 해커들은 구글 제미나이와 오픈AI 챗GPT 등 미국의 인공지능(AI) 서비스를 범죄에 광범위하게 활용했다. 25일(현지시각) 월스트리트저널(WSJ)은 북한 해킹 조직의 서버 데이터를 입수해…",
-          "published": "2026-12-26T04:19:26Z",
-          "published_kst": "2026-12-26 13:19",
-          "score": 5.0,
+          "score": 11.5,
           "sent": false
         }
       ]
@@ -247,6 +247,18 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "695e76770cb5",
+          "cat": "kr",
+          "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
+          "link": "https://www.mk.co.kr/news/stock/12243159",
+          "source": "매일경제",
+          "summary": "전체 2507개 중 1935 종목 예금 금리 밑돌아 코스피 25% 올라도 개별 종목 평균 7%↓ 대형 주도주 쏠림에 종목별 투자 성과 희비올해 코스피가 연초 대비 25% 가까이 상..",
+          "published": "2026-12-26T13:15:20Z",
+          "published_kst": "2026-12-26 22:15",
+          "score": 12.5,
+          "sent": false
+        },
         {
           "id": "7ba1fe311187",
           "cat": "kr",
@@ -272,18 +284,6 @@
           "sent": false
         },
         {
-          "id": "6623b6a60c92",
-          "cat": "kr",
-          "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
-          "link": "https://www.mk.co.kr/news/stock/12243136",
-          "source": "매일경제",
-          "summary": "이달 들어 외국인이 국내 주식을 연일 순매도하면서 코스피 시장의 외국인 보유 비중이 8개월 만에 최저 수준으로 떨어졌다. 외국인 매도세는 삼성전자와 SK하이닉스 등 반도체 종목이 ..",
-          "published": "2026-12-26T10:27:08Z",
-          "published_kst": "2026-12-26 19:27",
-          "score": 16.5,
-          "sent": false
-        },
-        {
           "id": "693a89a5863b",
           "cat": "kr",
           "title": "코스피 고점 후 매수 위축된 개인, ETF 시장선 ‘S&P500’ 최다 순매수",
@@ -292,7 +292,7 @@
           "summary": "",
           "published": "2026-12-26T00:55:00Z",
           "published_kst": "2026-12-26 09:55",
-          "score": 10.0,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "3950ea5e2715",
+          "cat": "us",
+          "title": "엔비디아·마벨, AI 반도체 저평가론 부상…월가 목표주가 50% 이상 상승 여력",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzcTJldnA1d1E0alNYUlFfZ1MzSVY0Z3J4YktqdjVZc09kNjF6d19oYXJiTVhVQW9jM0lxZVZOempSUWwtOTQ2OFN3Z0wtSThxNDR3LW1LOVI5Qk1TaGFUNTFHZjhubU0?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-26T06:53:01Z",
+          "published_kst": "2026-12-26 15:53",
+          "score": 9.0,
+          "sent": false
+        },
+        {
           "id": "260e768c38d4",
           "cat": "us",
           "title": "엔비디아 주식 매각 후 마이클 배리, 브로드컴 매수",
@@ -432,7 +444,7 @@
           "summary": "",
           "published": "2026-12-26T04:00:00Z",
           "published_kst": "2026-12-26 13:00",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -578,23 +590,23 @@
           "published_kst": "2026-12-25 06:00",
           "score": 5.5,
           "sent": false
-        },
-        {
-          "id": "35ace5c53ae8",
-          "cat": "us",
-          "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
-          "link": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
-          "source": "CNBC Markets",
-          "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
-          "published": "2026-12-24T17:56:23Z",
-          "published_kst": "2026-12-25 02:56",
-          "score": 6.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "695e76770cb5",
+      "cat": "kr",
+      "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
+      "link": "https://www.mk.co.kr/news/stock/12243159",
+      "source": "매일경제",
+      "summary": "전체 2507개 중 1935 종목 예금 금리 밑돌아 코스피 25% 올라도 개별 종목 평균 7%↓ 대형 주도주 쏠림에 종목별 투자 성과 희비올해 코스피가 연초 대비 25% 가까이 상..",
+      "published": "2026-12-26T13:15:20Z",
+      "published_kst": "2026-12-26 22:15",
+      "score": 12.5,
+      "sent": false
+    },
     {
       "id": "7ba1fe311187",
       "cat": "kr",
@@ -620,15 +632,111 @@
       "sent": false
     },
     {
-      "id": "6623b6a60c92",
-      "cat": "kr",
-      "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
-      "link": "https://www.mk.co.kr/news/stock/12243136",
-      "source": "매일경제",
-      "summary": "이달 들어 외국인이 국내 주식을 연일 순매도하면서 코스피 시장의 외국인 보유 비중이 8개월 만에 최저 수준으로 떨어졌다. 외국인 매도세는 삼성전자와 SK하이닉스 등 반도체 종목이 ..",
-      "published": "2026-12-26T10:27:08Z",
-      "published_kst": "2026-12-26 19:27",
-      "score": 16.5,
+      "id": "e953cec44ab3",
+      "cat": "coin",
+      "title": "\"북한 해커, AI로 4억달러 가상화폐 탈취\"…'페이스스틸러' 작전 전모",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtQ2VFX21BS1VxbVFiSGNjMWZuOV9IXzd6MXJMY1FFZnkyMVl0VWEwbDZES085Z211cmdRTVd5VzFqN2xQMlI3RmZEenlIelZDOXd2Q3kwYnY5Zw?oc=5",
+      "source": "아주경제",
+      "summary": "",
+      "published": "2026-12-26T07:34:04Z",
+      "published_kst": "2026-12-26 16:34",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "15c9bae05c06",
+      "cat": "coin",
+      "title": "아담 백, 알트코인 비판…\"복잡한 기술을 혁신으로 포장\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZOUdHWkZuWVNSV2s0SHBDQklFN3BXbURfNkFyNkxqSlMyRHE4R1NHc2llaEIxcDZKMlplNXhUbncwTXVsZUVnSXY5U2FCNkcx?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-26T07:32:19Z",
+      "published_kst": "2026-12-26 16:32",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "fec3679c29f5",
+      "cat": "coin",
+      "title": "北 해커, 제미나이·챗GPT로 1400명 털었다…가상화폐 4억불 탈취",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWVRLSVAwbnpmRmdyeUdKdWREaXlqVWZDQU5WNXJaVF9XT1BmNnBOUkk5bHdKWnpDTmZHTXRsakRKSG1USmpkM0cwUGE1ZFhYSnlUSWJFTEdwMmViYUxXQTNJY3JKdmM?oc=5",
+      "source": "강원도민일보",
+      "summary": "",
+      "published": "2026-12-26T07:18:49Z",
+      "published_kst": "2026-12-26 16:18",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "284d91cdde74",
+      "cat": "coin",
+      "title": "마틴 슈크렐리의 세 줄과 비트코인, 소문은 빨랐고 검증은 5분이면 됐다",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFQVEpHUzFmU25KUEVLaGt4bEE4UUNVcXpuV3h5LVRrQXhiX0VsOV93VG1HUnhJQ2w1ZmMxNnhJaFZaUUxNcWtkeFR6QTlSZGpjMnJZSE84aWlKMGxBaDZRMnpBVmhmaU81VjJvOXlXaEZOc3FXNEZMakRNSXJIal82Q1pMNE1aeVJFZg?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "summary": "",
+      "published": "2026-12-26T07:08:00Z",
+      "published_kst": "2026-12-26 16:08",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "b66b4c4203be",
+      "cat": "coin",
+      "title": "AI로 얼굴 훔친 북한 해커들…4억달러 가상화폐 탈취",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZaUplSVgtcXQ5b010MEROcnNYMFhzYlJKUFhKRUJ4cV9sQ0RqdkZuOTlYT0hzRk1jckx5UFZvQjlzVy1EMXRlYTJlbHlKd3phX2otS19iU19hWFllQnB6bUJnQWMyMmM?oc=5",
+      "source": "연합뉴스TV",
+      "summary": "",
+      "published": "2026-12-26T07:08:00Z",
+      "published_kst": "2026-12-26 16:08",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "9dda0550891a",
+      "cat": "coin",
+      "title": "[저녁 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,948달러, 이더리움 1,558달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJSzBnc1gxM3dZM3g0QmE1M3N2TzZKOHQ5M0duUy1fWVdGdVEwQWIwX1lXRGJqRElySElMS2d1U05jXzlwQzViZUUza1gyY1g1NC1vV3pSMTXSAV5BVV95cUxQUWUzcnYtVG9jTjlVOEZ5SUxfWEM0SjF3cW1palNFbEFzNGptcFZfNkpGbEgySjZ6bm12cXhrdUFSOHZFTVJWNWIzRnZMUUVaMDlUWi1PMnpDVFI0UVNn?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-26T07:02:02Z",
+      "published_kst": "2026-12-26 16:02",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "43e052f302a8",
+      "cat": "coin",
+      "title": "얼굴 훔치는 北해커들…AI로 영상통화 유도해 가상화폐 탈취",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1waXJ5QUZkTHhpNy1sdmRSYVQxbjFVQi1MeFYyVjNBUS1BN2J4a0hsY2thUjkwcWVKU2x4My1PejhEVG5GSmhOU1Y3cDY5V1o1ZmRsdWdpSXZIWDTSAWBBVV95cUxOdFA2ZXEzTVVGZS1KajZsRThXWjZRVmVHWU5aTzZybGRhZEJTVm1iM1JLWFE5VmQwVmhFdzRGUXNObVZFZDVQMHVfbFNycHFCUGNjblRMcmtNYzA4a3BJX1E?oc=5",
+      "source": "연합뉴스",
+      "summary": "",
+      "published": "2026-12-26T06:56:19Z",
+      "published_kst": "2026-12-26 15:56",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "3950ea5e2715",
+      "cat": "us",
+      "title": "엔비디아·마벨, AI 반도체 저평가론 부상…월가 목표주가 50% 이상 상승 여력",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzcTJldnA1d1E0alNYUlFfZ1MzSVY0Z3J4YktqdjVZc09kNjF6d19oYXJiTVhVQW9jM0lxZVZOempSUWwtOTQ2OFN3Z0wtSThxNDR3LW1LOVI5Qk1TaGFUNTFHZjhubU0?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-26T06:53:01Z",
+      "published_kst": "2026-12-26 15:53",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "6423f3a4a313",
+      "cat": "coin",
+      "title": "비트코인 전량 매각에 주가 60% 급등한 비트맥스...DAT 사업 모델 위기",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVjYwX0VQWmp0dVBsTTViWGxzY1Jub1Y1cWNuUjRDWlB3Tm9tTzhXUnhIOC11WDBERkJWRnVOYVlKeDhsdC1EUXNKZFB0akYyMngzbzRMLXdDNDJ0a0VxWjNUQlVDUzg?oc=5",
+      "source": "M이코노미뉴스",
+      "summary": "",
+      "published": "2026-12-26T06:48:52Z",
+      "published_kst": "2026-12-26 15:48",
+      "score": 11.0,
       "sent": false
     },
     {
@@ -640,7 +748,7 @@
       "summary": "",
       "published": "2026-12-26T06:22:49Z",
       "published_kst": "2026-12-26 15:22",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -652,7 +760,7 @@
       "summary": "",
       "published": "2026-12-26T06:10:00Z",
       "published_kst": "2026-12-26 15:10",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +772,7 @@
       "summary": "",
       "published": "2026-12-26T06:08:39Z",
       "published_kst": "2026-12-26 15:08",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -676,7 +784,7 @@
       "summary": "",
       "published": "2026-12-26T06:08:37Z",
       "published_kst": "2026-12-26 15:08",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,7 +796,7 @@
       "summary": "",
       "published": "2026-12-26T06:07:02Z",
       "published_kst": "2026-12-26 15:07",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -700,103 +808,7 @@
       "summary": "",
       "published": "2026-12-26T06:03:28Z",
       "published_kst": "2026-12-26 15:03",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "3fccd3c07434",
-      "cat": "coin",
-      "title": "비트코인 주춤하자 XRP 부각…기관 자금이 몰리는 이유",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1INkxULWJqRk5BQ1ZSSl9PZWRFV0RYaFAwd01aX1BrX1I3MHJvRnhYR1hNN2NXZTVySGJyVFRtWk1qVmNIa2kySUtMb1dENXpMUF84d1FuY0VMZWZtdEpYVnlfTXFzYVpvSEdHV2d3RFd1Wm_SAXdBVV95cUxOXzhwZjU0eGNsYTNiQ3NFVWRoelhiQjM2dTBfZmx6VDJZUTJsN3BpUTV4eXdhcm5iaS1Wd1dWb0hPZ0NtZjhmZWdzODJXeTZmbTFSR2VhMGtnMDU5Rmo3djBacmNfSW9uNzFtajVSUFBZWlZ1bXc0UQ?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-26T05:52:30Z",
-      "published_kst": "2026-12-26 14:52",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "385a001f7687",
-      "cat": "coin",
-      "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-26T05:45:14Z",
-      "published_kst": "2026-12-26 14:45",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "98c45a02c446",
-      "cat": "coin",
-      "title": "이더리움, 2027년 대형 업그레이드 예고…확장성과 보안 두 토끼 잡나",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kejlEZ0NTYWFodFIxWjQyMy1NUllhalFJSnNxZkN1ZlBKa2Q2RXREbWtpX1ZaZGVQdmNjTC1MWFVSYURkZnBjMXhWWFJGQ1g2WFFhTUpieXR0UkFFN3ZfZWFPT0Y3cE40ZVJSY1BmWmlYam_SAXdBVV95cUxPTGRxaWRzVk1oTHNkNHh3Nmh3UUtfbkpsTW9iSVQ5S2g5S2YzTVZxMHpUREhCRXNqUHh6MTZlZlVlWkNqajZYNmJucTRfVmx1YTNVSEVLdEMxREhsOWM5V0h3VUJkczdxQlpLZmxJTlUzckY2NjRiaw?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-26T05:38:22Z",
-      "published_kst": "2026-12-26 14:38",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "e9a3e7142168",
-      "cat": "coin",
-      "title": "비트코인 5만달러 회복…ETF 자금 유입에 연말 반등 기대 '솔솔'",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DTXdMbThaOEh6OFlEQVhLYlRFSDJ4aVJ4R3ZJeGRZYnZJN1F3VGtrMEx1X0d5UHNCS0VqUFBVRVl5TmVuN2l3OXNBdlIxNFMxTkdlaUoxRjFZMlB1QVp0Q1FRZmlmUVJ1ZEJlekdTVDM5RkHSAXdBVV95cUxOeG5uTXBTWDlGOU5XSWZlRW5aV1FxMXB2YUVnWWhOclE4SDVBNTJlWHRCOGU0eUpFOVdrLV9QNGlYVFNSYTJraVBrdEUyNDc3UkIya0NWdFBacUVVa09ZMmJWNjRoa0ctSl9wOHJ4UTlRWXBTQTJ3QQ?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-26T05:32:45Z",
-      "published_kst": "2026-12-26 14:32",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "19398b2badf3",
-      "cat": "coin",
-      "title": "암호화폐 시장 극심한 공포에도 일부 알트코인 급등…비트코인 ETF 자금 유입 주목",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkMHJFdnZkLVZaZVdlQmFCM1M0SXhUVFhPNkJlNVY4elJZeHVUYzlEUjNyN0tsa1RnRTdrOUlRZGR5X0ZHcU10a2pSbGpOOGQ1bVRlQVFsVUpmRFpwWmExcUN5Ym9wNDlSSEoyeEJSX1F5SUXSAXdBVV95cUxQMVBoQ1QwajRoa1paQmFlNm9DaWhpcmpaQUMxdDVyWXlmWkdJN2dVVl91WlRYdTdNWjU5c0lRSlItRmVralJUMVJXWUZmTENzMlItWDhtTDVsWURoZ0plZ3NzMGJ5VUZ0NjNVQnlSSGVDdHB3OWwzbw?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-26T05:29:02Z",
-      "published_kst": "2026-12-26 14:29",
-      "score": 13.5,
-      "sent": false
-    },
-    {
-      "id": "fcd6341ed846",
-      "cat": "coin",
-      "title": "스트라이브 CEO \"지금이 비트코인 역대 최고의 매수 기회\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-26T05:17:49Z",
-      "published_kst": "2026-12-26 14:17",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "a1a09a47c96d",
-      "cat": "coin",
-      "title": "이더리움 현물 ETF, 올해 운용자산 58% 급감",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmcHVydzR1YS1kUW9QQnlWenJrM1QtTGpvYmhYeGFUZVZLd1FHeTFBSVVldlF0Q0NCZWFmam14RUJZTjVrNF8xOFkyVnRyVzMz?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-26T04:26:55Z",
-      "published_kst": "2026-12-26 13:26",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "a3892c4ab61e",
-      "cat": "coin",
-      "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
-      "link": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "북한 해커들이 지난 10월 바이낸스에서 60억달러를 탈취하기 이전부터 바이낸스 임직원들의 컴퓨터에 침투했던 것으로 드러났다. 북한 해커들은 구글 제미나이와 오픈AI 챗GPT 등 미국의 인공지능(AI) 서비스를 범죄에 광범위하게 활용했다. 25일(현지시각) 월스트리트저널(WSJ)은 북한 해킹 조직의 서버 데이터를 입수해…",
-      "published": "2026-12-26T04:19:26Z",
-      "published_kst": "2026-12-26 13:19",
-      "score": 5.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -808,7 +820,7 @@
       "summary": "",
       "published": "2026-12-26T04:00:00Z",
       "published_kst": "2026-12-26 13:00",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -820,7 +832,7 @@
       "summary": "",
       "published": "2026-12-26T00:55:00Z",
       "published_kst": "2026-12-26 09:55",
-      "score": 10.0,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -1061,18 +1073,6 @@
       "published": "2026-12-24T21:00:00Z",
       "published_kst": "2026-12-25 06:00",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "35ace5c53ae8",
-      "cat": "us",
-      "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
-      "link": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
-      "source": "CNBC Markets",
-      "summary": "Major sales growth is in Broadcom's future and the stock will benefit, Burry believes",
-      "published": "2026-12-24T17:56:23Z",
-      "published_kst": "2026-12-25 02:56",
-      "score": 6.0,
       "sent": false
     },
     {
