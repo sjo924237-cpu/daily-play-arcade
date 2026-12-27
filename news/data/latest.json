@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-27T15:59:36Z",
-  "generated_at_kst": "2026-12-28 00:59",
+  "generated_at": "2026-12-27T16:36:13Z",
+  "generated_at_kst": "2026-12-28 01:36",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49894.0,
-        "krw": 66519220,
-        "change_24h": 1.11
+        "usd": 49840.0,
+        "krw": 66446676,
+        "change_24h": 1.08
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1597.84,
-        "krw": 2130262,
-        "change_24h": 1.5
+        "usd": 1593.91,
+        "krw": 2125012,
+        "change_24h": 1.27
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.67,
-        "krw": 80890,
-        "change_24h": 1.1
+        "usd": 60.56,
+        "krw": 80733,
+        "change_24h": 0.86
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.8,
-        "krw": 1072,
-        "change_24h": -0.16
+        "krw": 1069,
+        "change_24h": -0.31
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-27T15:59:58Z"
+    "updated_at": "2026-12-27T16:36:40Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,30 @@
       "count": 14,
       "items": [
         {
+          "id": "53d5ac4ed1d6",
+          "cat": "coin",
+          "title": "양자보안 강화하는 이더리움, 개인 검증인 입지는 좁아지나",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yUGxwRU12NzhHQ1BUWXFiQi11WWF1cW9fb0E0NjB1SWVvby0tb25jUzVVQXcxMkZiSUFDa0w1cDM4Z1JYM3g4MkEwa2NSSGpYZ3RtamJkT1lfdHloenVKaVVuRVZNSkVVRW1rTw?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-27T16:27:15Z",
+          "published_kst": "2026-12-28 01:27",
+          "score": 9.0,
+          "sent": true
+        },
+        {
+          "id": "b94b4dd3b785",
+          "cat": "coin",
+          "title": "비트코인 선물시장, 순매수 전환에도 미결제약정은 감소",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3N0tvTWFFc3V2R3lJczJmd1hGWFhNLUFCSm9LSU5oN3Mxb2h5TWd1dGdORXAwU3JyXzlDOVhlUnFJX2xiSV9sM01RTHkzeHhZUUhaejdpT3RSbXRkVGZlT2NtYXAyQzFremZ0Tg?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-27T16:23:20Z",
+          "published_kst": "2026-12-28 01:23",
+          "score": 11.0,
+          "sent": true
+        },
+        {
           "id": "2709d1f5104f",
           "cat": "coin",
           "title": "비트코인, 연말 한 주 4.82% 상승…이더리움 앞서",
@@ -80,7 +104,7 @@
           "summary": "",
           "published": "2026-12-27T15:18:15Z",
           "published_kst": "2026-12-28 00:18",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
         },
         {
@@ -92,7 +116,7 @@
           "summary": "Tether Gold closed above PAX Gold in all 702 five-minute intervals in which both tokens traded against USDT on Binance between 10:30 UTC on Dec. 24 and 22:00 UTC on Dec. 26, accor…",
           "published": "2026-12-27T15:04:45Z",
           "published_kst": "2026-12-28 00:04",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -104,7 +128,7 @@
           "summary": "",
           "published": "2026-12-27T15:04:22Z",
           "published_kst": "2026-12-28 00:04",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
         },
         {
@@ -116,7 +140,7 @@
           "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
           "published": "2026-12-27T15:01:03Z",
           "published_kst": "2026-12-28 00:01",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -156,18 +180,6 @@
           "sent": false
         },
         {
-          "id": "dde52be6759c",
-          "cat": "coin",
-          "title": "비트코인, 2023년 1월 39.83% 상승",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fcXdUdE9hTFItSmRFSWFZY2FsdG9sY3BiWGpHakZUZ2dTMFJWXzBYVnVaYlNvaGMxQ2RMQVdQb0NleFF3cXIzT2ZKb3dHNVg0bmhzZ0s1VmNYdHZLZmtYcNIBZkFVX3lxTFA1QUE3MHRHSFlYZC1uUlVCTldCUlJ3eWlySE13cVF4OVpjbFFHYmtVVDJPMl81WkJNd0Vsd25EcGNZZUdLaDVPa2dyOVZRSG5OUlQxUVJFY2NzY0xzZktSdExJVG9EZw?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-27T13:31:56Z",
-          "published_kst": "2026-12-27 22:31",
-          "score": 9.5,
-          "sent": false
-        },
-        {
           "id": "53568935cad6",
           "cat": "coin",
           "title": "비트코인(BTC), 올해 거래일 46%에선 반도체주보다 덜 출렁였다",
@@ -176,7 +188,7 @@
           "summary": "",
           "published": "2026-12-27T13:24:30Z",
           "published_kst": "2026-12-27 22:24",
-          "score": 11.5,
+          "score": 10.0,
           "sent": true
         },
         {
@@ -188,7 +200,7 @@
           "summary": "",
           "published": "2026-12-27T13:20:00Z",
           "published_kst": "2026-12-27 22:20",
-          "score": 13.5,
+          "score": 12.0,
           "sent": false
         },
         {
@@ -200,7 +212,7 @@
           "summary": "",
           "published": "2026-12-27T13:19:00Z",
           "published_kst": "2026-12-27 22:19",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -212,7 +224,7 @@
           "summary": "Bitcoin’s 2.05% drop on Coinbase between the early close and the funds’ usual valuation time could explain most of the reported premiums. Read the full story on CryptoSlate Unders…",
           "published": "2026-12-27T13:04:56Z",
           "published_kst": "2026-12-27 22:04",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -224,18 +236,6 @@
           "summary": "",
           "published": "2026-12-27T12:59:29Z",
           "published_kst": "2026-12-27 21:59",
-          "score": 10.0,
-          "sent": false
-        },
-        {
-          "id": "eda917a69213",
-          "cat": "coin",
-          "title": "비트코인(BTC), 약세장 425일로 역대 최장…2013년~2015년의 406일 기록 넘어",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NFFXVTQ2NlJCTGZfcGZvMTlIamcwMlhleFBBTlR1YTRHdHF4cHBMZ1ZCUmx0bG9PVmphUGZ5THVvTE96eU9Qc1dSNktoYmZ1UmlmYlYtY2QteG1ycHZaeGRBMGRfUGs?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-27T12:21:33Z",
-          "published_kst": "2026-12-27 21:21",
           "score": 10.0,
           "sent": false
         }
@@ -432,7 +432,7 @@
           "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
           "published": "2026-12-27T15:25:00Z",
           "published_kst": "2026-12-28 00:25",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -468,7 +468,7 @@
           "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
           "published": "2026-12-27T13:15:00Z",
           "published_kst": "2026-12-27 22:15",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -552,7 +552,7 @@
           "summary": "",
           "published": "2026-12-27T04:32:57Z",
           "published_kst": "2026-12-27 13:32",
-          "score": 3.0,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -632,6 +632,30 @@
       "sent": false
     },
     {
+      "id": "53d5ac4ed1d6",
+      "cat": "coin",
+      "title": "양자보안 강화하는 이더리움, 개인 검증인 입지는 좁아지나",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yUGxwRU12NzhHQ1BUWXFiQi11WWF1cW9fb0E0NjB1SWVvby0tb25jUzVVQXcxMkZiSUFDa0w1cDM4Z1JYM3g4MkEwa2NSSGpYZ3RtamJkT1lfdHloenVKaVVuRVZNSkVVRW1rTw?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-27T16:27:15Z",
+      "published_kst": "2026-12-28 01:27",
+      "score": 9.0,
+      "sent": true
+    },
+    {
+      "id": "b94b4dd3b785",
+      "cat": "coin",
+      "title": "비트코인 선물시장, 순매수 전환에도 미결제약정은 감소",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3N0tvTWFFc3V2R3lJczJmd1hGWFhNLUFCSm9LSU5oN3Mxb2h5TWd1dGdORXAwU3JyXzlDOVhlUnFJX2xiSV9sM01RTHkzeHhZUUhaejdpT3RSbXRkVGZlT2NtYXAyQzFremZ0Tg?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-27T16:23:20Z",
+      "published_kst": "2026-12-28 01:23",
+      "score": 11.0,
+      "sent": true
+    },
+    {
       "id": "e41f2bd9ccf4",
       "cat": "us",
       "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
@@ -640,7 +664,7 @@
       "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
       "published": "2026-12-27T15:25:00Z",
       "published_kst": "2026-12-28 00:25",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -652,7 +676,7 @@
       "summary": "",
       "published": "2026-12-27T15:18:15Z",
       "published_kst": "2026-12-28 00:18",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
     },
     {
@@ -664,7 +688,7 @@
       "summary": "Tether Gold closed above PAX Gold in all 702 five-minute intervals in which both tokens traded against USDT on Binance between 10:30 UTC on Dec. 24 and 22:00 UTC on Dec. 26, accor…",
       "published": "2026-12-27T15:04:45Z",
       "published_kst": "2026-12-28 00:04",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -676,7 +700,7 @@
       "summary": "",
       "published": "2026-12-27T15:04:22Z",
       "published_kst": "2026-12-28 00:04",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
     },
     {
@@ -688,7 +712,7 @@
       "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
       "published": "2026-12-27T15:01:03Z",
       "published_kst": "2026-12-28 00:01",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -752,18 +776,6 @@
       "sent": false
     },
     {
-      "id": "dde52be6759c",
-      "cat": "coin",
-      "title": "비트코인, 2023년 1월 39.83% 상승",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fcXdUdE9hTFItSmRFSWFZY2FsdG9sY3BiWGpHakZUZ2dTMFJWXzBYVnVaYlNvaGMxQ2RMQVdQb0NleFF3cXIzT2ZKb3dHNVg0bmhzZ0s1VmNYdHZLZmtYcNIBZkFVX3lxTFA1QUE3MHRHSFlYZC1uUlVCTldCUlJ3eWlySE13cVF4OVpjbFFHYmtVVDJPMl81WkJNd0Vsd25EcGNZZUdLaDVPa2dyOVZRSG5OUlQxUVJFY2NzY0xzZktSdExJVG9EZw?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-27T13:31:56Z",
-      "published_kst": "2026-12-27 22:31",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "53568935cad6",
       "cat": "coin",
       "title": "비트코인(BTC), 올해 거래일 46%에선 반도체주보다 덜 출렁였다",
@@ -772,7 +784,7 @@
       "summary": "",
       "published": "2026-12-27T13:24:30Z",
       "published_kst": "2026-12-27 22:24",
-      "score": 11.5,
+      "score": 10.0,
       "sent": true
     },
     {
@@ -784,7 +796,7 @@
       "summary": "",
       "published": "2026-12-27T13:20:00Z",
       "published_kst": "2026-12-27 22:20",
-      "score": 13.5,
+      "score": 12.0,
       "sent": false
     },
     {
@@ -796,7 +808,7 @@
       "summary": "",
       "published": "2026-12-27T13:19:00Z",
       "published_kst": "2026-12-27 22:19",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -808,7 +820,7 @@
       "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
       "published": "2026-12-27T13:15:00Z",
       "published_kst": "2026-12-27 22:15",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -820,7 +832,7 @@
       "summary": "Bitcoin’s 2.05% drop on Coinbase between the early close and the funds’ usual valuation time could explain most of the reported premiums. Read the full story on CryptoSlate Unders…",
       "published": "2026-12-27T13:04:56Z",
       "published_kst": "2026-12-27 22:04",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -845,18 +857,6 @@
       "published": "2026-12-27T12:45:04Z",
       "published_kst": "2026-12-27 21:45",
       "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "eda917a69213",
-      "cat": "coin",
-      "title": "비트코인(BTC), 약세장 425일로 역대 최장…2013년~2015년의 406일 기록 넘어",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NFFXVTQ2NlJCTGZfcGZvMTlIamcwMlhleFBBTlR1YTRHdHF4cHBMZ1ZCUmx0bG9PVmphUGZ5THVvTE96eU9Qc1dSNktoYmZ1UmlmYlYtY2QteG1ycHZaeGRBMGRfUGs?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-27T12:21:33Z",
-      "published_kst": "2026-12-27 21:21",
-      "score": 10.0,
       "sent": false
     },
     {
@@ -988,7 +988,7 @@
       "summary": "",
       "published": "2026-12-27T04:32:57Z",
       "published_kst": "2026-12-27 13:32",
-      "score": 3.0,
+      "score": 2.0,
       "sent": false
     },
     {
