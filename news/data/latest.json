@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-27T05:37:45Z",
-  "generated_at_kst": "2026-12-27 14:37",
+  "generated_at": "2026-12-27T06:41:00Z",
+  "generated_at_kst": "2026-12-27 15:41",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49214.0,
-        "krw": 65627067,
-        "change_24h": 0.49
+        "usd": 49317.0,
+        "krw": 65764167,
+        "change_24h": 0.73
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1578.13,
-        "krw": 2104432,
-        "change_24h": 1.2
+        "usd": 1581.22,
+        "krw": 2108559,
+        "change_24h": 1.49
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.93,
-        "krw": 79911,
-        "change_24h": 0.16
+        "usd": 60.13,
+        "krw": 80188,
+        "change_24h": 0.42
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.8,
-        "krw": 1070,
-        "change_24h": 0.08
+        "krw": 1071,
+        "change_24h": -0.06
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-27T05:38:13Z"
+    "updated_at": "2026-12-27T06:41:29Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,90 @@
       "count": 14,
       "items": [
         {
+          "id": "f2d1571fa8c1",
+          "cat": "coin",
+          "title": "부테린 “초인공지능 위험 줄이려면 AI 개발 속도 조절해야”",
+          "link": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "이더리움(ETH) 공동창업자 비탈릭 부테린이 초인공지능(ASI)의 등장에 따른 위험을 줄이기 위해 인공지능(AI) 개발 속도를 늦추고 누구나 활용할 수 있는 방어 기술을 확대해야 한다고 주장했다. 27일 부테린은 X(옛 트위터)에서 오픈소스 AI 연구소의 안전성 확보 방안을 둘러싼 논의에 참여해 초인공지능의 등장이 반드…",
+          "published": "2026-12-27T06:30:33Z",
+          "published_kst": "2026-12-27 15:30",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "1569f25c84b0",
+          "cat": "coin",
+          "title": "[시세] 비트코인(BTC) 반등 힘 빠졌다…4만 8,648달러 지킬까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wcDFSZ2tlX01KM3FDeWs4S2pTOVdFT2Fya2hMUlBmbE5UamxYSFktVG94U2FTYW1uMGFITnl6ZUdSOUVGWndSR1dR?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-27T06:05:42Z",
+          "published_kst": "2026-12-27 15:05",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "5d8d0472c39d",
+          "cat": "coin",
+          "title": "[시세] 이더리움(ETH) 낙폭 되돌렸다…1,552달러 지킬까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FbUFPLVQxSzV3RnJ3b1FKVnlUUEFxWlo1d0JmbkZqVlljRE1XbVc1WjFodnZ6TTdzYVFRYXJ3RTVUY29HaWdzTU5B?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-27T06:04:09Z",
+          "published_kst": "2026-12-27 15:04",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "e1abae5ae426",
+          "cat": "coin",
+          "title": "비트코인(BTC) 고점서 61% 날아갔다…금 아닌 ‘은’ 닮았다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3MUhPRERMTW9GMDNNZXJDVXJhSGxDQzNRbUdVR19vWDdfUG91MjQ2WTBhaUo5MS1MZGV0a0VDWkJ4aHpsNHhBTFNR?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-27T06:03:49Z",
+          "published_kst": "2026-12-27 15:03",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "1fb11c495b1e",
+          "cat": "coin",
+          "title": "비트코인 고래, 한 달 새 이더리움 19만개로 갈아타…83% 예치",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fT2ptZ20tUTdRbEhCd0kyTkVRWkJoeWtzcTJsWGpqdUE0d3pGU3k4TmVoTkJ0LUdTTTVXYlhxLXRfMGV3MDZodHhmNGt6OFdhVmREczVQYnI?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-27T06:00:17Z",
+          "published_kst": "2026-12-27 15:00",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "4d4fcf527d55",
+          "cat": "coin",
+          "title": "AI에 쫓기는 비트코인 창시자? 67조원 움직이면 '대폭락' 오나",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iOXBydzF0VEczLWxjMDYyNTlBNV9hV0xRNjRNTVlNc2lZd01wLWFQOFhxS0dDOVNYLVBHZEVtbUltZ1RvUk1Ka3FsZ2hjMjRXa2pPVHp2YW9VQQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "summary": "",
+          "published": "2026-12-27T05:55:53Z",
+          "published_kst": "2026-12-27 14:55",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "2cfa83ae74fb",
+          "cat": "coin",
+          "title": "[12월 4주차] 가상화폐 시장 정리",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUFpnQ1JvcUloeFdYaW5SbjdsYkNwclJqd01CaVRIUGY1RWtaeDZsem90VnRQcXpQUGdJZW9CMW9uUXJER2d6ZEJnU1ZGMExNcnlYNkJ4TUxLWERWQ083X29jR2xOZHpSTGdvUA?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-27T05:39:23Z",
+          "published_kst": "2026-12-27 14:39",
+          "score": 5.5,
+          "sent": false
+        },
+        {
           "id": "621593c927f8",
           "cat": "coin",
           "title": "아서 헤이즈, 이달 1000만달러치 알트코인 매수",
@@ -80,7 +164,7 @@
           "summary": "",
           "published": "2026-12-27T05:33:13Z",
           "published_kst": "2026-12-27 14:33",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -92,7 +176,7 @@
           "summary": "",
           "published": "2026-12-27T05:30:03Z",
           "published_kst": "2026-12-27 14:30",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -104,7 +188,7 @@
           "summary": "일론 머스크 테슬라 최고경영자(CEO)가 자신이 설립한 인공지능(AI) 기업 엑스에이아이(xAI)의 ‘그록 4.8’이 구글의 ‘제미나이 네온’을 여러 성능 평가에서 앞섰다고 밝혔다. 다만 구글의 차세대 모델인 ‘제미나이 네온 2’와 경쟁하려면 매개변수 3조6000억개 규모의 AI 모델이 필요할 수 있다고 내다봤다. 27…",
           "published": "2026-12-27T05:05:29Z",
           "published_kst": "2026-12-27 14:05",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -154,90 +238,6 @@
           "published_kst": "2026-12-27 13:03",
           "score": 11.5,
           "sent": false
-        },
-        {
-          "id": "6705045ccc5b",
-          "cat": "coin",
-          "title": "빅타임(BIGTIME) 46.28% 급등, 거래대금 554억원 2위…주요 코인은 보합",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3dG83dHdKaHpDOHUwaWF5Y0JoMEE1ell4RkdJTGxLdVg0QnpRdlpKNWVPUzlPdW1DcjhiRU1QOG5zVF95UVltWGlB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-27T04:01:01Z",
-          "published_kst": "2026-12-27 13:01",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "63ffe5b4a658",
-          "cat": "coin",
-          "title": "사토시의 침묵, 비트코인의 축복인가 저주인가",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uci1kdGFJR3NNeUE2WHpiU0hrTzBRY05rUUVaZ3R0d3J1ZkcxWnpfcHpCMDhlM29rYkQzQVJoTzFhTkdzNl9uZUhJaTd6SXRETWp4d05mc0h6cFdyeXVyLVdqWUVuU3FPdzdFRzFXQUtaRDA?oc=5",
-          "source": "마켓인",
-          "summary": "",
-          "published": "2026-12-27T04:00:04Z",
-          "published_kst": "2026-12-27 13:00",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "d358ac4c1eee",
-          "cat": "coin",
-          "title": "메타플래닛 추정 지갑에 비트코인 2270여개 입금…1.1억弗 규모",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yWHZVUklHQmFqbEZoOWRtNjREcW9jT0lha0tvYXNRMW5EcVFtLWwyM3V5S3pTWnhSTE5XOUVZb2lQZmNpNGdkczFFV00yM2NU?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-27T03:44:49Z",
-          "published_kst": "2026-12-27 12:44",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "35cb232f37b5",
-          "cat": "coin",
-          "title": "비트코인, 금리 전망·유동성 우려에 4만9,000달러 부근 머물러",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EUDBRWF9GcWNQQVlnRklSb3ptdE5TWnEtMF9wamdudzlMUzlrX0hiVnVRX2Nvd0NMRGExeF9fMFQwc0dLVnpIbXZQZWszT0JSVlYyYWNLTGdLaUhYcEFEVDZ2NWxlV3p5U3FZYkpzUnl4NGM?oc=5",
-          "source": "Investing.com 한국어",
-          "summary": "",
-          "published": "2026-12-27T03:42:00Z",
-          "published_kst": "2026-12-27 12:42",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "27af0a2dfae3",
-          "cat": "coin",
-          "title": "비트코인, 상승 사이클 복귀냐 얼음처럼 녹느냐",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUWjNWU01VOWU3UUloYThpQTYzbU91R0tuM0FmS0E4QzUtVmdUVEVxM1VBd1hWVG9CZExnd0ItTXJ6bFFENHdmSU9mWEJ2T3o4aDIzaHdZdXE?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-27T03:17:53Z",
-          "published_kst": "2026-12-27 12:17",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "55ac1a1ea739",
-          "cat": "coin",
-          "title": "[오후 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,127달러, 이더리움 1,574달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NbXdaRmlkdnJzQkt2OVhpQWZYaE5UUXdNMDdLZjlhalNObWlzS240Mk1GdjF3Q1RfSzB5RFlKMDAyMzNKcVpzeUY1emJoT0Q3cWtHTGFiZmXSAV5BVV95cUxNZUI2TGhfYl9YVFVxMEJ4WHNlRkNmS3JQQ202N2NFc2RkRXRxaXZvY0h3WnV2RjBrRENka3VVSGR0cXZYYWdDMXM0Z1ByTVNxN0Y3UFlXd0l1ajFNU293?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-27T03:02:04Z",
-          "published_kst": "2026-12-27 12:02",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "89f8abac013f",
-          "cat": "coin",
-          "title": "[The Numbers] 사토시 110만 비트코인 '이동'에 폴리베팅 베팅 23.5%…질문은 '현금화'가 아니었다",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JV2liSnF6UkhnRVpraVBPT1dWNHZXUldoaVZ0RWFUYW83elVNUGdEWnkySEVpU21QSE9OMGtGX1p2R1NsMTRHTXBhOFBPaDFoNWM1N1lodlppa2U5ektHOA?oc=5",
-          "source": "뉴스스페이스",
-          "summary": "",
-          "published": "2026-12-27T02:41:39Z",
-          "published_kst": "2026-12-27 11:41",
-          "score": 9.5,
-          "sent": false
         }
       ]
     },
@@ -248,15 +248,15 @@
       "count": 14,
       "items": [
         {
-          "id": "a172da9859e5",
+          "id": "3d64663ac674",
           "cat": "kr",
-          "title": "“HBM4E 8단 세계 첫 양산 시작”…SK하이닉스, AI 메모리 승부수",
-          "link": "https://www.mk.co.kr/news/business/12243465",
-          "source": "매일경제",
-          "summary": "12단보다 먼저 8단 양산 꺼내 32GB 제품으로 고객 수요 대응 핀당 16Gbps…전력 효율도 개선 ‘맞춤형 HBM’ 전략 강화 나서SK하이닉스가 차세대 인공지능(AI) 메모리 ..",
-          "published": "2026-12-27T10:14:47Z",
-          "published_kst": "2026-12-27 19:14",
-          "score": 8.5,
+          "title": "'배당 막차' 지나면 돈 어디로 갈까…연초 증시 변수는 삼성전자",
+          "link": "https://www.mt.co.kr/stock/2026/12/27/2026122710384466845",
+          "source": "머니투데이",
+          "summary": "주간증시전망 올해 결산 배당을 받을 수 있는 마지막 매수일이 오는 28일로 다가오면서 증시 수급 변화에 관심이 높아진다. 올해 배당락은 단순한 지수 조정 이벤트가 아니라 배당주에서 성장주로 자금이 이동하는 계기가 될 수 있다. 다만 삼성전자의 12월 결산배당은 변수다. 28일을 기점으로 개인 매도세가 마무리되더라도 금융…",
+          "published": "2026-12-27T06:10:42Z",
+          "published_kst": "2026-12-27 15:10",
+          "score": 16.5,
           "sent": false
         },
         {
@@ -268,7 +268,7 @@
           "summary": "월가가 내년 증시를 이끌 주도주로 AI 하이퍼스케일러(대규모 데이터센터 운영 기업)를 지목했다. 데이터센터 투자 확대의 수혜를 누리는 동시에 AI 투자 열기가 식더라도 탄탄한 기존 사업과 재무구조를 바탕으로 실적을 방어할 수 있다는 이유에서다. 26일(현지시간) 월스트리트저널(WSJ)에 따르면 모간스탠리와 골드만삭스,…",
           "published": "2026-12-27T04:53:46Z",
           "published_kst": "2026-12-27 13:53",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -280,7 +280,7 @@
           "summary": "(서울=연합뉴스) 이도흔 기자 = 한국은행은 내년 물가상승률이 상당 기간 목표 수준을 웃도는 가운데 경제 성장세는 견조한 흐름을 이어갈 것으로 ...",
           "published": "2026-12-27T03:00:01Z",
           "published_kst": "2026-12-27 12:00",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -292,7 +292,7 @@
           "summary": "",
           "published": "2026-12-27T03:00:00Z",
           "published_kst": "2026-12-27 12:00",
-          "score": 13.5,
+          "score": 12.0,
           "sent": false
         },
         {
@@ -304,55 +304,7 @@
           "summary": "",
           "published": "2026-12-27T03:00:00Z",
           "published_kst": "2026-12-27 12:00",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "e244b99615e6",
-          "cat": "kr",
-          "title": "셔클·카카오T·티머니GO…서울시, 자율주행택시 호출 플랫폼 확대",
-          "link": "https://www.mt.co.kr/policy/2026/12/27/2026122710454465493",
-          "source": "머니투데이",
-          "summary": "강남·서초 자율주행 시범운행지구 평일 밤 10시부터 다음날 새벽 5시까지 이용 가능 서울시는 강남·서초 일대 자율주행자동차 시범운행지구에서 운행 중인 심야 자율주행택시의 호출 서비스를 현대자동차의 '셔클', 카카오모빌리티의 '카카오T' 티머니모빌리티의 '티머니GO' 등 3개 플랫폼으로 확대한다고 27일 밝혔다. 상암 디…",
-          "published": "2026-12-27T02:15:00Z",
-          "published_kst": "2026-12-27 11:15",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "5e54dc991195",
-          "cat": "kr",
-          "title": "국힘 \"李대통령, 고쳐야 할 건 한국은행 주소 아닌 그릇된 인식\"",
-          "link": "https://www.mt.co.kr/politics/2026/12/27/2026122710445548545",
-          "source": "머니투데이",
-          "summary": "[the300]\"한은 이익금 서민금융 출연 요구 거절 후 세종 이전 공식화…우연의 일치인가\" 국민의힘이 27일 정부의 한국은행 세종 이전 방침에 대해 \"정부의 요구대로 금고를 열어주지 않은 중앙은행을 길들이려는 것 아니냐\"며 \"고쳐야 할 것은 한국은행의 주소가 아니라 권력의 독립기관에 대한 그릇된 인식\"이라고 비판했다.…",
-          "published": "2026-12-27T02:00:20Z",
-          "published_kst": "2026-12-27 11:00",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "6fba88f44f97",
-          "cat": "kr",
-          "title": "크리스마스날 편의점서 쓰러진 외국인…점주가 살리고 고객이 도왔다",
-          "link": "https://www.mt.co.kr/living/2026/12/27/2026122709595749805",
-          "source": "머니투데이",
-          "summary": "크리스마스 저녁 편의점에서 의식을 잃고 쓰러진 외국인 여성이 점주의 신속한 대처로 목숨을 구했다. 점주가 심폐소생술에 나선 가운데 다른 고객들도 도움의 손길을 보태면서 크리스마스의 기적을 만들어냈다. 27일 BGF리테일에 따르면 지난 25일 오후 7시쯤 서울 마포구에 있는 CU 신촌대로점에서 외국인 여성이 갑자기 의식을…",
-          "published": "2026-12-27T01:04:41Z",
-          "published_kst": "2026-12-27 10:04",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "efd6be06b562",
-          "cat": "kr",
-          "title": "\"개인 배당은 0원\"…햇빛으로 번 돈, 마을에 돌려주는 '초전마을'",
-          "link": "https://www.mt.co.kr/policy/2026/12/27/2026122215423497354",
-          "source": "머니투데이",
-          "summary": "[로컬의 재발견, 삶을 바꾸는 연대]⑭김해 '초전마을' 양극화와 지방소멸 등이 가속화하는 가운데 사회적기업·마을기업 등을 아우르는 '사회연대경제'가 새로운 해법으로 주목받는다. 사회연대경제가 가치창출을 넘어 우리 사회의 구조적 문제를 해결할 대안으로 자리잡을 수 있을지 현장의 목소리를 들어봤다. \"누구는 받고 누구는 못…",
-          "published": "2026-12-27T01:00:00Z",
-          "published_kst": "2026-12-27 10:00",
-          "score": 7.5,
+          "score": 10.0,
           "sent": false
         },
         {
@@ -414,6 +366,54 @@
           "published_kst": "2026-12-27 06:00",
           "score": 7.0,
           "sent": true
+        },
+        {
+          "id": "a65216c8250f",
+          "cat": "kr",
+          "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+          "link": "https://www.yna.co.kr/view/AKR20261226045500002",
+          "source": "연합뉴스 경제",
+          "summary": "(세종=연합뉴스) 정책팀 = 국내 주요 경제연구기관장들은 내년 미국과 한국의 기준금리가 추가로 오르는 반면 원/달러 환율은 1,300원대 초반으...",
+          "published": "2026-12-26T20:47:05Z",
+          "published_kst": "2026-12-27 05:47",
+          "score": 9.0,
+          "sent": true
+        },
+        {
+          "id": "693a89a5863b",
+          "cat": "kr",
+          "title": "코스피 고점 후 매수 위축된 개인, ETF 시장선 ‘S&P500’ 최다 순매수",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNRlZudHp3TEk0bFhEOVFEMzBfZGZxSXhKV3Ztd240SmdEYm9Qb0YzeDRxZmRqS3ZxNnFVVU5pdTBXWVdOdkJqelpNS014TnE0aXk0OGZILUl1azB0Q3VFVlhhVlNSVjdvcEgyZ1RGN0Jwd9IBdkFVX3lxTE5iYXpiODFrY2FRb0l0bVlhQm1WOU91d3VvS1N3RmFKZHQzZWJSLTh0OEZNbTlnek1RTm1RQUlpcEIyZzdaaWlxR3dFcDR3YUhxNDdBbndRdW8tWWszdTVqbWhXYjZ2WkNSd1pscENNMTlMa0FSVXc?oc=5",
+          "source": "시사저널e",
+          "summary": "",
+          "published": "2026-12-26T00:55:00Z",
+          "published_kst": "2026-12-26 09:55",
+          "score": 8.0,
+          "sent": false
+        },
+        {
+          "id": "c59020804ff7",
+          "cat": "kr",
+          "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+          "link": "https://www.yna.co.kr/view/AKR20261225000500002",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 박수현 기자 = '한국판 스트래티지'를 표방하던 코스닥 상장사 비트맥스[377030]가 비트코인 전량 매각 계획을 발표한 뒤 ...",
+          "published": "2026-12-26T00:00:01Z",
+          "published_kst": "2026-12-26 09:00",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "076c29d0287e",
+          "cat": "kr",
+          "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10TzRnV0w0UDlIZVFuQmVjak00TG5tb3M2LWZKOVBJNEg1elZXXzhmemdHWXBNS0FkSjhwYW03OVd4eUo5UWNtQVRpQzB1X2Ytb0E?oc=5",
+          "source": "매일경제 마켓",
+          "summary": "",
+          "published": "2026-12-25T21:35:09Z",
+          "published_kst": "2026-12-26 06:35",
+          "score": 4.0,
+          "sent": true
         }
       ]
     },
@@ -423,6 +423,18 @@
       "emoji": "🇺🇸",
       "count": 14,
       "items": [
+        {
+          "id": "fd867f561ee6",
+          "cat": "us",
+          "title": "“엔비디아가 강세주? 30% 팔았다”…대신 ‘이 주식’ 사라는 美 전문가, 종목 보니",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14aXR5RXRobTVYWHlqblM0R1pOdDFYaEJPVnNVdld2YnpkcHF2aVp0LWVaWHplbldkQ0dVMXlMWmZTNGJ0bEwyUnMzQ1dYc2xwYUHSAVNBVV95cUxOa1NCMmJyZ3VEMXdQRnZEamlkVklGanhsNktDbHpjMFo2cXh5WXBzTEp6M3ZrQTZQQVdZVWpPV0ZKWW5pQWNpelFfVTZVTkFTSlFGRQ?oc=5",
+          "source": "서울경제",
+          "summary": "",
+          "published": "2026-12-27T05:05:58Z",
+          "published_kst": "2026-12-27 14:05",
+          "score": 7.0,
+          "sent": false
+        },
         {
           "id": "d96d8a12ba22",
           "cat": "us",
@@ -556,18 +568,6 @@
           "sent": false
         },
         {
-          "id": "818e00a90e13",
-          "cat": "us",
-          "title": "스페이스X 주가 155달러: 엔비디아 보고서 상승 크리스마스까지 유지",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cnhqdUswOVVxYkFHNld6R3hCZWZqNmNzLWcwbnAycVBlTXR6Qnd3UG1rZFJDb2NXQ0RlLWhMYWlvZW9oN1ZnRFJJSjBZd0d6UlB4ZmtRS041VVJZbVhJa040ZnBlZGhMc1RCWXc3RzYxSGRISkhxcA?oc=5",
-          "source": "FinanceFeeds",
-          "summary": "",
-          "published": "2026-12-25T14:45:05Z",
-          "published_kst": "2026-12-25 23:45",
-          "score": 4.0,
-          "sent": false
-        },
-        {
           "id": "79ad6c3fd40a",
           "cat": "us",
           "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
@@ -596,15 +596,99 @@
   },
   "items": [
     {
-      "id": "a172da9859e5",
+      "id": "f2d1571fa8c1",
+      "cat": "coin",
+      "title": "부테린 “초인공지능 위험 줄이려면 AI 개발 속도 조절해야”",
+      "link": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "이더리움(ETH) 공동창업자 비탈릭 부테린이 초인공지능(ASI)의 등장에 따른 위험을 줄이기 위해 인공지능(AI) 개발 속도를 늦추고 누구나 활용할 수 있는 방어 기술을 확대해야 한다고 주장했다. 27일 부테린은 X(옛 트위터)에서 오픈소스 AI 연구소의 안전성 확보 방안을 둘러싼 논의에 참여해 초인공지능의 등장이 반드…",
+      "published": "2026-12-27T06:30:33Z",
+      "published_kst": "2026-12-27 15:30",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "3d64663ac674",
       "cat": "kr",
-      "title": "“HBM4E 8단 세계 첫 양산 시작”…SK하이닉스, AI 메모리 승부수",
-      "link": "https://www.mk.co.kr/news/business/12243465",
-      "source": "매일경제",
-      "summary": "12단보다 먼저 8단 양산 꺼내 32GB 제품으로 고객 수요 대응 핀당 16Gbps…전력 효율도 개선 ‘맞춤형 HBM’ 전략 강화 나서SK하이닉스가 차세대 인공지능(AI) 메모리 ..",
-      "published": "2026-12-27T10:14:47Z",
-      "published_kst": "2026-12-27 19:14",
-      "score": 8.5,
+      "title": "'배당 막차' 지나면 돈 어디로 갈까…연초 증시 변수는 삼성전자",
+      "link": "https://www.mt.co.kr/stock/2026/12/27/2026122710384466845",
+      "source": "머니투데이",
+      "summary": "주간증시전망 올해 결산 배당을 받을 수 있는 마지막 매수일이 오는 28일로 다가오면서 증시 수급 변화에 관심이 높아진다. 올해 배당락은 단순한 지수 조정 이벤트가 아니라 배당주에서 성장주로 자금이 이동하는 계기가 될 수 있다. 다만 삼성전자의 12월 결산배당은 변수다. 28일을 기점으로 개인 매도세가 마무리되더라도 금융…",
+      "published": "2026-12-27T06:10:42Z",
+      "published_kst": "2026-12-27 15:10",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "1569f25c84b0",
+      "cat": "coin",
+      "title": "[시세] 비트코인(BTC) 반등 힘 빠졌다…4만 8,648달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wcDFSZ2tlX01KM3FDeWs4S2pTOVdFT2Fya2hMUlBmbE5UamxYSFktVG94U2FTYW1uMGFITnl6ZUdSOUVGWndSR1dR?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-27T06:05:42Z",
+      "published_kst": "2026-12-27 15:05",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "5d8d0472c39d",
+      "cat": "coin",
+      "title": "[시세] 이더리움(ETH) 낙폭 되돌렸다…1,552달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FbUFPLVQxSzV3RnJ3b1FKVnlUUEFxWlo1d0JmbkZqVlljRE1XbVc1WjFodnZ6TTdzYVFRYXJ3RTVUY29HaWdzTU5B?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-27T06:04:09Z",
+      "published_kst": "2026-12-27 15:04",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "e1abae5ae426",
+      "cat": "coin",
+      "title": "비트코인(BTC) 고점서 61% 날아갔다…금 아닌 ‘은’ 닮았다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3MUhPRERMTW9GMDNNZXJDVXJhSGxDQzNRbUdVR19vWDdfUG91MjQ2WTBhaUo5MS1MZGV0a0VDWkJ4aHpsNHhBTFNR?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-27T06:03:49Z",
+      "published_kst": "2026-12-27 15:03",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "1fb11c495b1e",
+      "cat": "coin",
+      "title": "비트코인 고래, 한 달 새 이더리움 19만개로 갈아타…83% 예치",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fT2ptZ20tUTdRbEhCd0kyTkVRWkJoeWtzcTJsWGpqdUE0d3pGU3k4TmVoTkJ0LUdTTTVXYlhxLXRfMGV3MDZodHhmNGt6OFdhVmREczVQYnI?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-27T06:00:17Z",
+      "published_kst": "2026-12-27 15:00",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "4d4fcf527d55",
+      "cat": "coin",
+      "title": "AI에 쫓기는 비트코인 창시자? 67조원 움직이면 '대폭락' 오나",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iOXBydzF0VEczLWxjMDYyNTlBNV9hV0xRNjRNTVlNc2lZd01wLWFQOFhxS0dDOVNYLVBHZEVtbUltZ1RvUk1Ka3FsZ2hjMjRXa2pPVHp2YW9VQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "summary": "",
+      "published": "2026-12-27T05:55:53Z",
+      "published_kst": "2026-12-27 14:55",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "2cfa83ae74fb",
+      "cat": "coin",
+      "title": "[12월 4주차] 가상화폐 시장 정리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUFpnQ1JvcUloeFdYaW5SbjdsYkNwclJqd01CaVRIUGY1RWtaeDZsem90VnRQcXpQUGdJZW9CMW9uUXJER2d6ZEJnU1ZGMExNcnlYNkJ4TUxLWERWQ083X29jR2xOZHpSTGdvUA?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-27T05:39:23Z",
+      "published_kst": "2026-12-27 14:39",
+      "score": 5.5,
       "sent": false
     },
     {
@@ -616,7 +700,7 @@
       "summary": "",
       "published": "2026-12-27T05:33:13Z",
       "published_kst": "2026-12-27 14:33",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -628,7 +712,19 @@
       "summary": "",
       "published": "2026-12-27T05:30:03Z",
       "published_kst": "2026-12-27 14:30",
-      "score": 12.5,
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "fd867f561ee6",
+      "cat": "us",
+      "title": "“엔비디아가 강세주? 30% 팔았다”…대신 ‘이 주식’ 사라는 美 전문가, 종목 보니",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14aXR5RXRobTVYWHlqblM0R1pOdDFYaEJPVnNVdld2YnpkcHF2aVp0LWVaWHplbldkQ0dVMXlMWmZTNGJ0bEwyUnMzQ1dYc2xwYUHSAVNBVV95cUxOa1NCMmJyZ3VEMXdQRnZEamlkVklGanhsNktDbHpjMFo2cXh5WXBzTEp6M3ZrQTZQQVdZVWpPV0ZKWW5pQWNpelFfVTZVTkFTSlFGRQ?oc=5",
+      "source": "서울경제",
+      "summary": "",
+      "published": "2026-12-27T05:05:58Z",
+      "published_kst": "2026-12-27 14:05",
+      "score": 7.0,
       "sent": false
     },
     {
@@ -640,7 +736,7 @@
       "summary": "일론 머스크 테슬라 최고경영자(CEO)가 자신이 설립한 인공지능(AI) 기업 엑스에이아이(xAI)의 ‘그록 4.8’이 구글의 ‘제미나이 네온’을 여러 성능 평가에서 앞섰다고 밝혔다. 다만 구글의 차세대 모델인 ‘제미나이 네온 2’와 경쟁하려면 매개변수 3조6000억개 규모의 AI 모델이 필요할 수 있다고 내다봤다. 27…",
       "published": "2026-12-27T05:05:29Z",
       "published_kst": "2026-12-27 14:05",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -652,7 +748,7 @@
       "summary": "월가가 내년 증시를 이끌 주도주로 AI 하이퍼스케일러(대규모 데이터센터 운영 기업)를 지목했다. 데이터센터 투자 확대의 수혜를 누리는 동시에 AI 투자 열기가 식더라도 탄탄한 기존 사업과 재무구조를 바탕으로 실적을 방어할 수 있다는 이유에서다. 26일(현지시간) 월스트리트저널(WSJ)에 따르면 모간스탠리와 골드만삭스,…",
       "published": "2026-12-27T04:53:46Z",
       "published_kst": "2026-12-27 13:53",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -716,78 +812,6 @@
       "sent": false
     },
     {
-      "id": "6705045ccc5b",
-      "cat": "coin",
-      "title": "빅타임(BIGTIME) 46.28% 급등, 거래대금 554억원 2위…주요 코인은 보합",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3dG83dHdKaHpDOHUwaWF5Y0JoMEE1ell4RkdJTGxLdVg0QnpRdlpKNWVPUzlPdW1DcjhiRU1QOG5zVF95UVltWGlB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-27T04:01:01Z",
-      "published_kst": "2026-12-27 13:01",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "63ffe5b4a658",
-      "cat": "coin",
-      "title": "사토시의 침묵, 비트코인의 축복인가 저주인가",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uci1kdGFJR3NNeUE2WHpiU0hrTzBRY05rUUVaZ3R0d3J1ZkcxWnpfcHpCMDhlM29rYkQzQVJoTzFhTkdzNl9uZUhJaTd6SXRETWp4d05mc0h6cFdyeXVyLVdqWUVuU3FPdzdFRzFXQUtaRDA?oc=5",
-      "source": "마켓인",
-      "summary": "",
-      "published": "2026-12-27T04:00:04Z",
-      "published_kst": "2026-12-27 13:00",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "d358ac4c1eee",
-      "cat": "coin",
-      "title": "메타플래닛 추정 지갑에 비트코인 2270여개 입금…1.1억弗 규모",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yWHZVUklHQmFqbEZoOWRtNjREcW9jT0lha0tvYXNRMW5EcVFtLWwyM3V5S3pTWnhSTE5XOUVZb2lQZmNpNGdkczFFV00yM2NU?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-27T03:44:49Z",
-      "published_kst": "2026-12-27 12:44",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "35cb232f37b5",
-      "cat": "coin",
-      "title": "비트코인, 금리 전망·유동성 우려에 4만9,000달러 부근 머물러",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EUDBRWF9GcWNQQVlnRklSb3ptdE5TWnEtMF9wamdudzlMUzlrX0hiVnVRX2Nvd0NMRGExeF9fMFQwc0dLVnpIbXZQZWszT0JSVlYyYWNLTGdLaUhYcEFEVDZ2NWxlV3p5U3FZYkpzUnl4NGM?oc=5",
-      "source": "Investing.com 한국어",
-      "summary": "",
-      "published": "2026-12-27T03:42:00Z",
-      "published_kst": "2026-12-27 12:42",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "27af0a2dfae3",
-      "cat": "coin",
-      "title": "비트코인, 상승 사이클 복귀냐 얼음처럼 녹느냐",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUWjNWU01VOWU3UUloYThpQTYzbU91R0tuM0FmS0E4QzUtVmdUVEVxM1VBd1hWVG9CZExnd0ItTXJ6bFFENHdmSU9mWEJ2T3o4aDIzaHdZdXE?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-27T03:17:53Z",
-      "published_kst": "2026-12-27 12:17",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "55ac1a1ea739",
-      "cat": "coin",
-      "title": "[오후 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,127달러, 이더리움 1,574달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NbXdaRmlkdnJzQkt2OVhpQWZYaE5UUXdNMDdLZjlhalNObWlzS240Mk1GdjF3Q1RfSzB5RFlKMDAyMzNKcVpzeUY1emJoT0Q3cWtHTGFiZmXSAV5BVV95cUxNZUI2TGhfYl9YVFVxMEJ4WHNlRkNmS3JQQ202N2NFc2RkRXRxaXZvY0h3WnV2RjBrRENka3VVSGR0cXZYYWdDMXM0Z1ByTVNxN0Y3UFlXd0l1ajFNU293?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-27T03:02:04Z",
-      "published_kst": "2026-12-27 12:02",
-      "score": 13.5,
-      "sent": false
-    },
-    {
       "id": "604ae9389d50",
       "cat": "kr",
       "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
@@ -796,7 +820,7 @@
       "summary": "(서울=연합뉴스) 이도흔 기자 = 한국은행은 내년 물가상승률이 상당 기간 목표 수준을 웃도는 가운데 경제 성장세는 견조한 흐름을 이어갈 것으로 ...",
       "published": "2026-12-27T03:00:01Z",
       "published_kst": "2026-12-27 12:00",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -808,7 +832,7 @@
       "summary": "",
       "published": "2026-12-27T03:00:00Z",
       "published_kst": "2026-12-27 12:00",
-      "score": 13.5,
+      "score": 12.0,
       "sent": false
     },
     {
@@ -820,67 +844,7 @@
       "summary": "",
       "published": "2026-12-27T03:00:00Z",
       "published_kst": "2026-12-27 12:00",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "89f8abac013f",
-      "cat": "coin",
-      "title": "[The Numbers] 사토시 110만 비트코인 '이동'에 폴리베팅 베팅 23.5%…질문은 '현금화'가 아니었다",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JV2liSnF6UkhnRVpraVBPT1dWNHZXUldoaVZ0RWFUYW83elVNUGdEWnkySEVpU21QSE9OMGtGX1p2R1NsMTRHTXBhOFBPaDFoNWM1N1lodlppa2U5ektHOA?oc=5",
-      "source": "뉴스스페이스",
-      "summary": "",
-      "published": "2026-12-27T02:41:39Z",
-      "published_kst": "2026-12-27 11:41",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "e244b99615e6",
-      "cat": "kr",
-      "title": "셔클·카카오T·티머니GO…서울시, 자율주행택시 호출 플랫폼 확대",
-      "link": "https://www.mt.co.kr/policy/2026/12/27/2026122710454465493",
-      "source": "머니투데이",
-      "summary": "강남·서초 자율주행 시범운행지구 평일 밤 10시부터 다음날 새벽 5시까지 이용 가능 서울시는 강남·서초 일대 자율주행자동차 시범운행지구에서 운행 중인 심야 자율주행택시의 호출 서비스를 현대자동차의 '셔클', 카카오모빌리티의 '카카오T' 티머니모빌리티의 '티머니GO' 등 3개 플랫폼으로 확대한다고 27일 밝혔다. 상암 디…",
-      "published": "2026-12-27T02:15:00Z",
-      "published_kst": "2026-12-27 11:15",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "5e54dc991195",
-      "cat": "kr",
-      "title": "국힘 \"李대통령, 고쳐야 할 건 한국은행 주소 아닌 그릇된 인식\"",
-      "link": "https://www.mt.co.kr/politics/2026/12/27/2026122710445548545",
-      "source": "머니투데이",
-      "summary": "[the300]\"한은 이익금 서민금융 출연 요구 거절 후 세종 이전 공식화…우연의 일치인가\" 국민의힘이 27일 정부의 한국은행 세종 이전 방침에 대해 \"정부의 요구대로 금고를 열어주지 않은 중앙은행을 길들이려는 것 아니냐\"며 \"고쳐야 할 것은 한국은행의 주소가 아니라 권력의 독립기관에 대한 그릇된 인식\"이라고 비판했다.…",
-      "published": "2026-12-27T02:00:20Z",
-      "published_kst": "2026-12-27 11:00",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "6fba88f44f97",
-      "cat": "kr",
-      "title": "크리스마스날 편의점서 쓰러진 외국인…점주가 살리고 고객이 도왔다",
-      "link": "https://www.mt.co.kr/living/2026/12/27/2026122709595749805",
-      "source": "머니투데이",
-      "summary": "크리스마스 저녁 편의점에서 의식을 잃고 쓰러진 외국인 여성이 점주의 신속한 대처로 목숨을 구했다. 점주가 심폐소생술에 나선 가운데 다른 고객들도 도움의 손길을 보태면서 크리스마스의 기적을 만들어냈다. 27일 BGF리테일에 따르면 지난 25일 오후 7시쯤 서울 마포구에 있는 CU 신촌대로점에서 외국인 여성이 갑자기 의식을…",
-      "published": "2026-12-27T01:04:41Z",
-      "published_kst": "2026-12-27 10:04",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "efd6be06b562",
-      "cat": "kr",
-      "title": "\"개인 배당은 0원\"…햇빛으로 번 돈, 마을에 돌려주는 '초전마을'",
-      "link": "https://www.mt.co.kr/policy/2026/12/27/2026122215423497354",
-      "source": "머니투데이",
-      "summary": "[로컬의 재발견, 삶을 바꾸는 연대]⑭김해 '초전마을' 양극화와 지방소멸 등이 가속화하는 가운데 사회적기업·마을기업 등을 아우르는 '사회연대경제'가 새로운 해법으로 주목받는다. 사회연대경제가 가치창출을 넘어 우리 사회의 구조적 문제를 해결할 대안으로 자리잡을 수 있을지 현장의 목소리를 들어봤다. \"누구는 받고 누구는 못…",
-      "published": "2026-12-27T01:00:00Z",
-      "published_kst": "2026-12-27 10:00",
-      "score": 7.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -968,6 +932,18 @@
       "sent": true
     },
     {
+      "id": "a65216c8250f",
+      "cat": "kr",
+      "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+      "link": "https://www.yna.co.kr/view/AKR20261226045500002",
+      "source": "연합뉴스 경제",
+      "summary": "(세종=연합뉴스) 정책팀 = 국내 주요 경제연구기관장들은 내년 미국과 한국의 기준금리가 추가로 오르는 반면 원/달러 환율은 1,300원대 초반으...",
+      "published": "2026-12-26T20:47:05Z",
+      "published_kst": "2026-12-27 05:47",
+      "score": 9.0,
+      "sent": true
+    },
+    {
       "id": "8784035128e8",
       "cat": "us",
       "title": "엔비디아, AI 칩 임대사업 승부수…월가 목표주가 상향",
@@ -1040,6 +1016,18 @@
       "sent": false
     },
     {
+      "id": "693a89a5863b",
+      "cat": "kr",
+      "title": "코스피 고점 후 매수 위축된 개인, ETF 시장선 ‘S&P500’ 최다 순매수",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNRlZudHp3TEk0bFhEOVFEMzBfZGZxSXhKV3Ztd240SmdEYm9Qb0YzeDRxZmRqS3ZxNnFVVU5pdTBXWVdOdkJqelpNS014TnE0aXk0OGZILUl1azB0Q3VFVlhhVlNSVjdvcEgyZ1RGN0Jwd9IBdkFVX3lxTE5iYXpiODFrY2FRb0l0bVlhQm1WOU91d3VvS1N3RmFKZHQzZWJSLTh0OEZNbTlnek1RTm1RQUlpcEIyZzdaaWlxR3dFcDR3YUhxNDdBbndRdW8tWWszdTVqbWhXYjZ2WkNSd1pscENNMTlMa0FSVXc?oc=5",
+      "source": "시사저널e",
+      "summary": "",
+      "published": "2026-12-26T00:55:00Z",
+      "published_kst": "2026-12-26 09:55",
+      "score": 8.0,
+      "sent": false
+    },
+    {
       "id": "8a52936af571",
       "cat": "us",
       "title": "[서학개미 레이더] 브로드컴 주가 담은 버리…팔란티어엔 208달러 숏",
@@ -1048,6 +1036,18 @@
       "summary": "",
       "published": "2026-12-26T00:02:51Z",
       "published_kst": "2026-12-26 09:02",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "c59020804ff7",
+      "cat": "kr",
+      "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+      "link": "https://www.yna.co.kr/view/AKR20261225000500002",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 박수현 기자 = '한국판 스트래티지'를 표방하던 코스닥 상장사 비트맥스[377030]가 비트코인 전량 매각 계획을 발표한 뒤 ...",
+      "published": "2026-12-26T00:00:01Z",
+      "published_kst": "2026-12-26 09:00",
       "score": 6.0,
       "sent": false
     },
@@ -1064,16 +1064,16 @@
       "sent": false
     },
     {
-      "id": "818e00a90e13",
-      "cat": "us",
-      "title": "스페이스X 주가 155달러: 엔비디아 보고서 상승 크리스마스까지 유지",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cnhqdUswOVVxYkFHNld6R3hCZWZqNmNzLWcwbnAycVBlTXR6Qnd3UG1rZFJDb2NXQ0RlLWhMYWlvZW9oN1ZnRFJJSjBZd0d6UlB4ZmtRS041VVJZbVhJa040ZnBlZGhMc1RCWXc3RzYxSGRISkhxcA?oc=5",
-      "source": "FinanceFeeds",
+      "id": "076c29d0287e",
+      "cat": "kr",
+      "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10TzRnV0w0UDlIZVFuQmVjak00TG5tb3M2LWZKOVBJNEg1elZXXzhmemdHWXBNS0FkSjhwYW03OVd4eUo5UWNtQVRpQzB1X2Ytb0E?oc=5",
+      "source": "매일경제 마켓",
       "summary": "",
-      "published": "2026-12-25T14:45:05Z",
-      "published_kst": "2026-12-25 23:45",
+      "published": "2026-12-25T21:35:09Z",
+      "published_kst": "2026-12-26 06:35",
       "score": 4.0,
-      "sent": false
+      "sent": true
     },
     {
       "id": "79ad6c3fd40a",
