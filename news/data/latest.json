@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-27T17:25:14Z",
-  "generated_at_kst": "2026-12-28 02:25",
+  "generated_at": "2026-12-27T17:57:47Z",
+  "generated_at_kst": "2026-12-28 02:57",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49890.0,
-        "krw": 66514409,
-        "change_24h": 1.05
+        "usd": 49964.0,
+        "krw": 66612551,
+        "change_24h": 1.27
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1596.04,
-        "krw": 2127860,
-        "change_24h": 1.2
+        "usd": 1599.87,
+        "krw": 2132964,
+        "change_24h": 1.47
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.59,
-        "krw": 80776,
-        "change_24h": 0.74
+        "usd": 60.67,
+        "krw": 80890,
+        "change_24h": 1.07
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.8,
-        "krw": 1068,
-        "change_24h": -0.28
+        "krw": 1072,
+        "change_24h": 0.19
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-27T17:25:41Z"
+    "updated_at": "2026-12-27T17:58:11Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,18 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "93137b834696",
+          "cat": "coin",
+          "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
+          "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
+          "source": "CryptoSlate",
+          "summary": "A 5% decline from $49,815 would expose $24.9 million more in leveraged positions than a rally of the same size across five venues. Read the full story on CryptoSlate Understand th…",
+          "published": "2026-12-27T17:51:14Z",
+          "published_kst": "2026-12-28 02:51",
+          "score": 9.0,
+          "sent": true
+        },
         {
           "id": "041e61d8e600",
           "cat": "coin",
@@ -92,7 +104,7 @@
           "summary": "",
           "published": "2026-12-27T16:27:15Z",
           "published_kst": "2026-12-28 01:27",
-          "score": 9.0,
+          "score": 7.5,
           "sent": true
         },
         {
@@ -142,18 +154,6 @@
           "published_kst": "2026-12-28 00:04",
           "score": 7.5,
           "sent": false
-        },
-        {
-          "id": "372e561d6884",
-          "cat": "coin",
-          "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,772달러, 이더리움 1,592달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lM0xrYllKWTc3NmNCcXdBeUV5SEExdEJ1dHMwZTJHYVhYR3NVSlhRYjZRZWRTZFNBLXRhR3pGay1JVVRRMXFSR3hMMGtYc25wY1AwQW9xOUjSAV5BVV95cUxORFZ1d3ZJX1QtTktDSmd0ejFVbGw5RkZPU3VyS1hfc3phdXBzOVN4RlhZeEJnNXhsNnVqdGtOVG5TR1NKMUFSWVZQR25vWVVlekJsNlBTc0VRS21ScVFR?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-27T15:04:22Z",
-          "published_kst": "2026-12-28 00:04",
-          "score": 13.5,
-          "sent": true
         },
         {
           "id": "f8c0d09a9abe",
@@ -432,7 +432,7 @@
           "summary": "",
           "published": "2026-12-27T16:26:26Z",
           "published_kst": "2026-12-28 01:26",
-          "score": 10.5,
+          "score": 9.0,
           "sent": true
         },
         {
@@ -596,6 +596,18 @@
   },
   "items": [
     {
+      "id": "93137b834696",
+      "cat": "coin",
+      "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
+      "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
+      "source": "CryptoSlate",
+      "summary": "A 5% decline from $49,815 would expose $24.9 million more in leveraged positions than a rally of the same size across five venues. Read the full story on CryptoSlate Understand th…",
+      "published": "2026-12-27T17:51:14Z",
+      "published_kst": "2026-12-28 02:51",
+      "score": 9.0,
+      "sent": true
+    },
+    {
       "id": "e80b5844edb6",
       "cat": "kr",
       "title": "“매수 아닌 고배당 예금 가입”…삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF [이번주 찜할 ETF]",
@@ -652,7 +664,7 @@
       "summary": "",
       "published": "2026-12-27T16:27:15Z",
       "published_kst": "2026-12-28 01:27",
-      "score": 9.0,
+      "score": 7.5,
       "sent": true
     },
     {
@@ -664,7 +676,7 @@
       "summary": "",
       "published": "2026-12-27T16:26:26Z",
       "published_kst": "2026-12-28 01:26",
-      "score": 10.5,
+      "score": 9.0,
       "sent": true
     },
     {
@@ -726,18 +738,6 @@
       "published_kst": "2026-12-28 00:04",
       "score": 7.5,
       "sent": false
-    },
-    {
-      "id": "372e561d6884",
-      "cat": "coin",
-      "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,772달러, 이더리움 1,592달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lM0xrYllKWTc3NmNCcXdBeUV5SEExdEJ1dHMwZTJHYVhYR3NVSlhRYjZRZWRTZFNBLXRhR3pGay1JVVRRMXFSR3hMMGtYc25wY1AwQW9xOUjSAV5BVV95cUxORFZ1d3ZJX1QtTktDSmd0ejFVbGw5RkZPU3VyS1hfc3phdXBzOVN4RlhZeEJnNXhsNnVqdGtOVG5TR1NKMUFSWVZQR25vWVVlekJsNlBTc0VRS21ScVFR?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-27T15:04:22Z",
-      "published_kst": "2026-12-28 00:04",
-      "score": 13.5,
-      "sent": true
     },
     {
       "id": "f8c0d09a9abe",
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 3,
-    "candidates": 3,
+    "sent_this_run": 1,
+    "candidates": 1,
     "first_run": false,
     "errors": []
   }
