@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-27T21:59:22Z",
-  "generated_at_kst": "2026-12-28 06:59",
+  "generated_at": "2026-12-27T22:36:28Z",
+  "generated_at_kst": "2026-12-28 07:36",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49651.0,
-        "krw": 66195434,
-        "change_24h": 0.92
+        "usd": 49448.0,
+        "krw": 65948700,
+        "change_24h": 0.74
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1584.94,
-        "krw": 2113058,
-        "change_24h": 0.79
+        "usd": 1579.63,
+        "krw": 2106733,
+        "change_24h": 0.64
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.24,
-        "krw": 80316,
-        "change_24h": 0.56
+        "usd": 59.98,
+        "krw": 79992,
+        "change_24h": 0.4
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.8,
-        "krw": 1064,
-        "change_24h": -0.6
+        "usd": 0.79,
+        "krw": 1060,
+        "change_24h": -0.78
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-27T21:59:49Z"
+    "updated_at": "2026-12-27T22:36:54Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,66 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "e0a18ffa83d3",
+          "cat": "coin",
+          "title": "비트코인, 1시간 만에 7% 급등해 5만 달러 탈환…숏 청산 59%",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ra3Z1c1RHSHFMd0x0WXR3ZWgwNUhXcnFtV2JjbXRMLUNnczQ0RldTMXAwWE55UFZGWmY2YTFlOXVTeV95VmJqWm9DMEEzYkRhekdhM2ktN1F0QzRyNW1lOUFoak9tZjctSzJSM1U3ZlY?oc=5",
+          "source": "블록체인투데이",
+          "summary": "",
+          "published": "2026-12-27T22:34:27Z",
+          "published_kst": "2026-12-28 07:34",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "eecf0d621b8c",
+          "cat": "coin",
+          "title": "비트코인 채굴 난이도 5.94% 하락…2026년 사상 첫 연간 하락 눈앞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ueDlSOXZFYUpKYjVnTXBnSWFNcWczWGVTT0RqcG5wN0ljTVQ2ZFN3VXZYLXpqb0VCQ2R2UzdOWEpIcDQxOThkVVlKSzFvSTdNSEswUFBQOS1IeUctYnl3Snl4Wl9ZY3dCOVFHX2RVQVU?oc=5",
+          "source": "블록체인투데이",
+          "summary": "",
+          "published": "2026-12-27T22:27:36Z",
+          "published_kst": "2026-12-28 07:27",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "023d58086d4c",
+          "cat": "coin",
+          "title": "파일코인·폴카닷 약세에도 데이터·블록체인 산업 성장 가능성은?",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBncHE5clg3cmUxQUpjU0xmeU1HcmxRWmVvNGYxN2s0VG5keHpUcFR4UEVlU1Fja3BBVHVJVTlFMGtnTzNCaEt3YjRiaFBYTUwwcC1weTRJQXhXZkxTZDJJemZwS29vSmxyYnpEVkV2Q3VteDTSAXdBVV95cUxOWnNoYlBmZjVYY0RJLWFvWnFwdXpMSm5PSjR4MG94T3BKbHlQMmNUbzBvbjhnSENIUUdKUGhRNTFPQW5fMU5VZDVQX0FCaV9DSWtCR2hUQ3NYbXl1Z3FxT1VXTGliMU5JVkp4U1ZtbUk4ejg3LXEyRQ?oc=5",
+          "source": "핀포인트뉴스",
+          "summary": "",
+          "published": "2026-12-27T22:20:59Z",
+          "published_kst": "2026-12-28 07:20",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "6622ed4a8161",
+          "cat": "coin",
+          "title": "[비트코인·리플 시세] 비트코인 6707만원대·리플 하락…빅타임 24.50% 급등",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pRURpZlJMbHJIcjg5WXZldlR5MWJSYjhkUmhYVlF4TVI2OVhhdFZNeFlPWnVhSzE2OHhKV2NZWHc4WEh0UkpaZUNHMFBTeUdMNmlTSl91NnF1anZxcHFYdjRWMG5CbHVEd2FDenV4WWtwZw?oc=5",
+          "source": "톱스타뉴스",
+          "summary": "",
+          "published": "2026-12-27T22:13:59Z",
+          "published_kst": "2026-12-28 07:13",
+          "score": 13.0,
+          "sent": true
+        },
+        {
+          "id": "441c5afe69b6",
+          "cat": "coin",
+          "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
+          "link": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
+          "source": "CryptoSlate",
+          "summary": "Former users who disconnected their wallets from the defunct marketplace may still have active permissions on the blockchain. Read the full story on CryptoSlate Understand the cry…",
+          "published": "2026-12-27T22:00:34Z",
+          "published_kst": "2026-12-28 07:00",
+          "score": 11.0,
+          "sent": false
+        },
         {
           "id": "0f8448728eb4",
           "cat": "coin",
@@ -92,7 +152,7 @@
           "summary": "",
           "published": "2026-12-27T21:24:57Z",
           "published_kst": "2026-12-28 06:24",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
           "published": "2026-12-27T21:20:35Z",
           "published_kst": "2026-12-28 06:20",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -116,7 +176,7 @@
           "summary": "",
           "published": "2026-12-27T21:04:17Z",
           "published_kst": "2026-12-28 06:04",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +188,7 @@
           "summary": "A study of 294 US occupations found the gap widened slightly through 2025, but the change was statistically inconclusive. Read the full story on CryptoSlate Understand the crypto…",
           "published": "2026-12-27T21:00:12Z",
           "published_kst": "2026-12-28 06:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": true
         },
         {
@@ -140,32 +200,8 @@
           "summary": "",
           "published": "2026-12-27T21:00:00Z",
           "published_kst": "2026-12-28 06:00",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "1c200c2dc7fb",
-          "cat": "coin",
-          "title": "비트코인, 5만USDT 아래…24시간 상승률 0.97%",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9udUhVaU5iV1Vmb2ZOS2NDVlM5LVZHYW1aeGw2ck1GLV9ubzFfTjRqOURlb1ZNMk83ajB5bTVuWHdtbzJMeVlWRGtzazVBcE02YXhCemNTN3RwRk03UE5sb9IBZkFVX3lxTFBYTmY3NXkwc2dod2dFV2pJbGtkYUJZbmQxTVl0b2VpN3VOTXlOYW1RZUxEMkItaEgxZ0RNZ19EeVl6aEFiU01nemNzaDdoeFowTW8wODZ0eUVNOHJka0gtV3pZOUJEQQ?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-27T20:57:47Z",
-          "published_kst": "2026-12-28 05:57",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "e5ca10d80bc8",
-          "cat": "coin",
-          "title": "비트코인, 성탄 주간 8종 앞서…2주 누적은 알트코인 7종 우위",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90cWdJa0JmT2dBc054a3JmQ1hpNWdfTVRDZXJlWHZ6UXB1NDBZQ2c2M0g2aGVXUmpmMWdJT2UtUDJtMHFnME9JTVRYTnpUeXVTZ2VkWnd2TVZhV2VwU0FodNIBZkFVX3lxTE5oR09iM3hsdEJ6bVZOUlctZEhQbTNZcFFnNm5lM3VpZkxuOU9VdDhjRDlicm5BVWZsRTZkcFJ0VkVNVFBrOVhZbkFDaG04bWlGQjI3WlJCX05hVkRqYU4xR0NWRDZIZw?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-27T20:21:18Z",
-          "published_kst": "2026-12-28 05:21",
-          "score": 11.5,
-          "sent": true
         },
         {
           "id": "403f8cde059f",
@@ -202,42 +238,6 @@
           "published_kst": "2026-12-28 05:03",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "9b2c9f0b0f77",
-          "cat": "coin",
-          "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 50,043달러, 이더리움 1,604달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53OHRUQ1BkZjdkOUdtVDhNNFF4MHJsb0tXZGFpN2R6dW1BTnkwcG1raDJlUkZoODB4cXlzUTlLWUQzSzJPRWlKQ2l6MGF4czZlTDJqV1B3eTPSAV5BVV95cUxQWGZORFNReVBMX05ERXJrbjdXNlB6NnZOX0l4TkZCSnd5RVFQTEh2YjhsQnlTTUFEZThidnpTYmxGOFIxTmFwcGZnTEZTWk92ajBCemtrU3BUd0tER1ZB?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-27T20:02:24Z",
-          "published_kst": "2026-12-28 05:02",
-          "score": 13.5,
-          "sent": true
-        },
-        {
-          "id": "258bea53a419",
-          "cat": "coin",
-          "title": "비트코인만 웃고 알트코인은 아직…시즌 지수 37의 의미",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JQ3dPR25aaUowbjJnaEJBM3JpaXIxVFJUR054M1dvbWM1WDFwSGVVVE5ZZVBuQTd4Y0pLc0NjdzNZNk53bU9oNUdSZ1h5ZG9EUEFnOVpNdXZnalRVQktIUk1UaXE3bkxvQ1lsOS1KRDM5dWPSAXdBVV95cUxNLURlQmdXX1gxZmRvNHpMMUZyaFFDT1VuNnZJMUwxRkhRZ2otcWF6WlF0U2VfQTJnOTNTd1hVRVluY2pCdVJ2dThHT1dhQWZadzlUcmV5NDNaSThoRFg4RWtNbTREYXdxaEZEck9TTFY5SFNxX2VEbw?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-27T19:51:53Z",
-          "published_kst": "2026-12-28 04:51",
-          "score": 11.5,
-          "sent": true
-        },
-        {
-          "id": "0cbb77d69c81",
-          "cat": "coin",
-          "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMzRXeGU4NGRBWmFMSENPVVdnRHlDX09yVWJmMkZZYzFLa2pUc2VPQXNtYXotbVpNZlBpX1lOREt1NG1ieTM2eXJZMXBRR1pwaTJB0gFYQVVfeXFMTi1NOFpaR3FYT1JVS2liekUzLXBObGY4RFhMNVc5OFJpSzI2U2hPRjV6Z2VzWXVnMHB3WnVUZUhlVENOZjZpTzU2X3ZkNXVUNmY1ZU5RQnJXdg?oc=5",
-          "source": "SBS Biz",
-          "summary": "",
-          "published": "2026-12-27T19:43:00Z",
-          "published_kst": "2026-12-28 04:43",
-          "score": 9.5,
-          "sent": false
         }
       ]
     },
@@ -247,6 +247,18 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "7a49f2fff5eb",
+          "cat": "kr",
+          "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
+          "link": "https://www.mk.co.kr/news/world/12243536",
+          "source": "매일경제",
+          "summary": "이번 주 자본시장 이슈 점검올해 마지막 주에도 국내 증시의 향방은 삼성전자가 결정할 가능성이 높습니다. 역대급 규모로 예상되는 삼성전자 결산배당의 배당락이 예정돼 있기 때문입니다...",
+          "published": "2026-12-28T04:30:00Z",
+          "published_kst": "2026-12-28 13:30",
+          "score": 14.5,
+          "sent": true
+        },
         {
           "id": "5684f356cc0a",
           "cat": "kr",
@@ -305,18 +317,6 @@
           "published": "2026-12-27T17:19:21Z",
           "published_kst": "2026-12-28 02:19",
           "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "1362b65da661",
-          "cat": "kr",
-          "title": "[표] 외국환율고시표",
-          "link": "https://www.mk.co.kr/news/economy/12243733",
-          "source": "매일경제",
-          "summary": "",
-          "published": "2026-12-27T17:17:57Z",
-          "published_kst": "2026-12-28 02:17",
-          "score": 5.5,
           "sent": false
         },
         {
@@ -424,6 +424,30 @@
       "count": 14,
       "items": [
         {
+          "id": "7253a91ce9fe",
+          "cat": "us",
+          "title": "2 big things we're watching in the stock market in the week ahead",
+          "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+          "source": "CNBC Top News",
+          "summary": "The Federal Reserve's December meeting minutes are the main event.",
+          "published": "2026-12-27T22:30:10Z",
+          "published_kst": "2026-12-28 07:30",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "8894dbbdb33d",
+          "cat": "us",
+          "title": "[서학개미 레이더] 엔비디아 주가 40% 넘게 털렸다…장외 공매도 36%",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwZ3R4RDRSZDRTNWRGRl9qNGRFY1VxaldDSzBEdVRKQkNfNTAyaTB3UE9JUFNseFAyQzVjX3Zfa1pEaERubXM4ZC1n?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-27T22:02:57Z",
+          "published_kst": "2026-12-28 07:02",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "973e8a7edc8e",
           "cat": "us",
           "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
@@ -432,7 +456,7 @@
           "summary": "",
           "published": "2026-12-27T21:20:04Z",
           "published_kst": "2026-12-28 06:20",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -456,7 +480,7 @@
           "summary": "",
           "published": "2026-12-27T16:26:26Z",
           "published_kst": "2026-12-28 01:26",
-          "score": 7.5,
+          "score": 6.5,
           "sent": true
         },
         {
@@ -469,18 +493,6 @@
           "published": "2026-12-27T15:25:00Z",
           "published_kst": "2026-12-28 00:25",
           "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "e173e97d3d15",
-          "cat": "us",
-          "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-          "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-          "source": "CNBC Top News",
-          "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-          "published": "2026-12-27T14:17:41Z",
-          "published_kst": "2026-12-27 23:17",
-          "score": 3.0,
           "sent": false
         },
         {
@@ -578,23 +590,107 @@
           "published_kst": "2026-12-27 00:00",
           "score": 4.0,
           "sent": true
-        },
-        {
-          "id": "76f6b08d439d",
-          "cat": "us",
-          "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
-          "link": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-          "source": "CNBC Markets",
-          "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
-          "published": "2026-12-26T13:56:32Z",
-          "published_kst": "2026-12-26 22:56",
-          "score": 4.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "7a49f2fff5eb",
+      "cat": "kr",
+      "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
+      "link": "https://www.mk.co.kr/news/world/12243536",
+      "source": "매일경제",
+      "summary": "이번 주 자본시장 이슈 점검올해 마지막 주에도 국내 증시의 향방은 삼성전자가 결정할 가능성이 높습니다. 역대급 규모로 예상되는 삼성전자 결산배당의 배당락이 예정돼 있기 때문입니다...",
+      "published": "2026-12-28T04:30:00Z",
+      "published_kst": "2026-12-28 13:30",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "e0a18ffa83d3",
+      "cat": "coin",
+      "title": "비트코인, 1시간 만에 7% 급등해 5만 달러 탈환…숏 청산 59%",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ra3Z1c1RHSHFMd0x0WXR3ZWgwNUhXcnFtV2JjbXRMLUNnczQ0RldTMXAwWE55UFZGWmY2YTFlOXVTeV95VmJqWm9DMEEzYkRhekdhM2ktN1F0QzRyNW1lOUFoak9tZjctSzJSM1U3ZlY?oc=5",
+      "source": "블록체인투데이",
+      "summary": "",
+      "published": "2026-12-27T22:34:27Z",
+      "published_kst": "2026-12-28 07:34",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7253a91ce9fe",
+      "cat": "us",
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "CNBC Top News",
+      "summary": "The Federal Reserve's December meeting minutes are the main event.",
+      "published": "2026-12-27T22:30:10Z",
+      "published_kst": "2026-12-28 07:30",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "eecf0d621b8c",
+      "cat": "coin",
+      "title": "비트코인 채굴 난이도 5.94% 하락…2026년 사상 첫 연간 하락 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ueDlSOXZFYUpKYjVnTXBnSWFNcWczWGVTT0RqcG5wN0ljTVQ2ZFN3VXZYLXpqb0VCQ2R2UzdOWEpIcDQxOThkVVlKSzFvSTdNSEswUFBQOS1IeUctYnl3Snl4Wl9ZY3dCOVFHX2RVQVU?oc=5",
+      "source": "블록체인투데이",
+      "summary": "",
+      "published": "2026-12-27T22:27:36Z",
+      "published_kst": "2026-12-28 07:27",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "023d58086d4c",
+      "cat": "coin",
+      "title": "파일코인·폴카닷 약세에도 데이터·블록체인 산업 성장 가능성은?",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBncHE5clg3cmUxQUpjU0xmeU1HcmxRWmVvNGYxN2s0VG5keHpUcFR4UEVlU1Fja3BBVHVJVTlFMGtnTzNCaEt3YjRiaFBYTUwwcC1weTRJQXhXZkxTZDJJemZwS29vSmxyYnpEVkV2Q3VteDTSAXdBVV95cUxOWnNoYlBmZjVYY0RJLWFvWnFwdXpMSm5PSjR4MG94T3BKbHlQMmNUbzBvbjhnSENIUUdKUGhRNTFPQW5fMU5VZDVQX0FCaV9DSWtCR2hUQ3NYbXl1Z3FxT1VXTGliMU5JVkp4U1ZtbUk4ejg3LXEyRQ?oc=5",
+      "source": "핀포인트뉴스",
+      "summary": "",
+      "published": "2026-12-27T22:20:59Z",
+      "published_kst": "2026-12-28 07:20",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "6622ed4a8161",
+      "cat": "coin",
+      "title": "[비트코인·리플 시세] 비트코인 6707만원대·리플 하락…빅타임 24.50% 급등",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pRURpZlJMbHJIcjg5WXZldlR5MWJSYjhkUmhYVlF4TVI2OVhhdFZNeFlPWnVhSzE2OHhKV2NZWHc4WEh0UkpaZUNHMFBTeUdMNmlTSl91NnF1anZxcHFYdjRWMG5CbHVEd2FDenV4WWtwZw?oc=5",
+      "source": "톱스타뉴스",
+      "summary": "",
+      "published": "2026-12-27T22:13:59Z",
+      "published_kst": "2026-12-28 07:13",
+      "score": 13.0,
+      "sent": true
+    },
+    {
+      "id": "8894dbbdb33d",
+      "cat": "us",
+      "title": "[서학개미 레이더] 엔비디아 주가 40% 넘게 털렸다…장외 공매도 36%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwZ3R4RDRSZDRTNWRGRl9qNGRFY1VxaldDSzBEdVRKQkNfNTAyaTB3UE9JUFNseFAyQzVjX3Zfa1pEaERubXM4ZC1n?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-27T22:02:57Z",
+      "published_kst": "2026-12-28 07:02",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "441c5afe69b6",
+      "cat": "coin",
+      "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
+      "link": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
+      "source": "CryptoSlate",
+      "summary": "Former users who disconnected their wallets from the defunct marketplace may still have active permissions on the blockchain. Read the full story on CryptoSlate Understand the cry…",
+      "published": "2026-12-27T22:00:34Z",
+      "published_kst": "2026-12-28 07:00",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "0f8448728eb4",
       "cat": "coin",
@@ -616,7 +712,7 @@
       "summary": "",
       "published": "2026-12-27T21:24:57Z",
       "published_kst": "2026-12-28 06:24",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,7 +724,7 @@
       "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
       "published": "2026-12-27T21:20:35Z",
       "published_kst": "2026-12-28 06:20",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -640,7 +736,7 @@
       "summary": "",
       "published": "2026-12-27T21:20:04Z",
       "published_kst": "2026-12-28 06:20",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -652,7 +748,7 @@
       "summary": "",
       "published": "2026-12-27T21:04:17Z",
       "published_kst": "2026-12-28 06:04",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +760,7 @@
       "summary": "A study of 294 US occupations found the gap widened slightly through 2025, but the change was statistically inconclusive. Read the full story on CryptoSlate Understand the crypto…",
       "published": "2026-12-27T21:00:12Z",
       "published_kst": "2026-12-28 06:00",
-      "score": 7.0,
+      "score": 5.5,
       "sent": true
     },
     {
@@ -676,18 +772,6 @@
       "summary": "",
       "published": "2026-12-27T21:00:00Z",
       "published_kst": "2026-12-28 06:00",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "1c200c2dc7fb",
-      "cat": "coin",
-      "title": "비트코인, 5만USDT 아래…24시간 상승률 0.97%",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9udUhVaU5iV1Vmb2ZOS2NDVlM5LVZHYW1aeGw2ck1GLV9ubzFfTjRqOURlb1ZNMk83ajB5bTVuWHdtbzJMeVlWRGtzazVBcE02YXhCemNTN3RwRk03UE5sb9IBZkFVX3lxTFBYTmY3NXkwc2dod2dFV2pJbGtkYUJZbmQxTVl0b2VpN3VOTXlOYW1RZUxEMkItaEgxZ0RNZ19EeVl6aEFiU01nemNzaDdoeFowTW8wODZ0eUVNOHJka0gtV3pZOUJEQQ?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-27T20:57:47Z",
-      "published_kst": "2026-12-28 05:57",
       "score": 9.5,
       "sent": false
     },
@@ -701,18 +785,6 @@
       "published": "2026-12-27T20:35:00Z",
       "published_kst": "2026-12-28 05:35",
       "score": 7.0,
-      "sent": true
-    },
-    {
-      "id": "e5ca10d80bc8",
-      "cat": "coin",
-      "title": "비트코인, 성탄 주간 8종 앞서…2주 누적은 알트코인 7종 우위",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90cWdJa0JmT2dBc054a3JmQ1hpNWdfTVRDZXJlWHZ6UXB1NDBZQ2c2M0g2aGVXUmpmMWdJT2UtUDJtMHFnME9JTVRYTnpUeXVTZ2VkWnd2TVZhV2VwU0FodNIBZkFVX3lxTE5oR09iM3hsdEJ6bVZOUlctZEhQbTNZcFFnNm5lM3VpZkxuOU9VdDhjRDlicm5BVWZsRTZkcFJ0VkVNVFBrOVhZbkFDaG04bWlGQjI3WlJCX05hVkRqYU4xR0NWRDZIZw?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-27T20:21:18Z",
-      "published_kst": "2026-12-28 05:21",
-      "score": 11.5,
       "sent": true
     },
     {
@@ -748,42 +820,6 @@
       "summary": "",
       "published": "2026-12-27T20:03:00Z",
       "published_kst": "2026-12-28 05:03",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "9b2c9f0b0f77",
-      "cat": "coin",
-      "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 50,043달러, 이더리움 1,604달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53OHRUQ1BkZjdkOUdtVDhNNFF4MHJsb0tXZGFpN2R6dW1BTnkwcG1raDJlUkZoODB4cXlzUTlLWUQzSzJPRWlKQ2l6MGF4czZlTDJqV1B3eTPSAV5BVV95cUxQWGZORFNReVBMX05ERXJrbjdXNlB6NnZOX0l4TkZCSnd5RVFQTEh2YjhsQnlTTUFEZThidnpTYmxGOFIxTmFwcGZnTEZTWk92ajBCemtrU3BUd0tER1ZB?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-27T20:02:24Z",
-      "published_kst": "2026-12-28 05:02",
-      "score": 13.5,
-      "sent": true
-    },
-    {
-      "id": "258bea53a419",
-      "cat": "coin",
-      "title": "비트코인만 웃고 알트코인은 아직…시즌 지수 37의 의미",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JQ3dPR25aaUowbjJnaEJBM3JpaXIxVFJUR054M1dvbWM1WDFwSGVVVE5ZZVBuQTd4Y0pLc0NjdzNZNk53bU9oNUdSZ1h5ZG9EUEFnOVpNdXZnalRVQktIUk1UaXE3bkxvQ1lsOS1KRDM5dWPSAXdBVV95cUxNLURlQmdXX1gxZmRvNHpMMUZyaFFDT1VuNnZJMUwxRkhRZ2otcWF6WlF0U2VfQTJnOTNTd1hVRVluY2pCdVJ2dThHT1dhQWZadzlUcmV5NDNaSThoRFg4RWtNbTREYXdxaEZEck9TTFY5SFNxX2VEbw?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-27T19:51:53Z",
-      "published_kst": "2026-12-28 04:51",
-      "score": 11.5,
-      "sent": true
-    },
-    {
-      "id": "0cbb77d69c81",
-      "cat": "coin",
-      "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMzRXeGU4NGRBWmFMSENPVVdnRHlDX09yVWJmMkZZYzFLa2pUc2VPQXNtYXotbVpNZlBpX1lOREt1NG1ieTM2eXJZMXBRR1pwaTJB0gFYQVVfeXFMTi1NOFpaR3FYT1JVS2liekUzLXBObGY4RFhMNVc5OFJpSzI2U2hPRjV6Z2VzWXVnMHB3WnVUZUhlVENOZjZpTzU2X3ZkNXVUNmY1ZU5RQnJXdg?oc=5",
-      "source": "SBS Biz",
-      "summary": "",
-      "published": "2026-12-27T19:43:00Z",
-      "published_kst": "2026-12-28 04:43",
       "score": 9.5,
       "sent": false
     },
@@ -848,18 +884,6 @@
       "sent": false
     },
     {
-      "id": "1362b65da661",
-      "cat": "kr",
-      "title": "[표] 외국환율고시표",
-      "link": "https://www.mk.co.kr/news/economy/12243733",
-      "source": "매일경제",
-      "summary": "",
-      "published": "2026-12-27T17:17:57Z",
-      "published_kst": "2026-12-28 02:17",
-      "score": 5.5,
-      "sent": false
-    },
-    {
       "id": "5607835b3ca3",
       "cat": "us",
       "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
@@ -868,7 +892,7 @@
       "summary": "",
       "published": "2026-12-27T16:26:26Z",
       "published_kst": "2026-12-28 01:26",
-      "score": 7.5,
+      "score": 6.5,
       "sent": true
     },
     {
@@ -881,18 +905,6 @@
       "published": "2026-12-27T15:25:00Z",
       "published_kst": "2026-12-28 00:25",
       "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "e173e97d3d15",
-      "cat": "us",
-      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-      "source": "CNBC Top News",
-      "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-      "published": "2026-12-27T14:17:41Z",
-      "published_kst": "2026-12-27 23:17",
-      "score": 3.0,
       "sent": false
     },
     {
@@ -1086,18 +1098,6 @@
       "published_kst": "2026-12-27 00:00",
       "score": 4.0,
       "sent": true
-    },
-    {
-      "id": "76f6b08d439d",
-      "cat": "us",
-      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
-      "link": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-      "source": "CNBC Markets",
-      "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
-      "published": "2026-12-26T13:56:32Z",
-      "published_kst": "2026-12-26 22:56",
-      "score": 4.0,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 2,
-    "candidates": 2,
+    "sent_this_run": 3,
+    "candidates": 3,
     "first_run": false,
     "errors": []
   }
