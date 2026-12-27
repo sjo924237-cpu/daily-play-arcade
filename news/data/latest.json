@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-27T16:36:13Z",
-  "generated_at_kst": "2026-12-28 01:36",
+  "generated_at": "2026-12-27T17:25:14Z",
+  "generated_at_kst": "2026-12-28 02:25",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49840.0,
-        "krw": 66446676,
-        "change_24h": 1.08
+        "usd": 49890.0,
+        "krw": 66514409,
+        "change_24h": 1.05
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1593.91,
-        "krw": 2125012,
-        "change_24h": 1.27
+        "usd": 1596.04,
+        "krw": 2127860,
+        "change_24h": 1.2
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.56,
-        "krw": 80733,
-        "change_24h": 0.86
+        "usd": 60.59,
+        "krw": 80776,
+        "change_24h": 0.74
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.8,
-        "krw": 1069,
-        "change_24h": -0.31
+        "krw": 1068,
+        "change_24h": -0.28
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-27T16:36:40Z"
+    "updated_at": "2026-12-27T17:25:41Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,18 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "041e61d8e600",
+          "cat": "coin",
+          "title": "비트코인 4% 담았더니 주식 및 채권 포트폴리오 수익률 5.4% 상승",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uT3V2OEljSnRTMlEwcWNrWVJQdHZwcmtzZUNUZWdJczBlYmJhWnhIZmE2SlFndzkxYTBNaU04QkNXV3RpU3VxaUZmYlBsV3B2c0lpMEdyRUZtcVE1dl81TzQwUkNSdUR2bjE2WQ?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-27T17:09:30Z",
+          "published_kst": "2026-12-28 02:09",
+          "score": 11.0,
+          "sent": true
+        },
         {
           "id": "53d5ac4ed1d6",
           "cat": "coin",
@@ -92,7 +104,19 @@
           "summary": "",
           "published": "2026-12-27T16:23:20Z",
           "published_kst": "2026-12-28 01:23",
-          "score": 11.0,
+          "score": 9.5,
+          "sent": true
+        },
+        {
+          "id": "4fe46bf55ca8",
+          "cat": "coin",
+          "title": "비트코인(BTC) '산타랠리' 평균 6.4%의 착시…11년 중앙값 0.2%, 호가창도 29% 얇아졌다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NYjlyQWtvOGdseG52U2hxY1lacUtUT3B3N21rSVVkZ0xranJwMWd1TVBmUFliLUtfRjV5cEhFTi01WjJ3b1FrbFVzVkMzNWxmT2Y2SzdpcGI3OVMxUUN1MDBjUDJ6U1k?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-27T16:17:32Z",
+          "published_kst": "2026-12-28 01:17",
+          "score": 11.5,
           "sent": true
         },
         {
@@ -147,12 +171,12 @@
           "id": "3008477c4b72",
           "cat": "coin",
           "title": "비트코인 1만 달러 하락 전망 유지…미 증시 장기 침체도 경고",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQ0ZPcnlnUlhyZG9IN1RyS1R5U2lYRl9WWThPS3M4ZFhWTHRxTXZrWmdRUzhIbDRFR3RuZXoxUDk1eDdVVk9rVHo2WVhySkxSUkdQeXF3akhTa3NpUEwwUdIBZkFVX3lxTFBWWlo0WVFKNE5iM2JGNFNkY2JrYzhWZlJxT0tsdXFfZ1BUaVNIdUlyM0NGaE41bTVIOVgtR3hGbjF4LXpSUWJOZjlFbDFhNlEydnZMRVJjamkzeXN5MnRzV3pmZS1mQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQ0ZPcnlnUlhyZG9IN1RyS1R5U2lYRl9WWThPS3M4ZFhWTHRxTXZrWmdRUzhIbDRFR3RuZXoxUDk1eDdVVk9rVHo2WVhySkxSUkdQeXF3akhTa3NpUEwwUQ?oc=5",
           "source": "토큰포스트",
           "summary": "",
           "published": "2026-12-27T14:15:09Z",
           "published_kst": "2026-12-27 23:15",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -164,7 +188,7 @@
           "summary": "A pool earning 4,000 ADA across two epochs could see fees fall if rewards arrive evenly or rise if one epoch earns nothing. Read the full story on CryptoSlate Understand the crypt…",
           "published": "2026-12-27T14:04:42Z",
           "published_kst": "2026-12-27 23:04",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -176,7 +200,7 @@
           "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
           "published": "2026-12-27T14:00:00Z",
           "published_kst": "2026-12-27 23:00",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -213,30 +237,6 @@
           "published": "2026-12-27T13:19:00Z",
           "published_kst": "2026-12-27 22:19",
           "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "6bc8aad92ac6",
-          "cat": "coin",
-          "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
-          "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
-          "source": "CryptoSlate",
-          "summary": "Bitcoin’s 2.05% drop on Coinbase between the early close and the funds’ usual valuation time could explain most of the reported premiums. Read the full story on CryptoSlate Unders…",
-          "published": "2026-12-27T13:04:56Z",
-          "published_kst": "2026-12-27 22:04",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "fd7aeabc482f",
-          "cat": "coin",
-          "title": "비트코인(BTC), 반도체주보다 변동성 낮은 거래일 46%",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12WThyLTlaRG5yazNVaXNnYlhvZENlcTc5ZFQyZWg4MXhkT1lNRzBSTURpa2RlY3Y2RGhsa1l1azJUa1U0WkFYaUllUk8xbUVITjY5N2NBYzVMTGJBOF9WX9IBZkFVX3lxTE85akFWd0lZUE9OZm10ZU1oQVRIb0dLTENzRm4yTThPU2Rka1gyV0tYd1NHbnhrSm1LQThmOXZ0bVRvWnZhN2Z4WnA5YkdfeDlPRm0yUlBQTGVEdmJxWENBVFExSHdoUQ?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-27T12:59:29Z",
-          "published_kst": "2026-12-27 21:59",
-          "score": 10.0,
           "sent": false
         }
       ]
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "5607835b3ca3",
+          "cat": "us",
+          "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+          "link": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-27T16:26:26Z",
+          "published_kst": "2026-12-28 01:26",
+          "score": 10.5,
+          "sent": true
+        },
+        {
           "id": "e41f2bd9ccf4",
           "cat": "us",
           "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
@@ -444,7 +456,7 @@
           "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
           "published": "2026-12-27T14:17:41Z",
           "published_kst": "2026-12-27 23:17",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -456,7 +468,7 @@
           "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
           "published": "2026-12-27T14:00:00Z",
           "published_kst": "2026-12-27 23:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -540,7 +552,7 @@
           "summary": "",
           "published": "2026-12-27T05:05:58Z",
           "published_kst": "2026-12-27 14:05",
-          "score": 4.5,
+          "score": 3.5,
           "sent": false
         },
         {
@@ -577,18 +589,6 @@
           "published": "2026-12-26T13:56:32Z",
           "published_kst": "2026-12-26 22:56",
           "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "b103de49626b",
-          "cat": "us",
-          "title": "Buffett's children remain in control at Berkshire... for now",
-          "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-          "source": "CNBC Markets",
-          "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-          "published": "2026-12-26T13:52:10Z",
-          "published_kst": "2026-12-26 22:52",
-          "score": 0.0,
           "sent": false
         }
       ]
@@ -632,6 +632,18 @@
       "sent": false
     },
     {
+      "id": "041e61d8e600",
+      "cat": "coin",
+      "title": "비트코인 4% 담았더니 주식 및 채권 포트폴리오 수익률 5.4% 상승",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uT3V2OEljSnRTMlEwcWNrWVJQdHZwcmtzZUNUZWdJczBlYmJhWnhIZmE2SlFndzkxYTBNaU04QkNXV3RpU3VxaUZmYlBsV3B2c0lpMEdyRUZtcVE1dl81TzQwUkNSdUR2bjE2WQ?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-27T17:09:30Z",
+      "published_kst": "2026-12-28 02:09",
+      "score": 11.0,
+      "sent": true
+    },
+    {
       "id": "53d5ac4ed1d6",
       "cat": "coin",
       "title": "양자보안 강화하는 이더리움, 개인 검증인 입지는 좁아지나",
@@ -644,6 +656,18 @@
       "sent": true
     },
     {
+      "id": "5607835b3ca3",
+      "cat": "us",
+      "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-27T16:26:26Z",
+      "published_kst": "2026-12-28 01:26",
+      "score": 10.5,
+      "sent": true
+    },
+    {
       "id": "b94b4dd3b785",
       "cat": "coin",
       "title": "비트코인 선물시장, 순매수 전환에도 미결제약정은 감소",
@@ -652,7 +676,19 @@
       "summary": "",
       "published": "2026-12-27T16:23:20Z",
       "published_kst": "2026-12-28 01:23",
-      "score": 11.0,
+      "score": 9.5,
+      "sent": true
+    },
+    {
+      "id": "4fe46bf55ca8",
+      "cat": "coin",
+      "title": "비트코인(BTC) '산타랠리' 평균 6.4%의 착시…11년 중앙값 0.2%, 호가창도 29% 얇아졌다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NYjlyQWtvOGdseG52U2hxY1lacUtUT3B3N21rSVVkZ0xranJwMWd1TVBmUFliLUtfRjV5cEhFTi01WjJ3b1FrbFVzVkMzNWxmT2Y2SzdpcGI3OVMxUUN1MDBjUDJ6U1k?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-27T16:17:32Z",
+      "published_kst": "2026-12-28 01:17",
+      "score": 11.5,
       "sent": true
     },
     {
@@ -724,19 +760,19 @@
       "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
       "published": "2026-12-27T14:17:41Z",
       "published_kst": "2026-12-27 23:17",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
       "id": "3008477c4b72",
       "cat": "coin",
       "title": "비트코인 1만 달러 하락 전망 유지…미 증시 장기 침체도 경고",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQ0ZPcnlnUlhyZG9IN1RyS1R5U2lYRl9WWThPS3M4ZFhWTHRxTXZrWmdRUzhIbDRFR3RuZXoxUDk1eDdVVk9rVHo2WVhySkxSUkdQeXF3akhTa3NpUEwwUdIBZkFVX3lxTFBWWlo0WVFKNE5iM2JGNFNkY2JrYzhWZlJxT0tsdXFfZ1BUaVNIdUlyM0NGaE41bTVIOVgtR3hGbjF4LXpSUWJOZjlFbDFhNlEydnZMRVJjamkzeXN5MnRzV3pmZS1mQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQ0ZPcnlnUlhyZG9IN1RyS1R5U2lYRl9WWThPS3M4ZFhWTHRxTXZrWmdRUzhIbDRFR3RuZXoxUDk1eDdVVk9rVHo2WVhySkxSUkdQeXF3akhTa3NpUEwwUQ?oc=5",
       "source": "토큰포스트",
       "summary": "",
       "published": "2026-12-27T14:15:09Z",
       "published_kst": "2026-12-27 23:15",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -748,7 +784,7 @@
       "summary": "A pool earning 4,000 ADA across two epochs could see fees fall if rewards arrive evenly or rise if one epoch earns nothing. Read the full story on CryptoSlate Understand the crypt…",
       "published": "2026-12-27T14:04:42Z",
       "published_kst": "2026-12-27 23:04",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -760,7 +796,7 @@
       "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
       "published": "2026-12-27T14:00:00Z",
       "published_kst": "2026-12-27 23:00",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -772,7 +808,7 @@
       "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
       "published": "2026-12-27T14:00:00Z",
       "published_kst": "2026-12-27 23:00",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -821,30 +857,6 @@
       "published": "2026-12-27T13:15:00Z",
       "published_kst": "2026-12-27 22:15",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "6bc8aad92ac6",
-      "cat": "coin",
-      "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
-      "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
-      "source": "CryptoSlate",
-      "summary": "Bitcoin’s 2.05% drop on Coinbase between the early close and the funds’ usual valuation time could explain most of the reported premiums. Read the full story on CryptoSlate Unders…",
-      "published": "2026-12-27T13:04:56Z",
-      "published_kst": "2026-12-27 22:04",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "fd7aeabc482f",
-      "cat": "coin",
-      "title": "비트코인(BTC), 반도체주보다 변동성 낮은 거래일 46%",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12WThyLTlaRG5yazNVaXNnYlhvZENlcTc5ZFQyZWg4MXhkT1lNRzBSTURpa2RlY3Y2RGhsa1l1azJUa1U0WkFYaUllUk8xbUVITjY5N2NBYzVMTGJBOF9WX9IBZkFVX3lxTE85akFWd0lZUE9OZm10ZU1oQVRIb0dLTENzRm4yTThPU2Rka1gyV0tYd1NHbnhrSm1LQThmOXZ0bVRvWnZhN2Z4WnA5YkdfeDlPRm0yUlBQTGVEdmJxWENBVFExSHdoUQ?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-27T12:59:29Z",
-      "published_kst": "2026-12-27 21:59",
-      "score": 10.0,
       "sent": false
     },
     {
@@ -976,7 +988,7 @@
       "summary": "",
       "published": "2026-12-27T05:05:58Z",
       "published_kst": "2026-12-27 14:05",
-      "score": 4.5,
+      "score": 3.5,
       "sent": false
     },
     {
@@ -1086,18 +1098,6 @@
       "published_kst": "2026-12-26 22:56",
       "score": 4.0,
       "sent": false
-    },
-    {
-      "id": "b103de49626b",
-      "cat": "us",
-      "title": "Buffett's children remain in control at Berkshire... for now",
-      "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-      "source": "CNBC Markets",
-      "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-      "published": "2026-12-26T13:52:10Z",
-      "published_kst": "2026-12-26 22:52",
-      "score": 0.0,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 2,
-    "candidates": 2,
+    "sent_this_run": 3,
+    "candidates": 3,
     "first_run": false,
     "errors": []
   }
