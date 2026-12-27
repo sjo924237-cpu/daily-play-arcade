@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-27T09:29:39Z",
-  "generated_at_kst": "2026-12-27 18:29",
+  "generated_at": "2026-12-27T10:10:29Z",
+  "generated_at_kst": "2026-12-27 19:10",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49805.0,
-        "krw": 66400885,
-        "change_24h": 1.49
+        "usd": 49613.0,
+        "krw": 66144982,
+        "change_24h": 1.8
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1598.52,
-        "krw": 2131158,
-        "change_24h": 1.95
+        "usd": 1590.27,
+        "krw": 2120169,
+        "change_24h": 2.05
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.5,
-        "krw": 80663,
-        "change_24h": 0.8
+        "usd": 60.24,
+        "krw": 80316,
+        "change_24h": 0.98
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.81,
-        "krw": 1076,
-        "change_24h": 0.3
+        "usd": 0.8,
+        "krw": 1073,
+        "change_24h": 0.74
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-27T09:30:05Z"
+    "updated_at": "2026-12-27T10:10:54Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "e58ace3a65a7",
+          "cat": "coin",
+          "title": "[코인 예측] 비트코인(BTC) 5만 달러 마감 확률 43%…양자 공포 걷혀 16%p 상승",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE00ZENmeDFwdnNPSzlKNVFpNDlyZEkzb1gxSHdaV3RtUFZOcVJFVTB6VTA3UHZfRXlURDR3ek51OXFfd2FpUHJmZDd3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-27T10:02:38Z",
+          "published_kst": "2026-12-27 19:02",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "8c45210b1ff5",
+          "cat": "coin",
+          "title": "4대 거래소 비트코인 김프 평균 '1%'",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNTF6MjRxS2thYjFLS0gyVjdXaVE0QXpFUnMteVlnd1p2blRqcVpRQm1idEU5VnFxQzZiOTRRMnZ3YUdPVHhVeWZPcW9iRXYzdzFhcjNkU2dQclJPX0l5NVE5Y014UFJNUVZoVmFYOGJjZw?oc=5",
+          "source": "디지털애셋",
+          "summary": "",
+          "published": "2026-12-27T10:00:00Z",
+          "published_kst": "2026-12-27 19:00",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "dc143ccd1bf0",
+          "cat": "coin",
+          "title": "비트코인 채굴 난이도, 사상 첫 연간 하락 전망",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4RDhqb3JXckNyTmI0ZUYyU2hRaDNtRDJ1dGlkaW42R2VmNnhENHFpcjVaTy1jRHNsTnJ3cG1QLW9YVHA1RHlfLV9XUENyNzRY?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-27T09:43:05Z",
+          "published_kst": "2026-12-27 18:43",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "28031d941eb8",
+          "cat": "coin",
+          "title": "\"비트코인 약세장 425일간 지속…사상 최장\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvM3VkX2VRNU5ZbldUNFNYeUlWODRGR3AtZlZrNF9yXzBlQXF2OVJCTEo1NGxPX1RvTXhNZEFsN3lxMHpPS3pINTJGTTFOUUJw?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-27T09:36:00Z",
+          "published_kst": "2026-12-27 18:36",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "40d078397dac",
           "cat": "coin",
           "title": "바이낸스 허이 “타인 계정 사용·KYC 정보 매매 시 영구 차단”",
@@ -80,7 +128,7 @@
           "summary": "글로벌 디지털자산 거래소 바이낸스의 공동창업자 겸 공동 최고경영자(CEO)인 허이(He Yi)가 타인 명의 계정 사용이나 고객확인(KYC) 정보 매매 등이 계정 영구 차단 사유에 해당한다고 밝혔다. 27일 허이 공동 CEO는 X(옛 트위터)를 통해 바이낸스의 이용자 계정 제재 기준과 관련해 영구 차단과 계정 동결, 추가…",
           "published": "2026-12-27T08:30:59Z",
           "published_kst": "2026-12-27 17:30",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -92,7 +140,7 @@
           "summary": "",
           "published": "2026-12-27T08:30:34Z",
           "published_kst": "2026-12-27 17:30",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -176,7 +224,7 @@
           "summary": "",
           "published": "2026-12-27T07:02:12Z",
           "published_kst": "2026-12-27 16:02",
-          "score": 13.5,
+          "score": 12.0,
           "sent": false
         },
         {
@@ -188,55 +236,7 @@
           "summary": "",
           "published": "2026-12-27T07:02:11Z",
           "published_kst": "2026-12-27 16:02",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "bde492717a2c",
-          "cat": "coin",
-          "title": "‘빅쇼트’ 버리 “닷컴버블 붕괴 재현 땐 주도주보다 하락주가 유리”",
-          "link": "https://www.blockmedia.co.kr/archives/1183992?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "영화 ‘빅쇼트’의 실제 주인공인 마이클 버리가 2000년 닷컴버블 붕괴 당시와 유사한 약세장이 펼쳐질 경우 이미 주가가 큰 폭으로 하락한 종목이 투자자들의 피난처가 될 수 있다고 내다봤다. 27일 버리는 X(옛 트위터)에 공개한 투자 분석 글에서 지난 10월6일 S&P500지수가 사상 최고치를 기록할 당시 개별 고점 대…",
-          "published": "2026-12-27T07:00:08Z",
-          "published_kst": "2026-12-27 16:00",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "78690c7e546e",
-          "cat": "coin",
-          "title": "[정유신의 핀테크스토리]비트코인을 위협하는 기술, 비트코인을 진화시키나",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1icUNwVmFLdS1tSXVaMWRFZ0w2ZjBHaWNrMXlYSkpUUlJ2MTQ4MFFSR1lqY2w4cUJvTFhHWG5EbC1EcmlYaGM0dmRCSVUxQQ?oc=5",
-          "source": "전자신문",
-          "summary": "",
-          "published": "2026-12-27T07:00:00Z",
-          "published_kst": "2026-12-27 16:00",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "00f4bc26065f",
-          "cat": "coin",
-          "title": "크리스마스 비트코인 가격, 2년 새 반토막",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xeGVSWTFILTQ3VjRFSWZESE9taHU5T25lYTVVT2Jla2E5X25NbUg5ZGRna0xBdmNTQnNQM2c5UTRHQzZSYVVEcE8wLVdnY1VCalQtZ1RNcFRLTUZ1Tk5QYjJUY2dBZG8wblpiWEUzanM4UQ?oc=5",
-          "source": "디지털애셋",
-          "summary": "",
-          "published": "2026-12-27T07:00:00Z",
-          "published_kst": "2026-12-27 16:00",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "f2d1571fa8c1",
-          "cat": "coin",
-          "title": "부테린 “초인공지능 위험 줄이려면 AI 개발 속도 조절해야”",
-          "link": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "이더리움(ETH) 공동창업자 비탈릭 부테린이 초인공지능(ASI)의 등장에 따른 위험을 줄이기 위해 인공지능(AI) 개발 속도를 늦추고 누구나 활용할 수 있는 방어 기술을 확대해야 한다고 주장했다. 27일 부테린은 X(옛 트위터)에서 오픈소스 AI 연구소의 안전성 확보 방안을 둘러싼 논의에 참여해 초인공지능의 등장이 반드…",
-          "published": "2026-12-27T06:30:33Z",
-          "published_kst": "2026-12-27 15:30",
-          "score": 11.0,
+          "score": 12.0,
           "sent": false
         }
       ]
@@ -256,7 +256,7 @@
           "summary": "주간 베스트리포트 머니투데이 증권부가 선정한 12월 넷째주(21~24일) 베스트리포트는 △송선재 하나증권 연구원의 '1.6조원을 감수한 구조 개편의 의지'(현대모비스) △김동원·이창민·강다현 KB증권 연구원이 작성한 'HBM 주도권 회복 가시화'(삼성전자) △류제현 미래에셋증권 연구원이 CJ대한통운을 분석한 '성장과 주…",
           "published": "2026-12-27T08:30:54Z",
           "published_kst": "2026-12-27 17:30",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -292,7 +292,7 @@
           "summary": "카카오모빌리티, 기업회생절차 개시 신청 대동모빌리티와의 전기스쿠터 제휴 서비스 종료 카카오모빌리티가 기업회생절차 개시를 신청한 대동모빌리티와의 전기스쿠터 제휴 서비스를 종료한다. 대동모빌리티는 자율주행 농기계를 앞세워 '농슬라'(농기계+테슬라)로 불린 대동의 자회사다. 카카오모빌리티는 회생 신청과 무관한 계약 만료라는…",
           "published": "2026-12-27T07:00:33Z",
           "published_kst": "2026-12-27 16:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -352,7 +352,7 @@
           "summary": "(서울=연합뉴스) 강수지 기자 = 올해 채권시장은 기준금리 인하 기대가 인상으로 뒤집히며 큰 진폭을 겪었다.",
           "published": "2026-12-26T22:02:10Z",
           "published_kst": "2026-12-27 07:02",
-          "score": 9.0,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -364,7 +364,7 @@
           "summary": "[※ 편집자 주 = 국내 증시는 올해 격동의 한 해를 보냈습니다. 인공지능(AI) 혁명 발 반도체 슈퍼사이클에 힘입어 코스피가 연신 사상 최고치...",
           "published": "2026-12-26T22:02:02Z",
           "published_kst": "2026-12-27 07:02",
-          "score": 7.0,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "0bb9a0701c4f",
+          "cat": "us",
+          "title": "엔비디아도 테슬라도 아니다…한국인들 몰래 쓸어 담은 미장 '1위 주식'",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5bGhBLW5qUVdhY2pSdjVfSHNhY3VMVnk3STdGWWVsa1o3T0hZVWtxbHlqWFdXWEhWRGkwZnVxR0NZMTBhenhjX3NHb0lETFZhYUNxejZn?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2026-12-27T09:59:00Z",
+          "published_kst": "2026-12-27 18:59",
+          "score": 9.0,
+          "sent": false
+        },
+        {
           "id": "cf47e2492ddd",
           "cat": "us",
           "title": "[무기력한 거대 연기금]'글로벌 증시' 망가뜨린 엔비디아…美 5066조·韓 681조 증발",
@@ -432,7 +444,7 @@
           "summary": "",
           "published": "2026-12-27T08:30:00Z",
           "published_kst": "2026-12-27 17:30",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -444,7 +456,7 @@
           "summary": "",
           "published": "2026-12-27T06:46:58Z",
           "published_kst": "2026-12-27 15:46",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -456,7 +468,7 @@
           "summary": "",
           "published": "2026-12-27T06:41:51Z",
           "published_kst": "2026-12-27 15:41",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -578,23 +590,71 @@
           "published_kst": "2026-12-26 13:00",
           "score": 4.0,
           "sent": false
-        },
-        {
-          "id": "8a52936af571",
-          "cat": "us",
-          "title": "[서학개미 레이더] 브로드컴 주가 담은 버리…팔란티어엔 208달러 숏",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9rVzVEUVJjNGNoSFBNbGt5TEI2Q3dRWGFXd0k5MWJvc3dJZ1FYeHJ4UVlMeUx1dUdHa3pBOFc4azBQSThYWnpxNmd3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-26T00:02:51Z",
-          "published_kst": "2026-12-26 09:02",
-          "score": 6.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "e58ace3a65a7",
+      "cat": "coin",
+      "title": "[코인 예측] 비트코인(BTC) 5만 달러 마감 확률 43%…양자 공포 걷혀 16%p 상승",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE00ZENmeDFwdnNPSzlKNVFpNDlyZEkzb1gxSHdaV3RtUFZOcVJFVTB6VTA3UHZfRXlURDR3ek51OXFfd2FpUHJmZDd3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-27T10:02:38Z",
+      "published_kst": "2026-12-27 19:02",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "8c45210b1ff5",
+      "cat": "coin",
+      "title": "4대 거래소 비트코인 김프 평균 '1%'",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNTF6MjRxS2thYjFLS0gyVjdXaVE0QXpFUnMteVlnd1p2blRqcVpRQm1idEU5VnFxQzZiOTRRMnZ3YUdPVHhVeWZPcW9iRXYzdzFhcjNkU2dQclJPX0l5NVE5Y014UFJNUVZoVmFYOGJjZw?oc=5",
+      "source": "디지털애셋",
+      "summary": "",
+      "published": "2026-12-27T10:00:00Z",
+      "published_kst": "2026-12-27 19:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "0bb9a0701c4f",
+      "cat": "us",
+      "title": "엔비디아도 테슬라도 아니다…한국인들 몰래 쓸어 담은 미장 '1위 주식'",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5bGhBLW5qUVdhY2pSdjVfSHNhY3VMVnk3STdGWWVsa1o3T0hZVWtxbHlqWFdXWEhWRGkwZnVxR0NZMTBhenhjX3NHb0lETFZhYUNxejZn?oc=5",
+      "source": "위키트리",
+      "summary": "",
+      "published": "2026-12-27T09:59:00Z",
+      "published_kst": "2026-12-27 18:59",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "dc143ccd1bf0",
+      "cat": "coin",
+      "title": "비트코인 채굴 난이도, 사상 첫 연간 하락 전망",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4RDhqb3JXckNyTmI0ZUYyU2hRaDNtRDJ1dGlkaW42R2VmNnhENHFpcjVaTy1jRHNsTnJ3cG1QLW9YVHA1RHlfLV9XUENyNzRY?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-27T09:43:05Z",
+      "published_kst": "2026-12-27 18:43",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "28031d941eb8",
+      "cat": "coin",
+      "title": "\"비트코인 약세장 425일간 지속…사상 최장\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvM3VkX2VRNU5ZbldUNFNYeUlWODRGR3AtZlZrNF9yXzBlQXF2OVJCTEo1NGxPX1RvTXhNZEFsN3lxMHpPS3pINTJGTTFOUUJw?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-27T09:36:00Z",
+      "published_kst": "2026-12-27 18:36",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "40d078397dac",
       "cat": "coin",
@@ -604,7 +664,7 @@
       "summary": "글로벌 디지털자산 거래소 바이낸스의 공동창업자 겸 공동 최고경영자(CEO)인 허이(He Yi)가 타인 명의 계정 사용이나 고객확인(KYC) 정보 매매 등이 계정 영구 차단 사유에 해당한다고 밝혔다. 27일 허이 공동 CEO는 X(옛 트위터)를 통해 바이낸스의 이용자 계정 제재 기준과 관련해 영구 차단과 계정 동결, 추가…",
       "published": "2026-12-27T08:30:59Z",
       "published_kst": "2026-12-27 17:30",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -616,7 +676,7 @@
       "summary": "주간 베스트리포트 머니투데이 증권부가 선정한 12월 넷째주(21~24일) 베스트리포트는 △송선재 하나증권 연구원의 '1.6조원을 감수한 구조 개편의 의지'(현대모비스) △김동원·이창민·강다현 KB증권 연구원이 작성한 'HBM 주도권 회복 가시화'(삼성전자) △류제현 미래에셋증권 연구원이 CJ대한통운을 분석한 '성장과 주…",
       "published": "2026-12-27T08:30:54Z",
       "published_kst": "2026-12-27 17:30",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -628,7 +688,7 @@
       "summary": "",
       "published": "2026-12-27T08:30:34Z",
       "published_kst": "2026-12-27 17:30",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -640,7 +700,7 @@
       "summary": "",
       "published": "2026-12-27T08:30:00Z",
       "published_kst": "2026-12-27 17:30",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -748,7 +808,7 @@
       "summary": "",
       "published": "2026-12-27T07:02:12Z",
       "published_kst": "2026-12-27 16:02",
-      "score": 13.5,
+      "score": 12.0,
       "sent": false
     },
     {
@@ -760,7 +820,7 @@
       "summary": "",
       "published": "2026-12-27T07:02:11Z",
       "published_kst": "2026-12-27 16:02",
-      "score": 13.5,
+      "score": 12.0,
       "sent": false
     },
     {
@@ -772,43 +832,7 @@
       "summary": "카카오모빌리티, 기업회생절차 개시 신청 대동모빌리티와의 전기스쿠터 제휴 서비스 종료 카카오모빌리티가 기업회생절차 개시를 신청한 대동모빌리티와의 전기스쿠터 제휴 서비스를 종료한다. 대동모빌리티는 자율주행 농기계를 앞세워 '농슬라'(농기계+테슬라)로 불린 대동의 자회사다. 카카오모빌리티는 회생 신청과 무관한 계약 만료라는…",
       "published": "2026-12-27T07:00:33Z",
       "published_kst": "2026-12-27 16:00",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "bde492717a2c",
-      "cat": "coin",
-      "title": "‘빅쇼트’ 버리 “닷컴버블 붕괴 재현 땐 주도주보다 하락주가 유리”",
-      "link": "https://www.blockmedia.co.kr/archives/1183992?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "영화 ‘빅쇼트’의 실제 주인공인 마이클 버리가 2000년 닷컴버블 붕괴 당시와 유사한 약세장이 펼쳐질 경우 이미 주가가 큰 폭으로 하락한 종목이 투자자들의 피난처가 될 수 있다고 내다봤다. 27일 버리는 X(옛 트위터)에 공개한 투자 분석 글에서 지난 10월6일 S&P500지수가 사상 최고치를 기록할 당시 개별 고점 대…",
-      "published": "2026-12-27T07:00:08Z",
-      "published_kst": "2026-12-27 16:00",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "78690c7e546e",
-      "cat": "coin",
-      "title": "[정유신의 핀테크스토리]비트코인을 위협하는 기술, 비트코인을 진화시키나",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1icUNwVmFLdS1tSXVaMWRFZ0w2ZjBHaWNrMXlYSkpUUlJ2MTQ4MFFSR1lqY2w4cUJvTFhHWG5EbC1EcmlYaGM0dmRCSVUxQQ?oc=5",
-      "source": "전자신문",
-      "summary": "",
-      "published": "2026-12-27T07:00:00Z",
-      "published_kst": "2026-12-27 16:00",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "00f4bc26065f",
-      "cat": "coin",
-      "title": "크리스마스 비트코인 가격, 2년 새 반토막",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xeGVSWTFILTQ3VjRFSWZESE9taHU5T25lYTVVT2Jla2E5X25NbUg5ZGRna0xBdmNTQnNQM2c5UTRHQzZSYVVEcE8wLVdnY1VCalQtZ1RNcFRLTUZ1Tk5QYjJUY2dBZG8wblpiWEUzanM4UQ?oc=5",
-      "source": "디지털애셋",
-      "summary": "",
-      "published": "2026-12-27T07:00:00Z",
-      "published_kst": "2026-12-27 16:00",
-      "score": 9.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -820,7 +844,7 @@
       "summary": "",
       "published": "2026-12-27T06:46:58Z",
       "published_kst": "2026-12-27 15:46",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -832,19 +856,7 @@
       "summary": "",
       "published": "2026-12-27T06:41:51Z",
       "published_kst": "2026-12-27 15:41",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "f2d1571fa8c1",
-      "cat": "coin",
-      "title": "부테린 “초인공지능 위험 줄이려면 AI 개발 속도 조절해야”",
-      "link": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "이더리움(ETH) 공동창업자 비탈릭 부테린이 초인공지능(ASI)의 등장에 따른 위험을 줄이기 위해 인공지능(AI) 개발 속도를 늦추고 누구나 활용할 수 있는 방어 기술을 확대해야 한다고 주장했다. 27일 부테린은 X(옛 트위터)에서 오픈소스 AI 연구소의 안전성 확보 방안을 둘러싼 논의에 참여해 초인공지능의 등장이 반드…",
-      "published": "2026-12-27T06:30:33Z",
-      "published_kst": "2026-12-27 15:30",
-      "score": 11.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -940,7 +952,7 @@
       "summary": "(서울=연합뉴스) 강수지 기자 = 올해 채권시장은 기준금리 인하 기대가 인상으로 뒤집히며 큰 진폭을 겪었다.",
       "published": "2026-12-26T22:02:10Z",
       "published_kst": "2026-12-27 07:02",
-      "score": 9.0,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -952,7 +964,7 @@
       "summary": "[※ 편집자 주 = 국내 증시는 올해 격동의 한 해를 보냈습니다. 인공지능(AI) 혁명 발 반도체 슈퍼사이클에 힘입어 코스피가 연신 사상 최고치...",
       "published": "2026-12-26T22:02:02Z",
       "published_kst": "2026-12-27 07:02",
-      "score": 7.0,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1085,18 +1097,6 @@
       "published": "2026-12-26T04:00:00Z",
       "published_kst": "2026-12-26 13:00",
       "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "8a52936af571",
-      "cat": "us",
-      "title": "[서학개미 레이더] 브로드컴 주가 담은 버리…팔란티어엔 208달러 숏",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9rVzVEUVJjNGNoSFBNbGt5TEI2Q3dRWGFXd0k5MWJvc3dJZ1FYeHJ4UVlMeUx1dUdHa3pBOFc4azBQSThYWnpxNmd3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-26T00:02:51Z",
-      "published_kst": "2026-12-26 09:02",
-      "score": 6.0,
       "sent": false
     }
   ],
