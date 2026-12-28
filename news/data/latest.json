@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-28T08:41:55Z",
-  "generated_at_kst": "2026-12-28 17:41",
+  "generated_at": "2026-12-28T09:51:54Z",
+  "generated_at_kst": "2026-12-28 18:51",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48075.0,
-        "krw": 64399136,
-        "change_24h": -3.39
+        "usd": 48318.0,
+        "krw": 64771971,
+        "change_24h": -2.82
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1532.81,
-        "krw": 2053307,
-        "change_24h": -4.05
+        "usd": 1535.88,
+        "krw": 2058906,
+        "change_24h": -3.69
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.53,
-        "krw": 78400,
-        "change_24h": -3.26
+        "usd": 58.76,
+        "krw": 78767,
+        "change_24h": -2.68
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.77,
-        "krw": 1028,
-        "change_24h": -5.02
+        "krw": 1031,
+        "change_24h": -4.55
       }
     ],
     "fx": {
-      "usd_krw": 1339.61,
-      "change_pct": 0.51
+      "usd_krw": 1340.59,
+      "change_pct": 0.59
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": 0.63
       }
     ],
-    "updated_at": "2026-12-28T08:42:22Z"
+    "updated_at": "2026-12-28T09:52:23Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,126 @@
       "count": 14,
       "items": [
         {
+          "id": "51249c5366a8",
+          "cat": "coin",
+          "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+          "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+          "source": "The Block",
+          "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+          "published": "2026-12-28T09:51:23Z",
+          "published_kst": "2026-12-28 18:51",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "57b95bc7dd87",
+          "cat": "coin",
+          "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+          "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+          "source": "The Block",
+          "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+          "published": "2026-12-28T09:45:58Z",
+          "published_kst": "2026-12-28 18:45",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "535a55faa19a",
+          "cat": "coin",
+          "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger",
+          "link": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
+          "source": "CryptoSlate",
+          "summary": "DefiLlama figures show Ethereum added 405.5 million RLUSD in 30 days while the XRP Ledger lost 55.4 million tokens. Read the full story on CryptoSlate Understand the crypto storie…",
+          "published": "2026-12-28T09:40:44Z",
+          "published_kst": "2026-12-28 18:40",
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "b87acdb93fe4",
+          "cat": "coin",
+          "title": "美 쿠바 공습에 글로벌 금융시장 긴장...달러 강세·비트코인 급락",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aT2xQUmtpWHRJcUZuZjRuY0ZIWldLUzRuS0Rlc3pRNjdUSmpaS3hqdU5hQ2VMeDJ6LWpKSERETTdqNm9EVWM4STVmSm0wMHdNNGNXZzAxSjJOY0dMZWpGUDduRUJsMkE?oc=5",
+          "source": "M이코노미뉴스",
+          "summary": "",
+          "published": "2026-12-28T09:28:13Z",
+          "published_kst": "2026-12-28 18:28",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "074a1bfd255c",
+          "cat": "coin",
+          "title": "[퇴근길시황] 반도체주 급락에 코스피 2%↓…비트코인 47K 후퇴 속 쿠바 공습 변수",
+          "link": "https://www.blockmedia.co.kr/archives/1184231?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "28일 코스피는 미국의 대중국 반도체 수출 규제 강화 우려에 2% 넘게 하락 마감했다. 삼성전자와 SK하이닉스 등 반도체 대형주에 매도세가 집중된 가운데 비트코인(BTC)도 4만8000달러 아래로 밀렸다. 오후에는 트럼프 미국 대통령의 쿠바 공습 발표까지 더해지며 글로벌 금융시장의 지정학적 불확실성이 커졌다. 국내에서는…",
+          "published": "2026-12-28T09:06:16Z",
+          "published_kst": "2026-12-28 18:06",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "b8748662d110",
+          "cat": "coin",
+          "title": "2026년 마지막 주 비트코인·금·주식 움직일 5가지 이벤트",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXUV9CYVRYYUN0ZXE3OU5UZF94djhNSDdwTy15elJRT1ltbXlaMmdvSE1CRzZqOWltRUdJejN1ZmpqaUk3WVRFMEFNTmxOaG5xTWNpN3hCdU82dUdIMHhFTkN6ZzJKc0kzcTVfVk80dnFMZw?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2026-12-28T09:04:46Z",
+          "published_kst": "2026-12-28 18:04",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "68a5ddc3bb4c",
+          "cat": "coin",
+          "title": "Metaplanet 지갑, QCP Capital서 2,272 BTC 수령",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTC13LTFqQWdtOUFVbnRNTW9Fai1yU21Id2VCR0thV3Z2ak52aDRVaG92RmlvSEU1WEVWVndpY3kzc1U5bXZtY3JLaWQwSVdfX3RZemcwSWFOZXpTbnR2V0o0Wk1qeW1rZ1JTWGZkTGpHdnh5REVRLU5ZSHBFNmUxY3FR?oc=5",
+          "source": "Cryptonews",
+          "summary": "",
+          "published": "2026-12-28T08:52:18Z",
+          "published_kst": "2026-12-28 17:52",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "5bfc6c12974b",
+          "cat": "coin",
+          "title": "Mt. Gox, 6개월 만에 16.6억 달러 규모 비트코인 이동",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwb2lSbWEta1VSOEdlNS1uY2FjZVJkZkdlN2t3T0tJZXpMSmt0b01pSld3QXBWOTd3Q3h0T3RSbmVtbngxdVFJdDEwRnhjSDF6eUxUcnItdHBNdU5BaGxsbGtDLWdwRnFNbE1tOUZZYw?oc=5",
+          "source": "FinanceFeeds",
+          "summary": "",
+          "published": "2026-12-28T08:50:42Z",
+          "published_kst": "2026-12-28 17:50",
+          "score": 9.5,
+          "sent": false
+        },
+        {
+          "id": "f59e3ca11579",
+          "cat": "coin",
+          "title": "트럼프 쿠바 공습 소식에 달러강세·가상화폐 가격 하락",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53TXpuWjhCcmo3V3lPTjN0b1NGNHNTVlRFd3NpTkV5a2F3a3hpdktZeWwzcmRrV2ZsS2lvcjc0dVNOODgyMi1XUHV5b1Rub2puXzBONTZPaFlHSVnSAWBBVV95cUxQXzVWalV4cGdLLUJSaWZTRTBYdHpjLXZtSjJLN1hYMGJZRkxIS2ljQW0yWkRmdHZkbEU5MUtweGlVdnZyVUxVUGdmM013RWxhZzRfc0g3V3p0elRqdXBsSkY?oc=5",
+          "source": "연합뉴스",
+          "summary": "",
+          "published": "2026-12-28T08:45:41Z",
+          "published_kst": "2026-12-28 17:45",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "b9ec10ce7caa",
+          "cat": "coin",
+          "title": "美의 쿠바 공습 여파...비트코인·美선물지수↓·달러화↑",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QQ0wtZTQwSG93UlhpVmwzQ0lhOGpqaVVKMm1vZ2U1Z1pYNjBmM2xKcVNBZzUwNUE1YWFBQkNPR3BuR3NwaWZRcHlXbjNmbXdHeG1v0gFYQVVfeXFMTXpLaUdYNjFjcjJZRTlHLUdfOW1lM1lkZkRPQnlyTmN2Mk5zZDA1d1hHRTRzQkg4dDVhcGRpaVA2cHJobEZrelZxOEFrUF80TVU4bFh5Z2RFVw?oc=5",
+          "source": "SBS Biz",
+          "summary": "",
+          "published": "2026-12-28T08:40:00Z",
+          "published_kst": "2026-12-28 17:40",
+          "score": 9.5,
+          "sent": false
+        },
+        {
           "id": "57de2cf75e63",
           "cat": "coin",
           "title": "China warns of crypto mining malware targeting AI developers",
@@ -80,7 +200,7 @@
           "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
           "published": "2026-12-28T08:33:45Z",
           "published_kst": "2026-12-28 17:33",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -92,7 +212,7 @@
           "summary": "",
           "published": "2026-12-28T08:27:02Z",
           "published_kst": "2026-12-28 17:27",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +224,7 @@
           "summary": "도널드 트럼프 미국 대통령의 쿠바 정밀타격 발표로 글로벌 금융시장에 새로운 지정학적 변수가 등장했다. 군사적 충돌이 카리브해 전역으로 확산하면 비트코인, 알트코인 등 위험자산의 매도 압력이 커지고 글로벌 증시도 변동성에 노출될 수 있다는 분석이다. 트럼프 대통령은 28일(현지시각) 자신의 소셜미디어 트루스소셜(Truth…",
           "published": "2026-12-28T08:26:24Z",
           "published_kst": "2026-12-28 17:26",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -116,126 +236,6 @@
           "summary": "",
           "published": "2026-12-28T08:22:22Z",
           "published_kst": "2026-12-28 17:22",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "452760d8a77f",
-          "cat": "coin",
-          "title": "비트코인, 미실현 손익 플러스 전환…투자심리는 여전히 '극단적 공포'",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00UmJIYzFuLUlRSkxEeGxkQ285VXc0UXhnVWVTdDM5VHhTalFpWTdIaDNva1d6MTZ6cUs0SXBQamdZX29NWWpKWk9KSlJqbzR3?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-28T08:20:30Z",
-          "published_kst": "2026-12-28 17:20",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "afdc8487bd21",
-          "cat": "coin",
-          "title": "Strategy could burn through 94% of its flexible cash in a single debt repayment",
-          "link": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
-          "source": "CryptoSlate",
-          "summary": "Strategy’s 3.8 years of coverage measures interest and dividends. The first repayment option alone could absorb nearly all its flexible cash. Read the full story on CryptoSlate Un…",
-          "published": "2026-12-28T08:20:28Z",
-          "published_kst": "2026-12-28 17:20",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "5c31cc4a7d7c",
-          "cat": "coin",
-          "title": "미국 쿠바 공습에 비트코인·금 동반 급락…암호화폐 시장 긴장 고조",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NaHd3djVkV1BEa0h0bTI2aE4wRFQ0MGNWYlBlZDA0cllDZ3pTU0Y2ekM1emhfUXZyR1VLTnVJZi1oR2puOWx5N2Fn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-28T08:11:00Z",
-          "published_kst": "2026-12-28 17:11",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "bf5cec4d7d0c",
-          "cat": "coin",
-          "title": "디지털엑스 \"내년 비트코인, 금리와 AI가 핵심 변수\"",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QZnF1cmhTUFo3TmpxTkxNZWF5UVJ5N2hHRU4zZXF6UERkRGFZdTlWVERYd2IxZUQ2NWJZNk52UWpvQnNxOXZBWUFtM0xFQmxSRVdQaFVoVWtYNUZYYW4yTkRUUmdDR2Jnczhn?oc=5",
-          "source": "라이센스뉴스",
-          "summary": "",
-          "published": "2026-12-28T08:06:55Z",
-          "published_kst": "2026-12-28 17:06",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "de3bc5f2b7e2",
-          "cat": "coin",
-          "title": "트럼프, 결국 쿠바 때렸다…“미군 정밀타격→공격용 무기 모두 파괴” [종합]",
-          "link": "https://www.blockmedia.co.kr/archives/1184207?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "도널드 트럼프 미국 대통령이 미군의 쿠바 정밀타격 사실을 공개하며 보복 시 강력한 군사 대응을 예고했다. 트럼프 대통령은 28일(현지시각) 자신의 소셜미디어 트루스소셜(Truth Social)에 ‘미국 대통령 성명(A Statement from the President of the United States)’이라는 제목…",
-          "published": "2026-12-28T07:51:21Z",
-          "published_kst": "2026-12-28 16:51",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "5b5902b76148",
-          "cat": "coin",
-          "title": "비트코인 ‘대폭락 공포’…“67조원 지갑 움직일까”",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zbHdlOGlBaHAwVjM3QlhrTUlmeHNyc0NGMlZoVC1tT3JKUnpEWnV1aXBjZjRMZi0temlydDVFTEFpLUQ4OVYzdkdJR3Y4aXczeE1Gcg?oc=5",
-          "source": "매일경제",
-          "summary": "",
-          "published": "2026-12-28T07:49:49Z",
-          "published_kst": "2026-12-28 16:49",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "dc5bd52a13aa",
-          "cat": "coin",
-          "title": "비트·이더 1년새 40%대 폭락…2027년 혹한기 벗어날까",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVl9RTklodVoyb09WVWRuSXJGQ2JzYkt0TkhXUHJ1WHd5Z3lINGVfc1Q5YkNodkQ1NGtHQ01lcW5STHFpaFhzMmVzSGhUS2hXbzdNZldhcjUtTHZ5Q3NsOFFWM2Zzd0owV3JsdmJn?oc=5",
-          "source": "아시아투데이",
-          "summary": "",
-          "published": "2026-12-28T07:31:03Z",
-          "published_kst": "2026-12-28 16:31",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "7f090ba016db",
-          "cat": "coin",
-          "title": "트럼프 “미군, 쿠바 정밀 타격”…하바나 군사시설 파괴 주장",
-          "link": "https://www.blockmedia.co.kr/archives/1184196?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "도널드 트럼프 미국 대통령이 미군의 쿠바 공습을 직접 발표했다. 하바나 항구의 군사시설과 해군 조선소를 타격해 쿠바의 드론·미사일 관련 공격용 무기를 제거했다고 주장했다. 트럼프 대통령은 28일(현지시각) 자신의 소셜미디어 트루스소셜(Truth Social)에 “내 지시에 따라 미군과 미 남부사령부가 쿠바의 공격용 드론…",
-          "published": "2026-12-28T07:20:53Z",
-          "published_kst": "2026-12-28 16:20",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "9c98089a29f0",
-          "cat": "coin",
-          "title": "크라켄 10억달러 조달 승부수…솔라나·이더리움에 쏠리는 시선",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IdThQSEFMenpWOGZXWVEyTlI1UUZkVVlKcWxVQ3VfZzBKendWTThlSV9Oenl0cVdJZGhNc3FrekhRdVJBY3AwdmFjX0FhUDVJUjlhYTFEclQxelVOamFXZGZnaEpwc21JMnI2N0hUMVJOODA?oc=5",
-          "source": "핀포인트뉴스",
-          "summary": "",
-          "published": "2026-12-28T07:19:13Z",
-          "published_kst": "2026-12-28 16:19",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "e047da714cad",
-          "cat": "coin",
-          "title": "비트코인, ETF 자금 유출 부담에 3% 가까이 ↓…6500만원선 '위태'",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Lb1dERFpnQnFzdXo0dmtqaGxtNHM2blh1bUY2cmJsbEZSSVFaU212VTNvNUFuSTVyT3p0TGdJS21rM1FLZ3duMkc4Wm5CWjg5MVFjV1VCQlRMbmlZNTBSadIBeEFVX3lxTFBieXJEYnItcUNhV3ZVWXZLVW1hMlA4S1RCRnY0b21XdHBkYjVKeDhqS1R3Si1JMWpoZ2hzaXJDWnNFVTFXM05zT1JQM0ZsUFZEUzUyWFo2UGdDMERMRktJWTFtRDBXSlM2bGVudzVuZkFjWDFZVkJDag?oc=5",
-          "source": "뉴시스",
-          "summary": "",
-          "published": "2026-12-28T07:16:12Z",
-          "published_kst": "2026-12-28 16:16",
           "score": 9.5,
           "sent": false
         }
@@ -248,6 +248,18 @@
       "count": 14,
       "items": [
         {
+          "id": "437e407b63a1",
+          "cat": "kr",
+          "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+          "link": "https://www.yna.co.kr/view/AKR20261228144600073",
+          "source": "연합뉴스 경제",
+          "summary": "(도쿄=연합뉴스) 조성미 특파원 = 엔/달러 환율이 28일 미국의 쿠바 공습 소식이 전해지면서 5개월 만에 가장 높은 수준으로 상승했다.",
+          "published": "2026-12-28T08:41:54Z",
+          "published_kst": "2026-12-28 17:41",
+          "score": 5.5,
+          "sent": false
+        },
+        {
           "id": "511b8fb519a6",
           "cat": "kr",
           "title": "유행 따라 찍어내는 K-ETF…美는 자율청산, 加는 유사상품 합병",
@@ -256,7 +268,7 @@
           "summary": "[MT리포트]ETF공화국의 민낯, 시장 양극화④ 美 지난해 ETF 224개 청산·합병…국내 시장도 자정기능 강화 목소리 ETF 일 평균 거래대금이 코스피 일 평균 거래대금을 넘어서며 ETF 전성시대가 열렸다. ETF 공화국이란 말이 나올 정도다. 하지만 초대형 ETF로 자산·거래대금이 쏠리고, 유행이 지난 ETF는 거래…",
           "published": "2026-12-28T08:30:17Z",
           "published_kst": "2026-12-28 17:30",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -268,7 +280,7 @@
           "summary": "[the300]이해민 AI수석, '이용 증가-성능 개선' 선순환 강조…\"출시 2주 성적 나쁘지 않아\" 기대감↑ 청와대가 전국민 인공지능(AI) 서비스 '모두의 AI'(모두아이)에 대해 \"'피드백' 없이는 제품의 성능 개선도 없다\"며 성능 개선에 기여한 사용자를 위한 다양한 보상 방안을 검토하기로 했다. 국민들이 모두아이…",
           "published": "2026-12-28T08:17:25Z",
           "published_kst": "2026-12-28 17:17",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -280,7 +292,7 @@
           "summary": "",
           "published": "2026-12-28T08:11:47Z",
           "published_kst": "2026-12-28 17:11",
-          "score": 15.0,
+          "score": 13.5,
           "sent": false
         },
         {
@@ -292,7 +304,19 @@
           "summary": "[MT리포트]ETF공화국의 민낯, 시장 양극화② 순자산 하위 50% 상품 거래대금 비중 0.9% '저유동성' ETF 퇴출 두고 업계 이견 ETF 일 평균 거래대금이 코스피 일 평균 거래대금을 넘어서며 ETF 전성시대가 열렸다. ETF 공화국이란 말이 나올 정도다. 하지만 초대형 ETF로 자산·거래대금이 쏠리고, 유행이…",
           "published": "2026-12-28T08:05:00Z",
           "published_kst": "2026-12-28 17:05",
-          "score": 12.5,
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "de60580b6d85",
+          "cat": "kr",
+          "title": "[마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pQnhKbHAtZVF6ZGo4eGh0cmxuWWNGdkl2SEVVWjJuT1JlTjJFLVpBblZ1TGN3cUhRSDFkNGcyRlc2Wkoxcmk4OXdYVXNQVVR4WnNLVEJqT3llbnJBc2UwckJkbzAtelpX?oc=5",
+          "source": "자본시장뉴스",
+          "summary": "",
+          "published": "2026-12-28T08:00:00Z",
+          "published_kst": "2026-12-28 17:00",
+          "score": 11.5,
           "sent": false
         },
         {
@@ -304,7 +328,7 @@
           "summary": "내일의전략 코스피가 개인의 대규모 순매도에 2%대 하락 마감한 가운데, 내일은 배당락일을 맞아 기관에서 대규모 순매도에 주의해야 한다는 조언이 나왔다. 정규장 종료 직후 알려진 미국의 쿠바 공습은 글로벌 증시에 큰 영향을 주지는 못할 것이라는 분석이다. 28일 코스피는 전 거래일 대비 107.34포인트(2.05%) 내린…",
           "published": "2026-12-28T07:55:56Z",
           "published_kst": "2026-12-28 16:55",
-          "score": 16.5,
+          "score": 15.0,
           "sent": false
         },
         {
@@ -316,7 +340,7 @@
           "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 28일 미국의 쿠바 공습 소식에 1,340원 선을 넘었다.",
           "published": "2026-12-28T07:55:21Z",
           "published_kst": "2026-12-28 16:55",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -328,7 +352,7 @@
           "summary": "(서울=연합뉴스) 강수지 기자 = 28일 국고채 금리는 대부분 구간에서 상승했다.",
           "published": "2026-12-28T07:53:34Z",
           "published_kst": "2026-12-28 16:53",
-          "score": 15.0,
+          "score": 13.5,
           "sent": false
         },
         {
@@ -340,7 +364,7 @@
           "summary": "",
           "published": "2026-12-28T07:46:48Z",
           "published_kst": "2026-12-28 16:46",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -352,7 +376,7 @@
           "summary": "(서울=연합뉴스) 코스닥 상장사 애드바이오텍[179530]은 투자사업 업체 프라임밸류투자조합의 주식 1천만주를 110억원에 취득한다고 28일 공...",
           "published": "2026-12-28T07:45:48Z",
           "published_kst": "2026-12-28 16:45",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -364,7 +388,7 @@
           "summary": "",
           "published": "2026-12-28T07:42:57Z",
           "published_kst": "2026-12-28 16:42",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -390,30 +414,6 @@
           "published_kst": "2026-12-28 16:40",
           "score": 5.5,
           "sent": false
-        },
-        {
-          "id": "50f11ffeaff9",
-          "cat": "kr",
-          "title": "코스피, 개인 2.2조 매도에 2.05% 급락…삼전·하닉 동반 약세",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12RXZ0TjlZcGRrdEtNYnFqNmsyU0xUYlV0SGtNMTd1MDlxM2pNS1FhZmhQSENITExLSURaT3lDemhhUVJoMC1INU01MGNCSHkwMm9XeDZCWTBnT3AxTFNWazFLNmNBdFkyZU1zaA?oc=5",
-          "source": "뉴시안",
-          "summary": "",
-          "published": "2026-12-28T07:33:59Z",
-          "published_kst": "2026-12-28 16:33",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "74bf20f3711a",
-          "cat": "kr",
-          "title": "미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261228119651008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 조현영 기자 = 미국의 대중국 반도체 수출 통제 강화법이 시행될 가능성이 높아지면서 28일 코스피 지수가 2% 넘게 하락했다.",
-          "published": "2026-12-28T07:28:16Z",
-          "published_kst": "2026-12-28 16:28",
-          "score": 9.5,
-          "sent": false
         }
       ]
     },
@@ -423,6 +423,18 @@
       "emoji": "🇺🇸",
       "count": 14,
       "items": [
+        {
+          "id": "1202c1039e00",
+          "cat": "us",
+          "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.30%",
+          "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-030-5104299",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-28T09:35:04Z",
+          "published_kst": "2026-12-28 18:35",
+          "score": 10.5,
+          "sent": false
+        },
         {
           "id": "017ba963de43",
           "cat": "us",
@@ -460,66 +472,6 @@
           "sent": false
         },
         {
-          "id": "e6760638d864",
-          "cat": "us",
-          "title": "Why is Cyient DLM stock crashing today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-cyient-dlm-stock-crashing-today-93CH-5104279",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T07:33:03Z",
-          "published_kst": "2026-12-28 16:33",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "25a4325ef559",
-          "cat": "us",
-          "title": "Why is Olectra Greentech stock rallying today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-olectra-greentech-stock-rallying-today-93CH-5104278",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T07:32:50Z",
-          "published_kst": "2026-12-28 16:32",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "d6ed1ee0e427",
-          "cat": "us",
-          "title": "Why is Samsung Electronics stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5104277",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T07:32:38Z",
-          "published_kst": "2026-12-28 16:32",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "d6c9f34a4dfc",
-          "cat": "us",
-          "title": "Asia stocks fall on U.S. bill targeting China’s access to AI chips",
-          "link": "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T07:19:12Z",
-          "published_kst": "2026-12-28 16:19",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "340f7ebe45fc",
-          "cat": "us",
-          "title": "U.S. stock futures fall as Trump lets China AI chip bill become law",
-          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T07:09:37Z",
-          "published_kst": "2026-12-28 16:09",
-          "score": 7.0,
-          "sent": false
-        },
-        {
           "id": "7342485daaa1",
           "cat": "us",
           "title": "'결국 미국증시인가'…주가 하락기, 연금계좌 어떻게 굴릴까",
@@ -540,7 +492,7 @@
           "summary": "",
           "published": "2026-12-28T05:56:01Z",
           "published_kst": "2026-12-28 14:56",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -564,7 +516,19 @@
           "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
           "published": "2026-12-28T03:37:58Z",
           "published_kst": "2026-12-28 12:37",
-          "score": 4.0,
+          "score": 3.0,
+          "sent": false
+        },
+        {
+          "id": "05f1ee99e636",
+          "cat": "us",
+          "title": "샌디스크·슈퍼 마이크로, 2027년 S&P 500 최고 저평가주 후보···주가 반등 가능성은?",
+          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPcEh2cXAzdHVFUXdBTnowd0ZOeGFDOVF3bGNkdmYydmMtaU43a0k4Vm14Y1lSZDl4MFdMa0ZsRUNncU1rZDZmSm9TaFFxbXVKZFdQazNLT3ZKVUl5WjlRWm9EclM1a2xLak5xZG9JY0NFdERvR09hNW1aSkxrM1lKTVN2dUZFTTdJNDVLVGlCNlBhRHpaendVeUNCOXU4dHlBY3hlQjV2M0xDSzFNX0k2QjZhOWVNOF9Jbi0teDlfYUQyQXY2RnowYjRUSWtVQVVWSEs2WUdzdU55WnNONEQzbUhxS2Y0bldfdW9nUXRqN084ay00aFNnTy1FcFNxS2dvQjVBMnJXSUhjSnphYnh6UG1HZ1poNUE4ZWZLaEJySWpFTnh1bHlHMzBuOXFxcGVESnZxdUVXWkZUNkRaYWFoVFRsWkRTbzNVTGhMRg?oc=5",
+          "source": "Benzinga",
+          "summary": "",
+          "published": "2026-12-28T02:50:14Z",
+          "published_kst": "2026-12-28 11:50",
+          "score": 7.0,
           "sent": false
         },
         {
@@ -580,21 +544,201 @@
           "sent": false
         },
         {
-          "id": "05f1ee99e636",
+          "id": "4f6c2f42badc",
           "cat": "us",
-          "title": "샌디스크·슈퍼 마이크로, 2027년 S&P 500 최고 저평가주 후보···주가 반등 가능성은?",
-          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPcEh2cXAzdHVFUXdBTnowd0ZOeGFDOVF3bGNkdmYydmMtaU43a0k4Vm14Y1lSZDl4MFdMa0ZsRUNncU1rZDZmSm9TaFFxbXVKZFdQazNLT3ZKVUl5WjlRWm9EclM1a2xLak5xZG9JY0NFdERvR09hNW1aSkxrM1lKTVN2dUZFTTdJNDVLVGlCNlBhRHpaendVeUNCOXU4dHlBY3hlQjV2M0xDSzFNX0k2QjZhOWVNOF9Jbi0teDlfYUQyQXY2RnowYjRUSWtVQVVWSEs2WUdzdU55WnNONEQzbUhxS2Y0bldfdW9nUXRqN084ay00aFNnTy1FcFNxS2dvQjVBMnJXSUhjSnphYnh6UG1HZ1poNUE4ZWZLaEJySWpFTnh1bHlHMzBuOXFxcGVESnZxdUVXWkZUNkRaYWFoVFRsWkRTbzNVTGhMRg?oc=5",
-          "source": "Benzinga",
+          "title": "美증시 산타 랠리 이미 시작됐나…월가 \"내년 상반기 박스권 전망\"",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XUGxWT0x1X3hjMmtqdHlLRGgwODQ4dUVydzBhLWYzTy1SbXkxNG9oQ24yTDR4T29scndDRUhydDR4c1RNRXpIQmUzSlhMY2VLSTBLZENZNjBhUW1WMkRadGtLclF4TWhsWjFTTnB3em1PZw?oc=5",
+          "source": "KB Think",
           "summary": "",
-          "published": "2026-12-28T02:23:18Z",
-          "published_kst": "2026-12-28 11:23",
+          "published": "2026-12-28T00:56:13Z",
+          "published_kst": "2026-12-28 09:56",
+          "score": 3.0,
+          "sent": false
+        },
+        {
+          "id": "090c51b9a4e9",
+          "cat": "us",
+          "title": "엔비디아 공급사, 2027년 NVDA 주가 상승 움직임",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQWplRjE3ZzJhaEdWdUVvOUFCdGJzVXE5alpMUjVtV0Z2cldSS2M3RGp4dnpwZ2JpNV9DWk5NdDU0TmxIdjhtd1FEUDVwaTZPY3o2aDRfbmlxM0h5M0lfaTBZNTRqYUhRUWt4dw?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2026-12-27T23:00:00Z",
+          "published_kst": "2026-12-28 08:00",
+          "score": 3.0,
+          "sent": false
+        },
+        {
+          "id": "7253a91ce9fe",
+          "cat": "us",
+          "title": "2 big things we're watching in the stock market in the week ahead",
+          "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+          "source": "CNBC Top News",
+          "summary": "The Federal Reserve's December meeting minutes are the main event.",
+          "published": "2026-12-27T22:30:10Z",
+          "published_kst": "2026-12-28 07:30",
           "score": 7.0,
+          "sent": true
+        },
+        {
+          "id": "8894dbbdb33d",
+          "cat": "us",
+          "title": "[서학개미 레이더] 엔비디아 주가 40% 넘게 털렸다…장외 공매도 36%",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwZ3R4RDRSZDRTNWRGRl9qNGRFY1VxaldDSzBEdVRKQkNfNTAyaTB3UE9JUFNseFAyQzVjX3Zfa1pEaERubXM4ZC1n?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-27T22:02:57Z",
+          "published_kst": "2026-12-28 07:02",
+          "score": 3.0,
           "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "51249c5366a8",
+      "cat": "coin",
+      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+      "source": "The Block",
+      "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+      "published": "2026-12-28T09:51:23Z",
+      "published_kst": "2026-12-28 18:51",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "57b95bc7dd87",
+      "cat": "coin",
+      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+      "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+      "source": "The Block",
+      "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+      "published": "2026-12-28T09:45:58Z",
+      "published_kst": "2026-12-28 18:45",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "535a55faa19a",
+      "cat": "coin",
+      "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger",
+      "link": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
+      "source": "CryptoSlate",
+      "summary": "DefiLlama figures show Ethereum added 405.5 million RLUSD in 30 days while the XRP Ledger lost 55.4 million tokens. Read the full story on CryptoSlate Understand the crypto storie…",
+      "published": "2026-12-28T09:40:44Z",
+      "published_kst": "2026-12-28 18:40",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "1202c1039e00",
+      "cat": "us",
+      "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.30%",
+      "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-030-5104299",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-28T09:35:04Z",
+      "published_kst": "2026-12-28 18:35",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "b87acdb93fe4",
+      "cat": "coin",
+      "title": "美 쿠바 공습에 글로벌 금융시장 긴장...달러 강세·비트코인 급락",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aT2xQUmtpWHRJcUZuZjRuY0ZIWldLUzRuS0Rlc3pRNjdUSmpaS3hqdU5hQ2VMeDJ6LWpKSERETTdqNm9EVWM4STVmSm0wMHdNNGNXZzAxSjJOY0dMZWpGUDduRUJsMkE?oc=5",
+      "source": "M이코노미뉴스",
+      "summary": "",
+      "published": "2026-12-28T09:28:13Z",
+      "published_kst": "2026-12-28 18:28",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "074a1bfd255c",
+      "cat": "coin",
+      "title": "[퇴근길시황] 반도체주 급락에 코스피 2%↓…비트코인 47K 후퇴 속 쿠바 공습 변수",
+      "link": "https://www.blockmedia.co.kr/archives/1184231?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "28일 코스피는 미국의 대중국 반도체 수출 규제 강화 우려에 2% 넘게 하락 마감했다. 삼성전자와 SK하이닉스 등 반도체 대형주에 매도세가 집중된 가운데 비트코인(BTC)도 4만8000달러 아래로 밀렸다. 오후에는 트럼프 미국 대통령의 쿠바 공습 발표까지 더해지며 글로벌 금융시장의 지정학적 불확실성이 커졌다. 국내에서는…",
+      "published": "2026-12-28T09:06:16Z",
+      "published_kst": "2026-12-28 18:06",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "b8748662d110",
+      "cat": "coin",
+      "title": "2026년 마지막 주 비트코인·금·주식 움직일 5가지 이벤트",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXUV9CYVRYYUN0ZXE3OU5UZF94djhNSDdwTy15elJRT1ltbXlaMmdvSE1CRzZqOWltRUdJejN1ZmpqaUk3WVRFMEFNTmxOaG5xTWNpN3hCdU82dUdIMHhFTkN6ZzJKc0kzcTVfVk80dnFMZw?oc=5",
+      "source": "BeInCrypto",
+      "summary": "",
+      "published": "2026-12-28T09:04:46Z",
+      "published_kst": "2026-12-28 18:04",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "68a5ddc3bb4c",
+      "cat": "coin",
+      "title": "Metaplanet 지갑, QCP Capital서 2,272 BTC 수령",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTC13LTFqQWdtOUFVbnRNTW9Fai1yU21Id2VCR0thV3Z2ak52aDRVaG92RmlvSEU1WEVWVndpY3kzc1U5bXZtY3JLaWQwSVdfX3RZemcwSWFOZXpTbnR2V0o0Wk1qeW1rZ1JTWGZkTGpHdnh5REVRLU5ZSHBFNmUxY3FR?oc=5",
+      "source": "Cryptonews",
+      "summary": "",
+      "published": "2026-12-28T08:52:18Z",
+      "published_kst": "2026-12-28 17:52",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "5bfc6c12974b",
+      "cat": "coin",
+      "title": "Mt. Gox, 6개월 만에 16.6억 달러 규모 비트코인 이동",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwb2lSbWEta1VSOEdlNS1uY2FjZVJkZkdlN2t3T0tJZXpMSmt0b01pSld3QXBWOTd3Q3h0T3RSbmVtbngxdVFJdDEwRnhjSDF6eUxUcnItdHBNdU5BaGxsbGtDLWdwRnFNbE1tOUZZYw?oc=5",
+      "source": "FinanceFeeds",
+      "summary": "",
+      "published": "2026-12-28T08:50:42Z",
+      "published_kst": "2026-12-28 17:50",
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "f59e3ca11579",
+      "cat": "coin",
+      "title": "트럼프 쿠바 공습 소식에 달러강세·가상화폐 가격 하락",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53TXpuWjhCcmo3V3lPTjN0b1NGNHNTVlRFd3NpTkV5a2F3a3hpdktZeWwzcmRrV2ZsS2lvcjc0dVNOODgyMi1XUHV5b1Rub2puXzBONTZPaFlHSVnSAWBBVV95cUxQXzVWalV4cGdLLUJSaWZTRTBYdHpjLXZtSjJLN1hYMGJZRkxIS2ljQW0yWkRmdHZkbEU5MUtweGlVdnZyVUxVUGdmM013RWxhZzRfc0g3V3p0elRqdXBsSkY?oc=5",
+      "source": "연합뉴스",
+      "summary": "",
+      "published": "2026-12-28T08:45:41Z",
+      "published_kst": "2026-12-28 17:45",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "437e407b63a1",
+      "cat": "kr",
+      "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+      "link": "https://www.yna.co.kr/view/AKR20261228144600073",
+      "source": "연합뉴스 경제",
+      "summary": "(도쿄=연합뉴스) 조성미 특파원 = 엔/달러 환율이 28일 미국의 쿠바 공습 소식이 전해지면서 5개월 만에 가장 높은 수준으로 상승했다.",
+      "published": "2026-12-28T08:41:54Z",
+      "published_kst": "2026-12-28 17:41",
+      "score": 5.5,
+      "sent": false
+    },
+    {
+      "id": "b9ec10ce7caa",
+      "cat": "coin",
+      "title": "美의 쿠바 공습 여파...비트코인·美선물지수↓·달러화↑",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QQ0wtZTQwSG93UlhpVmwzQ0lhOGpqaVVKMm1vZ2U1Z1pYNjBmM2xKcVNBZzUwNUE1YWFBQkNPR3BuR3NwaWZRcHlXbjNmbXdHeG1v0gFYQVVfeXFMTXpLaUdYNjFjcjJZRTlHLUdfOW1lM1lkZkRPQnlyTmN2Mk5zZDA1d1hHRTRzQkg4dDVhcGRpaVA2cHJobEZrelZxOEFrUF80TVU4bFh5Z2RFVw?oc=5",
+      "source": "SBS Biz",
+      "summary": "",
+      "published": "2026-12-28T08:40:00Z",
+      "published_kst": "2026-12-28 17:40",
+      "score": 9.5,
+      "sent": false
+    },
     {
       "id": "57de2cf75e63",
       "cat": "coin",
@@ -604,7 +748,7 @@
       "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
       "published": "2026-12-28T08:33:45Z",
       "published_kst": "2026-12-28 17:33",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -616,7 +760,7 @@
       "summary": "[MT리포트]ETF공화국의 민낯, 시장 양극화④ 美 지난해 ETF 224개 청산·합병…국내 시장도 자정기능 강화 목소리 ETF 일 평균 거래대금이 코스피 일 평균 거래대금을 넘어서며 ETF 전성시대가 열렸다. ETF 공화국이란 말이 나올 정도다. 하지만 초대형 ETF로 자산·거래대금이 쏠리고, 유행이 지난 ETF는 거래…",
       "published": "2026-12-28T08:30:17Z",
       "published_kst": "2026-12-28 17:30",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -628,7 +772,7 @@
       "summary": "",
       "published": "2026-12-28T08:27:02Z",
       "published_kst": "2026-12-28 17:27",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -640,7 +784,7 @@
       "summary": "도널드 트럼프 미국 대통령의 쿠바 정밀타격 발표로 글로벌 금융시장에 새로운 지정학적 변수가 등장했다. 군사적 충돌이 카리브해 전역으로 확산하면 비트코인, 알트코인 등 위험자산의 매도 압력이 커지고 글로벌 증시도 변동성에 노출될 수 있다는 분석이다. 트럼프 대통령은 28일(현지시각) 자신의 소셜미디어 트루스소셜(Truth…",
       "published": "2026-12-28T08:26:24Z",
       "published_kst": "2026-12-28 17:26",
-      "score": 14.5,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -652,31 +796,7 @@
       "summary": "",
       "published": "2026-12-28T08:22:22Z",
       "published_kst": "2026-12-28 17:22",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "452760d8a77f",
-      "cat": "coin",
-      "title": "비트코인, 미실현 손익 플러스 전환…투자심리는 여전히 '극단적 공포'",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00UmJIYzFuLUlRSkxEeGxkQ285VXc0UXhnVWVTdDM5VHhTalFpWTdIaDNva1d6MTZ6cUs0SXBQamdZX29NWWpKWk9KSlJqbzR3?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-28T08:20:30Z",
-      "published_kst": "2026-12-28 17:20",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "afdc8487bd21",
-      "cat": "coin",
-      "title": "Strategy could burn through 94% of its flexible cash in a single debt repayment",
-      "link": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
-      "source": "CryptoSlate",
-      "summary": "Strategy’s 3.8 years of coverage measures interest and dividends. The first repayment option alone could absorb nearly all its flexible cash. Read the full story on CryptoSlate Un…",
-      "published": "2026-12-28T08:20:28Z",
-      "published_kst": "2026-12-28 17:20",
-      "score": 7.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,7 +808,7 @@
       "summary": "[the300]이해민 AI수석, '이용 증가-성능 개선' 선순환 강조…\"출시 2주 성적 나쁘지 않아\" 기대감↑ 청와대가 전국민 인공지능(AI) 서비스 '모두의 AI'(모두아이)에 대해 \"'피드백' 없이는 제품의 성능 개선도 없다\"며 성능 개선에 기여한 사용자를 위한 다양한 보상 방안을 검토하기로 했다. 국민들이 모두아이…",
       "published": "2026-12-28T08:17:25Z",
       "published_kst": "2026-12-28 17:17",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -700,31 +820,7 @@
       "summary": "",
       "published": "2026-12-28T08:11:47Z",
       "published_kst": "2026-12-28 17:11",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "5c31cc4a7d7c",
-      "cat": "coin",
-      "title": "미국 쿠바 공습에 비트코인·금 동반 급락…암호화폐 시장 긴장 고조",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NaHd3djVkV1BEa0h0bTI2aE4wRFQ0MGNWYlBlZDA0cllDZ3pTU0Y2ekM1emhfUXZyR1VLTnVJZi1oR2puOWx5N2Fn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-28T08:11:00Z",
-      "published_kst": "2026-12-28 17:11",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "bf5cec4d7d0c",
-      "cat": "coin",
-      "title": "디지털엑스 \"내년 비트코인, 금리와 AI가 핵심 변수\"",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QZnF1cmhTUFo3TmpxTkxNZWF5UVJ5N2hHRU4zZXF6UERkRGFZdTlWVERYd2IxZUQ2NWJZNk52UWpvQnNxOXZBWUFtM0xFQmxSRVdQaFVoVWtYNUZYYW4yTkRUUmdDR2Jnczhn?oc=5",
-      "source": "라이센스뉴스",
-      "summary": "",
-      "published": "2026-12-28T08:06:55Z",
-      "published_kst": "2026-12-28 17:06",
-      "score": 11.0,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -736,7 +832,19 @@
       "summary": "[MT리포트]ETF공화국의 민낯, 시장 양극화② 순자산 하위 50% 상품 거래대금 비중 0.9% '저유동성' ETF 퇴출 두고 업계 이견 ETF 일 평균 거래대금이 코스피 일 평균 거래대금을 넘어서며 ETF 전성시대가 열렸다. ETF 공화국이란 말이 나올 정도다. 하지만 초대형 ETF로 자산·거래대금이 쏠리고, 유행이…",
       "published": "2026-12-28T08:05:00Z",
       "published_kst": "2026-12-28 17:05",
-      "score": 12.5,
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "de60580b6d85",
+      "cat": "kr",
+      "title": "[마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pQnhKbHAtZVF6ZGo4eGh0cmxuWWNGdkl2SEVVWjJuT1JlTjJFLVpBblZ1TGN3cUhRSDFkNGcyRlc2Wkoxcmk4OXdYVXNQVVR4WnNLVEJqT3llbnJBc2UwckJkbzAtelpX?oc=5",
+      "source": "자본시장뉴스",
+      "summary": "",
+      "published": "2026-12-28T08:00:00Z",
+      "published_kst": "2026-12-28 17:00",
+      "score": 11.5,
       "sent": false
     },
     {
@@ -748,7 +856,7 @@
       "summary": "내일의전략 코스피가 개인의 대규모 순매도에 2%대 하락 마감한 가운데, 내일은 배당락일을 맞아 기관에서 대규모 순매도에 주의해야 한다는 조언이 나왔다. 정규장 종료 직후 알려진 미국의 쿠바 공습은 글로벌 증시에 큰 영향을 주지는 못할 것이라는 분석이다. 28일 코스피는 전 거래일 대비 107.34포인트(2.05%) 내린…",
       "published": "2026-12-28T07:55:56Z",
       "published_kst": "2026-12-28 16:55",
-      "score": 16.5,
+      "score": 15.0,
       "sent": false
     },
     {
@@ -760,7 +868,7 @@
       "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 28일 미국의 쿠바 공습 소식에 1,340원 선을 넘었다.",
       "published": "2026-12-28T07:55:21Z",
       "published_kst": "2026-12-28 16:55",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -772,31 +880,7 @@
       "summary": "(서울=연합뉴스) 강수지 기자 = 28일 국고채 금리는 대부분 구간에서 상승했다.",
       "published": "2026-12-28T07:53:34Z",
       "published_kst": "2026-12-28 16:53",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "de3bc5f2b7e2",
-      "cat": "coin",
-      "title": "트럼프, 결국 쿠바 때렸다…“미군 정밀타격→공격용 무기 모두 파괴” [종합]",
-      "link": "https://www.blockmedia.co.kr/archives/1184207?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "도널드 트럼프 미국 대통령이 미군의 쿠바 정밀타격 사실을 공개하며 보복 시 강력한 군사 대응을 예고했다. 트럼프 대통령은 28일(현지시각) 자신의 소셜미디어 트루스소셜(Truth Social)에 ‘미국 대통령 성명(A Statement from the President of the United States)’이라는 제목…",
-      "published": "2026-12-28T07:51:21Z",
-      "published_kst": "2026-12-28 16:51",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "5b5902b76148",
-      "cat": "coin",
-      "title": "비트코인 ‘대폭락 공포’…“67조원 지갑 움직일까”",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zbHdlOGlBaHAwVjM3QlhrTUlmeHNyc0NGMlZoVC1tT3JKUnpEWnV1aXBjZjRMZi0temlydDVFTEFpLUQ4OVYzdkdJR3Y4aXczeE1Gcg?oc=5",
-      "source": "매일경제",
-      "summary": "",
-      "published": "2026-12-28T07:49:49Z",
-      "published_kst": "2026-12-28 16:49",
-      "score": 12.5,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -808,7 +892,7 @@
       "summary": "",
       "published": "2026-12-28T07:46:48Z",
       "published_kst": "2026-12-28 16:46",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -820,7 +904,7 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 애드바이오텍[179530]은 투자사업 업체 프라임밸류투자조합의 주식 1천만주를 110억원에 취득한다고 28일 공...",
       "published": "2026-12-28T07:45:48Z",
       "published_kst": "2026-12-28 16:45",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -832,7 +916,7 @@
       "summary": "",
       "published": "2026-12-28T07:42:57Z",
       "published_kst": "2026-12-28 16:42",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -857,18 +941,6 @@
       "published": "2026-12-28T07:40:00Z",
       "published_kst": "2026-12-28 16:40",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "50f11ffeaff9",
-      "cat": "kr",
-      "title": "코스피, 개인 2.2조 매도에 2.05% 급락…삼전·하닉 동반 약세",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12RXZ0TjlZcGRrdEtNYnFqNmsyU0xUYlV0SGtNMTd1MDlxM2pNS1FhZmhQSENITExLSURaT3lDemhhUVJoMC1INU01MGNCSHkwMm9XeDZCWTBnT3AxTFNWazFLNmNBdFkyZU1zaA?oc=5",
-      "source": "뉴시안",
-      "summary": "",
-      "published": "2026-12-28T07:33:59Z",
-      "published_kst": "2026-12-28 16:33",
-      "score": 9.5,
       "sent": false
     },
     {
@@ -908,126 +980,6 @@
       "sent": false
     },
     {
-      "id": "e6760638d864",
-      "cat": "us",
-      "title": "Why is Cyient DLM stock crashing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-cyient-dlm-stock-crashing-today-93CH-5104279",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T07:33:03Z",
-      "published_kst": "2026-12-28 16:33",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "25a4325ef559",
-      "cat": "us",
-      "title": "Why is Olectra Greentech stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-olectra-greentech-stock-rallying-today-93CH-5104278",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T07:32:50Z",
-      "published_kst": "2026-12-28 16:32",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "d6ed1ee0e427",
-      "cat": "us",
-      "title": "Why is Samsung Electronics stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5104277",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T07:32:38Z",
-      "published_kst": "2026-12-28 16:32",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "dc5bd52a13aa",
-      "cat": "coin",
-      "title": "비트·이더 1년새 40%대 폭락…2027년 혹한기 벗어날까",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVl9RTklodVoyb09WVWRuSXJGQ2JzYkt0TkhXUHJ1WHd5Z3lINGVfc1Q5YkNodkQ1NGtHQ01lcW5STHFpaFhzMmVzSGhUS2hXbzdNZldhcjUtTHZ5Q3NsOFFWM2Zzd0owV3JsdmJn?oc=5",
-      "source": "아시아투데이",
-      "summary": "",
-      "published": "2026-12-28T07:31:03Z",
-      "published_kst": "2026-12-28 16:31",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "74bf20f3711a",
-      "cat": "kr",
-      "title": "미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261228119651008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 조현영 기자 = 미국의 대중국 반도체 수출 통제 강화법이 시행될 가능성이 높아지면서 28일 코스피 지수가 2% 넘게 하락했다.",
-      "published": "2026-12-28T07:28:16Z",
-      "published_kst": "2026-12-28 16:28",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "7f090ba016db",
-      "cat": "coin",
-      "title": "트럼프 “미군, 쿠바 정밀 타격”…하바나 군사시설 파괴 주장",
-      "link": "https://www.blockmedia.co.kr/archives/1184196?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "도널드 트럼프 미국 대통령이 미군의 쿠바 공습을 직접 발표했다. 하바나 항구의 군사시설과 해군 조선소를 타격해 쿠바의 드론·미사일 관련 공격용 무기를 제거했다고 주장했다. 트럼프 대통령은 28일(현지시각) 자신의 소셜미디어 트루스소셜(Truth Social)에 “내 지시에 따라 미군과 미 남부사령부가 쿠바의 공격용 드론…",
-      "published": "2026-12-28T07:20:53Z",
-      "published_kst": "2026-12-28 16:20",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "9c98089a29f0",
-      "cat": "coin",
-      "title": "크라켄 10억달러 조달 승부수…솔라나·이더리움에 쏠리는 시선",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IdThQSEFMenpWOGZXWVEyTlI1UUZkVVlKcWxVQ3VfZzBKendWTThlSV9Oenl0cVdJZGhNc3FrekhRdVJBY3AwdmFjX0FhUDVJUjlhYTFEclQxelVOamFXZGZnaEpwc21JMnI2N0hUMVJOODA?oc=5",
-      "source": "핀포인트뉴스",
-      "summary": "",
-      "published": "2026-12-28T07:19:13Z",
-      "published_kst": "2026-12-28 16:19",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "d6c9f34a4dfc",
-      "cat": "us",
-      "title": "Asia stocks fall on U.S. bill targeting China’s access to AI chips",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T07:19:12Z",
-      "published_kst": "2026-12-28 16:19",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "e047da714cad",
-      "cat": "coin",
-      "title": "비트코인, ETF 자금 유출 부담에 3% 가까이 ↓…6500만원선 '위태'",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Lb1dERFpnQnFzdXo0dmtqaGxtNHM2blh1bUY2cmJsbEZSSVFaU212VTNvNUFuSTVyT3p0TGdJS21rM1FLZ3duMkc4Wm5CWjg5MVFjV1VCQlRMbmlZNTBSadIBeEFVX3lxTFBieXJEYnItcUNhV3ZVWXZLVW1hMlA4S1RCRnY0b21XdHBkYjVKeDhqS1R3Si1JMWpoZ2hzaXJDWnNFVTFXM05zT1JQM0ZsUFZEUzUyWFo2UGdDMERMRktJWTFtRDBXSlM2bGVudzVuZkFjWDFZVkJDag?oc=5",
-      "source": "뉴시스",
-      "summary": "",
-      "published": "2026-12-28T07:16:12Z",
-      "published_kst": "2026-12-28 16:16",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "340f7ebe45fc",
-      "cat": "us",
-      "title": "U.S. stock futures fall as Trump lets China AI chip bill become law",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T07:09:37Z",
-      "published_kst": "2026-12-28 16:09",
-      "score": 7.0,
-      "sent": false
-    },
-    {
       "id": "7342485daaa1",
       "cat": "us",
       "title": "'결국 미국증시인가'…주가 하락기, 연금계좌 어떻게 굴릴까",
@@ -1048,7 +1000,7 @@
       "summary": "",
       "published": "2026-12-28T05:56:01Z",
       "published_kst": "2026-12-28 14:56",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -1072,7 +1024,19 @@
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "published": "2026-12-28T03:37:58Z",
       "published_kst": "2026-12-28 12:37",
-      "score": 4.0,
+      "score": 3.0,
+      "sent": false
+    },
+    {
+      "id": "05f1ee99e636",
+      "cat": "us",
+      "title": "샌디스크·슈퍼 마이크로, 2027년 S&P 500 최고 저평가주 후보···주가 반등 가능성은?",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPcEh2cXAzdHVFUXdBTnowd0ZOeGFDOVF3bGNkdmYydmMtaU43a0k4Vm14Y1lSZDl4MFdMa0ZsRUNncU1rZDZmSm9TaFFxbXVKZFdQazNLT3ZKVUl5WjlRWm9EclM1a2xLak5xZG9JY0NFdERvR09hNW1aSkxrM1lKTVN2dUZFTTdJNDVLVGlCNlBhRHpaendVeUNCOXU4dHlBY3hlQjV2M0xDSzFNX0k2QjZhOWVNOF9Jbi0teDlfYUQyQXY2RnowYjRUSWtVQVVWSEs2WUdzdU55WnNONEQzbUhxS2Y0bldfdW9nUXRqN084ay00aFNnTy1FcFNxS2dvQjVBMnJXSUhjSnphYnh6UG1HZ1poNUE4ZWZLaEJySWpFTnh1bHlHMzBuOXFxcGVESnZxdUVXWkZUNkRaYWFoVFRsWkRTbzNVTGhMRg?oc=5",
+      "source": "Benzinga",
+      "summary": "",
+      "published": "2026-12-28T02:50:14Z",
+      "published_kst": "2026-12-28 11:50",
+      "score": 7.0,
       "sent": false
     },
     {
@@ -1088,15 +1052,51 @@
       "sent": false
     },
     {
-      "id": "05f1ee99e636",
+      "id": "4f6c2f42badc",
       "cat": "us",
-      "title": "샌디스크·슈퍼 마이크로, 2027년 S&P 500 최고 저평가주 후보···주가 반등 가능성은?",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPcEh2cXAzdHVFUXdBTnowd0ZOeGFDOVF3bGNkdmYydmMtaU43a0k4Vm14Y1lSZDl4MFdMa0ZsRUNncU1rZDZmSm9TaFFxbXVKZFdQazNLT3ZKVUl5WjlRWm9EclM1a2xLak5xZG9JY0NFdERvR09hNW1aSkxrM1lKTVN2dUZFTTdJNDVLVGlCNlBhRHpaendVeUNCOXU4dHlBY3hlQjV2M0xDSzFNX0k2QjZhOWVNOF9Jbi0teDlfYUQyQXY2RnowYjRUSWtVQVVWSEs2WUdzdU55WnNONEQzbUhxS2Y0bldfdW9nUXRqN084ay00aFNnTy1FcFNxS2dvQjVBMnJXSUhjSnphYnh6UG1HZ1poNUE4ZWZLaEJySWpFTnh1bHlHMzBuOXFxcGVESnZxdUVXWkZUNkRaYWFoVFRsWkRTbzNVTGhMRg?oc=5",
-      "source": "Benzinga",
+      "title": "美증시 산타 랠리 이미 시작됐나…월가 \"내년 상반기 박스권 전망\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XUGxWT0x1X3hjMmtqdHlLRGgwODQ4dUVydzBhLWYzTy1SbXkxNG9oQ24yTDR4T29scndDRUhydDR4c1RNRXpIQmUzSlhMY2VLSTBLZENZNjBhUW1WMkRadGtLclF4TWhsWjFTTnB3em1PZw?oc=5",
+      "source": "KB Think",
       "summary": "",
-      "published": "2026-12-28T02:23:18Z",
-      "published_kst": "2026-12-28 11:23",
+      "published": "2026-12-28T00:56:13Z",
+      "published_kst": "2026-12-28 09:56",
+      "score": 3.0,
+      "sent": false
+    },
+    {
+      "id": "090c51b9a4e9",
+      "cat": "us",
+      "title": "엔비디아 공급사, 2027년 NVDA 주가 상승 움직임",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQWplRjE3ZzJhaEdWdUVvOUFCdGJzVXE5alpMUjVtV0Z2cldSS2M3RGp4dnpwZ2JpNV9DWk5NdDU0TmxIdjhtd1FEUDVwaTZPY3o2aDRfbmlxM0h5M0lfaTBZNTRqYUhRUWt4dw?oc=5",
+      "source": "BeInCrypto",
+      "summary": "",
+      "published": "2026-12-27T23:00:00Z",
+      "published_kst": "2026-12-28 08:00",
+      "score": 3.0,
+      "sent": false
+    },
+    {
+      "id": "7253a91ce9fe",
+      "cat": "us",
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "CNBC Top News",
+      "summary": "The Federal Reserve's December meeting minutes are the main event.",
+      "published": "2026-12-27T22:30:10Z",
+      "published_kst": "2026-12-28 07:30",
       "score": 7.0,
+      "sent": true
+    },
+    {
+      "id": "8894dbbdb33d",
+      "cat": "us",
+      "title": "[서학개미 레이더] 엔비디아 주가 40% 넘게 털렸다…장외 공매도 36%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwZ3R4RDRSZDRTNWRGRl9qNGRFY1VxaldDSzBEdVRKQkNfNTAyaTB3UE9JUFNseFAyQzVjX3Zfa1pEaERubXM4ZC1n?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-27T22:02:57Z",
+      "published_kst": "2026-12-28 07:02",
+      "score": 3.0,
       "sent": false
     }
   ],
