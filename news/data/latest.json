@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-28T17:40:12Z",
-  "generated_at_kst": "2026-12-29 02:40",
+  "generated_at": "2026-12-28T18:39:52Z",
+  "generated_at_kst": "2026-12-29 03:39",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48564.0,
-        "krw": 65015100,
-        "change_24h": -2.69
+        "usd": 48488.0,
+        "krw": 64907659,
+        "change_24h": -3.26
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1543.22,
-        "krw": 2065978,
-        "change_24h": -3.41
+        "usd": 1541.03,
+        "krw": 2062885,
+        "change_24h": -4.01
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.01,
-        "krw": 78994,
-        "change_24h": -2.57
+        "usd": 59.04,
+        "krw": 79039,
+        "change_24h": -3.16
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.76,
-        "krw": 1017,
-        "change_24h": -5.2
+        "krw": 1019,
+        "change_24h": -5.46
       }
     ],
     "fx": {
-      "usd_krw": 1337.87,
-      "change_pct": 0.38
+      "usd_krw": 1337.69,
+      "change_pct": 0.37
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7406.57,
-        "change_pct": -0.33
+        "value": 7414.22,
+        "change_pct": -0.23
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 25015.36,
-        "change_pct": -0.68
+        "value": 25056.61,
+        "change_pct": -0.52
       }
     ],
-    "updated_at": "2026-12-28T17:40:39Z"
+    "updated_at": "2026-12-28T18:40:21Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "a509f0a596c2",
+          "cat": "coin",
+          "title": "마운트곡스, 16억6000만달러 BTC 이동…매도 우려",
+          "link": "https://www.blockmedia.co.kr/archives/1184399?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 파산한 일본 디지털자산(가상자산) 거래소 마운트곡스(Mt. Gox)가 약 6개월 만에 16억6000만달러 규모의 비트코인(BTC)을 신규 지갑으로 이동했다. 보유 물량 대부분이 한꺼번에 이동하면서 채권자 상환 재개 여부와 잠재적인 매도 압력에 시장의 관심이 쏠리고 있다. 28일(현지시각) 디지털…",
+          "published": "2026-12-28T18:15:07Z",
+          "published_kst": "2026-12-29 03:15",
+          "score": 16.5,
+          "sent": true
+        },
+        {
+          "id": "18d4f9105b03",
+          "cat": "coin",
+          "title": "미국, 쿠바 공습에 증시·비트코인 동반 하락",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oN1N0QTdBX3FfY3pjZVNqRkhLOWtpQms5UlJnQThEN0lqU2tqVmFMM1k3NlJrSGpld2tUVkRMWUZsMjVXbjRlMXpTeURaSE83UkRSUnRmT3I?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-28T18:04:00Z",
+          "published_kst": "2026-12-29 03:04",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "087eb646f713",
+          "cat": "coin",
+          "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+          "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+          "source": "Decrypt",
+          "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-e…",
+          "published": "2026-12-28T17:50:47Z",
+          "published_kst": "2026-12-29 02:50",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "b280ad7454f2",
+          "cat": "coin",
+          "title": "Why the IRS can count a Bitcoin futures gain before you close the trade",
+          "link": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
+          "source": "CryptoSlate",
+          "summary": "A $1,000 move per bitcoin can mean a $5,000 gain or loss on one qualifying CME contract held into January. Read the full story on CryptoSlate Understand the crypto stories that ma…",
+          "published": "2026-12-28T17:40:36Z",
+          "published_kst": "2026-12-29 02:40",
+          "score": 9.0,
+          "sent": false
+        },
+        {
           "id": "3eddef99d570",
           "cat": "coin",
           "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
@@ -80,7 +128,7 @@
           "summary": "Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoin’s mining difficulty fell 5.94% to 126.67 trillion…",
           "published": "2026-12-28T17:36:00Z",
           "published_kst": "2026-12-29 02:36",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -92,8 +140,20 @@
           "summary": "",
           "published": "2026-12-28T17:30:33Z",
           "published_kst": "2026-12-29 02:30",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
+        },
+        {
+          "id": "41b1558709c2",
+          "cat": "coin",
+          "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+          "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+          "source": "Bitcoin Magazine",
+          "summary": "▶ Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discre…",
+          "published": "2026-12-28T17:30:23Z",
+          "published_kst": "2026-12-29 02:30",
+          "score": 5.5,
+          "sent": false
         },
         {
           "id": "64897bbc769d",
@@ -104,7 +164,7 @@
           "summary": "",
           "published": "2026-12-28T17:07:02Z",
           "published_kst": "2026-12-29 02:07",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +176,7 @@
           "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left i…",
           "published": "2026-12-28T16:58:01Z",
           "published_kst": "2026-12-29 01:58",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -128,7 +188,7 @@
           "summary": "Bitcoin Magazine The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders From The Global Issue: Inside Soweto West, Kibera, wh…",
           "published": "2026-12-28T16:57:19Z",
           "published_kst": "2026-12-29 01:57",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -140,7 +200,7 @@
           "summary": "",
           "published": "2026-12-28T16:51:37Z",
           "published_kst": "2026-12-29 01:51",
-          "score": 12.5,
+          "score": 11.0,
           "sent": true
         },
         {
@@ -152,7 +212,7 @@
           "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
           "published": "2026-12-28T16:43:29Z",
           "published_kst": "2026-12-29 01:43",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -164,7 +224,7 @@
           "summary": "For the week ending Dec. 26, Solana apps recorded 43 cents per dollar of fees, but Ethereum still led by $5.14 million over 30 days. Read the full story on CryptoSlate Understand…",
           "published": "2026-12-28T16:40:32Z",
           "published_kst": "2026-12-29 01:40",
-          "score": 13.0,
+          "score": 11.5,
           "sent": true
         },
         {
@@ -177,66 +237,6 @@
           "published": "2026-12-28T16:22:15Z",
           "published_kst": "2026-12-29 01:22",
           "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "deea3454085b",
-          "cat": "coin",
-          "title": "미국, 쿠바 공습에 뉴욕증시 하락…크루즈주 5%↓",
-          "link": "https://www.blockmedia.co.kr/archives/1184369?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 도널드 트럼프 미국 대통령의 쿠바 군사 공격 여파로 뉴욕증시 3대 지수가 일제히 하락 출발했다. 카리브해 지역 여행 차질 우려로 항공·크루즈 관련주가 직격탄을 맞았으며 중국에 대한 첨단 인공지능(AI) 반도체 수출 규제까지 겹치면서 기술주도 약세를 보였다. 28일(현지시각) 비인크립토에 따르면…",
-          "published": "2026-12-28T16:17:13Z",
-          "published_kst": "2026-12-29 01:17",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "da735cbb1402",
-          "cat": "coin",
-          "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
-          "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
-          "source": "Bitcoin Magazine",
-          "summary": "Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit p…",
-          "published": "2026-12-28T16:03:41Z",
-          "published_kst": "2026-12-29 01:03",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "10c8ee539173",
-          "cat": "coin",
-          "title": "이더리움, 양자 내성 보안 전환에도 기존 토큰 인출 권한 유지…지갑 보안 사각지대 부각",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GV05qenFrdmJ2STZyYTFCS3RZMWVzNkRBb2daYWMxNENJbXRXVTB1MjFBUmxWSDRGRnRHV29Uc3JqLTk4UUpwSWhHU094NVdU?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-28T16:02:36Z",
-          "published_kst": "2026-12-29 01:02",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "4c6a63d201fb",
-          "cat": "coin",
-          "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-          "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-          "source": "The Block",
-          "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
-          "published": "2026-12-28T15:58:28Z",
-          "published_kst": "2026-12-29 00:58",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "a4c3d5cc9c37",
-          "cat": "coin",
-          "title": "스트래티지, 8주 만에 비트코인 매입 중단…보통주 팔아 우선주 재매입｜Global Money Club",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ZzBaSG9Cd1dZUHJzck84aTEyU2s4VWtTS2VNSjQyT0t4RHV6eGVFTlBnUU1md0lkeWFVbElMRXhKWVdjZzhxcm9HZ0g1T2dxY2NKbG9ELWpDZ0U?oc=5",
-          "source": "중앙일보",
-          "summary": "",
-          "published": "2026-12-28T15:54:20Z",
-          "published_kst": "2026-12-29 00:54",
-          "score": 9.5,
           "sent": false
         }
       ]
@@ -282,6 +282,18 @@
           "published_kst": "2026-12-29 03:46",
           "score": 16.5,
           "sent": false
+        },
+        {
+          "id": "7151cb9a84c7",
+          "cat": "kr",
+          "title": "[부꾸미]\"반도체 올인은 금물\"…2027년 돈 버는 ETF, 따로 있다",
+          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122816550951627",
+          "source": "머니투데이",
+          "summary": "최창규 미래에셋자산운용 ETF컨설팅본부장(이사)② \"2027년은 '반도체 올인'나 '전력기기 올인' 등은 금물입니다.\" 최창규 미래에셋자산운용 ETF컨설팅본부장(이사)은 머니투데이 증권 전문 유튜브 채널 '부꾸미-부자를 꿈꾸는 개미'와의 인터뷰에서 \"올해 쏠림이 과했다 보니 이를 경계하는 시각이 많아졌다\"며 이같이 말했…",
+          "published": "2026-12-28T18:30:00Z",
+          "published_kst": "2026-12-29 03:30",
+          "score": 12.5,
+          "sent": true
         },
         {
           "id": "9c3f527e46dc",
@@ -402,18 +414,6 @@
           "published_kst": "2026-12-28 16:46",
           "score": 9.0,
           "sent": false
-        },
-        {
-          "id": "bb839a6f84ad",
-          "cat": "kr",
-          "title": "애드바이오텍 \"프라임밸류투자조합 주식 110억원에 취득\"",
-          "link": "https://www.yna.co.kr/view/AKR20261228133700008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스닥 상장사 애드바이오텍[179530]은 투자사업 업체 프라임밸류투자조합의 주식 1천만주를 110억원에 취득한다고 28일 공...",
-          "published": "2026-12-28T07:45:48Z",
-          "published_kst": "2026-12-28 16:45",
-          "score": 7.0,
-          "sent": false
         }
       ]
     },
@@ -424,6 +424,78 @@
       "count": 14,
       "items": [
         {
+          "id": "d1aaf70e028c",
+          "cat": "us",
+          "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+          "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+          "published": "2026-12-28T18:13:00Z",
+          "published_kst": "2026-12-29 03:13",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "7e31fab02d28",
+          "cat": "us",
+          "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
+          "link": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+          "source": "CNBC Markets",
+          "summary": "SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.",
+          "published": "2026-12-28T18:04:48Z",
+          "published_kst": "2026-12-29 03:04",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "9ff91e4d33ab",
+          "cat": "us",
+          "title": "Defense stocks near-term outlook after the Havana strikes",
+          "link": "https://www.investing.com/news/stock-market-news/defense-stocks-nearterm-outlook-after-the-havana-strikes-93CH-5104936",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-28T17:57:44Z",
+          "published_kst": "2026-12-29 02:57",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "229315e93cf6",
+          "cat": "us",
+          "title": "European stocks starts final week of year higher as energy, defensives gain",
+          "link": "https://www.investing.com/news/stock-market-news/european-shares-muted-as-energy-gains-offset-tech-losses-5104287",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-28T17:48:20Z",
+          "published_kst": "2026-12-29 02:48",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "02ff5109b7f8",
+          "cat": "us",
+          "title": "FOMC minutes and key events to watch in a holiday-shortened week",
+          "link": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-key-events-to-watch-in-a-holidayshortened-week-93CH-5104927",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-28T17:46:18Z",
+          "published_kst": "2026-12-29 02:46",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "a2f08e4ab770",
+          "cat": "us",
+          "title": "Holiday week earnings preview: a thin slate of small-cap and OTC names",
+          "link": "https://www.investing.com/news/stock-market-news/holiday-week-earnings-preview-a-thin-slate-of-smallcap-and-otc-names-93CH-5104924",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-28T17:46:08Z",
+          "published_kst": "2026-12-29 02:46",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "c52bb7566846",
           "cat": "us",
           "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -432,7 +504,7 @@
           "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
           "published": "2026-12-28T17:31:11Z",
           "published_kst": "2026-12-29 02:31",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -444,79 +516,7 @@
           "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
           "published": "2026-12-28T17:16:45Z",
           "published_kst": "2026-12-29 02:16",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "7ca6dfbc2908",
-          "cat": "us",
-          "title": "Spain stocks higher at close of trade; IBEX 35 up 0.03%",
-          "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-003-5104899",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T17:08:30Z",
-          "published_kst": "2026-12-29 02:08",
-          "score": 10.5,
-          "sent": true
-        },
-        {
-          "id": "7da41a594b3f",
-          "cat": "us",
-          "title": "Portugal stocks lower at close of trade; PSI down 0.22%",
-          "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-022-5104898",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T17:08:05Z",
-          "published_kst": "2026-12-29 02:08",
-          "score": 10.5,
-          "sent": true
-        },
-        {
-          "id": "0c5712741f02",
-          "cat": "us",
-          "title": "Netherlands stocks higher at close of trade; AEX up 0.59%",
-          "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-059-5104897",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T17:07:36Z",
-          "published_kst": "2026-12-29 02:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "a0887a7f72c6",
-          "cat": "us",
-          "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 0.37%",
-          "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-037-5104895",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T17:07:09Z",
-          "published_kst": "2026-12-29 02:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "41b4043f6db4",
-          "cat": "us",
-          "title": "Germany stocks higher at close of trade; DAX up 0.52%",
-          "link": "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-052-5104893",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T17:06:16Z",
-          "published_kst": "2026-12-29 02:06",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "baee1ffb110d",
-          "cat": "us",
-          "title": "France stocks higher at close of trade; CAC 40 up 0.23%",
-          "link": "https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-023-5104892",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-28T17:05:32Z",
-          "published_kst": "2026-12-29 02:05",
-          "score": 10.5,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -528,7 +528,7 @@
           "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
           "published": "2026-12-28T16:59:21Z",
           "published_kst": "2026-12-29 01:59",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -564,7 +564,7 @@
           "summary": "",
           "published": "2026-12-28T15:20:12Z",
           "published_kst": "2026-12-29 00:20",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -576,7 +576,7 @@
           "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
           "published": "2026-12-28T15:01:00Z",
           "published_kst": "2026-12-29 00:01",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -588,7 +588,7 @@
           "summary": "",
           "published": "2026-12-28T14:54:00Z",
           "published_kst": "2026-12-28 23:54",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         }
       ]
@@ -632,6 +632,138 @@
       "sent": false
     },
     {
+      "id": "7151cb9a84c7",
+      "cat": "kr",
+      "title": "[부꾸미]\"반도체 올인은 금물\"…2027년 돈 버는 ETF, 따로 있다",
+      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122816550951627",
+      "source": "머니투데이",
+      "summary": "최창규 미래에셋자산운용 ETF컨설팅본부장(이사)② \"2027년은 '반도체 올인'나 '전력기기 올인' 등은 금물입니다.\" 최창규 미래에셋자산운용 ETF컨설팅본부장(이사)은 머니투데이 증권 전문 유튜브 채널 '부꾸미-부자를 꿈꾸는 개미'와의 인터뷰에서 \"올해 쏠림이 과했다 보니 이를 경계하는 시각이 많아졌다\"며 이같이 말했…",
+      "published": "2026-12-28T18:30:00Z",
+      "published_kst": "2026-12-29 03:30",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "a509f0a596c2",
+      "cat": "coin",
+      "title": "마운트곡스, 16억6000만달러 BTC 이동…매도 우려",
+      "link": "https://www.blockmedia.co.kr/archives/1184399?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 파산한 일본 디지털자산(가상자산) 거래소 마운트곡스(Mt. Gox)가 약 6개월 만에 16억6000만달러 규모의 비트코인(BTC)을 신규 지갑으로 이동했다. 보유 물량 대부분이 한꺼번에 이동하면서 채권자 상환 재개 여부와 잠재적인 매도 압력에 시장의 관심이 쏠리고 있다. 28일(현지시각) 디지털…",
+      "published": "2026-12-28T18:15:07Z",
+      "published_kst": "2026-12-29 03:15",
+      "score": 16.5,
+      "sent": true
+    },
+    {
+      "id": "d1aaf70e028c",
+      "cat": "us",
+      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+      "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+      "published": "2026-12-28T18:13:00Z",
+      "published_kst": "2026-12-29 03:13",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "7e31fab02d28",
+      "cat": "us",
+      "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
+      "link": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+      "source": "CNBC Markets",
+      "summary": "SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.",
+      "published": "2026-12-28T18:04:48Z",
+      "published_kst": "2026-12-29 03:04",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "18d4f9105b03",
+      "cat": "coin",
+      "title": "미국, 쿠바 공습에 증시·비트코인 동반 하락",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oN1N0QTdBX3FfY3pjZVNqRkhLOWtpQms5UlJnQThEN0lqU2tqVmFMM1k3NlJrSGpld2tUVkRMWUZsMjVXbjRlMXpTeURaSE83UkRSUnRmT3I?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-28T18:04:00Z",
+      "published_kst": "2026-12-29 03:04",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "9ff91e4d33ab",
+      "cat": "us",
+      "title": "Defense stocks near-term outlook after the Havana strikes",
+      "link": "https://www.investing.com/news/stock-market-news/defense-stocks-nearterm-outlook-after-the-havana-strikes-93CH-5104936",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-28T17:57:44Z",
+      "published_kst": "2026-12-29 02:57",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "087eb646f713",
+      "cat": "coin",
+      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+      "source": "Decrypt",
+      "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-e…",
+      "published": "2026-12-28T17:50:47Z",
+      "published_kst": "2026-12-29 02:50",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "229315e93cf6",
+      "cat": "us",
+      "title": "European stocks starts final week of year higher as energy, defensives gain",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-muted-as-energy-gains-offset-tech-losses-5104287",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-28T17:48:20Z",
+      "published_kst": "2026-12-29 02:48",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "02ff5109b7f8",
+      "cat": "us",
+      "title": "FOMC minutes and key events to watch in a holiday-shortened week",
+      "link": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-key-events-to-watch-in-a-holidayshortened-week-93CH-5104927",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-28T17:46:18Z",
+      "published_kst": "2026-12-29 02:46",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "a2f08e4ab770",
+      "cat": "us",
+      "title": "Holiday week earnings preview: a thin slate of small-cap and OTC names",
+      "link": "https://www.investing.com/news/stock-market-news/holiday-week-earnings-preview-a-thin-slate-of-smallcap-and-otc-names-93CH-5104924",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-28T17:46:08Z",
+      "published_kst": "2026-12-29 02:46",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "b280ad7454f2",
+      "cat": "coin",
+      "title": "Why the IRS can count a Bitcoin futures gain before you close the trade",
+      "link": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
+      "source": "CryptoSlate",
+      "summary": "A $1,000 move per bitcoin can mean a $5,000 gain or loss on one qualifying CME contract held into January. Read the full story on CryptoSlate Understand the crypto stories that ma…",
+      "published": "2026-12-28T17:40:36Z",
+      "published_kst": "2026-12-29 02:40",
+      "score": 9.0,
+      "sent": false
+    },
+    {
       "id": "3eddef99d570",
       "cat": "coin",
       "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
@@ -640,7 +772,7 @@
       "summary": "Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoin’s mining difficulty fell 5.94% to 126.67 trillion…",
       "published": "2026-12-28T17:36:00Z",
       "published_kst": "2026-12-29 02:36",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -652,7 +784,7 @@
       "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
       "published": "2026-12-28T17:31:11Z",
       "published_kst": "2026-12-29 02:31",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -664,8 +796,20 @@
       "summary": "",
       "published": "2026-12-28T17:30:33Z",
       "published_kst": "2026-12-29 02:30",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
+    },
+    {
+      "id": "41b1558709c2",
+      "cat": "coin",
+      "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+      "source": "Bitcoin Magazine",
+      "summary": "▶ Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discre…",
+      "published": "2026-12-28T17:30:23Z",
+      "published_kst": "2026-12-29 02:30",
+      "score": 5.5,
+      "sent": false
     },
     {
       "id": "0384d2ff0ee9",
@@ -676,55 +820,7 @@
       "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
       "published": "2026-12-28T17:16:45Z",
       "published_kst": "2026-12-29 02:16",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "7ca6dfbc2908",
-      "cat": "us",
-      "title": "Spain stocks higher at close of trade; IBEX 35 up 0.03%",
-      "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-003-5104899",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T17:08:30Z",
-      "published_kst": "2026-12-29 02:08",
-      "score": 10.5,
-      "sent": true
-    },
-    {
-      "id": "7da41a594b3f",
-      "cat": "us",
-      "title": "Portugal stocks lower at close of trade; PSI down 0.22%",
-      "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-022-5104898",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T17:08:05Z",
-      "published_kst": "2026-12-29 02:08",
-      "score": 10.5,
-      "sent": true
-    },
-    {
-      "id": "0c5712741f02",
-      "cat": "us",
-      "title": "Netherlands stocks higher at close of trade; AEX up 0.59%",
-      "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-059-5104897",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T17:07:36Z",
-      "published_kst": "2026-12-29 02:07",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "a0887a7f72c6",
-      "cat": "us",
-      "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 0.37%",
-      "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-037-5104895",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T17:07:09Z",
-      "published_kst": "2026-12-29 02:07",
-      "score": 10.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -736,31 +832,7 @@
       "summary": "",
       "published": "2026-12-28T17:07:02Z",
       "published_kst": "2026-12-29 02:07",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "41b4043f6db4",
-      "cat": "us",
-      "title": "Germany stocks higher at close of trade; DAX up 0.52%",
-      "link": "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-052-5104893",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T17:06:16Z",
-      "published_kst": "2026-12-29 02:06",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "baee1ffb110d",
-      "cat": "us",
-      "title": "France stocks higher at close of trade; CAC 40 up 0.23%",
-      "link": "https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-023-5104892",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-28T17:05:32Z",
-      "published_kst": "2026-12-29 02:05",
-      "score": 10.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -772,7 +844,7 @@
       "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
       "published": "2026-12-28T16:59:21Z",
       "published_kst": "2026-12-29 01:59",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -784,7 +856,7 @@
       "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left i…",
       "published": "2026-12-28T16:58:01Z",
       "published_kst": "2026-12-29 01:58",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -796,7 +868,7 @@
       "summary": "Bitcoin Magazine The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders From The Global Issue: Inside Soweto West, Kibera, wh…",
       "published": "2026-12-28T16:57:19Z",
       "published_kst": "2026-12-29 01:57",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -808,7 +880,7 @@
       "summary": "",
       "published": "2026-12-28T16:51:37Z",
       "published_kst": "2026-12-29 01:51",
-      "score": 12.5,
+      "score": 11.0,
       "sent": true
     },
     {
@@ -820,7 +892,7 @@
       "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
       "published": "2026-12-28T16:43:29Z",
       "published_kst": "2026-12-29 01:43",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -832,7 +904,7 @@
       "summary": "For the week ending Dec. 26, Solana apps recorded 43 cents per dollar of fees, but Ethereum still led by $5.14 million over 30 days. Read the full story on CryptoSlate Understand…",
       "published": "2026-12-28T16:40:32Z",
       "published_kst": "2026-12-29 01:40",
-      "score": 13.0,
+      "score": 11.5,
       "sent": true
     },
     {
@@ -860,42 +932,6 @@
       "sent": false
     },
     {
-      "id": "deea3454085b",
-      "cat": "coin",
-      "title": "미국, 쿠바 공습에 뉴욕증시 하락…크루즈주 5%↓",
-      "link": "https://www.blockmedia.co.kr/archives/1184369?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 도널드 트럼프 미국 대통령의 쿠바 군사 공격 여파로 뉴욕증시 3대 지수가 일제히 하락 출발했다. 카리브해 지역 여행 차질 우려로 항공·크루즈 관련주가 직격탄을 맞았으며 중국에 대한 첨단 인공지능(AI) 반도체 수출 규제까지 겹치면서 기술주도 약세를 보였다. 28일(현지시각) 비인크립토에 따르면…",
-      "published": "2026-12-28T16:17:13Z",
-      "published_kst": "2026-12-29 01:17",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "da735cbb1402",
-      "cat": "coin",
-      "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
-      "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
-      "source": "Bitcoin Magazine",
-      "summary": "Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit p…",
-      "published": "2026-12-28T16:03:41Z",
-      "published_kst": "2026-12-29 01:03",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "10c8ee539173",
-      "cat": "coin",
-      "title": "이더리움, 양자 내성 보안 전환에도 기존 토큰 인출 권한 유지…지갑 보안 사각지대 부각",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GV05qenFrdmJ2STZyYTFCS3RZMWVzNkRBb2daYWMxNENJbXRXVTB1MjFBUmxWSDRGRnRHV29Uc3JqLTk4UUpwSWhHU094NVdU?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-28T16:02:36Z",
-      "published_kst": "2026-12-29 01:02",
-      "score": 7.5,
-      "sent": false
-    },
-    {
       "id": "9de926679e51",
       "cat": "us",
       "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
@@ -908,30 +944,6 @@
       "sent": true
     },
     {
-      "id": "4c6a63d201fb",
-      "cat": "coin",
-      "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-      "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-      "source": "The Block",
-      "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
-      "published": "2026-12-28T15:58:28Z",
-      "published_kst": "2026-12-29 00:58",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "a4c3d5cc9c37",
-      "cat": "coin",
-      "title": "스트래티지, 8주 만에 비트코인 매입 중단…보통주 팔아 우선주 재매입｜Global Money Club",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ZzBaSG9Cd1dZUHJzck84aTEyU2s4VWtTS2VNSjQyT0t4RHV6eGVFTlBnUU1md0lkeWFVbElMRXhKWVdjZzhxcm9HZ0g1T2dxY2NKbG9ELWpDZ0U?oc=5",
-      "source": "중앙일보",
-      "summary": "",
-      "published": "2026-12-28T15:54:20Z",
-      "published_kst": "2026-12-29 00:54",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "70b315b15fd8",
       "cat": "us",
       "title": "엔비디아 주가 3% 하락, 싱가포르 메가스피드 기소",
@@ -940,7 +952,7 @@
       "summary": "",
       "published": "2026-12-28T15:20:12Z",
       "published_kst": "2026-12-29 00:20",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -952,7 +964,7 @@
       "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
       "published": "2026-12-28T15:01:00Z",
       "published_kst": "2026-12-29 00:01",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -964,7 +976,7 @@
       "summary": "",
       "published": "2026-12-28T14:54:00Z",
       "published_kst": "2026-12-28 23:54",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -1086,18 +1098,6 @@
       "published_kst": "2026-12-28 16:46",
       "score": 9.0,
       "sent": false
-    },
-    {
-      "id": "bb839a6f84ad",
-      "cat": "kr",
-      "title": "애드바이오텍 \"프라임밸류투자조합 주식 110억원에 취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261228133700008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 애드바이오텍[179530]은 투자사업 업체 프라임밸류투자조합의 주식 1천만주를 110억원에 취득한다고 28일 공...",
-      "published": "2026-12-28T07:45:48Z",
-      "published_kst": "2026-12-28 16:45",
-      "score": 7.0,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 4,
-    "candidates": 4,
+    "sent_this_run": 5,
+    "candidates": 5,
     "first_run": false,
     "errors": []
   }
