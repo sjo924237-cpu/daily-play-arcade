@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-29T19:43:29Z",
-  "generated_at_kst": "2026-12-30 04:43",
+  "generated_at": "2026-12-29T20:36:46Z",
+  "generated_at_kst": "2026-12-30 05:36",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 47756.0,
-        "krw": 63639637,
-        "change_24h": -1.56
+        "usd": 47891.0,
+        "krw": 63823539,
+        "change_24h": -1.41
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1524.4,
-        "krw": 2031412,
-        "change_24h": -1.48
+        "usd": 1533.11,
+        "krw": 2043152,
+        "change_24h": -1.11
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.75,
-        "krw": 78295,
-        "change_24h": -0.71
+        "usd": 58.91,
+        "krw": 78512,
+        "change_24h": -0.68
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 993,
-        "change_24h": -2.12
+        "krw": 996,
+        "change_24h": -2.17
       }
     ],
     "fx": {
-      "usd_krw": 1332.19,
-      "change_pct": -0.45
+      "usd_krw": 1331.96,
+      "change_pct": -0.47
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7386.72,
-        "change_pct": -0.43
+        "value": 7395.33,
+        "change_pct": -0.32
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24905.0,
-        "change_pct": -0.74
+        "value": 24934.87,
+        "change_pct": -0.62
       }
     ],
-    "updated_at": "2026-12-29T19:43:57Z"
+    "updated_at": "2026-12-29T20:37:09Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,150 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "1d343d78d398",
+          "cat": "coin",
+          "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+          "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+          "source": "Decrypt",
+          "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate…",
+          "published": "2026-12-29T20:34:57Z",
+          "published_kst": "2026-12-30 05:34",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "885a1caa2e07",
+          "cat": "coin",
+          "title": "Google traces Gemini 4 code theft to an employee credential vulnerability",
+          "link": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
+          "source": "CryptoSlate",
+          "summary": "Google found no signs of unauthorized access to customer data but has yet to say how much code the attacker copied. Read the full story on CryptoSlate Understand the crypto storie…",
+          "published": "2026-12-29T20:30:31Z",
+          "published_kst": "2026-12-30 05:30",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "81d83ebe1fa2",
+          "cat": "coin",
+          "title": "젠슨 황 리스크에 엔비디아 지배력 약화…구글·AMD 부상",
+          "link": "https://www.blockmedia.co.kr/archives/1184877?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "젠슨 황 엔비디아 최고경영자(CEO)가 사임과 복귀를 거친 지 한 달 만에 인공지능(AI) 반도체 시장에서 엔비디아의 지배력이 흔들리고 있다. 미국 정치권의 조사와 경영진을 둘러싼 논란이 이어지는 가운데 주요 고객사들이 구글과 AMD 등 경쟁사 제품 도입을 적극 검토하고 있다. 29일(현지시각) 로이터통신이 기업 경영진…",
+          "published": "2026-12-29T20:24:21Z",
+          "published_kst": "2026-12-30 05:24",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "1817daefd030",
+          "cat": "coin",
+          "title": "글래스노드 \"비트코인, 과거보다 빠른 회복세…3개월 내 저점 재시험 가능성\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRWkNYYlV1ZXBzelRubU5DaWp3aVlZdnF1cGVfOFB2NmlvY0xfN3hrTzR2dnE4MVAwUzB5eDFreFRFMlVMOXV3T3A3bGVRdTYw?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-29T20:08:14Z",
+          "published_kst": "2026-12-30 05:08",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "759545fe193c",
+          "cat": "coin",
+          "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+          "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+          "source": "Decrypt",
+          "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated sec…",
+          "published": "2026-12-29T20:08:10Z",
+          "published_kst": "2026-12-30 05:08",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "3b9d3096d416",
+          "cat": "coin",
+          "title": "[12월 마지막 주] 공급량 변화에 주목할 가상화폐 정리",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BVTljaVE3UGZTVDlzMm5lYkpEaVVfMEVpbGpWekpYNEpURTh1UkRxZUQ2eWNwb2U2eHF0cUZLeXV1QmU4VGtYZF9IWElFQV9YX01NcTBuVm5IR1NfRVd2Q0NoX2J6dVR2UFBXNg?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-29T20:06:16Z",
+          "published_kst": "2026-12-30 05:06",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "6ddcfd4f29af",
+          "cat": "coin",
+          "title": "[모닝 시세브리핑] 암호화폐 시장 하락세… 비트코인 47,836달러, 이더리움 1,531달러",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yU2Y1Njczd3ZKdGpONHZMV0RWVmRlN1VTUW1kSDl6YXhic1FST3l0T0c0NDY2QTlXUmV4S0c4SS12clQ5dkVXaDBYbjAxVUJiaW5TZkJ2UXnSAV5BVV95cUxNM2EydUsza2hOczlhSWpQUDZEZGRnYWs0c0tlTnRDRFdvMU9EaXNIM0IycG1nSktuNFc0ZFo2NUU1ZGtnNFJkaE9jZXhybHhNcUxMS3djSENZR0ZvSl93?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2026-12-29T20:01:36Z",
+          "published_kst": "2026-12-30 05:01",
+          "score": 15.0,
+          "sent": true
+        },
+        {
+          "id": "4a9d26db051e",
+          "cat": "coin",
+          "title": "마운트곡스 비트코인 3만4,358개 이동에 매도 압력‘주목’",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vcm5uenV2ZFY5Z0xJTDJqT1JDaWpwZHZKdzZSbVVCZ2J4ampoSVBjSmZGTjctcXYwdkM4Z0o2dnlQZllHbTRhZEE4WjdKU2hxSU5sVGFxbDhyWkY3MHZfUEgwUTlRMHUyM2FaaA?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-29T20:00:54Z",
+          "published_kst": "2026-12-30 05:00",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "7d0c7126a507",
+          "cat": "coin",
+          "title": "비트코인-나스닥 동조화 약화 속 보유자 손익도 변화",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SVGdrNEl1N3VVenFEcUVsOUpHUmJHMlNkTlN2RXgyd2xsNkdrWlo4T2NxN0pwLUlDUlBmaFJ4bnlsaWlMV3ZTX1d3djE5bnZSRXFrSU53cnBQT1l0bHFkeUc4UktNbmM5ZWo0cA?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-29T19:55:58Z",
+          "published_kst": "2026-12-30 04:55",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "ce8c3991cbf0",
+          "cat": "coin",
+          "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+          "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+          "source": "Bitcoin Magazine",
+          "summary": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finan…",
+          "published": "2026-12-29T19:50:17Z",
+          "published_kst": "2026-12-30 04:50",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "8b31384caab2",
+          "cat": "coin",
+          "title": "비트코인 옵션시장 반등 기대 약화",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMakRQYkE2bFlMUmRzT1hVc0JaTWxISGJQbVN0d2lfRktNbk56UE1OQm1FX2NkNklrdjZQUDRUR0FtS1gwTkpKaTQ1enVYSmlMZ1dVamtVMzdlTV95ZU5yOXFBTjNkQWxEWUo3Tw?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-29T19:44:28Z",
+          "published_kst": "2026-12-30 04:44",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "dea4da3a3ccc",
+          "cat": "coin",
+          "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
+          "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+          "source": "Bitcoin Magazine",
+          "summary": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Co…",
+          "published": "2026-12-29T19:43:55Z",
+          "published_kst": "2026-12-30 04:43",
+          "score": 7.0,
+          "sent": false
+        },
         {
           "id": "6c3dd64e914c",
           "cat": "coin",
@@ -92,151 +236,7 @@
           "summary": "[멕시코=심영재 특파원] 내년 글로벌 인공지능(AI) 투자 규모가 1조8000억달러에 달할 것으로 전망되는 가운데 엔비디아와 앤트로픽(앤스로픽)의 주가 향방에 관심이 쏠리고 있다. 엔비디아는 대규모 자사주 매입과 매출 성장이, 앤트로픽은 기업공개(IPO) 이후 첫 실적 발표와 보호예수 해제가 주요 변수로 꼽힌다. 29일…",
           "published": "2026-12-29T19:25:00Z",
           "published_kst": "2026-12-30 04:25",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "edc0679708fb",
-          "cat": "coin",
-          "title": "비트마인, 76주 만에 ETH 매수 중단…자사주 매입 전환(종합)",
-          "link": "https://www.blockmedia.co.kr/archives/1184835?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "톰 리가 이끄는 세계 최대 이더리움(ETH) 보유 기업 비트마인 이머전 테크놀로지스(BMNR)가 76주간 이어온 이더리움 매수를 중단했다. 전체 이더리움 공급량의 5%를 확보한다는 목표를 달성하면서 자사주 매입과 스테이킹 수익 확대에 집중하는 전략으로 전환했다. 29일(현지시각) 디크립트에 따르면 비트마인은 전날 발표한…",
-          "published": "2026-12-29T19:20:30Z",
-          "published_kst": "2026-12-30 04:20",
-          "score": 14.5,
-          "sent": true
-        },
-        {
-          "id": "aa2a3a96f7bd",
-          "cat": "coin",
-          "title": "미 의회, 내년 2월 AI 청문회…빅테크 수장 5인 총출동",
-          "link": "https://www.blockmedia.co.kr/archives/1184822?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "일론 머스크 스페이스X 최고경영자(CEO)와 샘 올트먼 오픈AI CEO, 마크 저커버그 메타 CEO 등 미국 주요 인공지능(AI) 기업 수장 5명이 내년 2월 미국 하원 청문회에 출석한다. 의회 상·하원을 장악한 민주당이 AI 산업에 대한 규제와 감독 강화에 나선다. 29일(현지시각) 블룸버그통신에 따르면 차기 미국 하…",
-          "published": "2026-12-29T19:17:38Z",
-          "published_kst": "2026-12-30 04:17",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "4fd87e63519b",
-          "cat": "coin",
-          "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-          "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-          "source": "Decrypt",
-          "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long p…",
-          "published": "2026-12-29T19:16:03Z",
-          "published_kst": "2026-12-30 04:16",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "08d48b958d58",
-          "cat": "coin",
-          "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
-          "link": "https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/",
-          "source": "CryptoSlate",
-          "summary": "Crédit Mutuel Arkéa says some funds went to crypto platforms, but its final loss remains unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter a…",
-          "published": "2026-12-29T19:15:39Z",
-          "published_kst": "2026-12-30 04:15",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "151371cba564",
-          "cat": "coin",
-          "title": "피터 시프 “비트코인 내년 1분기 4만달러 붕괴…3년 연속 하락”",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80TzFacURpUDNtQTJVQzdpbmEwZm5OSDlIZ0xqQ19GOXlmUGxOSkVaeHVURkNPZ1RmOXFjTVFPSmVSUDlfdU1KUzk0c0VlbnRaLTE2M3dJWmQ?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-29T19:15:10Z",
-          "published_kst": "2026-12-30 04:15",
-          "score": 12.5,
-          "sent": true
-        },
-        {
-          "id": "f22b51ded1fe",
-          "cat": "coin",
-          "title": "구글, 성탄절 해킹 피해…제미나이4 모델 코드 유출",
-          "link": "https://www.blockmedia.co.kr/archives/1184799?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "구글이 크리스마스 연휴 기간 사이버 공격을 받아 인공지능(AI) 모델 제미나이4(Gemini 4)의 코드 일부를 탈취당했다. 다만 고객 개인정보와 AI 학습 데이터 유출 정황은 발견되지 않았다. 29일(현지시각) 코인게이프에 따르면 구글은 공식 블로그를 통해 제미나이 모델을 운영하는 독립 테스트 환경에서 외부인의 무단…",
-          "published": "2026-12-29T19:12:06Z",
-          "published_kst": "2026-12-30 04:12",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "501ea735a515",
-          "cat": "coin",
-          "title": "이탈리아, 수요 우려에 EU AI 데이터센터 유치 포기-블룸버그",
-          "link": "https://www.blockmedia.co.kr/archives/1184788?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "이탈리아가 인공지능(AI) 연산 수요 부족을 우려해 유럽연합(EU)이 추진하는 초대형 AI 데이터센터 건설 지원 사업 입찰에 참여하지 않기로 했다. 오스트리아와 독일 일부 기업도 사업 참여를 철회하면서 유럽의 AI 인프라 확충 계획이 난항을 겪고 있다. 29일(현지시각) 블룸버그통신이 복수의 소식통을 인용해 보도한 내용…",
-          "published": "2026-12-29T19:10:01Z",
-          "published_kst": "2026-12-30 04:10",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "78e9899e2c28",
-          "cat": "coin",
-          "title": "스트래티지 매도·금 디커플링…흔들린 비트코인 ‘투자 통념’",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PZWpyd1pLUTdmNDRJdVRhUERXZ21kWkFpaS10RkF3M1pzdGVQVXFURGRqOVpmb28zWkFZanBGSW1FdjFlYzNBaGVxaHhXTUNTd2ctcTRja0g?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-29T19:07:50Z",
-          "published_kst": "2026-12-30 04:07",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "1f205c638bb2",
-          "cat": "coin",
-          "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-          "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
-          "published": "2026-12-29T19:07:10Z",
-          "published_kst": "2026-12-30 04:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "67f51a6daa14",
-          "cat": "coin",
-          "title": "카자흐스탄, 비트코인 전략 채굴 개시…국가 비축 본격화",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBocEliUzM5Q3pIeHBiUDlOVTVLZlMtUGlyU3NJMV84M3ROOWY4M1puZ2o4a01sZk50Wnhndk9vS3VTX3E2LS1rTm9sc2VPTmR4UG1lZE1oNnc?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-29T19:05:17Z",
-          "published_kst": "2026-12-30 04:05",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "172394a20309",
-          "cat": "coin",
-          "title": "나스닥, 제미니 지분 95% 손실 매각…윙클보스 형제가 인수",
-          "link": "https://www.blockmedia.co.kr/archives/1184865?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 미국 증권거래소 운영사 나스닥이 디지털자산(가상자산) 거래소 제미니(GEMI)에 투자한 지 15개월 만에 보유 주식 일부를 95%의 손실을 감수하고 매각했다. 해당 지분은 제미니 공동창업자인 타일러와 캐머런 윙클보스 형제가 이끄는 투자펀드가 인수했다. 29일(현지시각) 비인크립토에 따르면 나스닥…",
-          "published": "2026-12-29T19:05:07Z",
-          "published_kst": "2026-12-30 04:05",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "b68ab7cb588d",
-          "cat": "coin",
-          "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-          "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-          "source": "The Block",
-          "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
-          "published": "2026-12-29T18:54:26Z",
-          "published_kst": "2026-12-30 03:54",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         }
       ]
@@ -400,7 +400,7 @@
           "summary": "(세종=연합뉴스) 이미령 기자 = 내년 국고채 총 발행계획이 219조8천억원으로 정해졌다.",
           "published": "2026-12-29T08:00:03Z",
           "published_kst": "2026-12-29 17:00",
-          "score": 3.0,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -412,7 +412,7 @@
           "summary": "",
           "published": "2026-12-29T08:00:00Z",
           "published_kst": "2026-12-29 17:00",
-          "score": 9.0,
+          "score": 8.0,
           "sent": false
         }
       ]
@@ -423,6 +423,42 @@
       "emoji": "🇺🇸",
       "count": 14,
       "items": [
+        {
+          "id": "fcd97a26d68d",
+          "cat": "us",
+          "title": "A.D.A.M. Innovations files for Nasdaq IPO under ticker ADMI",
+          "link": "https://www.investing.com/news/stock-market-news/adam-innovations-files-for-nasdaq-ipo-under-ticker-admi-432SI-5106442",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T20:34:02Z",
+          "published_kst": "2026-12-30 05:34",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "db4ed3efb2dc",
+          "cat": "us",
+          "title": "US judge blocks Kalshi, Coinnbase stock perpetuals",
+          "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T20:24:21Z",
+          "published_kst": "2026-12-30 05:24",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "4b71a0112679",
+          "cat": "us",
+          "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat",
+          "link": "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T19:50:09Z",
+          "published_kst": "2026-12-30 04:50",
+          "score": 8.5,
+          "sent": false
+        },
         {
           "id": "23dda810cf1d",
           "cat": "us",
@@ -436,6 +472,18 @@
           "sent": true
         },
         {
+          "id": "81c870916d5d",
+          "cat": "us",
+          "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XMlJNQU5hOEVVUDNTZnFMUlc5clp0T3A2NVNvR3c1azJ2Slg4V016d3AzZm4wWTFlQ2FVTUJDTHlPcTdJS0Y2VEx6cmVoMkhjdHhDUExENlg?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-29T19:25:00Z",
+          "published_kst": "2026-12-30 04:25",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "6bfd8144efce",
           "cat": "us",
           "title": "Micron, Arm among market cap stock movers on Tuesday",
@@ -444,7 +492,7 @@
           "summary": "",
           "published": "2026-12-29T19:06:14Z",
           "published_kst": "2026-12-30 04:06",
-          "score": 8.5,
+          "score": 7.0,
           "sent": true
         },
         {
@@ -456,7 +504,7 @@
           "summary": "",
           "published": "2026-12-29T19:00:46Z",
           "published_kst": "2026-12-30 04:00",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -468,43 +516,7 @@
           "summary": "",
           "published": "2026-12-29T19:00:43Z",
           "published_kst": "2026-12-30 04:00",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "4c2455716661",
-          "cat": "us",
-          "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist",
-          "link": "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T18:54:23Z",
-          "published_kst": "2026-12-30 03:54",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "5594685991e5",
-          "cat": "us",
-          "title": "Why is Uber stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-uber-stock-sliding-today-93CH-5106389",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T18:52:02Z",
-          "published_kst": "2026-12-30 03:52",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "06862a870885",
-          "cat": "us",
-          "title": "Why is Under Armour stock gaining today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-gaining-today-93CH-5106387",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T18:48:18Z",
-          "published_kst": "2026-12-30 03:48",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -540,7 +552,7 @@
           "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
           "published": "2026-12-29T17:26:00Z",
           "published_kst": "2026-12-30 02:26",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
         },
         {
@@ -552,7 +564,7 @@
           "summary": "",
           "published": "2026-12-29T17:15:42Z",
           "published_kst": "2026-12-30 02:15",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -564,7 +576,7 @@
           "summary": "",
           "published": "2026-12-29T17:07:13Z",
           "published_kst": "2026-12-30 02:07",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -576,19 +588,7 @@
           "summary": "Analog transactions, records and devices are suddenly back in vogue.",
           "published": "2026-12-29T17:01:54Z",
           "published_kst": "2026-12-30 02:01",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "a9f8b56f7e24",
-          "cat": "us",
-          "title": "Amazon shares are doing something unusual",
-          "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-          "source": "CNBC Top News",
-          "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-          "published": "2026-12-29T16:55:33Z",
-          "published_kst": "2026-12-30 01:55",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         }
       ]
@@ -632,6 +632,186 @@
       "sent": false
     },
     {
+      "id": "1d343d78d398",
+      "cat": "coin",
+      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+      "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+      "source": "Decrypt",
+      "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate…",
+      "published": "2026-12-29T20:34:57Z",
+      "published_kst": "2026-12-30 05:34",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "fcd97a26d68d",
+      "cat": "us",
+      "title": "A.D.A.M. Innovations files for Nasdaq IPO under ticker ADMI",
+      "link": "https://www.investing.com/news/stock-market-news/adam-innovations-files-for-nasdaq-ipo-under-ticker-admi-432SI-5106442",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T20:34:02Z",
+      "published_kst": "2026-12-30 05:34",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "885a1caa2e07",
+      "cat": "coin",
+      "title": "Google traces Gemini 4 code theft to an employee credential vulnerability",
+      "link": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
+      "source": "CryptoSlate",
+      "summary": "Google found no signs of unauthorized access to customer data but has yet to say how much code the attacker copied. Read the full story on CryptoSlate Understand the crypto storie…",
+      "published": "2026-12-29T20:30:31Z",
+      "published_kst": "2026-12-30 05:30",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "81d83ebe1fa2",
+      "cat": "coin",
+      "title": "젠슨 황 리스크에 엔비디아 지배력 약화…구글·AMD 부상",
+      "link": "https://www.blockmedia.co.kr/archives/1184877?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "젠슨 황 엔비디아 최고경영자(CEO)가 사임과 복귀를 거친 지 한 달 만에 인공지능(AI) 반도체 시장에서 엔비디아의 지배력이 흔들리고 있다. 미국 정치권의 조사와 경영진을 둘러싼 논란이 이어지는 가운데 주요 고객사들이 구글과 AMD 등 경쟁사 제품 도입을 적극 검토하고 있다. 29일(현지시각) 로이터통신이 기업 경영진…",
+      "published": "2026-12-29T20:24:21Z",
+      "published_kst": "2026-12-30 05:24",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "db4ed3efb2dc",
+      "cat": "us",
+      "title": "US judge blocks Kalshi, Coinnbase stock perpetuals",
+      "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T20:24:21Z",
+      "published_kst": "2026-12-30 05:24",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "1817daefd030",
+      "cat": "coin",
+      "title": "글래스노드 \"비트코인, 과거보다 빠른 회복세…3개월 내 저점 재시험 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRWkNYYlV1ZXBzelRubU5DaWp3aVlZdnF1cGVfOFB2NmlvY0xfN3hrTzR2dnE4MVAwUzB5eDFreFRFMlVMOXV3T3A3bGVRdTYw?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-29T20:08:14Z",
+      "published_kst": "2026-12-30 05:08",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "759545fe193c",
+      "cat": "coin",
+      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+      "source": "Decrypt",
+      "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated sec…",
+      "published": "2026-12-29T20:08:10Z",
+      "published_kst": "2026-12-30 05:08",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "3b9d3096d416",
+      "cat": "coin",
+      "title": "[12월 마지막 주] 공급량 변화에 주목할 가상화폐 정리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BVTljaVE3UGZTVDlzMm5lYkpEaVVfMEVpbGpWekpYNEpURTh1UkRxZUQ2eWNwb2U2eHF0cUZLeXV1QmU4VGtYZF9IWElFQV9YX01NcTBuVm5IR1NfRVd2Q0NoX2J6dVR2UFBXNg?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-29T20:06:16Z",
+      "published_kst": "2026-12-30 05:06",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "6ddcfd4f29af",
+      "cat": "coin",
+      "title": "[모닝 시세브리핑] 암호화폐 시장 하락세… 비트코인 47,836달러, 이더리움 1,531달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yU2Y1Njczd3ZKdGpONHZMV0RWVmRlN1VTUW1kSDl6YXhic1FST3l0T0c0NDY2QTlXUmV4S0c4SS12clQ5dkVXaDBYbjAxVUJiaW5TZkJ2UXnSAV5BVV95cUxNM2EydUsza2hOczlhSWpQUDZEZGRnYWs0c0tlTnRDRFdvMU9EaXNIM0IycG1nSktuNFc0ZFo2NUU1ZGtnNFJkaE9jZXhybHhNcUxMS3djSENZR0ZvSl93?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2026-12-29T20:01:36Z",
+      "published_kst": "2026-12-30 05:01",
+      "score": 15.0,
+      "sent": true
+    },
+    {
+      "id": "4a9d26db051e",
+      "cat": "coin",
+      "title": "마운트곡스 비트코인 3만4,358개 이동에 매도 압력‘주목’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vcm5uenV2ZFY5Z0xJTDJqT1JDaWpwZHZKdzZSbVVCZ2J4ampoSVBjSmZGTjctcXYwdkM4Z0o2dnlQZllHbTRhZEE4WjdKU2hxSU5sVGFxbDhyWkY3MHZfUEgwUTlRMHUyM2FaaA?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-29T20:00:54Z",
+      "published_kst": "2026-12-30 05:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7d0c7126a507",
+      "cat": "coin",
+      "title": "비트코인-나스닥 동조화 약화 속 보유자 손익도 변화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SVGdrNEl1N3VVenFEcUVsOUpHUmJHMlNkTlN2RXgyd2xsNkdrWlo4T2NxN0pwLUlDUlBmaFJ4bnlsaWlMV3ZTX1d3djE5bnZSRXFrSU53cnBQT1l0bHFkeUc4UktNbmM5ZWo0cA?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-29T19:55:58Z",
+      "published_kst": "2026-12-30 04:55",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "ce8c3991cbf0",
+      "cat": "coin",
+      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+      "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+      "source": "Bitcoin Magazine",
+      "summary": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finan…",
+      "published": "2026-12-29T19:50:17Z",
+      "published_kst": "2026-12-30 04:50",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "4b71a0112679",
+      "cat": "us",
+      "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat",
+      "link": "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T19:50:09Z",
+      "published_kst": "2026-12-30 04:50",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "8b31384caab2",
+      "cat": "coin",
+      "title": "비트코인 옵션시장 반등 기대 약화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMakRQYkE2bFlMUmRzT1hVc0JaTWxISGJQbVN0d2lfRktNbk56UE1OQm1FX2NkNklrdjZQUDRUR0FtS1gwTkpKaTQ1enVYSmlMZ1dVamtVMzdlTV95ZU5yOXFBTjNkQWxEWUo3Tw?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-29T19:44:28Z",
+      "published_kst": "2026-12-30 04:44",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "dea4da3a3ccc",
+      "cat": "coin",
+      "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
+      "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+      "source": "Bitcoin Magazine",
+      "summary": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Co…",
+      "published": "2026-12-29T19:43:55Z",
+      "published_kst": "2026-12-30 04:43",
+      "score": 7.0,
+      "sent": false
+    },
+    {
       "id": "6c3dd64e914c",
       "cat": "coin",
       "title": "미 법원, 코인베이스·칼시 주식 무기한선물 제동",
@@ -664,115 +844,19 @@
       "summary": "[멕시코=심영재 특파원] 내년 글로벌 인공지능(AI) 투자 규모가 1조8000억달러에 달할 것으로 전망되는 가운데 엔비디아와 앤트로픽(앤스로픽)의 주가 향방에 관심이 쏠리고 있다. 엔비디아는 대규모 자사주 매입과 매출 성장이, 앤트로픽은 기업공개(IPO) 이후 첫 실적 발표와 보호예수 해제가 주요 변수로 꼽힌다. 29일…",
       "published": "2026-12-29T19:25:00Z",
       "published_kst": "2026-12-30 04:25",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
-      "id": "edc0679708fb",
-      "cat": "coin",
-      "title": "비트마인, 76주 만에 ETH 매수 중단…자사주 매입 전환(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1184835?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "톰 리가 이끄는 세계 최대 이더리움(ETH) 보유 기업 비트마인 이머전 테크놀로지스(BMNR)가 76주간 이어온 이더리움 매수를 중단했다. 전체 이더리움 공급량의 5%를 확보한다는 목표를 달성하면서 자사주 매입과 스테이킹 수익 확대에 집중하는 전략으로 전환했다. 29일(현지시각) 디크립트에 따르면 비트마인은 전날 발표한…",
-      "published": "2026-12-29T19:20:30Z",
-      "published_kst": "2026-12-30 04:20",
-      "score": 14.5,
-      "sent": true
-    },
-    {
-      "id": "aa2a3a96f7bd",
-      "cat": "coin",
-      "title": "미 의회, 내년 2월 AI 청문회…빅테크 수장 5인 총출동",
-      "link": "https://www.blockmedia.co.kr/archives/1184822?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "일론 머스크 스페이스X 최고경영자(CEO)와 샘 올트먼 오픈AI CEO, 마크 저커버그 메타 CEO 등 미국 주요 인공지능(AI) 기업 수장 5명이 내년 2월 미국 하원 청문회에 출석한다. 의회 상·하원을 장악한 민주당이 AI 산업에 대한 규제와 감독 강화에 나선다. 29일(현지시각) 블룸버그통신에 따르면 차기 미국 하…",
-      "published": "2026-12-29T19:17:38Z",
-      "published_kst": "2026-12-30 04:17",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "4fd87e63519b",
-      "cat": "coin",
-      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-      "source": "Decrypt",
-      "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long p…",
-      "published": "2026-12-29T19:16:03Z",
-      "published_kst": "2026-12-30 04:16",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "08d48b958d58",
-      "cat": "coin",
-      "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
-      "link": "https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/",
-      "source": "CryptoSlate",
-      "summary": "Crédit Mutuel Arkéa says some funds went to crypto platforms, but its final loss remains unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter a…",
-      "published": "2026-12-29T19:15:39Z",
-      "published_kst": "2026-12-30 04:15",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "151371cba564",
-      "cat": "coin",
-      "title": "피터 시프 “비트코인 내년 1분기 4만달러 붕괴…3년 연속 하락”",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80TzFacURpUDNtQTJVQzdpbmEwZm5OSDlIZ0xqQ19GOXlmUGxOSkVaeHVURkNPZ1RmOXFjTVFPSmVSUDlfdU1KUzk0c0VlbnRaLTE2M3dJWmQ?oc=5",
+      "id": "81c870916d5d",
+      "cat": "us",
+      "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XMlJNQU5hOEVVUDNTZnFMUlc5clp0T3A2NVNvR3c1azJ2Slg4V016d3AzZm4wWTFlQ2FVTUJDTHlPcTdJS0Y2VEx6cmVoMkhjdHhDUExENlg?oc=5",
       "source": "블록미디어",
       "summary": "",
-      "published": "2026-12-29T19:15:10Z",
-      "published_kst": "2026-12-30 04:15",
-      "score": 12.5,
-      "sent": true
-    },
-    {
-      "id": "f22b51ded1fe",
-      "cat": "coin",
-      "title": "구글, 성탄절 해킹 피해…제미나이4 모델 코드 유출",
-      "link": "https://www.blockmedia.co.kr/archives/1184799?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "구글이 크리스마스 연휴 기간 사이버 공격을 받아 인공지능(AI) 모델 제미나이4(Gemini 4)의 코드 일부를 탈취당했다. 다만 고객 개인정보와 AI 학습 데이터 유출 정황은 발견되지 않았다. 29일(현지시각) 코인게이프에 따르면 구글은 공식 블로그를 통해 제미나이 모델을 운영하는 독립 테스트 환경에서 외부인의 무단…",
-      "published": "2026-12-29T19:12:06Z",
-      "published_kst": "2026-12-30 04:12",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "501ea735a515",
-      "cat": "coin",
-      "title": "이탈리아, 수요 우려에 EU AI 데이터센터 유치 포기-블룸버그",
-      "link": "https://www.blockmedia.co.kr/archives/1184788?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "이탈리아가 인공지능(AI) 연산 수요 부족을 우려해 유럽연합(EU)이 추진하는 초대형 AI 데이터센터 건설 지원 사업 입찰에 참여하지 않기로 했다. 오스트리아와 독일 일부 기업도 사업 참여를 철회하면서 유럽의 AI 인프라 확충 계획이 난항을 겪고 있다. 29일(현지시각) 블룸버그통신이 복수의 소식통을 인용해 보도한 내용…",
-      "published": "2026-12-29T19:10:01Z",
-      "published_kst": "2026-12-30 04:10",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "78e9899e2c28",
-      "cat": "coin",
-      "title": "스트래티지 매도·금 디커플링…흔들린 비트코인 ‘투자 통념’",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PZWpyd1pLUTdmNDRJdVRhUERXZ21kWkFpaS10RkF3M1pzdGVQVXFURGRqOVpmb28zWkFZanBGSW1FdjFlYzNBaGVxaHhXTUNTd2ctcTRja0g?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-29T19:07:50Z",
-      "published_kst": "2026-12-30 04:07",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "1f205c638bb2",
-      "cat": "coin",
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
-      "published": "2026-12-29T19:07:10Z",
-      "published_kst": "2026-12-30 04:07",
-      "score": 10.5,
+      "published": "2026-12-29T19:25:00Z",
+      "published_kst": "2026-12-30 04:25",
+      "score": 7.0,
       "sent": false
     },
     {
@@ -784,32 +868,8 @@
       "summary": "",
       "published": "2026-12-29T19:06:14Z",
       "published_kst": "2026-12-30 04:06",
-      "score": 8.5,
+      "score": 7.0,
       "sent": true
-    },
-    {
-      "id": "67f51a6daa14",
-      "cat": "coin",
-      "title": "카자흐스탄, 비트코인 전략 채굴 개시…국가 비축 본격화",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBocEliUzM5Q3pIeHBiUDlOVTVLZlMtUGlyU3NJMV84M3ROOWY4M1puZ2o4a01sZk50Wnhndk9vS3VTX3E2LS1rTm9sc2VPTmR4UG1lZE1oNnc?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-29T19:05:17Z",
-      "published_kst": "2026-12-30 04:05",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "172394a20309",
-      "cat": "coin",
-      "title": "나스닥, 제미니 지분 95% 손실 매각…윙클보스 형제가 인수",
-      "link": "https://www.blockmedia.co.kr/archives/1184865?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 미국 증권거래소 운영사 나스닥이 디지털자산(가상자산) 거래소 제미니(GEMI)에 투자한 지 15개월 만에 보유 주식 일부를 95%의 손실을 감수하고 매각했다. 해당 지분은 제미니 공동창업자인 타일러와 캐머런 윙클보스 형제가 이끄는 투자펀드가 인수했다. 29일(현지시각) 비인크립토에 따르면 나스닥…",
-      "published": "2026-12-29T19:05:07Z",
-      "published_kst": "2026-12-30 04:05",
-      "score": 10.5,
-      "sent": false
     },
     {
       "id": "7c400b879ed3",
@@ -820,7 +880,7 @@
       "summary": "",
       "published": "2026-12-29T19:00:46Z",
       "published_kst": "2026-12-30 04:00",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -832,55 +892,7 @@
       "summary": "",
       "published": "2026-12-29T19:00:43Z",
       "published_kst": "2026-12-30 04:00",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "b68ab7cb588d",
-      "cat": "coin",
-      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-      "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-      "source": "The Block",
-      "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
-      "published": "2026-12-29T18:54:26Z",
-      "published_kst": "2026-12-30 03:54",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "4c2455716661",
-      "cat": "us",
-      "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist",
-      "link": "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T18:54:23Z",
-      "published_kst": "2026-12-30 03:54",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "5594685991e5",
-      "cat": "us",
-      "title": "Why is Uber stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-uber-stock-sliding-today-93CH-5106389",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T18:52:02Z",
-      "published_kst": "2026-12-30 03:52",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "06862a870885",
-      "cat": "us",
-      "title": "Why is Under Armour stock gaining today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-gaining-today-93CH-5106387",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T18:48:18Z",
-      "published_kst": "2026-12-30 03:48",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -928,7 +940,7 @@
       "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
       "published": "2026-12-29T17:26:00Z",
       "published_kst": "2026-12-30 02:26",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
     },
     {
@@ -940,7 +952,7 @@
       "summary": "",
       "published": "2026-12-29T17:15:42Z",
       "published_kst": "2026-12-30 02:15",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -952,7 +964,7 @@
       "summary": "",
       "published": "2026-12-29T17:07:13Z",
       "published_kst": "2026-12-30 02:07",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -964,19 +976,7 @@
       "summary": "Analog transactions, records and devices are suddenly back in vogue.",
       "published": "2026-12-29T17:01:54Z",
       "published_kst": "2026-12-30 02:01",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "a9f8b56f7e24",
-      "cat": "us",
-      "title": "Amazon shares are doing something unusual",
-      "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-      "source": "CNBC Top News",
-      "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-      "published": "2026-12-29T16:55:33Z",
-      "published_kst": "2026-12-30 01:55",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1084,7 +1084,7 @@
       "summary": "(세종=연합뉴스) 이미령 기자 = 내년 국고채 총 발행계획이 219조8천억원으로 정해졌다.",
       "published": "2026-12-29T08:00:03Z",
       "published_kst": "2026-12-29 17:00",
-      "score": 3.0,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -1096,7 +1096,7 @@
       "summary": "",
       "published": "2026-12-29T08:00:00Z",
       "published_kst": "2026-12-29 17:00",
-      "score": 9.0,
+      "score": 8.0,
       "sent": false
     }
   ],
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 4,
-    "candidates": 4,
+    "sent_this_run": 2,
+    "candidates": 2,
     "first_run": false,
     "errors": []
   }
