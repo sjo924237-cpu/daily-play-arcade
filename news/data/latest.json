@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-29T17:37:55Z",
-  "generated_at_kst": "2026-12-30 02:37",
+  "generated_at": "2026-12-29T18:41:57Z",
+  "generated_at_kst": "2026-12-30 03:41",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48176.0,
-        "krw": 64218882,
-        "change_24h": -0.74
+        "usd": 47820.0,
+        "krw": 63729622,
+        "change_24h": -1.36
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1541.12,
-        "krw": 2054314,
-        "change_24h": -0.12
+        "usd": 1531.6,
+        "krw": 2041139,
+        "change_24h": -0.59
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.54,
-        "krw": 79361,
-        "change_24h": 0.93
+        "usd": 58.95,
+        "krw": 78557,
+        "change_24h": -0.11
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 999,
-        "change_24h": -1.26
+        "krw": 993,
+        "change_24h": -2.11
       }
     ],
     "fx": {
-      "usd_krw": 1332.09,
-      "change_pct": -0.46
+      "usd_krw": 1332.23,
+      "change_pct": -0.45
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7388.88,
-        "change_pct": -0.41
+        "value": 7380.03,
+        "change_pct": -0.53
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24967.53,
-        "change_pct": -0.49
+        "value": 24916.59,
+        "change_pct": -0.69
       }
     ],
-    "updated_at": "2026-12-29T17:38:23Z"
+    "updated_at": "2026-12-29T18:42:24Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "991dfa671fc6",
+          "cat": "coin",
+          "title": "미 국채금리 상승에 나스닥 약세…비트코인 4.8만달러 하회",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yTjZBS2htUG5WN0RDb05hcHk3ZkR2Ump3aXQ3NDBVbkFPcGZ2MW9ZbzQ0OTNUT0RNempYSkY4SUZlRThZUGhrRG9CQlE4NFhQLWJBZEtXaEM?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-29T18:32:21Z",
+          "published_kst": "2026-12-30 03:32",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "f5814f7b3295",
+          "cat": "coin",
+          "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+          "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+          "source": "Decrypt",
+          "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
+          "published": "2026-12-29T18:31:02Z",
+          "published_kst": "2026-12-30 03:31",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "5118c6e0e1d7",
+          "cat": "coin",
+          "title": "브라질 가상자산 거래소, 해킹 의심 사고로 운영 중단…90억원 규모 자산 유출 추정",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RSmNaUWxZaWdPV3ZvdjZtYzc4Z3N2MjRid2FjcXA2bDNVekVQcnNOWmhweEk2clRvd1czWXJ2T3h6Q0d3b094OFpnY01hMWpK?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-29T17:52:55Z",
+          "published_kst": "2026-12-30 02:52",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "d116e867a6e9",
+          "cat": "coin",
+          "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+          "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+          "published": "2026-12-29T17:41:49Z",
+          "published_kst": "2026-12-30 02:41",
+          "score": 9.0,
+          "sent": true
+        },
+        {
           "id": "3f45052d7b34",
           "cat": "coin",
           "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
@@ -80,7 +128,7 @@
           "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they se…",
           "published": "2026-12-29T17:30:20Z",
           "published_kst": "2026-12-30 02:30",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -92,7 +140,19 @@
           "summary": "At Dec. 28 supply, Solana could recapture its $70.09 billion year-end valuation at $117.45 per SOL, below the $124.48 entry price. Read the full story on CryptoSlate Understand th…",
           "published": "2026-12-29T17:25:18Z",
           "published_kst": "2026-12-30 02:25",
-          "score": 9.0,
+          "score": 7.5,
+          "sent": false
+        },
+        {
+          "id": "6f8a21fe5951",
+          "cat": "coin",
+          "title": "이니시아(INIT), 레이어1 체인 닫는다…이더리움으로 1대1 이전",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41S2ctMHhQVGRGcXgzbFZmOTA5TnJqWTBhT24xNjl2VXFQcGpQSV9EMEQ0bFVuanB2TUprMUJGdXUyVV9nVk5ldlEwaEQ5OUtEdnlPMVJQNHhmbHpSRExpeF9pcVRTOWc?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-29T17:16:23Z",
+          "published_kst": "2026-12-30 02:16",
+          "score": 7.5,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "[멕시코=심영재 특파원] 일론 머스크 스페이스X 최고경영자(CEO)가 엔비디아로부터 인공지능(AI) 반도체 구매 과정에서 가격 특혜를 받았다는 의혹을 부인했다. 스페이스X 주가는 뉴욕증시의 전반적인 약세에도 2% 이상 상승했다. 29일(현지시각) 코인게이프에 따르면 스페이스X(SPCX) 주가는 이날 장중 2% 이상 오른…",
           "published": "2026-12-29T17:15:42Z",
           "published_kst": "2026-12-30 02:15",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -116,8 +176,20 @@
           "summary": "",
           "published": "2026-12-29T17:08:09Z",
           "published_kst": "2026-12-30 02:08",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
+        },
+        {
+          "id": "b46384f9ab17",
+          "cat": "coin",
+          "title": "Brasil Bitcoin 핫월렛서 183만 달러 의심 출금…준비금 공개 19일 만에 경고",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wNk5kbDE5cU1EelFkLVVQbzlmWWx2VHo2X3NSemZRWjhlZkJMdU1YcklOYW5OalNOSnozdkNEeEtfUmtWdF9yVGtEVTBmeUwyX3dhMS1R?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2026-12-29T17:05:00Z",
+          "published_kst": "2026-12-30 02:05",
+          "score": 5.5,
+          "sent": false
         },
         {
           "id": "d28724ac8abd",
@@ -128,7 +200,7 @@
           "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
           "published": "2026-12-29T16:52:31Z",
           "published_kst": "2026-12-30 01:52",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -140,7 +212,7 @@
           "summary": "",
           "published": "2026-12-29T16:45:36Z",
           "published_kst": "2026-12-30 01:45",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -152,7 +224,7 @@
           "summary": "[멕시코=심영재 특파원] 프라이버시 특화 디지털자산(가상자산) 지캐시(ZEC)가 양자컴퓨터 위협에 대응하기 위한 새로운 보안 시스템 ‘히노키(Hinoki)’를 공개했다. 지캐시 가격은 하루 만에 11% 이상 급등하며 870달러를 돌파했다. 29일(현지시각) 디지털자산 시황 플랫폼 코인마켓캡에 따르면 지캐시는 전일 대비…",
           "published": "2026-12-29T16:43:40Z",
           "published_kst": "2026-12-30 01:43",
-          "score": 12.5,
+          "score": 11.0,
           "sent": true
         },
         {
@@ -166,78 +238,6 @@
           "published_kst": "2026-12-30 01:34",
           "score": 9.0,
           "sent": false
-        },
-        {
-          "id": "7565b98515ad",
-          "cat": "coin",
-          "title": "Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day",
-          "link": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
-          "source": "CryptoSlate",
-          "summary": "BlackRock and Fidelity together attracted more than the net inflow across all 12 funds. The other ten saw a combined net outflow. Read the full story on CryptoSlate Understand the…",
-          "published": "2026-12-29T16:25:57Z",
-          "published_kst": "2026-12-30 01:25",
-          "score": 9.5,
-          "sent": true
-        },
-        {
-          "id": "fbfa70bb1bdf",
-          "cat": "coin",
-          "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-          "source": "The Block",
-          "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
-          "published": "2026-12-29T16:17:58Z",
-          "published_kst": "2026-12-30 01:17",
-          "score": 13.0,
-          "sent": true
-        },
-        {
-          "id": "f32646a797b4",
-          "cat": "coin",
-          "title": "브라질비트코인 거래소, 핫월렛서 650만달러 유출 의심…접속 중단",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zekFDVmJJQk1hUkgyMy01UThIV3RQTHF0M0xBaUpuVWM3LW5vc3VPZ20wUm1tN08xd2xGcS12SkxQNV9PdjQ5Q3Y3MUxhWG9wWGQ0NGtGcHl5VGxJdWR3dFNlUEVUYVE?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-29T16:11:56Z",
-          "published_kst": "2026-12-30 01:11",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "d169dc7f8fc8",
-          "cat": "coin",
-          "title": "비트코인, 4만8000달러선 일시 반납…5만달러 안착 실패 후 약세",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10V2VfVnlMNWk3VmI2a3lOdGd4ZklqQ3JYUDRFLW43bkx5OVJGZVZEaG80Z1JEWU9CUTRjdVNsVm9OVFgwS0RIZC1OdDFqellO?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-29T15:29:28Z",
-          "published_kst": "2026-12-30 00:29",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "7961d6a6f169",
-          "cat": "coin",
-          "title": "Bitcoin bears could predict the selloff correctly and still lose money",
-          "link": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
-          "source": "CryptoSlate",
-          "summary": "At Deribit’s Dec. 31 expiry, that drop from Tuesday’s Coinbase price would pay about $521 against a premium worth $654 at purchase. Read the full story on CryptoSlate Understand t…",
-          "published": "2026-12-29T15:25:32Z",
-          "published_kst": "2026-12-30 00:25",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "849cb7bcb97d",
-          "cat": "coin",
-          "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 48,298달러, 이더리움 1,549달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rWXlXX281bWIyaWpvYW1YNlowS2EyX1dnQzNmUWR0S2dQTVRZdmxEUEFlZkVMNW5qT1FNZ3E1LWNSWTRQSmY0NktHQy13d3M0T1BNU3FCS3PSAV5BVV95cUxObkkzbXpKNUZRTlN1RzM4WWRkX1lZbnh0TnIya21rT21LaVU3QkxqV0NvYnRVeEZqenVzeElrU1NKcUwzQWRReDg2bmpPODg1aWdidG9YOWVxR09nTWFR?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-29T15:04:00Z",
-          "published_kst": "2026-12-30 00:04",
-          "score": 13.5,
-          "sent": true
         }
       ]
     },
@@ -247,6 +247,42 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "ecc871dc3d44",
+          "cat": "kr",
+          "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
+          "link": "https://www.mk.co.kr/news/stock/12245604",
+          "source": "매일경제",
+          "summary": "대만 GDP 세계 22위·증시는 7위 최근 10년 韓보다 더 오르고 덜 흔들려 반도체 빼고도 상장사 매출 40% 쑥 두둑한 배당금 다시 자국株로 선순환“대만은 국토가 좁습니다. 하..",
+          "published": "2026-12-30T00:24:27Z",
+          "published_kst": "2026-12-30 09:24",
+          "score": 16.5,
+          "sent": true
+        },
+        {
+          "id": "a977d707426d",
+          "cat": "kr",
+          "title": "[2027 신년기획] 시총 상위 50곳 제외...‘숨은 진주’ 찾는 대만",
+          "link": "https://www.mk.co.kr/news/stock/12245603",
+          "source": "매일경제",
+          "summary": "3년 연속 흑자·배당에도 소외된 우량주 묶은 박옥지수 거래량 상위 10% 들면 퇴출 편입 종목 일평균 거래량 33% 쑥대만의 ‘국민 상장지수펀드(ETF)’인 유안타 대만50(005..",
+          "published": "2026-12-30T00:21:36Z",
+          "published_kst": "2026-12-30 09:21",
+          "score": 16.5,
+          "sent": true
+        },
+        {
+          "id": "5595f13307dc",
+          "cat": "kr",
+          "title": "[2027 신년기획] “배당 더 못 늘립니까”...기관 눈치 보는 대만 기업들, 순익 절반 주주에",
+          "link": "https://www.mk.co.kr/news/stock/12245601",
+          "source": "매일경제",
+          "summary": "기관, 설비투자 계획 따져 배당 압박 정관에 배당 하한 못박은 델타전자 순익 71% 늘자 주당 배당도 66% 쑥 모든 상장사 연 1회 이상 IR 의무화 지배구조 평가 하위 35% ..",
+          "published": "2026-12-30T00:15:35Z",
+          "published_kst": "2026-12-30 09:15",
+          "score": 12.5,
+          "sent": false
+        },
         {
           "id": "bd7f91212203",
           "cat": "kr",
@@ -268,7 +304,7 @@
           "summary": "",
           "published": "2026-12-29T12:40:00Z",
           "published_kst": "2026-12-29 21:40",
-          "score": 6.0,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -378,42 +414,6 @@
           "published_kst": "2026-12-29 17:38",
           "score": 8.5,
           "sent": false
-        },
-        {
-          "id": "6f442ab7401c",
-          "cat": "kr",
-          "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
-          "link": "https://www.yna.co.kr/view/AKR20261229142900002",
-          "source": "연합뉴스 경제",
-          "summary": "(세종=연합뉴스) 이미령 기자 = 내년 국고채 총 발행계획이 219조8천억원으로 정해졌다.",
-          "published": "2026-12-29T08:00:03Z",
-          "published_kst": "2026-12-29 17:00",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "3543e2eabc3e",
-          "cat": "kr",
-          "title": "[마감시황] 배당락에도 코스피 1.93% 반등…개인 순매수",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHb3JpM3RoVzZ5eXZSUzBKamc5eS1GcDIwLTRUM095YWF6azExak5XSXQzbmFGZ01NT2otSE5DOEltVnpQMzM1bXY4V1g3N1ZSdHhDRkQ3NW5YZVhJb3Z4dVJVcFpoT0lR?oc=5",
-          "source": "자본시장뉴스",
-          "summary": "",
-          "published": "2026-12-29T08:00:00Z",
-          "published_kst": "2026-12-29 17:00",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "77f1b14fc962",
-          "cat": "kr",
-          "title": "국고채 금리 일제히 상승…코스피 반등·외인 매도(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261229149651008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 강수지 기자 = 29일 국고채 금리는 증시 반등과 외국인 국채선물 매도 등에 일제히 상승했다.",
-          "published": "2026-12-29T07:49:46Z",
-          "published_kst": "2026-12-29 16:49",
-          "score": 11.0,
-          "sent": false
         }
       ]
     },
@@ -424,6 +424,78 @@
       "count": 14,
       "items": [
         {
+          "id": "7fa0b2a92ae7",
+          "cat": "us",
+          "title": "Evolus stock rises after FDA approves Evolysse Sculpt filler, BTIG and Stifel comment",
+          "link": "https://www.investing.com/news/stock-market-news/evolus-stock-rises-after-fda-approves-evolysse-sculpt-filler-btig-and-stifel-comment-93CH-5106365",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T18:28:22Z",
+          "published_kst": "2026-12-30 03:28",
+          "score": 8.5,
+          "sent": true
+        },
+        {
+          "id": "a2480b00f125",
+          "cat": "us",
+          "title": "Why is Cboe Global Markets stock climbing today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-cboe-global-markets-stock-climbing-today-93CH-5106362",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T18:24:20Z",
+          "published_kst": "2026-12-30 03:24",
+          "score": 8.5,
+          "sent": true
+        },
+        {
+          "id": "7cc129223c74",
+          "cat": "us",
+          "title": "Why is Chime Financial stock sliding today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-chime-financial-stock-sliding-today-93CH-5106360",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T18:21:25Z",
+          "published_kst": "2026-12-30 03:21",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "1106d32d660f",
+          "cat": "us",
+          "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+          "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+          "published": "2026-12-29T18:05:00Z",
+          "published_kst": "2026-12-30 03:05",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "6f6c1678bb96",
+          "cat": "us",
+          "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T18:04:14Z",
+          "published_kst": "2026-12-30 03:04",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "a344a2cde02f",
+          "cat": "us",
+          "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
+          "link": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+          "source": "CNBC Markets",
+          "summary": "Ferrari's limited production and loyal customer base give the luxury automaker a competitive edge and position it for long-term growth. Investor Sarat Sethi is buying.",
+          "published": "2026-12-29T17:58:57Z",
+          "published_kst": "2026-12-30 02:58",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "f62579bb7f5a",
           "cat": "us",
           "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
@@ -432,32 +504,8 @@
           "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
           "published": "2026-12-29T17:26:00Z",
           "published_kst": "2026-12-30 02:26",
-          "score": 16.5,
+          "score": 15.0,
           "sent": true
-        },
-        {
-          "id": "a4998a61c14a",
-          "cat": "us",
-          "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
-          "link": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T17:18:44Z",
-          "published_kst": "2026-12-30 02:18",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "4c2455716661",
-          "cat": "us",
-          "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist",
-          "link": "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T17:18:26Z",
-          "published_kst": "2026-12-30 02:18",
-          "score": 8.5,
-          "sent": false
         },
         {
           "id": "0900e60c254a",
@@ -468,79 +516,19 @@
           "summary": "",
           "published": "2026-12-29T17:15:42Z",
           "published_kst": "2026-12-30 02:15",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
-          "id": "90a265dbdb4a",
+          "id": "4652cf783684",
           "cat": "us",
-          "title": "Why is Arbutus Biopharma stock plunging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-arbutus-biopharma-stock-plunging-today-93CH-5106320",
-          "source": "Investing.com",
+          "title": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
+          "source": "BeInCrypto",
           "summary": "",
-          "published": "2026-12-29T17:13:32Z",
-          "published_kst": "2026-12-30 02:13",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "0e0325dad624",
-          "cat": "us",
-          "title": "U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 0.05%",
-          "link": "https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-005-5106313",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T17:09:06Z",
-          "published_kst": "2026-12-30 02:09",
-          "score": 10.5,
-          "sent": true
-        },
-        {
-          "id": "78e9190a95be",
-          "cat": "us",
-          "title": "Spain stocks higher at close of trade; IBEX 35 up 0.07%",
-          "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-007-5106312",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T17:08:41Z",
-          "published_kst": "2026-12-30 02:08",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "492e7af20e1f",
-          "cat": "us",
-          "title": "Portugal stocks higher at close of trade; PSI up 0.54%",
-          "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-054-5106311",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T17:08:14Z",
-          "published_kst": "2026-12-30 02:08",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "d790550c8450",
-          "cat": "us",
-          "title": "Netherlands stocks higher at close of trade; AEX up 0.11%",
-          "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-011-5106310",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T17:07:45Z",
+          "published": "2026-12-29T17:07:13Z",
           "published_kst": "2026-12-30 02:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "8fc2aa7a964e",
-          "cat": "us",
-          "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 0.39%",
-          "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-039-5106309",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T17:07:17Z",
-          "published_kst": "2026-12-30 02:07",
-          "score": 10.5,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -552,7 +540,7 @@
           "summary": "Analog transactions, records and devices are suddenly back in vogue.",
           "published": "2026-12-29T17:01:54Z",
           "published_kst": "2026-12-30 02:01",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -564,7 +552,7 @@
           "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
           "published": "2026-12-29T16:55:33Z",
           "published_kst": "2026-12-30 01:55",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -588,13 +576,157 @@
           "summary": "",
           "published": "2026-12-29T15:14:00Z",
           "published_kst": "2026-12-30 00:14",
-          "score": 9.5,
+          "score": 8.0,
           "sent": true
+        },
+        {
+          "id": "0184af12e81b",
+          "cat": "us",
+          "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+          "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+          "source": "CNBC Markets",
+          "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+          "published": "2026-12-29T14:51:07Z",
+          "published_kst": "2026-12-29 23:51",
+          "score": 2.0,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "ecc871dc3d44",
+      "cat": "kr",
+      "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
+      "link": "https://www.mk.co.kr/news/stock/12245604",
+      "source": "매일경제",
+      "summary": "대만 GDP 세계 22위·증시는 7위 최근 10년 韓보다 더 오르고 덜 흔들려 반도체 빼고도 상장사 매출 40% 쑥 두둑한 배당금 다시 자국株로 선순환“대만은 국토가 좁습니다. 하..",
+      "published": "2026-12-30T00:24:27Z",
+      "published_kst": "2026-12-30 09:24",
+      "score": 16.5,
+      "sent": true
+    },
+    {
+      "id": "a977d707426d",
+      "cat": "kr",
+      "title": "[2027 신년기획] 시총 상위 50곳 제외...‘숨은 진주’ 찾는 대만",
+      "link": "https://www.mk.co.kr/news/stock/12245603",
+      "source": "매일경제",
+      "summary": "3년 연속 흑자·배당에도 소외된 우량주 묶은 박옥지수 거래량 상위 10% 들면 퇴출 편입 종목 일평균 거래량 33% 쑥대만의 ‘국민 상장지수펀드(ETF)’인 유안타 대만50(005..",
+      "published": "2026-12-30T00:21:36Z",
+      "published_kst": "2026-12-30 09:21",
+      "score": 16.5,
+      "sent": true
+    },
+    {
+      "id": "5595f13307dc",
+      "cat": "kr",
+      "title": "[2027 신년기획] “배당 더 못 늘립니까”...기관 눈치 보는 대만 기업들, 순익 절반 주주에",
+      "link": "https://www.mk.co.kr/news/stock/12245601",
+      "source": "매일경제",
+      "summary": "기관, 설비투자 계획 따져 배당 압박 정관에 배당 하한 못박은 델타전자 순익 71% 늘자 주당 배당도 66% 쑥 모든 상장사 연 1회 이상 IR 의무화 지배구조 평가 하위 35% ..",
+      "published": "2026-12-30T00:15:35Z",
+      "published_kst": "2026-12-30 09:15",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "991dfa671fc6",
+      "cat": "coin",
+      "title": "미 국채금리 상승에 나스닥 약세…비트코인 4.8만달러 하회",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yTjZBS2htUG5WN0RDb05hcHk3ZkR2Ump3aXQ3NDBVbkFPcGZ2MW9ZbzQ0OTNUT0RNempYSkY4SUZlRThZUGhrRG9CQlE4NFhQLWJBZEtXaEM?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-29T18:32:21Z",
+      "published_kst": "2026-12-30 03:32",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "f5814f7b3295",
+      "cat": "coin",
+      "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+      "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+      "source": "Decrypt",
+      "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
+      "published": "2026-12-29T18:31:02Z",
+      "published_kst": "2026-12-30 03:31",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "7fa0b2a92ae7",
+      "cat": "us",
+      "title": "Evolus stock rises after FDA approves Evolysse Sculpt filler, BTIG and Stifel comment",
+      "link": "https://www.investing.com/news/stock-market-news/evolus-stock-rises-after-fda-approves-evolysse-sculpt-filler-btig-and-stifel-comment-93CH-5106365",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T18:28:22Z",
+      "published_kst": "2026-12-30 03:28",
+      "score": 8.5,
+      "sent": true
+    },
+    {
+      "id": "a2480b00f125",
+      "cat": "us",
+      "title": "Why is Cboe Global Markets stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-cboe-global-markets-stock-climbing-today-93CH-5106362",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T18:24:20Z",
+      "published_kst": "2026-12-30 03:24",
+      "score": 8.5,
+      "sent": true
+    },
+    {
+      "id": "7cc129223c74",
+      "cat": "us",
+      "title": "Why is Chime Financial stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-chime-financial-stock-sliding-today-93CH-5106360",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T18:21:25Z",
+      "published_kst": "2026-12-30 03:21",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "1106d32d660f",
+      "cat": "us",
+      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+      "published": "2026-12-29T18:05:00Z",
+      "published_kst": "2026-12-30 03:05",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "6f6c1678bb96",
+      "cat": "us",
+      "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T18:04:14Z",
+      "published_kst": "2026-12-30 03:04",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "a344a2cde02f",
+      "cat": "us",
+      "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
+      "link": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+      "source": "CNBC Markets",
+      "summary": "Ferrari's limited production and loyal customer base give the luxury automaker a competitive edge and position it for long-term growth. Investor Sarat Sethi is buying.",
+      "published": "2026-12-29T17:58:57Z",
+      "published_kst": "2026-12-30 02:58",
+      "score": 7.0,
+      "sent": false
+    },
     {
       "id": "bd7f91212203",
       "cat": "kr",
@@ -608,6 +740,30 @@
       "sent": false
     },
     {
+      "id": "5118c6e0e1d7",
+      "cat": "coin",
+      "title": "브라질 가상자산 거래소, 해킹 의심 사고로 운영 중단…90억원 규모 자산 유출 추정",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RSmNaUWxZaWdPV3ZvdjZtYzc4Z3N2MjRid2FjcXA2bDNVekVQcnNOWmhweEk2clRvd1czWXJ2T3h6Q0d3b094OFpnY01hMWpK?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-29T17:52:55Z",
+      "published_kst": "2026-12-30 02:52",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "d116e867a6e9",
+      "cat": "coin",
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+      "published": "2026-12-29T17:41:49Z",
+      "published_kst": "2026-12-30 02:41",
+      "score": 9.0,
+      "sent": true
+    },
+    {
       "id": "3f45052d7b34",
       "cat": "coin",
       "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
@@ -616,7 +772,7 @@
       "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they se…",
       "published": "2026-12-29T17:30:20Z",
       "published_kst": "2026-12-30 02:30",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -628,7 +784,7 @@
       "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
       "published": "2026-12-29T17:26:00Z",
       "published_kst": "2026-12-30 02:26",
-      "score": 16.5,
+      "score": 15.0,
       "sent": true
     },
     {
@@ -640,31 +796,19 @@
       "summary": "At Dec. 28 supply, Solana could recapture its $70.09 billion year-end valuation at $117.45 per SOL, below the $124.48 entry price. Read the full story on CryptoSlate Understand th…",
       "published": "2026-12-29T17:25:18Z",
       "published_kst": "2026-12-30 02:25",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
-      "id": "a4998a61c14a",
-      "cat": "us",
-      "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
-      "link": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
-      "source": "Investing.com",
+      "id": "6f8a21fe5951",
+      "cat": "coin",
+      "title": "이니시아(INIT), 레이어1 체인 닫는다…이더리움으로 1대1 이전",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41S2ctMHhQVGRGcXgzbFZmOTA5TnJqWTBhT24xNjl2VXFQcGpQSV9EMEQ0bFVuanB2TUprMUJGdXUyVV9nVk5ldlEwaEQ5OUtEdnlPMVJQNHhmbHpSRExpeF9pcVRTOWc?oc=5",
+      "source": "제민일보",
       "summary": "",
-      "published": "2026-12-29T17:18:44Z",
-      "published_kst": "2026-12-30 02:18",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "4c2455716661",
-      "cat": "us",
-      "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist",
-      "link": "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T17:18:26Z",
-      "published_kst": "2026-12-30 02:18",
-      "score": 8.5,
+      "published": "2026-12-29T17:16:23Z",
+      "published_kst": "2026-12-30 02:16",
+      "score": 7.5,
       "sent": false
     },
     {
@@ -676,7 +820,7 @@
       "summary": "[멕시코=심영재 특파원] 일론 머스크 스페이스X 최고경영자(CEO)가 엔비디아로부터 인공지능(AI) 반도체 구매 과정에서 가격 특혜를 받았다는 의혹을 부인했다. 스페이스X 주가는 뉴욕증시의 전반적인 약세에도 2% 이상 상승했다. 29일(현지시각) 코인게이프에 따르면 스페이스X(SPCX) 주가는 이날 장중 2% 이상 오른…",
       "published": "2026-12-29T17:15:42Z",
       "published_kst": "2026-12-30 02:15",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -688,55 +832,7 @@
       "summary": "",
       "published": "2026-12-29T17:15:42Z",
       "published_kst": "2026-12-30 02:15",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "90a265dbdb4a",
-      "cat": "us",
-      "title": "Why is Arbutus Biopharma stock plunging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-arbutus-biopharma-stock-plunging-today-93CH-5106320",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T17:13:32Z",
-      "published_kst": "2026-12-30 02:13",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "0e0325dad624",
-      "cat": "us",
-      "title": "U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 0.05%",
-      "link": "https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-005-5106313",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T17:09:06Z",
-      "published_kst": "2026-12-30 02:09",
-      "score": 10.5,
-      "sent": true
-    },
-    {
-      "id": "78e9190a95be",
-      "cat": "us",
-      "title": "Spain stocks higher at close of trade; IBEX 35 up 0.07%",
-      "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-007-5106312",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T17:08:41Z",
-      "published_kst": "2026-12-30 02:08",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "492e7af20e1f",
-      "cat": "us",
-      "title": "Portugal stocks higher at close of trade; PSI up 0.54%",
-      "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-054-5106311",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T17:08:14Z",
-      "published_kst": "2026-12-30 02:08",
-      "score": 10.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -748,31 +844,31 @@
       "summary": "",
       "published": "2026-12-29T17:08:09Z",
       "published_kst": "2026-12-30 02:08",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
-      "id": "d790550c8450",
+      "id": "4652cf783684",
       "cat": "us",
-      "title": "Netherlands stocks higher at close of trade; AEX up 0.11%",
-      "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-011-5106310",
-      "source": "Investing.com",
+      "title": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
+      "source": "BeInCrypto",
       "summary": "",
-      "published": "2026-12-29T17:07:45Z",
+      "published": "2026-12-29T17:07:13Z",
       "published_kst": "2026-12-30 02:07",
-      "score": 10.5,
+      "score": 7.5,
       "sent": false
     },
     {
-      "id": "8fc2aa7a964e",
-      "cat": "us",
-      "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 0.39%",
-      "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-039-5106309",
-      "source": "Investing.com",
+      "id": "b46384f9ab17",
+      "cat": "coin",
+      "title": "Brasil Bitcoin 핫월렛서 183만 달러 의심 출금…준비금 공개 19일 만에 경고",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wNk5kbDE5cU1EelFkLVVQbzlmWWx2VHo2X3NSemZRWjhlZkJMdU1YcklOYW5OalNOSnozdkNEeEtfUmtWdF9yVGtEVTBmeUwyX3dhMS1R?oc=5",
+      "source": "위키트리",
       "summary": "",
-      "published": "2026-12-29T17:07:17Z",
-      "published_kst": "2026-12-30 02:07",
-      "score": 10.5,
+      "published": "2026-12-29T17:05:00Z",
+      "published_kst": "2026-12-30 02:05",
+      "score": 5.5,
       "sent": false
     },
     {
@@ -784,7 +880,7 @@
       "summary": "Analog transactions, records and devices are suddenly back in vogue.",
       "published": "2026-12-29T17:01:54Z",
       "published_kst": "2026-12-30 02:01",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -796,7 +892,7 @@
       "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
       "published": "2026-12-29T16:55:33Z",
       "published_kst": "2026-12-30 01:55",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -808,7 +904,7 @@
       "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
       "published": "2026-12-29T16:52:31Z",
       "published_kst": "2026-12-30 01:52",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -820,7 +916,7 @@
       "summary": "",
       "published": "2026-12-29T16:45:36Z",
       "published_kst": "2026-12-30 01:45",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -832,7 +928,7 @@
       "summary": "[멕시코=심영재 특파원] 프라이버시 특화 디지털자산(가상자산) 지캐시(ZEC)가 양자컴퓨터 위협에 대응하기 위한 새로운 보안 시스템 ‘히노키(Hinoki)’를 공개했다. 지캐시 가격은 하루 만에 11% 이상 급등하며 870달러를 돌파했다. 29일(현지시각) 디지털자산 시황 플랫폼 코인마켓캡에 따르면 지캐시는 전일 대비…",
       "published": "2026-12-29T16:43:40Z",
       "published_kst": "2026-12-30 01:43",
-      "score": 12.5,
+      "score": 11.0,
       "sent": true
     },
     {
@@ -848,30 +944,6 @@
       "sent": false
     },
     {
-      "id": "7565b98515ad",
-      "cat": "coin",
-      "title": "Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day",
-      "link": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
-      "source": "CryptoSlate",
-      "summary": "BlackRock and Fidelity together attracted more than the net inflow across all 12 funds. The other ten saw a combined net outflow. Read the full story on CryptoSlate Understand the…",
-      "published": "2026-12-29T16:25:57Z",
-      "published_kst": "2026-12-30 01:25",
-      "score": 9.5,
-      "sent": true
-    },
-    {
-      "id": "fbfa70bb1bdf",
-      "cat": "coin",
-      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "source": "The Block",
-      "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
-      "published": "2026-12-29T16:17:58Z",
-      "published_kst": "2026-12-30 01:17",
-      "score": 13.0,
-      "sent": true
-    },
-    {
       "id": "f8d74f6ba975",
       "cat": "us",
       "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -884,42 +956,6 @@
       "sent": true
     },
     {
-      "id": "f32646a797b4",
-      "cat": "coin",
-      "title": "브라질비트코인 거래소, 핫월렛서 650만달러 유출 의심…접속 중단",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zekFDVmJJQk1hUkgyMy01UThIV3RQTHF0M0xBaUpuVWM3LW5vc3VPZ20wUm1tN08xd2xGcS12SkxQNV9PdjQ5Q3Y3MUxhWG9wWGQ0NGtGcHl5VGxJdWR3dFNlUEVUYVE?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-29T16:11:56Z",
-      "published_kst": "2026-12-30 01:11",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "d169dc7f8fc8",
-      "cat": "coin",
-      "title": "비트코인, 4만8000달러선 일시 반납…5만달러 안착 실패 후 약세",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10V2VfVnlMNWk3VmI2a3lOdGd4ZklqQ3JYUDRFLW43bkx5OVJGZVZEaG80Z1JEWU9CUTRjdVNsVm9OVFgwS0RIZC1OdDFqellO?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-29T15:29:28Z",
-      "published_kst": "2026-12-30 00:29",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "7961d6a6f169",
-      "cat": "coin",
-      "title": "Bitcoin bears could predict the selloff correctly and still lose money",
-      "link": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
-      "source": "CryptoSlate",
-      "summary": "At Deribit’s Dec. 31 expiry, that drop from Tuesday’s Coinbase price would pay about $521 against a premium worth $654 at purchase. Read the full story on CryptoSlate Understand t…",
-      "published": "2026-12-29T15:25:32Z",
-      "published_kst": "2026-12-30 00:25",
-      "score": 7.5,
-      "sent": false
-    },
-    {
       "id": "2feeea858c6d",
       "cat": "us",
       "title": "뉴욕증시 국채금리 5% 돌파 속 혼조…주가 엇갈려",
@@ -928,20 +964,20 @@
       "summary": "",
       "published": "2026-12-29T15:14:00Z",
       "published_kst": "2026-12-30 00:14",
-      "score": 9.5,
+      "score": 8.0,
       "sent": true
     },
     {
-      "id": "849cb7bcb97d",
-      "cat": "coin",
-      "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 48,298달러, 이더리움 1,549달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rWXlXX281bWIyaWpvYW1YNlowS2EyX1dnQzNmUWR0S2dQTVRZdmxEUEFlZkVMNW5qT1FNZ3E1LWNSWTRQSmY0NktHQy13d3M0T1BNU3FCS3PSAV5BVV95cUxObkkzbXpKNUZRTlN1RzM4WWRkX1lZbnh0TnIya21rT21LaVU3QkxqV0NvYnRVeEZqenVzeElrU1NKcUwzQWRReDg2bmpPODg1aWdidG9YOWVxR09nTWFR?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-29T15:04:00Z",
-      "published_kst": "2026-12-30 00:04",
-      "score": 13.5,
-      "sent": true
+      "id": "0184af12e81b",
+      "cat": "us",
+      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+      "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+      "source": "CNBC Markets",
+      "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+      "published": "2026-12-29T14:51:07Z",
+      "published_kst": "2026-12-29 23:51",
+      "score": 2.0,
+      "sent": false
     },
     {
       "id": "64747a5025e1",
@@ -952,7 +988,7 @@
       "summary": "",
       "published": "2026-12-29T12:40:00Z",
       "published_kst": "2026-12-29 21:40",
-      "score": 6.0,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -1062,42 +1098,6 @@
       "published_kst": "2026-12-29 17:38",
       "score": 8.5,
       "sent": false
-    },
-    {
-      "id": "6f442ab7401c",
-      "cat": "kr",
-      "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
-      "link": "https://www.yna.co.kr/view/AKR20261229142900002",
-      "source": "연합뉴스 경제",
-      "summary": "(세종=연합뉴스) 이미령 기자 = 내년 국고채 총 발행계획이 219조8천억원으로 정해졌다.",
-      "published": "2026-12-29T08:00:03Z",
-      "published_kst": "2026-12-29 17:00",
-      "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "3543e2eabc3e",
-      "cat": "kr",
-      "title": "[마감시황] 배당락에도 코스피 1.93% 반등…개인 순매수",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHb3JpM3RoVzZ5eXZSUzBKamc5eS1GcDIwLTRUM095YWF6azExak5XSXQzbmFGZ01NT2otSE5DOEltVnpQMzM1bXY4V1g3N1ZSdHhDRkQ3NW5YZVhJb3Z4dVJVcFpoT0lR?oc=5",
-      "source": "자본시장뉴스",
-      "summary": "",
-      "published": "2026-12-29T08:00:00Z",
-      "published_kst": "2026-12-29 17:00",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "77f1b14fc962",
-      "cat": "kr",
-      "title": "국고채 금리 일제히 상승…코스피 반등·외인 매도(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261229149651008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 강수지 기자 = 29일 국고채 금리는 증시 반등과 외국인 국채선물 매도 등에 일제히 상승했다.",
-      "published": "2026-12-29T07:49:46Z",
-      "published_kst": "2026-12-29 16:49",
-      "score": 11.0,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 4,
-    "candidates": 4,
+    "sent_this_run": 6,
+    "candidates": 6,
     "first_run": false,
     "errors": []
   }
