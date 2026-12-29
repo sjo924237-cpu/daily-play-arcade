@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-29T10:18:59Z",
-  "generated_at_kst": "2026-12-29 19:18",
+  "generated_at": "2026-12-29T11:16:39Z",
+  "generated_at_kst": "2026-12-29 20:16",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48571.0,
-        "krw": 64606348,
-        "change_24h": 0.57
+        "usd": 48229.0,
+        "krw": 64190427,
+        "change_24h": -0.19
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1556.31,
-        "krw": 2070096,
-        "change_24h": 1.38
+        "usd": 1546.19,
+        "krw": 2057899,
+        "change_24h": 0.52
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.71,
-        "krw": 79426,
-        "change_24h": 1.68
+        "usd": 59.36,
+        "krw": 79010,
+        "change_24h": 0.96
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.76,
-        "krw": 1010,
-        "change_24h": -1.29
+        "usd": 0.75,
+        "krw": 1003,
+        "change_24h": -2.1
       }
     ],
     "fx": {
-      "usd_krw": 1329.81,
-      "change_pct": -0.63
+      "usd_krw": 1331.12,
+      "change_pct": -0.53
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -0.38
       }
     ],
-    "updated_at": "2026-12-29T10:19:26Z"
+    "updated_at": "2026-12-29T11:17:09Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,78 @@
       "count": 14,
       "items": [
         {
+          "id": "5c9857458549",
+          "cat": "coin",
+          "title": "\"비트코인 반등에도 자금 이탈 지속…4만800달러 저점 재시험 가능성\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZNnFJUHdhSUxNem5RcGpuZ1cxZk9JNWNMeHJQZFFISkl4dVI1Z1Y3NUZDaXg5cXVka29CZEthNk9maUNlS3dWdloya2laa2NJ?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-29T11:08:04Z",
+          "published_kst": "2026-12-29 20:08",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "77b174929090",
+          "cat": "coin",
+          "title": "비트코인 ETF 사흘 연속 4억 4,940만 달러 유입에도 극단적 공포는 12월 내내 지속",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZVm1zYTh0empBbWl4N2tEWnpSV2NUN19FR2kxODQ3aVQtRkxPRmhrbWUxLXZydmJlVFgtVDk5ZHphMzU1QnZPWEp6LWdXUllCb1phcEV3?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2026-12-29T11:02:00Z",
+          "published_kst": "2026-12-29 20:02",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "0e2e03a7853b",
+          "cat": "coin",
+          "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+          "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+          "published": "2026-12-29T11:00:20Z",
+          "published_kst": "2026-12-29 20:00",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "898d37ce19a2",
+          "cat": "coin",
+          "title": "Crypto’s biggest market winners and losers of 2026",
+          "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
+          "published": "2026-12-29T11:00:00Z",
+          "published_kst": "2026-12-29 20:00",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "99b85b6d6dad",
+          "cat": "coin",
+          "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+          "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+          "published": "2026-12-29T10:35:56Z",
+          "published_kst": "2026-12-29 19:35",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "e5880b90665a",
+          "cat": "coin",
+          "title": "50조원 몰렸던 비트코인 ETF, 올해 10조원 빠졌다…출시 후 첫 연간 순유출",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuRzRqTGpsQTBCUDBjVnVkUDRJNW9TRkFMaGVfT2U0cER2U29Hd01CWDUxYWg0SFdTTmtZeHpDQ1VGa2ZhcEV0emNYcDhYcDdyVFJ3alA2LU0?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-29T10:30:41Z",
+          "published_kst": "2026-12-29 19:30",
+          "score": 12.5,
+          "sent": false
+        },
+        {
           "id": "64af11636b2d",
           "cat": "coin",
           "title": "Bitcoin’s latest AI security fears rest on findings independent researchers cannot verify",
@@ -80,7 +152,7 @@
           "summary": "The labs put a date on their own security upgrades. An X post predicting trouble for Bitcoin and Ethereum remains unverified. Read the full story on CryptoSlate Understand the cry…",
           "published": "2026-12-29T10:10:38Z",
           "published_kst": "2026-12-29 19:10",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -92,7 +164,7 @@
           "summary": "",
           "published": "2026-12-29T10:02:50Z",
           "published_kst": "2026-12-29 19:02",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -104,7 +176,7 @@
           "summary": "",
           "published": "2026-12-29T10:00:00Z",
           "published_kst": "2026-12-29 19:00",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +188,7 @@
           "summary": "",
           "published": "2026-12-29T09:55:28Z",
           "published_kst": "2026-12-29 18:55",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -128,7 +200,7 @@
           "summary": "",
           "published": "2026-12-29T09:51:06Z",
           "published_kst": "2026-12-29 18:51",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -140,7 +212,7 @@
           "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
           "published": "2026-12-29T09:42:18Z",
           "published_kst": "2026-12-29 18:42",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -152,7 +224,7 @@
           "summary": "",
           "published": "2026-12-29T09:34:00Z",
           "published_kst": "2026-12-29 18:34",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -164,79 +236,7 @@
           "summary": "",
           "published": "2026-12-29T09:30:57Z",
           "published_kst": "2026-12-29 18:30",
-          "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "0b4c1c2ef198",
-          "cat": "coin",
-          "title": "\"메타플래닛, 결제액 일부 비트코인으로 돌려주는 신용카드 출시 추진\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zZ2t3Zks1QTFKeGlwbXJ0MzZ4bmxQS1ppVmVSMlhPZkhGWXUxOXM0SU1RVXhZTGx5c2p6MXZnb0dCVHdzcnJlLUdyenQ3WW80?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-29T09:22:04Z",
-          "published_kst": "2026-12-29 18:22",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "640234e9b7fc",
-          "cat": "coin",
-          "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-          "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-          "source": "The Block",
-          "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
-          "published": "2026-12-29T09:17:57Z",
-          "published_kst": "2026-12-29 18:17",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "552c7ada6590",
-          "cat": "coin",
-          "title": "[퇴근길시황] 배당락 변수에도 코스피 1.93% 반등⋯비트코인 4만8000달러 회복",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwaGlBQnZsZEhEVmpaU0dna0tnYmpsWTB1Q1pEZWZ2TnN6Q1hTN1hHU2U3ckJ3RVJOMFZxY0ZvSHVlWktQc3d0c2VNRlhaTnVxaGlhbVhUenQ?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-29T09:02:33Z",
-          "published_kst": "2026-12-29 18:02",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "d2bcccefcd4e",
-          "cat": "coin",
-          "title": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC",
-          "link": "https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/",
-          "source": "CryptoSlate",
-          "summary": "Buying STRC below its stated amount added an estimated 24 satoshis per share versus retaining cash, before preferred dividends. Read the full story on CryptoSlate Understand the c…",
-          "published": "2026-12-29T08:50:15Z",
-          "published_kst": "2026-12-29 17:50",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "a2ec70bc3f7b",
-          "cat": "coin",
-          "title": "카자흐스탄, 자국서 채굴한 비트코인 일부 국가 준비자산으로 비축",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM3V4RklkYVJ5QnBuY0p6V1hNVjFPWTR0cFA1bE5Bd0ZiWFJaN21XcExwSkp4QlJPemxvZGx1Tm95d3lwLXJyT0dDQWU0QkVy?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-29T08:46:45Z",
-          "published_kst": "2026-12-29 17:46",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "96dfc9bd2929",
-          "cat": "coin",
-          "title": "서틱, 블록체인 78개 양자내성 전환 현황 공개⋯상장심사도 달라진다",
-          "link": "https://www.blockmedia.co.kr/archives/1184577?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "양자컴퓨터와 인공지능(AI) 기술 발전에 따른 기존 암호체계의 보안 위협이 부각되면서 주요 블록체인 프로젝트의 양자내성암호(PQC) 전환 움직임이 빨라지고 있다. 프로젝트별 암호체계 전환 현황을 비교할 수 있는 지표까지 등장한 가운데 국내 금융당국도 가상자산 상장심사에 양자 위협 대응 역량을 반영하기로 하면서 관련 기술…",
-          "published": "2026-12-29T08:30:50Z",
-          "published_kst": "2026-12-29 17:30",
-          "score": 9.0,
+          "score": 13.5,
           "sent": false
         }
       ]
@@ -247,6 +247,18 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "668110c95fd5",
+          "cat": "kr",
+          "title": "[종목상담 주식민원처리반] 미-중 태양광 규제 분쟁 속 수혜 기대감 'OCI홀딩스'",
+          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122918527053153",
+          "source": "머니투데이",
+          "summary": "▶ 진행 - 김솔지 앵커 ▶ 출연 - 박진섭 MTNW 어드바이저 ▶▶▶ 박진섭의 황금선 투자 ▶ 황금선 급등 종목 BEST5 KH바텍 > 삼성, 로봇손에 웜기어 구동 기술 제시 소식에 ↑ 서진시스템 > ESS 사업 성장 기대감… 증권가 호평에 '上' 알멕 > 스페이스X발 우주항공 기대감 부각에 급등 한화솔루션 > 中 태…",
+          "published": "2026-12-29T10:38:20Z",
+          "published_kst": "2026-12-29 19:38",
+          "score": 12.5,
+          "sent": false
+        },
         {
           "id": "da0e955e849a",
           "cat": "kr",
@@ -268,7 +280,7 @@
           "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 카메라 영상 기반 3차원 공간 데이터 기업 비지트가 현대차증권이 운용하는 블라인드 조합으로부터 시리즈A 투자를 유치했다고 29일 밝혔다. 2018년 설립된 비지트는 고가의 라이다(LiDAR) 장비 없…",
           "published": "2026-12-29T09:30:00Z",
           "published_kst": "2026-12-29 18:30",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -280,7 +292,7 @@
           "summary": "",
           "published": "2026-12-29T09:26:55Z",
           "published_kst": "2026-12-29 18:26",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -340,7 +352,7 @@
           "summary": "[MT리포트]주식 기부의 벽, 가로막힌 사회환원③ 워런 버핏 버크셔해서웨이 주식으로 사회 환원 게이츠재단 주식 기부 통한 빈곤 해소 등 공익사업 한국도 주식 기부·출연 늘지만 5%룰 걸림돌 금투업계·재계 \"기업 성장-공익 증대 '선순환' 활성화\" 이달 초 별세한 워런 버핏은 생애 마지막까지 공익재단에 주식을 기부하며 부…",
           "published": "2026-12-29T08:11:25Z",
           "published_kst": "2026-12-29 17:11",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -352,7 +364,7 @@
           "summary": "(세종=연합뉴스) 이미령 기자 = 내년 국고채 총 발행계획이 219조8천억원으로 정해졌다.",
           "published": "2026-12-29T08:00:03Z",
           "published_kst": "2026-12-29 17:00",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -364,7 +376,7 @@
           "summary": "",
           "published": "2026-12-29T08:00:00Z",
           "published_kst": "2026-12-29 17:00",
-          "score": 11.5,
+          "score": 10.0,
           "sent": false
         },
         {
@@ -376,7 +388,7 @@
           "summary": "2나노 기술 이관·공정 구축 관리 인력 채용...2나노 공급 부족에 빅테크 수주 기대감↑ 삼성전자가 내년 미국 텍사스주 테일러 팹(공장)의 본격적인 가동을 앞두고 2나노(㎚·10억분의 1m) 공정의 양산 준비에 속도를 낸다. 첨단공정 기술 이관부터 수율 개선, 생산량 확대까지 양산 전반을 책임질 전문 인력 확보에 나섰다…",
           "published": "2026-12-29T08:00:00Z",
           "published_kst": "2026-12-29 17:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -388,19 +400,7 @@
           "summary": "[내일의전략] 코스피 지수가 5200선을 회복한 가운데 국내 증시 폐장일인 오는 30일에도 상승 마감할 수 있을지 주목된다. 대중 반도체 수출통제법을 둘러싼 미국과 중국 간의 갈등이 투자심리에 어떤 영향을 미칠지가 관전 포인트로 꼽힌다. 29일 코스피는 전 거래일 대비 99.35포인트(1.93%) 오른 5238.44에…",
           "published": "2026-12-29T07:56:47Z",
           "published_kst": "2026-12-29 16:56",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "fbe13291f4d7",
-          "cat": "kr",
-          "title": "버핏은 마지막까지 주식 기부…한국선 '5%룰' 세금 폭탄",
-          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122914511014738",
-          "source": "머니투데이",
-          "summary": "[MT리포트]주식 기부의 벽, 가로막힌 사회환원① 32년 전 과세제도에 가로막힌 민간 공익재원 확충 이달 초 별세한 워런 버핏은 생애 마지막까지 공익재단에 주식을 기부하며 부의 사회환원을 실천했다. 그러나 한국에선 32년 전 편법 상속·증여를 막기 위해 강화한 과세제도가 선의의 주식 기부까지 제약하고 있다. 기업인의 주…",
-          "published": "2026-12-29T07:55:00Z",
-          "published_kst": "2026-12-29 16:55",
-          "score": 7.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -412,7 +412,7 @@
           "summary": "(서울=연합뉴스) 강수지 기자 = 29일 국고채 금리는 증시 반등과 외국인 국채선물 매도 등에 일제히 상승했다.",
           "published": "2026-12-29T07:49:46Z",
           "published_kst": "2026-12-29 16:49",
-          "score": 13.5,
+          "score": 12.0,
           "sent": false
         }
       ]
@@ -424,15 +424,27 @@
       "count": 14,
       "items": [
         {
+          "id": "b935e901f5de",
+          "cat": "us",
+          "title": "India stocks lower at close of trade; Nifty 50 down 0.67%",
+          "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-067-5105835",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T10:30:05Z",
+          "published_kst": "2026-12-29 19:30",
+          "score": 10.5,
+          "sent": false
+        },
+        {
           "id": "a4998a61c14a",
           "cat": "us",
           "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
           "link": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-29T10:00:23Z",
-          "published_kst": "2026-12-29 19:00",
-          "score": 8.5,
+          "published": "2026-12-29T10:06:19Z",
+          "published_kst": "2026-12-29 19:06",
+          "score": 7.0,
           "sent": false
         },
         {
@@ -444,7 +456,7 @@
           "summary": "",
           "published": "2026-12-29T09:35:04Z",
           "published_kst": "2026-12-29 18:35",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -456,31 +468,7 @@
           "summary": "",
           "published": "2026-12-29T09:32:13Z",
           "published_kst": "2026-12-29 18:32",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "b7f074d93c92",
-          "cat": "us",
-          "title": "Why is Amper stock rallying today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-amper-stock-rallying-today-93CH-5105814",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T09:28:58Z",
-          "published_kst": "2026-12-29 18:28",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "d218110724f6",
-          "cat": "us",
-          "title": "Why is IonQ stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-surging-today-93CH-5105813",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T09:28:28Z",
-          "published_kst": "2026-12-29 18:28",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -492,31 +480,7 @@
           "summary": "",
           "published": "2026-12-29T09:23:15Z",
           "published_kst": "2026-12-29 18:23",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "df2629623830",
-          "cat": "us",
-          "title": "Amper stock jumps after Elinsa wins two Navantia contracts",
-          "link": "https://www.investing.com/news/stock-market-news/amper-stock-jumps-after-elinsa-wins-two-navantia-contracts-93CH-5105809",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T09:09:49Z",
-          "published_kst": "2026-12-29 18:09",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "05df447b3e59",
-          "cat": "us",
-          "title": "Why is Entain stock climbing today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-entain-stock-climbing-today-93CH-5105806",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T09:01:52Z",
-          "published_kst": "2026-12-29 18:01",
-          "score": 7.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -540,7 +504,7 @@
           "summary": "",
           "published": "2026-12-29T04:51:25Z",
           "published_kst": "2026-12-29 13:51",
-          "score": 4.0,
+          "score": 3.0,
           "sent": false
         },
         {
@@ -590,11 +554,143 @@
           "published_kst": "2026-12-29 08:27",
           "score": 3.0,
           "sent": false
+        },
+        {
+          "id": "6533e3f3f853",
+          "cat": "us",
+          "title": "엔비디아·마이크론 거래대금 370억달러… AI 반도체에 뭉칫돈 몰렸다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mdl9PMF9ldTNfZ0dmQ0hyTHlzb1dEM25HcWI2RGtocC1VdUNfZ2o4NmFZSXFDazhXYUhjcEphMjVndzZ2cVRrb3pSUE1HTmNvWWNoYVNjdl9DTGM5OUhLT0R4ei03QTdUOVJIQXJzMlBJems?oc=5",
+          "source": "핀포인트뉴스",
+          "summary": "",
+          "published": "2026-12-28T22:53:03Z",
+          "published_kst": "2026-12-29 07:53",
+          "score": 4.0,
+          "sent": false
+        },
+        {
+          "id": "1508d9db27b8",
+          "cat": "us",
+          "title": "제트AI, 나스닥 최소 주가 미달로 상장폐지 경고 수령…청문회 신청해 상장 유지 추진",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DZWNDbFkxdnprS2JXaTNKQ2l0NHVteGNFY0tYZG9HMGZUQV9udUYzWkQ4UlpJOVB1cVRSbEMySlA4TTJhbkJubDg1RjVuVkhaNm5VWGR3eGc3ZGNLcERVdm5ZZXE1NzdCYnppMVo3akVlb3M?oc=5",
+          "source": "데이터투자",
+          "summary": "",
+          "published": "2026-12-28T21:06:40Z",
+          "published_kst": "2026-12-29 06:06",
+          "score": 2.0,
+          "sent": false
+        },
+        {
+          "id": "ac19ec535325",
+          "cat": "us",
+          "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+          "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vo…",
+          "published": "2026-12-28T20:59:00Z",
+          "published_kst": "2026-12-29 05:59",
+          "score": 7.5,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "5c9857458549",
+      "cat": "coin",
+      "title": "\"비트코인 반등에도 자금 이탈 지속…4만800달러 저점 재시험 가능성\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZNnFJUHdhSUxNem5RcGpuZ1cxZk9JNWNMeHJQZFFISkl4dVI1Z1Y3NUZDaXg5cXVka29CZEthNk9maUNlS3dWdloya2laa2NJ?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-29T11:08:04Z",
+      "published_kst": "2026-12-29 20:08",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "77b174929090",
+      "cat": "coin",
+      "title": "비트코인 ETF 사흘 연속 4억 4,940만 달러 유입에도 극단적 공포는 12월 내내 지속",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZVm1zYTh0empBbWl4N2tEWnpSV2NUN19FR2kxODQ3aVQtRkxPRmhrbWUxLXZydmJlVFgtVDk5ZHphMzU1QnZPWEp6LWdXUllCb1phcEV3?oc=5",
+      "source": "위키트리",
+      "summary": "",
+      "published": "2026-12-29T11:02:00Z",
+      "published_kst": "2026-12-29 20:02",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "0e2e03a7853b",
+      "cat": "coin",
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+      "published": "2026-12-29T11:00:20Z",
+      "published_kst": "2026-12-29 20:00",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "898d37ce19a2",
+      "cat": "coin",
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
+      "published": "2026-12-29T11:00:00Z",
+      "published_kst": "2026-12-29 20:00",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "668110c95fd5",
+      "cat": "kr",
+      "title": "[종목상담 주식민원처리반] 미-중 태양광 규제 분쟁 속 수혜 기대감 'OCI홀딩스'",
+      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122918527053153",
+      "source": "머니투데이",
+      "summary": "▶ 진행 - 김솔지 앵커 ▶ 출연 - 박진섭 MTNW 어드바이저 ▶▶▶ 박진섭의 황금선 투자 ▶ 황금선 급등 종목 BEST5 KH바텍 > 삼성, 로봇손에 웜기어 구동 기술 제시 소식에 ↑ 서진시스템 > ESS 사업 성장 기대감… 증권가 호평에 '上' 알멕 > 스페이스X발 우주항공 기대감 부각에 급등 한화솔루션 > 中 태…",
+      "published": "2026-12-29T10:38:20Z",
+      "published_kst": "2026-12-29 19:38",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "99b85b6d6dad",
+      "cat": "coin",
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+      "published": "2026-12-29T10:35:56Z",
+      "published_kst": "2026-12-29 19:35",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "e5880b90665a",
+      "cat": "coin",
+      "title": "50조원 몰렸던 비트코인 ETF, 올해 10조원 빠졌다…출시 후 첫 연간 순유출",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuRzRqTGpsQTBCUDBjVnVkUDRJNW9TRkFMaGVfT2U0cER2U29Hd01CWDUxYWg0SFdTTmtZeHpDQ1VGa2ZhcEV0emNYcDhYcDdyVFJ3alA2LU0?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-29T10:30:41Z",
+      "published_kst": "2026-12-29 19:30",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "b935e901f5de",
+      "cat": "us",
+      "title": "India stocks lower at close of trade; Nifty 50 down 0.67%",
+      "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-067-5105835",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T10:30:05Z",
+      "published_kst": "2026-12-29 19:30",
+      "score": 10.5,
+      "sent": false
+    },
     {
       "id": "da0e955e849a",
       "cat": "kr",
@@ -616,7 +712,19 @@
       "summary": "The labs put a date on their own security upgrades. An X post predicting trouble for Bitcoin and Ethereum remains unverified. Read the full story on CryptoSlate Understand the cry…",
       "published": "2026-12-29T10:10:38Z",
       "published_kst": "2026-12-29 19:10",
-      "score": 13.0,
+      "score": 11.5,
+      "sent": false
+    },
+    {
+      "id": "a4998a61c14a",
+      "cat": "us",
+      "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
+      "link": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T10:06:19Z",
+      "published_kst": "2026-12-29 19:06",
+      "score": 7.0,
       "sent": false
     },
     {
@@ -628,19 +736,7 @@
       "summary": "",
       "published": "2026-12-29T10:02:50Z",
       "published_kst": "2026-12-29 19:02",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "a4998a61c14a",
-      "cat": "us",
-      "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
-      "link": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T10:00:23Z",
-      "published_kst": "2026-12-29 19:00",
-      "score": 8.5,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -652,7 +748,7 @@
       "summary": "",
       "published": "2026-12-29T10:00:00Z",
       "published_kst": "2026-12-29 19:00",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +760,7 @@
       "summary": "",
       "published": "2026-12-29T09:55:28Z",
       "published_kst": "2026-12-29 18:55",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -676,7 +772,7 @@
       "summary": "",
       "published": "2026-12-29T09:51:06Z",
       "published_kst": "2026-12-29 18:51",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -688,7 +784,7 @@
       "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
       "published": "2026-12-29T09:42:18Z",
       "published_kst": "2026-12-29 18:42",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -700,7 +796,7 @@
       "summary": "",
       "published": "2026-12-29T09:35:04Z",
       "published_kst": "2026-12-29 18:35",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -712,7 +808,7 @@
       "summary": "",
       "published": "2026-12-29T09:34:00Z",
       "published_kst": "2026-12-29 18:34",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -724,7 +820,7 @@
       "summary": "",
       "published": "2026-12-29T09:32:13Z",
       "published_kst": "2026-12-29 18:32",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -736,7 +832,7 @@
       "summary": "",
       "published": "2026-12-29T09:30:57Z",
       "published_kst": "2026-12-29 18:30",
-      "score": 15.0,
+      "score": 13.5,
       "sent": false
     },
     {
@@ -748,31 +844,7 @@
       "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 카메라 영상 기반 3차원 공간 데이터 기업 비지트가 현대차증권이 운용하는 블라인드 조합으로부터 시리즈A 투자를 유치했다고 29일 밝혔다. 2018년 설립된 비지트는 고가의 라이다(LiDAR) 장비 없…",
       "published": "2026-12-29T09:30:00Z",
       "published_kst": "2026-12-29 18:30",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "b7f074d93c92",
-      "cat": "us",
-      "title": "Why is Amper stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-amper-stock-rallying-today-93CH-5105814",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T09:28:58Z",
-      "published_kst": "2026-12-29 18:28",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "d218110724f6",
-      "cat": "us",
-      "title": "Why is IonQ stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-surging-today-93CH-5105813",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T09:28:28Z",
-      "published_kst": "2026-12-29 18:28",
-      "score": 8.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -784,7 +856,7 @@
       "summary": "",
       "published": "2026-12-29T09:26:55Z",
       "published_kst": "2026-12-29 18:26",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -796,67 +868,7 @@
       "summary": "",
       "published": "2026-12-29T09:23:15Z",
       "published_kst": "2026-12-29 18:23",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "0b4c1c2ef198",
-      "cat": "coin",
-      "title": "\"메타플래닛, 결제액 일부 비트코인으로 돌려주는 신용카드 출시 추진\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zZ2t3Zks1QTFKeGlwbXJ0MzZ4bmxQS1ppVmVSMlhPZkhGWXUxOXM0SU1RVXhZTGx5c2p6MXZnb0dCVHdzcnJlLUdyenQ3WW80?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-29T09:22:04Z",
-      "published_kst": "2026-12-29 18:22",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "640234e9b7fc",
-      "cat": "coin",
-      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-      "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-      "source": "The Block",
-      "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
-      "published": "2026-12-29T09:17:57Z",
-      "published_kst": "2026-12-29 18:17",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "df2629623830",
-      "cat": "us",
-      "title": "Amper stock jumps after Elinsa wins two Navantia contracts",
-      "link": "https://www.investing.com/news/stock-market-news/amper-stock-jumps-after-elinsa-wins-two-navantia-contracts-93CH-5105809",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T09:09:49Z",
-      "published_kst": "2026-12-29 18:09",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "552c7ada6590",
-      "cat": "coin",
-      "title": "[퇴근길시황] 배당락 변수에도 코스피 1.93% 반등⋯비트코인 4만8000달러 회복",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwaGlBQnZsZEhEVmpaU0dna0tnYmpsWTB1Q1pEZWZ2TnN6Q1hTN1hHU2U3ckJ3RVJOMFZxY0ZvSHVlWktQc3d0c2VNRlhaTnVxaGlhbVhUenQ?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-29T09:02:33Z",
-      "published_kst": "2026-12-29 18:02",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "05df447b3e59",
-      "cat": "us",
-      "title": "Why is Entain stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-entain-stock-climbing-today-93CH-5105806",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T09:01:52Z",
-      "published_kst": "2026-12-29 18:01",
-      "score": 7.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -880,30 +892,6 @@
       "summary": "(서울=연합뉴스) 코스피 상장사 프리티[006490]는 투자사업 업체 타우루스1호투자조합의 주식 5천주를 50억원에 취득한다고 29일 공시했다.",
       "published": "2026-12-29T08:50:31Z",
       "published_kst": "2026-12-29 17:50",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "d2bcccefcd4e",
-      "cat": "coin",
-      "title": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC",
-      "link": "https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/",
-      "source": "CryptoSlate",
-      "summary": "Buying STRC below its stated amount added an estimated 24 satoshis per share versus retaining cash, before preferred dividends. Read the full story on CryptoSlate Understand the c…",
-      "published": "2026-12-29T08:50:15Z",
-      "published_kst": "2026-12-29 17:50",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "a2ec70bc3f7b",
-      "cat": "coin",
-      "title": "카자흐스탄, 자국서 채굴한 비트코인 일부 국가 준비자산으로 비축",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM3V4RklkYVJ5QnBuY0p6V1hNVjFPWTR0cFA1bE5Bd0ZiWFJaN21XcExwSkp4QlJPemxvZGx1Tm95d3lwLXJyT0dDQWU0QkVy?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-29T08:46:45Z",
-      "published_kst": "2026-12-29 17:46",
       "score": 9.5,
       "sent": false
     },
@@ -932,18 +920,6 @@
       "sent": false
     },
     {
-      "id": "96dfc9bd2929",
-      "cat": "coin",
-      "title": "서틱, 블록체인 78개 양자내성 전환 현황 공개⋯상장심사도 달라진다",
-      "link": "https://www.blockmedia.co.kr/archives/1184577?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "양자컴퓨터와 인공지능(AI) 기술 발전에 따른 기존 암호체계의 보안 위협이 부각되면서 주요 블록체인 프로젝트의 양자내성암호(PQC) 전환 움직임이 빨라지고 있다. 프로젝트별 암호체계 전환 현황을 비교할 수 있는 지표까지 등장한 가운데 국내 금융당국도 가상자산 상장심사에 양자 위협 대응 역량을 반영하기로 하면서 관련 기술…",
-      "published": "2026-12-29T08:30:50Z",
-      "published_kst": "2026-12-29 17:30",
-      "score": 9.0,
-      "sent": false
-    },
-    {
       "id": "7993826eb3dd",
       "cat": "kr",
       "title": "장학사업부터 백신개발까지…\"주식 기부로 생산적·포용금융\"",
@@ -952,7 +928,7 @@
       "summary": "[MT리포트]주식 기부의 벽, 가로막힌 사회환원③ 워런 버핏 버크셔해서웨이 주식으로 사회 환원 게이츠재단 주식 기부 통한 빈곤 해소 등 공익사업 한국도 주식 기부·출연 늘지만 5%룰 걸림돌 금투업계·재계 \"기업 성장-공익 증대 '선순환' 활성화\" 이달 초 별세한 워런 버핏은 생애 마지막까지 공익재단에 주식을 기부하며 부…",
       "published": "2026-12-29T08:11:25Z",
       "published_kst": "2026-12-29 17:11",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -964,7 +940,7 @@
       "summary": "(세종=연합뉴스) 이미령 기자 = 내년 국고채 총 발행계획이 219조8천억원으로 정해졌다.",
       "published": "2026-12-29T08:00:03Z",
       "published_kst": "2026-12-29 17:00",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -976,7 +952,7 @@
       "summary": "",
       "published": "2026-12-29T08:00:00Z",
       "published_kst": "2026-12-29 17:00",
-      "score": 11.5,
+      "score": 10.0,
       "sent": false
     },
     {
@@ -988,7 +964,7 @@
       "summary": "2나노 기술 이관·공정 구축 관리 인력 채용...2나노 공급 부족에 빅테크 수주 기대감↑ 삼성전자가 내년 미국 텍사스주 테일러 팹(공장)의 본격적인 가동을 앞두고 2나노(㎚·10억분의 1m) 공정의 양산 준비에 속도를 낸다. 첨단공정 기술 이관부터 수율 개선, 생산량 확대까지 양산 전반을 책임질 전문 인력 확보에 나섰다…",
       "published": "2026-12-29T08:00:00Z",
       "published_kst": "2026-12-29 17:00",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -1000,19 +976,7 @@
       "summary": "[내일의전략] 코스피 지수가 5200선을 회복한 가운데 국내 증시 폐장일인 오는 30일에도 상승 마감할 수 있을지 주목된다. 대중 반도체 수출통제법을 둘러싼 미국과 중국 간의 갈등이 투자심리에 어떤 영향을 미칠지가 관전 포인트로 꼽힌다. 29일 코스피는 전 거래일 대비 99.35포인트(1.93%) 오른 5238.44에…",
       "published": "2026-12-29T07:56:47Z",
       "published_kst": "2026-12-29 16:56",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "fbe13291f4d7",
-      "cat": "kr",
-      "title": "버핏은 마지막까지 주식 기부…한국선 '5%룰' 세금 폭탄",
-      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122914511014738",
-      "source": "머니투데이",
-      "summary": "[MT리포트]주식 기부의 벽, 가로막힌 사회환원① 32년 전 과세제도에 가로막힌 민간 공익재원 확충 이달 초 별세한 워런 버핏은 생애 마지막까지 공익재단에 주식을 기부하며 부의 사회환원을 실천했다. 그러나 한국에선 32년 전 편법 상속·증여를 막기 위해 강화한 과세제도가 선의의 주식 기부까지 제약하고 있다. 기업인의 주…",
-      "published": "2026-12-29T07:55:00Z",
-      "published_kst": "2026-12-29 16:55",
-      "score": 7.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -1024,7 +988,7 @@
       "summary": "(서울=연합뉴스) 강수지 기자 = 29일 국고채 금리는 증시 반등과 외국인 국채선물 매도 등에 일제히 상승했다.",
       "published": "2026-12-29T07:49:46Z",
       "published_kst": "2026-12-29 16:49",
-      "score": 13.5,
+      "score": 12.0,
       "sent": false
     },
     {
@@ -1048,7 +1012,7 @@
       "summary": "",
       "published": "2026-12-29T04:51:25Z",
       "published_kst": "2026-12-29 13:51",
-      "score": 4.0,
+      "score": 3.0,
       "sent": false
     },
     {
@@ -1097,6 +1061,42 @@
       "published": "2026-12-28T23:27:46Z",
       "published_kst": "2026-12-29 08:27",
       "score": 3.0,
+      "sent": false
+    },
+    {
+      "id": "6533e3f3f853",
+      "cat": "us",
+      "title": "엔비디아·마이크론 거래대금 370억달러… AI 반도체에 뭉칫돈 몰렸다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mdl9PMF9ldTNfZ0dmQ0hyTHlzb1dEM25HcWI2RGtocC1VdUNfZ2o4NmFZSXFDazhXYUhjcEphMjVndzZ2cVRrb3pSUE1HTmNvWWNoYVNjdl9DTGM5OUhLT0R4ei03QTdUOVJIQXJzMlBJems?oc=5",
+      "source": "핀포인트뉴스",
+      "summary": "",
+      "published": "2026-12-28T22:53:03Z",
+      "published_kst": "2026-12-29 07:53",
+      "score": 4.0,
+      "sent": false
+    },
+    {
+      "id": "1508d9db27b8",
+      "cat": "us",
+      "title": "제트AI, 나스닥 최소 주가 미달로 상장폐지 경고 수령…청문회 신청해 상장 유지 추진",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DZWNDbFkxdnprS2JXaTNKQ2l0NHVteGNFY0tYZG9HMGZUQV9udUYzWkQ4UlpJOVB1cVRSbEMySlA4TTJhbkJubDg1RjVuVkhaNm5VWGR3eGc3ZGNLcERVdm5ZZXE1NzdCYnppMVo3akVlb3M?oc=5",
+      "source": "데이터투자",
+      "summary": "",
+      "published": "2026-12-28T21:06:40Z",
+      "published_kst": "2026-12-29 06:06",
+      "score": 2.0,
+      "sent": false
+    },
+    {
+      "id": "ac19ec535325",
+      "cat": "us",
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vo…",
+      "published": "2026-12-28T20:59:00Z",
+      "published_kst": "2026-12-29 05:59",
+      "score": 7.5,
       "sent": false
     }
   ],
