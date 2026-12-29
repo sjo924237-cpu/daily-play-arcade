@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-29T22:28:15Z",
-  "generated_at_kst": "2026-12-30 07:28",
+  "generated_at": "2026-12-29T23:03:26Z",
+  "generated_at_kst": "2026-12-30 08:03",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48212.0,
-        "krw": 64183705,
-        "change_24h": -0.79
+        "usd": 48131.0,
+        "krw": 64065834,
+        "change_24h": -0.92
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1542.79,
-        "krw": 2053896,
-        "change_24h": -0.85
+        "usd": 1537.93,
+        "krw": 2047113,
+        "change_24h": -1.19
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.59,
-        "krw": 79330,
-        "change_24h": 0.45
+        "usd": 59.46,
+        "krw": 79145,
+        "change_24h": 0.03
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 1002,
-        "change_24h": -1.76
+        "krw": 999,
+        "change_24h": -2.16
       }
     ],
     "fx": {
-      "usd_krw": 1331.21,
-      "change_pct": -0.52
+      "usd_krw": 1331.02,
+      "change_pct": -0.54
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -0.61
       }
     ],
-    "updated_at": "2026-12-29T22:28:41Z"
+    "updated_at": "2026-12-29T23:03:55Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,42 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "2d093ce5e66d",
+          "cat": "coin",
+          "title": "비트코인 ETF 사재는 美은행권…헤지펀드 보유량 첫 추월",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONkJMZXAwc19HZjlUcmlOTnFtdjhlaEFCOExuZlBSYUFFbkV4M21MekdCdnVtYzB1a2FsYUJHbVpiWEVQWGVpdUJqeGx0d0t6WDltSzlmLUkyX05OU2hyVmkxbU9KRExmaE1SSDJadzJOcEF4Ym9aMjNmRmd5S192bA?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-29T22:56:03Z",
+          "published_kst": "2026-12-30 07:56",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "c9167e03af33",
+          "cat": "coin",
+          "title": "Coinbase attacker generated $178 million in apparent deposits using the same USDC",
+          "link": "https://cryptoslate.com/coinbase-attacker-generated-178-million-in-apparent-deposits-using-the-same-usdc/",
+          "source": "CryptoSlate",
+          "summary": "BitOK counted 460 apparent deposits and estimated Coinbase paid out $87.56 million in the Christmas Day theft. Read the full story on CryptoSlate Understand the crypto stories tha…",
+          "published": "2026-12-29T22:50:20Z",
+          "published_kst": "2026-12-30 07:50",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "fda7911238c6",
+          "cat": "coin",
+          "title": "비트코인(BTC) ETF 두 곳이 독식…10곳은 순유출",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1WkN3UDdrd19TdEx1LThERW51RzdQNERYZHRNNThMcTc5ZEU5Tm9SU3UtX3B1dW8yRGN5aGNTWHhvWUg5aF80cHVB?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-29T22:43:05Z",
+          "published_kst": "2026-12-30 07:43",
+          "score": 13.0,
+          "sent": false
+        },
         {
           "id": "ccaa07cbee19",
           "cat": "coin",
@@ -93,6 +129,18 @@
           "published": "2026-12-29T22:20:31Z",
           "published_kst": "2026-12-30 07:20",
           "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "5205ed305808",
+          "cat": "coin",
+          "title": "[비트코인·리플 시세] 동반 하락…마그마파이낸스 거래액 비트코인 추월",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HeXcydjNsZUZTcTZ4eHVxdndBcFF1SnZKbjlOMGV2eVJGMlBSQy1aQWZBQ0Q3ZHk0SHJhX2w2am44N1M2YURhU3NkVkNQUjVuaEF2b0g2bElTb0ZkZkx4dkNERk1XclREY05ZNGlFSDJadw?oc=5",
+          "source": "톱스타뉴스",
+          "summary": "",
+          "published": "2026-12-29T22:20:06Z",
+          "published_kst": "2026-12-30 07:20",
+          "score": 13.0,
           "sent": false
         },
         {
@@ -152,7 +200,7 @@
           "summary": "",
           "published": "2026-12-29T22:00:00Z",
           "published_kst": "2026-12-30 07:00",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -164,7 +212,7 @@
           "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
           "published": "2026-12-29T21:59:45Z",
           "published_kst": "2026-12-30 06:59",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -176,7 +224,7 @@
           "summary": "[멕시코=심영재 특파원] 29일(현지시각) 뉴욕 금융시장에서 미국 연방준비제도(Fed·연준)의 12월 연방공개시장위원회(FOMC) 의사록 공개를 하루 앞두고 달러 가치가 유로화 대비 22개월 만에 최고치를 기록했다. 미국 국채 10년물 금리는 장중 5.1%를 넘어섰고 달러 강세와 금리 상승이 맞물리면서 국제 금값은 온스…",
           "published": "2026-12-29T21:55:46Z",
           "published_kst": "2026-12-30 06:55",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -188,54 +236,6 @@
           "summary": "Validators still unregistered at Izar could face a forced exit under draft rules. The proposal requires no action from stETH holders. Read the full story on CryptoSlate Understand…",
           "published": "2026-12-29T21:40:52Z",
           "published_kst": "2026-12-30 06:40",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "f2b087d624dd",
-          "cat": "coin",
-          "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-          "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-          "source": "Decrypt",
-          "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-          "published": "2026-12-29T21:36:03Z",
-          "published_kst": "2026-12-30 06:36",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "116ecbc535a2",
-          "cat": "coin",
-          "title": "[아듀 2026] 비트코인, 날개 없는 추락… 시험대 오른 가상자산",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tWkZKY0IxWm9rNTVUZFhoQWhxRlRBUHV3ZENvMVJOdVNla0pkZTlJQlpXSzg3TmRUOWNhY2FuR3NDMmRsNUk0cnZPZUstemJ4RXFKRGtQR1FyTXR1R1FrOFFZYU8zZlNSX2lzZDNrS2rSAXRBVV95cUxOdXE0bTJILWEwRHUxVEh5TEV0ZTFnTkVLdFAwRm5BUXJSOVJmOGRTQ0VVVlJPa2ZKWUlrdmR6TDZvcWp0RmZvRHlyRDQtWG1lb0ZodlA3aWVOVXpURVRDUDZMY0FkOUxJTXp0ZWlwX3VObXVRaA?oc=5",
-          "source": "IT조선",
-          "summary": "",
-          "published": "2026-12-29T21:30:00Z",
-          "published_kst": "2026-12-30 06:30",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "f22f069f16e1",
-          "cat": "coin",
-          "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-          "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
-          "published": "2026-12-29T21:25:13Z",
-          "published_kst": "2026-12-30 06:25",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "6987705d5eea",
-          "cat": "coin",
-          "title": "[오전 브리핑] 비트코인 6,489만원…4만8,000달러 선 하회",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HaVA4WmQzUUZLVFRWZjJCUDJodm1rRmZLZVFGVUYwMzBoX1ZFaC1UZFh2ZVc2bE5neWhDMG5CU1FQVjRjNUMxeTl3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-29T21:25:08Z",
-          "published_kst": "2026-12-30 06:25",
           "score": 9.5,
           "sent": false
         }
@@ -432,7 +432,7 @@
           "summary": "",
           "published": "2026-12-29T22:00:43Z",
           "published_kst": "2026-12-30 07:00",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -444,7 +444,7 @@
           "summary": "",
           "published": "2026-12-29T21:58:48Z",
           "published_kst": "2026-12-30 06:58",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -456,7 +456,7 @@
           "summary": "",
           "published": "2026-12-29T21:41:15Z",
           "published_kst": "2026-12-30 06:41",
-          "score": 12.5,
+          "score": 11.0,
           "sent": true
         },
         {
@@ -468,7 +468,7 @@
           "summary": "",
           "published": "2026-12-29T21:35:05Z",
           "published_kst": "2026-12-30 06:35",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -480,67 +480,7 @@
           "summary": "",
           "published": "2026-12-29T21:34:35Z",
           "published_kst": "2026-12-30 06:34",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "99407ea3660c",
-          "cat": "us",
-          "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.05%",
-          "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-005-5106612",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T21:31:25Z",
-          "published_kst": "2026-12-30 06:31",
-          "score": 14.5,
-          "sent": false
-        },
-        {
-          "id": "3912faaa667a",
-          "cat": "us",
-          "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.29%",
-          "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-029-5106608",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T21:30:57Z",
-          "published_kst": "2026-12-30 06:30",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "2af7fcc3c690",
-          "cat": "us",
-          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.21%",
-          "link": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-021-5106591",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T21:30:29Z",
-          "published_kst": "2026-12-30 06:30",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "afc78bd0017e",
-          "cat": "us",
-          "title": "Brazil stocks higher at close of trade; Bovespa up 0.74%",
-          "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-074-5106575",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T21:30:03Z",
-          "published_kst": "2026-12-30 06:30",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "c7382d02dd24",
-          "cat": "us",
-          "title": "Colombia stocks lower at close of trade; COLCAP down 0.37%",
-          "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-037-5106569",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T21:25:06Z",
-          "published_kst": "2026-12-30 06:25",
-          "score": 9.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -590,6 +530,66 @@
           "published_kst": "2026-12-30 02:26",
           "score": 13.5,
           "sent": true
+        },
+        {
+          "id": "0900e60c254a",
+          "cat": "us",
+          "title": "스페이스X, 엔비디아 반도체 특혜 논란에도 주가 상승",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YTmwwUHhxd0Fwc3VCYXBqSW1qZEpZMHJRU19wQW1ieURVREtlN0FQZEQzM2dVdlJKNHNBMmlQbWFpenZRTU11dWw0UWI0NENaTWZSUk9wT2Y?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-29T17:15:42Z",
+          "published_kst": "2026-12-30 02:15",
+          "score": 5.5,
+          "sent": false
+        },
+        {
+          "id": "4652cf783684",
+          "cat": "us",
+          "title": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2026-12-29T17:07:13Z",
+          "published_kst": "2026-12-30 02:07",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "f17df82bfdff",
+          "cat": "us",
+          "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+          "link": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html",
+          "source": "CNBC Markets",
+          "summary": "Analog transactions, records and devices are suddenly back in vogue.",
+          "published": "2026-12-29T17:01:54Z",
+          "published_kst": "2026-12-30 02:01",
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "a9f8b56f7e24",
+          "cat": "us",
+          "title": "Amazon shares are doing something unusual",
+          "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+          "source": "CNBC Top News",
+          "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+          "published": "2026-12-29T16:55:33Z",
+          "published_kst": "2026-12-30 01:55",
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "2feeea858c6d",
+          "cat": "us",
+          "title": "뉴욕증시 국채금리 5% 돌파 속 혼조…주가 엇갈려",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ib1kyemFvcjRqblZjRVlPQm5oQUIybkMtd3dKVnc2RWRMLV9qal84S242RmVxM09fMEF0ZzVIZng4OTl1N0dLX2lzMA?oc=5",
+          "source": "재경일보",
+          "summary": "",
+          "published": "2026-12-29T15:14:00Z",
+          "published_kst": "2026-12-30 00:14",
+          "score": 7.0,
+          "sent": true
         }
       ]
     }
@@ -632,6 +632,42 @@
       "sent": false
     },
     {
+      "id": "2d093ce5e66d",
+      "cat": "coin",
+      "title": "비트코인 ETF 사재는 美은행권…헤지펀드 보유량 첫 추월",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONkJMZXAwc19HZjlUcmlOTnFtdjhlaEFCOExuZlBSYUFFbkV4M21MekdCdnVtYzB1a2FsYUJHbVpiWEVQWGVpdUJqeGx0d0t6WDltSzlmLUkyX05OU2hyVmkxbU9KRExmaE1SSDJadzJOcEF4Ym9aMjNmRmd5S192bA?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-29T22:56:03Z",
+      "published_kst": "2026-12-30 07:56",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "c9167e03af33",
+      "cat": "coin",
+      "title": "Coinbase attacker generated $178 million in apparent deposits using the same USDC",
+      "link": "https://cryptoslate.com/coinbase-attacker-generated-178-million-in-apparent-deposits-using-the-same-usdc/",
+      "source": "CryptoSlate",
+      "summary": "BitOK counted 460 apparent deposits and estimated Coinbase paid out $87.56 million in the Christmas Day theft. Read the full story on CryptoSlate Understand the crypto stories tha…",
+      "published": "2026-12-29T22:50:20Z",
+      "published_kst": "2026-12-30 07:50",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "fda7911238c6",
+      "cat": "coin",
+      "title": "비트코인(BTC) ETF 두 곳이 독식…10곳은 순유출",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1WkN3UDdrd19TdEx1LThERW51RzdQNERYZHRNNThMcTc5ZEU5Tm9SU3UtX3B1dW8yRGN5aGNTWHhvWUg5aF80cHVB?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-29T22:43:05Z",
+      "published_kst": "2026-12-30 07:43",
+      "score": 13.0,
+      "sent": false
+    },
+    {
       "id": "ccaa07cbee19",
       "cat": "coin",
       "title": "스트레티지, 비트코인 2500개 추가 매입에도 주당 보유량 5% 감소",
@@ -653,6 +689,18 @@
       "published": "2026-12-29T22:20:31Z",
       "published_kst": "2026-12-30 07:20",
       "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "5205ed305808",
+      "cat": "coin",
+      "title": "[비트코인·리플 시세] 동반 하락…마그마파이낸스 거래액 비트코인 추월",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HeXcydjNsZUZTcTZ4eHVxdndBcFF1SnZKbjlOMGV2eVJGMlBSQy1aQWZBQ0Q3ZHk0SHJhX2w2am44N1M2YURhU3NkVkNQUjVuaEF2b0g2bElTb0ZkZkx4dkNERk1XclREY05ZNGlFSDJadw?oc=5",
+      "source": "톱스타뉴스",
+      "summary": "",
+      "published": "2026-12-29T22:20:06Z",
+      "published_kst": "2026-12-30 07:20",
+      "score": 13.0,
       "sent": false
     },
     {
@@ -712,7 +760,7 @@
       "summary": "",
       "published": "2026-12-29T22:00:43Z",
       "published_kst": "2026-12-30 07:00",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -724,7 +772,7 @@
       "summary": "",
       "published": "2026-12-29T22:00:00Z",
       "published_kst": "2026-12-30 07:00",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -736,7 +784,7 @@
       "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
       "published": "2026-12-29T21:59:45Z",
       "published_kst": "2026-12-30 06:59",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -748,7 +796,7 @@
       "summary": "",
       "published": "2026-12-29T21:58:48Z",
       "published_kst": "2026-12-30 06:58",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -760,7 +808,7 @@
       "summary": "[멕시코=심영재 특파원] 29일(현지시각) 뉴욕 금융시장에서 미국 연방준비제도(Fed·연준)의 12월 연방공개시장위원회(FOMC) 의사록 공개를 하루 앞두고 달러 가치가 유로화 대비 22개월 만에 최고치를 기록했다. 미국 국채 10년물 금리는 장중 5.1%를 넘어섰고 달러 강세와 금리 상승이 맞물리면서 국제 금값은 온스…",
       "published": "2026-12-29T21:55:46Z",
       "published_kst": "2026-12-30 06:55",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -772,7 +820,7 @@
       "summary": "",
       "published": "2026-12-29T21:41:15Z",
       "published_kst": "2026-12-30 06:41",
-      "score": 12.5,
+      "score": 11.0,
       "sent": true
     },
     {
@@ -784,19 +832,7 @@
       "summary": "Validators still unregistered at Izar could face a forced exit under draft rules. The proposal requires no action from stETH holders. Read the full story on CryptoSlate Understand…",
       "published": "2026-12-29T21:40:52Z",
       "published_kst": "2026-12-30 06:40",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "f2b087d624dd",
-      "cat": "coin",
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-      "source": "Decrypt",
-      "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-      "published": "2026-12-29T21:36:03Z",
-      "published_kst": "2026-12-30 06:36",
-      "score": 6.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -808,7 +844,7 @@
       "summary": "",
       "published": "2026-12-29T21:35:05Z",
       "published_kst": "2026-12-30 06:35",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -820,103 +856,7 @@
       "summary": "",
       "published": "2026-12-29T21:34:35Z",
       "published_kst": "2026-12-30 06:34",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "99407ea3660c",
-      "cat": "us",
-      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.05%",
-      "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-005-5106612",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T21:31:25Z",
-      "published_kst": "2026-12-30 06:31",
-      "score": 14.5,
-      "sent": false
-    },
-    {
-      "id": "3912faaa667a",
-      "cat": "us",
-      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.29%",
-      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-029-5106608",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T21:30:57Z",
-      "published_kst": "2026-12-30 06:30",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "2af7fcc3c690",
-      "cat": "us",
-      "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.21%",
-      "link": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-021-5106591",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T21:30:29Z",
-      "published_kst": "2026-12-30 06:30",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "afc78bd0017e",
-      "cat": "us",
-      "title": "Brazil stocks higher at close of trade; Bovespa up 0.74%",
-      "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-074-5106575",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T21:30:03Z",
-      "published_kst": "2026-12-30 06:30",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "116ecbc535a2",
-      "cat": "coin",
-      "title": "[아듀 2026] 비트코인, 날개 없는 추락… 시험대 오른 가상자산",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tWkZKY0IxWm9rNTVUZFhoQWhxRlRBUHV3ZENvMVJOdVNla0pkZTlJQlpXSzg3TmRUOWNhY2FuR3NDMmRsNUk0cnZPZUstemJ4RXFKRGtQR1FyTXR1R1FrOFFZYU8zZlNSX2lzZDNrS2rSAXRBVV95cUxOdXE0bTJILWEwRHUxVEh5TEV0ZTFnTkVLdFAwRm5BUXJSOVJmOGRTQ0VVVlJPa2ZKWUlrdmR6TDZvcWp0RmZvRHlyRDQtWG1lb0ZodlA3aWVOVXpURVRDUDZMY0FkOUxJTXp0ZWlwX3VObXVRaA?oc=5",
-      "source": "IT조선",
-      "summary": "",
-      "published": "2026-12-29T21:30:00Z",
-      "published_kst": "2026-12-30 06:30",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "f22f069f16e1",
-      "cat": "coin",
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
-      "published": "2026-12-29T21:25:13Z",
-      "published_kst": "2026-12-30 06:25",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "6987705d5eea",
-      "cat": "coin",
-      "title": "[오전 브리핑] 비트코인 6,489만원…4만8,000달러 선 하회",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HaVA4WmQzUUZLVFRWZjJCUDJodm1rRmZLZVFGVUYwMzBoX1ZFaC1UZFh2ZVc2bE5neWhDMG5CU1FQVjRjNUMxeTl3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-29T21:25:08Z",
-      "published_kst": "2026-12-30 06:25",
       "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "c7382d02dd24",
-      "cat": "us",
-      "title": "Colombia stocks lower at close of trade; COLCAP down 0.37%",
-      "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-037-5106569",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T21:25:06Z",
-      "published_kst": "2026-12-30 06:25",
-      "score": 9.0,
       "sent": false
     },
     {
@@ -992,6 +932,54 @@
       "sent": true
     },
     {
+      "id": "0900e60c254a",
+      "cat": "us",
+      "title": "스페이스X, 엔비디아 반도체 특혜 논란에도 주가 상승",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YTmwwUHhxd0Fwc3VCYXBqSW1qZEpZMHJRU19wQW1ieURVREtlN0FQZEQzM2dVdlJKNHNBMmlQbWFpenZRTU11dWw0UWI0NENaTWZSUk9wT2Y?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-29T17:15:42Z",
+      "published_kst": "2026-12-30 02:15",
+      "score": 5.5,
+      "sent": false
+    },
+    {
+      "id": "4652cf783684",
+      "cat": "us",
+      "title": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
+      "source": "BeInCrypto",
+      "summary": "",
+      "published": "2026-12-29T17:07:13Z",
+      "published_kst": "2026-12-30 02:07",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "f17df82bfdff",
+      "cat": "us",
+      "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+      "link": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html",
+      "source": "CNBC Markets",
+      "summary": "Analog transactions, records and devices are suddenly back in vogue.",
+      "published": "2026-12-29T17:01:54Z",
+      "published_kst": "2026-12-30 02:01",
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "a9f8b56f7e24",
+      "cat": "us",
+      "title": "Amazon shares are doing something unusual",
+      "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "source": "CNBC Top News",
+      "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+      "published": "2026-12-29T16:55:33Z",
+      "published_kst": "2026-12-30 01:55",
+      "score": 5.0,
+      "sent": false
+    },
+    {
       "id": "6e94a078252e",
       "cat": "kr",
       "title": "\"개미, 코스피 7764까지 올라야 본전… 손실 29조 추정\"",
@@ -1002,6 +990,18 @@
       "published_kst": "2026-12-30 00:35",
       "score": 3.0,
       "sent": false
+    },
+    {
+      "id": "2feeea858c6d",
+      "cat": "us",
+      "title": "뉴욕증시 국채금리 5% 돌파 속 혼조…주가 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ib1kyemFvcjRqblZjRVlPQm5oQUIybkMtd3dKVnc2RWRMLV9qal84S242RmVxM09fMEF0ZzVIZng4OTl1N0dLX2lzMA?oc=5",
+      "source": "재경일보",
+      "summary": "",
+      "published": "2026-12-29T15:14:00Z",
+      "published_kst": "2026-12-30 00:14",
+      "score": 7.0,
+      "sent": true
     },
     {
       "id": "64747a5025e1",
