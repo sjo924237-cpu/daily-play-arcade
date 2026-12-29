@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-29T15:41:07Z",
-  "generated_at_kst": "2026-12-30 00:41",
+  "generated_at": "2026-12-29T16:41:00Z",
+  "generated_at_kst": "2026-12-30 01:41",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48308.0,
-        "krw": 64321981,
-        "change_24h": -0.78
+        "usd": 48050.0,
+        "krw": 64008151,
+        "change_24h": -0.67
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1547.59,
-        "krw": 2060607,
-        "change_24h": 0.33
+        "usd": 1539.85,
+        "krw": 2051238,
+        "change_24h": 0.13
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.65,
-        "krw": 79418,
-        "change_24h": 1.02
+        "usd": 59.51,
+        "krw": 79272,
+        "change_24h": 1.37
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 1000,
-        "change_24h": -1.52
+        "krw": 997,
+        "change_24h": -1.18
       }
     ],
     "fx": {
-      "usd_krw": 1331.16,
-      "change_pct": -0.53
+      "usd_krw": 1331.58,
+      "change_pct": -0.5
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7404.18,
-        "change_pct": -0.2
+        "value": 7395.37,
+        "change_pct": -0.32
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 25075.06,
-        "change_pct": -0.06
+        "value": 25015.13,
+        "change_pct": -0.3
       }
     ],
-    "updated_at": "2026-12-29T15:41:35Z"
+    "updated_at": "2026-12-29T16:41:28Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,42 @@
       "count": 14,
       "items": [
         {
+          "id": "27c6fd0dc956",
+          "cat": "coin",
+          "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+          "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+          "source": "Decrypt",
+          "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+          "published": "2026-12-29T16:34:37Z",
+          "published_kst": "2026-12-30 01:34",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "7565b98515ad",
+          "cat": "coin",
+          "title": "Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day",
+          "link": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
+          "source": "CryptoSlate",
+          "summary": "BlackRock and Fidelity together attracted more than the net inflow across all 12 funds. The other ten saw a combined net outflow. Read the full story on CryptoSlate Understand the…",
+          "published": "2026-12-29T16:25:57Z",
+          "published_kst": "2026-12-30 01:25",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "fbfa70bb1bdf",
+          "cat": "coin",
+          "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+          "source": "The Block",
+          "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+          "published": "2026-12-29T16:17:58Z",
+          "published_kst": "2026-12-30 01:17",
+          "score": 14.5,
+          "sent": true
+        },
+        {
           "id": "d169dc7f8fc8",
           "cat": "coin",
           "title": "비트코인, 4만8000달러선 일시 반납…5만달러 안착 실패 후 약세",
@@ -80,7 +116,7 @@
           "summary": "",
           "published": "2026-12-29T15:29:28Z",
           "published_kst": "2026-12-30 00:29",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +128,7 @@
           "summary": "At Deribit’s Dec. 31 expiry, that drop from Tuesday’s Coinbase price would pay about $521 against a premium worth $654 at purchase. Read the full story on CryptoSlate Understand t…",
           "published": "2026-12-29T15:25:32Z",
           "published_kst": "2026-12-30 00:25",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -104,7 +140,7 @@
           "summary": "",
           "published": "2026-12-29T15:04:00Z",
           "published_kst": "2026-12-30 00:04",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
         },
         {
@@ -116,7 +152,7 @@
           "summary": "",
           "published": "2026-12-29T15:04:00Z",
           "published_kst": "2026-12-30 00:04",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +164,7 @@
           "summary": "",
           "published": "2026-12-29T15:01:00Z",
           "published_kst": "2026-12-30 00:01",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -140,7 +176,7 @@
           "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
           "published": "2026-12-29T15:00:00Z",
           "published_kst": "2026-12-30 00:00",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -152,7 +188,7 @@
           "summary": "",
           "published": "2026-12-29T14:46:01Z",
           "published_kst": "2026-12-29 23:46",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -202,42 +238,6 @@
           "published_kst": "2026-12-29 23:09",
           "score": 13.5,
           "sent": false
-        },
-        {
-          "id": "608cab960055",
-          "cat": "coin",
-          "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
-          "link": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
-          "source": "CryptoSlate",
-          "summary": "If BlackRock’s Bitcoin ETF closes below $18.613 on Dec. 24, 2029, holders would absorb its entire decline. Read the full story on CryptoSlate Understand the crypto stories that ma…",
-          "published": "2026-12-29T14:00:03Z",
-          "published_kst": "2026-12-29 23:00",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "bc3c6a369d12",
-          "cat": "coin",
-          "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-          "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
-          "published": "2026-12-29T13:46:45Z",
-          "published_kst": "2026-12-29 22:46",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "e8af06bb39e5",
-          "cat": "coin",
-          "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-          "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-          "source": "Bitcoin Magazine",
-          "summary": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for…",
-          "published": "2026-12-29T13:45:00Z",
-          "published_kst": "2026-12-29 22:45",
-          "score": 7.5,
-          "sent": false
         }
       ]
     },
@@ -280,7 +280,7 @@
           "summary": "▶ 진행 - 김솔지 앵커 ▶ 출연 - 박진섭 MTNW 어드바이저 ▶▶▶ 박진섭의 황금선 투자 ▶ 황금선 급등 종목 BEST5 KH바텍 > 삼성, 로봇손에 웜기어 구동 기술 제시 소식에 ↑ 서진시스템 > ESS 사업 성장 기대감… 증권가 호평에 '上' 알멕 > 스페이스X발 우주항공 기대감 부각에 급등 한화솔루션 > 中 태…",
           "published": "2026-12-29T10:38:20Z",
           "published_kst": "2026-12-29 19:38",
-          "score": 9.5,
+          "score": 8.5,
           "sent": false
         },
         {
@@ -292,7 +292,7 @@
           "summary": "▶ 진행 - 김솔지 앵커 ▶ 출연 - 제시카 MTNW 어드바이저 ▶▶▶ 제시카의 라스트 콜 애프터 마켓 특징주 ① >>> 서진시스템 - \"ESS 정상화 등 내년 고성장 기대\" 전망에 '上' - 신규 접근 가능… 목표 41000원, 손절 31000원 애프터 마켓 특징주 ② >>> 스피어 - 스페이스X의 엔비디아 칩 대량…",
           "published": "2026-12-29T10:18:26Z",
           "published_kst": "2026-12-29 19:18",
-          "score": 5.5,
+          "score": 4.5,
           "sent": false
         },
         {
@@ -424,75 +424,75 @@
       "count": 14,
       "items": [
         {
-          "id": "16e3748a915d",
+          "id": "f8d74f6ba975",
           "cat": "us",
-          "title": "Why is AST SpaceMobile stock climbing today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-climbing-today-93CH-5106198",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T15:24:01Z",
-          "published_kst": "2026-12-30 00:24",
-          "score": 8.5,
+          "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+          "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+          "source": "CNBC Top News",
+          "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+          "published": "2026-12-29T16:16:00Z",
+          "published_kst": "2026-12-30 01:16",
+          "score": 11.0,
           "sent": true
         },
         {
-          "id": "0f861c7e4334",
+          "id": "19824fd743b3",
           "cat": "us",
-          "title": "Why is Infleqtion stock climbing today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-infleqtion-stock-climbing-today-93CH-5106193",
+          "title": "Why is Rigetti Computing stock rallying today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-rigetti-computing-stock-rallying-today-93CH-5106251",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-29T15:20:37Z",
-          "published_kst": "2026-12-30 00:20",
+          "published": "2026-12-29T16:11:58Z",
+          "published_kst": "2026-12-30 01:11",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "412154f1a789",
+          "id": "1d02418fcdc3",
           "cat": "us",
-          "title": "Why is Xpeng stock rallying today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-rallying-today-93CH-5106191",
+          "title": "Why is MiMedx stock gaining today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-mimedx-stock-gaining-today-93CH-5106249",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-29T15:19:18Z",
-          "published_kst": "2026-12-30 00:19",
+          "published": "2026-12-29T16:09:45Z",
+          "published_kst": "2026-12-30 01:09",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "a35775d42750",
+          "id": "3caae4d33de2",
           "cat": "us",
-          "title": "Why is Firefly Aerospace stock climbing today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-firefly-aerospace-stock-climbing-today-93CH-5106188",
+          "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
+          "link": "https://www.investing.com/news/stock-market-news/insider-buy-lifts-mimedx-stock-3-a-day-after-closing-sanara-acquisition-5106248",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-29T15:17:52Z",
-          "published_kst": "2026-12-30 00:17",
+          "published": "2026-12-29T16:06:10Z",
+          "published_kst": "2026-12-30 01:06",
           "score": 8.5,
           "sent": false
         },
         {
-          "id": "dce7f052312e",
+          "id": "6f6c1678bb96",
           "cat": "us",
-          "title": "Why is Ondas stock rallying today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5106186",
+          "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-29T15:15:56Z",
-          "published_kst": "2026-12-30 00:15",
-          "score": 8.5,
-          "sent": false
+          "published": "2026-12-29T16:03:26Z",
+          "published_kst": "2026-12-30 01:03",
+          "score": 12.5,
+          "sent": true
         },
         {
-          "id": "20557b2d4acd",
+          "id": "39d4f6a19406",
           "cat": "us",
-          "title": "Why is D Wave Quantum stock rallying today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-d-wave-quantum-stock-rallying-today-93CH-5106183",
+          "title": "Norway stocks higher at close of trade; Oslo OBX up 1.08%",
+          "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-108-5106237",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-29T15:14:49Z",
-          "published_kst": "2026-12-30 00:14",
-          "score": 8.5,
+          "published": "2026-12-29T15:55:29Z",
+          "published_kst": "2026-12-30 00:55",
+          "score": 10.5,
           "sent": false
         },
         {
@@ -504,7 +504,7 @@
           "summary": "",
           "published": "2026-12-29T15:14:00Z",
           "published_kst": "2026-12-30 00:14",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -516,19 +516,7 @@
           "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
           "published": "2026-12-29T14:51:07Z",
           "published_kst": "2026-12-29 23:51",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "f231785bcacf",
-          "cat": "us",
-          "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
-          "link": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The November low of $3,426 an ounce for gold is “the most important technical reference point” in determining whether gold has already bottomed.",
-          "published": "2026-12-29T14:41:00Z",
-          "published_kst": "2026-12-29 23:41",
-          "score": 7.0,
+          "score": 3.5,
           "sent": false
         },
         {
@@ -576,7 +564,7 @@
           "summary": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
           "published": "2026-12-29T13:40:11Z",
           "published_kst": "2026-12-29 22:40",
-          "score": 3.5,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -589,6 +577,18 @@
           "published": "2026-12-29T12:03:33Z",
           "published_kst": "2026-12-29 21:03",
           "score": 4.0,
+          "sent": false
+        },
+        {
+          "id": "05a16b37b83b",
+          "cat": "us",
+          "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+          "link": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
+          "source": "CNBC Markets",
+          "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
+          "published": "2026-12-29T11:42:01Z",
+          "published_kst": "2026-12-29 20:42",
+          "score": 12.0,
           "sent": false
         }
       ]
@@ -608,6 +608,114 @@
       "sent": false
     },
     {
+      "id": "27c6fd0dc956",
+      "cat": "coin",
+      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "source": "Decrypt",
+      "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+      "published": "2026-12-29T16:34:37Z",
+      "published_kst": "2026-12-30 01:34",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "7565b98515ad",
+      "cat": "coin",
+      "title": "Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day",
+      "link": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
+      "source": "CryptoSlate",
+      "summary": "BlackRock and Fidelity together attracted more than the net inflow across all 12 funds. The other ten saw a combined net outflow. Read the full story on CryptoSlate Understand the…",
+      "published": "2026-12-29T16:25:57Z",
+      "published_kst": "2026-12-30 01:25",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "fbfa70bb1bdf",
+      "cat": "coin",
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "source": "The Block",
+      "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+      "published": "2026-12-29T16:17:58Z",
+      "published_kst": "2026-12-30 01:17",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "f8d74f6ba975",
+      "cat": "us",
+      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+      "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "source": "CNBC Top News",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "published": "2026-12-29T16:16:00Z",
+      "published_kst": "2026-12-30 01:16",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "19824fd743b3",
+      "cat": "us",
+      "title": "Why is Rigetti Computing stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-rigetti-computing-stock-rallying-today-93CH-5106251",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T16:11:58Z",
+      "published_kst": "2026-12-30 01:11",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "1d02418fcdc3",
+      "cat": "us",
+      "title": "Why is MiMedx stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-mimedx-stock-gaining-today-93CH-5106249",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T16:09:45Z",
+      "published_kst": "2026-12-30 01:09",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "3caae4d33de2",
+      "cat": "us",
+      "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
+      "link": "https://www.investing.com/news/stock-market-news/insider-buy-lifts-mimedx-stock-3-a-day-after-closing-sanara-acquisition-5106248",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T16:06:10Z",
+      "published_kst": "2026-12-30 01:06",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "6f6c1678bb96",
+      "cat": "us",
+      "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T16:03:26Z",
+      "published_kst": "2026-12-30 01:03",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "39d4f6a19406",
+      "cat": "us",
+      "title": "Norway stocks higher at close of trade; Oslo OBX up 1.08%",
+      "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-108-5106237",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T15:55:29Z",
+      "published_kst": "2026-12-30 00:55",
+      "score": 10.5,
+      "sent": false
+    },
+    {
       "id": "d169dc7f8fc8",
       "cat": "coin",
       "title": "비트코인, 4만8000달러선 일시 반납…5만달러 안착 실패 후 약세",
@@ -616,7 +724,7 @@
       "summary": "",
       "published": "2026-12-29T15:29:28Z",
       "published_kst": "2026-12-30 00:29",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,79 +736,7 @@
       "summary": "At Deribit’s Dec. 31 expiry, that drop from Tuesday’s Coinbase price would pay about $521 against a premium worth $654 at purchase. Read the full story on CryptoSlate Understand t…",
       "published": "2026-12-29T15:25:32Z",
       "published_kst": "2026-12-30 00:25",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "16e3748a915d",
-      "cat": "us",
-      "title": "Why is AST SpaceMobile stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-climbing-today-93CH-5106198",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T15:24:01Z",
-      "published_kst": "2026-12-30 00:24",
-      "score": 8.5,
-      "sent": true
-    },
-    {
-      "id": "0f861c7e4334",
-      "cat": "us",
-      "title": "Why is Infleqtion stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-infleqtion-stock-climbing-today-93CH-5106193",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T15:20:37Z",
-      "published_kst": "2026-12-30 00:20",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "412154f1a789",
-      "cat": "us",
-      "title": "Why is Xpeng stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-rallying-today-93CH-5106191",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T15:19:18Z",
-      "published_kst": "2026-12-30 00:19",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "a35775d42750",
-      "cat": "us",
-      "title": "Why is Firefly Aerospace stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-firefly-aerospace-stock-climbing-today-93CH-5106188",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T15:17:52Z",
-      "published_kst": "2026-12-30 00:17",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "dce7f052312e",
-      "cat": "us",
-      "title": "Why is Ondas stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5106186",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T15:15:56Z",
-      "published_kst": "2026-12-30 00:15",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "20557b2d4acd",
-      "cat": "us",
-      "title": "Why is D Wave Quantum stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-d-wave-quantum-stock-rallying-today-93CH-5106183",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T15:14:49Z",
-      "published_kst": "2026-12-30 00:14",
-      "score": 8.5,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -712,7 +748,7 @@
       "summary": "",
       "published": "2026-12-29T15:14:00Z",
       "published_kst": "2026-12-30 00:14",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -724,7 +760,7 @@
       "summary": "",
       "published": "2026-12-29T15:04:00Z",
       "published_kst": "2026-12-30 00:04",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
     },
     {
@@ -736,7 +772,7 @@
       "summary": "",
       "published": "2026-12-29T15:04:00Z",
       "published_kst": "2026-12-30 00:04",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -748,7 +784,7 @@
       "summary": "",
       "published": "2026-12-29T15:01:00Z",
       "published_kst": "2026-12-30 00:01",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -760,7 +796,7 @@
       "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
       "published": "2026-12-29T15:00:00Z",
       "published_kst": "2026-12-30 00:00",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -772,7 +808,7 @@
       "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
       "published": "2026-12-29T14:51:07Z",
       "published_kst": "2026-12-29 23:51",
-      "score": 5.0,
+      "score": 3.5,
       "sent": false
     },
     {
@@ -784,19 +820,7 @@
       "summary": "",
       "published": "2026-12-29T14:46:01Z",
       "published_kst": "2026-12-29 23:46",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "f231785bcacf",
-      "cat": "us",
-      "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
-      "link": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "The November low of $3,426 an ounce for gold is “the most important technical reference point” in determining whether gold has already bottomed.",
-      "published": "2026-12-29T14:41:00Z",
-      "published_kst": "2026-12-29 23:41",
-      "score": 7.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -884,42 +908,6 @@
       "sent": false
     },
     {
-      "id": "608cab960055",
-      "cat": "coin",
-      "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
-      "link": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
-      "source": "CryptoSlate",
-      "summary": "If BlackRock’s Bitcoin ETF closes below $18.613 on Dec. 24, 2029, holders would absorb its entire decline. Read the full story on CryptoSlate Understand the crypto stories that ma…",
-      "published": "2026-12-29T14:00:03Z",
-      "published_kst": "2026-12-29 23:00",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "bc3c6a369d12",
-      "cat": "coin",
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
-      "published": "2026-12-29T13:46:45Z",
-      "published_kst": "2026-12-29 22:46",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "e8af06bb39e5",
-      "cat": "coin",
-      "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-      "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-      "source": "Bitcoin Magazine",
-      "summary": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for…",
-      "published": "2026-12-29T13:45:00Z",
-      "published_kst": "2026-12-29 22:45",
-      "score": 7.5,
-      "sent": false
-    },
-    {
       "id": "af9ad6c92b78",
       "cat": "us",
       "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
@@ -928,7 +916,7 @@
       "summary": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
       "published": "2026-12-29T13:40:11Z",
       "published_kst": "2026-12-29 22:40",
-      "score": 3.5,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -956,6 +944,18 @@
       "sent": false
     },
     {
+      "id": "05a16b37b83b",
+      "cat": "us",
+      "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+      "link": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
+      "source": "CNBC Markets",
+      "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
+      "published": "2026-12-29T11:42:01Z",
+      "published_kst": "2026-12-29 20:42",
+      "score": 12.0,
+      "sent": false
+    },
+    {
       "id": "668110c95fd5",
       "cat": "kr",
       "title": "[종목상담 주식민원처리반] 미-중 태양광 규제 분쟁 속 수혜 기대감 'OCI홀딩스'",
@@ -964,7 +964,7 @@
       "summary": "▶ 진행 - 김솔지 앵커 ▶ 출연 - 박진섭 MTNW 어드바이저 ▶▶▶ 박진섭의 황금선 투자 ▶ 황금선 급등 종목 BEST5 KH바텍 > 삼성, 로봇손에 웜기어 구동 기술 제시 소식에 ↑ 서진시스템 > ESS 사업 성장 기대감… 증권가 호평에 '上' 알멕 > 스페이스X발 우주항공 기대감 부각에 급등 한화솔루션 > 中 태…",
       "published": "2026-12-29T10:38:20Z",
       "published_kst": "2026-12-29 19:38",
-      "score": 9.5,
+      "score": 8.5,
       "sent": false
     },
     {
@@ -976,7 +976,7 @@
       "summary": "▶ 진행 - 김솔지 앵커 ▶ 출연 - 제시카 MTNW 어드바이저 ▶▶▶ 제시카의 라스트 콜 애프터 마켓 특징주 ① >>> 서진시스템 - \"ESS 정상화 등 내년 고성장 기대\" 전망에 '上' - 신규 접근 가능… 목표 41000원, 손절 31000원 애프터 마켓 특징주 ② >>> 스피어 - 스페이스X의 엔비디아 칩 대량…",
       "published": "2026-12-29T10:18:26Z",
       "published_kst": "2026-12-29 19:18",
-      "score": 5.5,
+      "score": 4.5,
       "sent": false
     },
     {
