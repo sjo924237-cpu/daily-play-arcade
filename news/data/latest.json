@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-29T06:48:14Z",
-  "generated_at_kst": "2026-12-29 15:48",
+  "generated_at": "2026-12-29T08:05:04Z",
+  "generated_at_kst": "2026-12-29 17:05",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48957.0,
-        "krw": 65202098,
-        "change_24h": 1.39
+        "usd": 48442.0,
+        "krw": 64435258,
+        "change_24h": 1.1
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1572.87,
-        "krw": 2094773,
-        "change_24h": 1.64
+        "usd": 1552.73,
+        "krw": 2065364,
+        "change_24h": 1.63
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.11,
-        "krw": 80049,
-        "change_24h": 1.89
+        "usd": 59.53,
+        "krw": 79185,
+        "change_24h": 1.92
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.77,
-        "krw": 1022,
-        "change_24h": -1.3
+        "usd": 0.76,
+        "krw": 1008,
+        "change_24h": -1.14
       }
     ],
     "fx": {
-      "usd_krw": 1331.63,
-      "change_pct": -0.49
+      "usd_krw": 1329.97,
+      "change_pct": -0.62
     },
     "indices": [
       {
         "symbol": "KOSPI",
         "name": "코스피",
-        "value": 5236.3,
-        "change_pct": 1.89
+        "value": 5238.44,
+        "change_pct": 1.93
       },
       {
         "symbol": "KOSDAQ",
         "name": "코스닥",
-        "value": 760.43,
-        "change_pct": 3.08
+        "value": 761.8,
+        "change_pct": 3.27
       },
       {
         "symbol": "SPX",
@@ -62,7 +62,7 @@
         "change_pct": -0.38
       }
     ],
-    "updated_at": "2026-12-29T06:48:37Z"
+    "updated_at": "2026-12-29T08:05:30Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,102 @@
       "count": 14,
       "items": [
         {
+          "id": "c16dfe689ed6",
+          "cat": "coin",
+          "title": "이더리움, 양자내성 합의체계 대규모 실증 돌입",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SWWY4UkJENWhjU3VtSFNTTjBwOTdaYk5aVlc2OG45Q3NUT013d2VzQUp5YlRsYjZseHRhV0V1d3BRT01yckJVblBYcUcyaFpFTU9sUERTank?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-29T08:00:17Z",
+          "published_kst": "2026-12-29 17:00",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "a79c550ce98f",
+          "cat": "coin",
+          "title": "미국 비트코인 ETF, 3거래일 연속 순유입…블랙록·피델리티가 쌍끌이",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rRE5PRXJuMUcwNS0yRXpnaVJNSXVWaDduNU1ST0I2bmFWNWpWYlN1em1jankwMWwwN3hFUjNFUU1TaDJsbUhtZzd1RjhuaHdFRmJPd0I0WE0?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-29T07:48:00Z",
+          "published_kst": "2026-12-29 16:48",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "2313c65ffe4c",
+          "cat": "coin",
+          "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines",
+          "link": "https://cryptoslate.com/vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigger-fines/",
+          "source": "CryptoSlate",
+          "summary": "The Dec. 24 license puts the six-month mark in June 2027 for potential penalties on trades outside licensed providers. Read the full story on CryptoSlate Understand the crypto sto…",
+          "published": "2026-12-29T07:30:22Z",
+          "published_kst": "2026-12-29 16:30",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "9609cef5eae0",
+          "cat": "coin",
+          "title": "[분석] 비트코인 투자자 55일 연속 손실 실현…단기 보유자 손실은 감소",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yZzhFWUdRODFpMTZmZkNrNTdLNUlWb0tlNW1aOFJlZENUUnFMNGhXQy1sNlRfTjhGMjNpRW05VG5CSDhDUDcwQ0UtR1FrM1ph?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-29T07:25:54Z",
+          "published_kst": "2026-12-29 16:25",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "4b48b27a10f0",
+          "cat": "coin",
+          "title": "[2026 결산] 입법 표류에 역대급 해킹까지…디지털자산 시장의 혹독한 한 해",
+          "link": "https://www.blockmedia.co.kr/archives/1184575?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "2026년 디지털자산 시장은 입법 지연과 대형 보안 사고, 가격 하락이 겹치며 글자 그대로 다사다난한 한해를 보냈다. 국내에서는 업권의 틀을 짤 디지털자산법이 거래소 대주주 지분 제한과 원화 스테이블코인 발행 주체 논란에 막혀 해를 넘기게 됐다. 여기에 빗썸의 비트코인 오지급 사고와 바이낸스의 역대 최대 규모 해킹, 공…",
+          "published": "2026-12-29T07:20:47Z",
+          "published_kst": "2026-12-29 16:20",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "bcb6d784cd9b",
+          "cat": "coin",
+          "title": "에이브, 켈프다오 해킹 수습에 4만ETH 투입…8개월 만에 부실채권 해소 추진",
+          "link": "https://www.blockmedia.co.kr/archives/1184600?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "탈중앙화금융(DeFi·디파이) 대출 프로토콜 에이브(AAVE)가 지난 4월 발생한 켈프다오(Kelp DAO) 해킹 사태로 인한 부실채권을 해소하기 위해 최대 3만9639개의 이더리움(ETH)을 투입한다. 외신 더블록에 따르면 에이브 다오(DAO)는 디파이 업계 공동 피해 복구 협의체인 ‘디파이 유나이티드(DeFi Uni…",
+          "published": "2026-12-29T07:00:55Z",
+          "published_kst": "2026-12-29 16:00",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "ce0c868cde9e",
+          "cat": "coin",
+          "title": "양자컴퓨터에 비트코인 빼앗길라…개발자들이 내놓은 새로운 방어책은?",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93cUo1dTlOZmFiSks1dmJMQXAwTmQyYkNMUC1udHlKaWY3TkFINzVvQ3hfUUl5TnduV29YS3lqbUUzQThwMFhHMWtn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-29T06:53:00Z",
+          "published_kst": "2026-12-29 15:53",
+          "score": 9.5,
+          "sent": false
+        },
+        {
+          "id": "157411b7c074",
+          "cat": "coin",
+          "title": "쿠바 공습 충격 딛고 살아난 비트코인…XRP는 나 홀로 역주행",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2elZEU20zbDBRbmNjUFhCMEJLLUtubnJFQUxQQ191b21HRm83RnJBaVpaR1JSVTdxV2NPamp0Z2Z1UmJvQWNEZ1Jn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-29T06:49:00Z",
+          "published_kst": "2026-12-29 15:49",
+          "score": 11.5,
+          "sent": false
+        },
+        {
           "id": "e2456f555087",
           "cat": "coin",
           "title": "[마감시황] 코스피, 개인 매수세에 5200선 회복…삼전·닉스 반등",
@@ -80,7 +176,7 @@
           "summary": "코스피가 개인의 저가 매수세에 힘입어 하루 만에 5200선을 회복했다. 미국의 대중국 반도체 수출 규제 강화 우려에도 삼성전자와 SK하이닉스가 동반 반등했다. 코스닥은 바이오와 이차전지주 강세에 3% 넘게 급등했다. 29일 한국거래소에 따르면 코스피는 전 거래일보다 99.35포인트(1.93%) 오른 5238.44에 거래…",
           "published": "2026-12-29T06:38:25Z",
           "published_kst": "2026-12-29 15:38",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -92,7 +188,7 @@
           "summary": "",
           "published": "2026-12-29T06:30:08Z",
           "published_kst": "2026-12-29 15:30",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "금융당국이 내년 1월부터 금융회사가 송금·결제 등 금융서비스에 블록체인을 활용할 수 있도록 망분리 규제 완화에 나선다. 스테이블코인을 활용한 서비스는 관련 입법이 진행 중인 점을 고려해 이번 규제 특례 대상에서 제외했다. 금융위원회는 29일 금융회사가 다양한 금융업무에 블록체인 기술을 시험적으로 도입할 수 있도록 혁신금…",
           "published": "2026-12-29T06:15:35Z",
           "published_kst": "2026-12-29 15:15",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -116,7 +212,7 @@
           "summary": "Under an optional IRS rule, brokers combine qualifying sales for the annual test and then report each stablecoin separately. Read the full story on CryptoSlate Understand the cryp…",
           "published": "2026-12-29T06:10:25Z",
           "published_kst": "2026-12-29 15:10",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -128,7 +224,7 @@
           "summary": "",
           "published": "2026-12-29T06:05:31Z",
           "published_kst": "2026-12-29 15:05",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -140,102 +236,6 @@
           "summary": "",
           "published": "2026-12-29T06:04:02Z",
           "published_kst": "2026-12-29 15:04",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "8213ddbf9ccd",
-          "cat": "coin",
-          "title": "비트코인(BTC) 43% 날아갔다…금은 17%",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qMWZTUFRWMFk1TDVMT0ZvLXhsMXRNUlRjZmVOeTAwcjIyODFQeWlSTkJGeDZDeFVDUGhkSXZyWEY5V1VXYU9jRGlB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-29T06:03:11Z",
-          "published_kst": "2026-12-29 15:03",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "2aed923bb7fc",
-          "cat": "coin",
-          "title": "공정위, 디지털자산 유동성 공급 허용 추진…거래소 쏠림 완화",
-          "link": "https://www.blockmedia.co.kr/archives/1184595?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "정부가 대형 디지털자산(가상자산) 거래소로의 투자자 쏠림 현상을 완화하기 위해 유동성공급자(LP) 제도 도입을 추진한다. 중소 거래소의 유동성 확보를 지원하고 신규 상장 직후 가격이 급등락하는 이른바 ‘상장빔’에 따른 투자자 피해를 줄이겠다는 취지다. 공정거래위원회는 29일 금융위원회 등 관계 부처와 협의를 거쳐 디지털…",
-          "published": "2026-12-29T05:56:55Z",
-          "published_kst": "2026-12-29 14:56",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "d0d2147cd426",
-          "cat": "coin",
-          "title": "비트코인, 아시아 증시 반등에 $49,000 돌파…현물 수요는 부진",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wR2RxZF9mVnBkMkZRb29JVGVOU3BRcTBTNGlvMm5hNGJuQVR0MHN2SWlycmszT2F5QUM0ak9jbHJ2YjF3TVdGMzVhazRSNGF5NnQ5RFFWZTBHVDlMSU9PTERpalpsVFRRaU9SNXlNN3VHdUk?oc=5",
-          "source": "Investing.com 한국어",
-          "summary": "",
-          "published": "2026-12-29T05:53:00Z",
-          "published_kst": "2026-12-29 14:53",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "5431ffaa7d45",
-          "cat": "coin",
-          "title": "비트코인 양자보안 강화 속도...하드웨어 지갑에도 적용 제안",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wei1DT3cyZVIxWGw1RGNtVGJESWl1VUtucUF2THYwNHVJMlg4QmF3LXZuTENnRUZRMGh4cW0zeV93cFJ2aWc0cXNxQXl5TDFISW5YS200MEhDT0VOZGNfN1ctNkl3cGhHTjhGM1hWYWFBUQ?oc=5",
-          "source": "디지털애셋",
-          "summary": "",
-          "published": "2026-12-29T05:45:00Z",
-          "published_kst": "2026-12-29 14:45",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "b531cad2dd67",
-          "cat": "coin",
-          "title": "[ETF 플로우] 비트코인(BTC) ETF 1,964억 3일째 순유입…이더리움(ETH)은 유출 전환",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pRFFGa0JJTEFUQTNDeXRDenVoc0FHRjFPR09kLXc3TUpKSHBWUkkyUXdtbG14bzZaYy1hYkFma0doNDg5M1U4T1RR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-29T05:31:06Z",
-          "published_kst": "2026-12-29 14:31",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "28377aa92739",
-          "cat": "coin",
-          "title": "알트코인 86개 중 46개는 반토막…포트폴리오로 비트코인 이긴 건 ‘딱 하나’",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40SmFXWTljMnFPN05KMW9Lem1zM0tKWW1lRzJWWUdLSEtqTFVwWGQ2U0tZWUZIV0tfQ1BqbDctRVBqeV9xQmdRenJUMUUwV1pyM1JTb3ZGNmM?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-29T05:30:10Z",
-          "published_kst": "2026-12-29 14:30",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "6e60cc1b9a99",
-          "cat": "coin",
-          "title": "美 이더리움 현물 ETF, 129억원 순유출…그레이스케일서 자금 이탈",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pLTFfSWdkd1dvLWZoRFpyNThpNlZrUDZXVUF0MDZxTmo5Wi1rUDlRemVwVG8wNDhjb3ZwNjdTdGJfZEJ1bzFROWkwUWhtc1F2?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-29T05:26:17Z",
-          "published_kst": "2026-12-29 14:26",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "772ec5c09894",
-          "cat": "coin",
-          "title": "美 쿠바 공습에 비트코인 다시 5만달러 아래로…주식보다 더 흔들렸다",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JUHphZlNUbHJBSE1mOW5tY2t2TENfUndscjRVdkpXU0h6V2pfcUNOVVpBcUhSanFjV3MwTjFaWU9rOXRBVGN3bkpBQnhjUkhSQkg1bnZn?oc=5",
-          "source": "중앙일보",
-          "summary": "",
-          "published": "2026-12-29T05:22:35Z",
-          "published_kst": "2026-12-29 14:22",
           "score": 9.5,
           "sent": false
         }
@@ -248,171 +248,171 @@
       "count": 14,
       "items": [
         {
-          "id": "84b4b2e2b058",
+          "id": "3543e2eabc3e",
           "cat": "kr",
-          "title": "[특징주] 안랩, 8거래일만에 하락 마감…코스닥 시총 9위(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261229042051008",
+          "title": "[마감시황] 배당락에도 코스피 1.93% 반등…개인 순매수",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHb3JpM3RoVzZ5eXZSUzBKamc5eS1GcDIwLTRUM095YWF6azExak5XSXQzbmFGZ01NT2otSE5DOEltVnpQMzM1bXY4V1g3N1ZSdHhDRkQ3NW5YZVhJb3Z4dVJVcFpoT0lR?oc=5",
+          "source": "자본시장뉴스",
+          "summary": "",
+          "published": "2026-12-29T08:00:00Z",
+          "published_kst": "2026-12-29 17:00",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "f614c00c724c",
+          "cat": "kr",
+          "title": "삼성전자, 美 테일러 2나노 양산 채비…수율·양산 관리 인력 뽑는다",
+          "link": "https://www.mt.co.kr/industry/2026/12/29/2026122915174537357",
+          "source": "머니투데이",
+          "summary": "2나노 기술 이관·공정 구축 관리 인력 채용...2나노 공급 부족에 빅테크 수주 기대감↑ 삼성전자가 내년 미국 텍사스주 테일러 팹(공장)의 본격적인 가동을 앞두고 2나노(㎚·10억분의 1m) 공정의 양산 준비에 속도를 낸다. 첨단공정 기술 이관부터 수율 개선, 생산량 확대까지 양산 전반을 책임질 전문 인력 확보에 나섰다…",
+          "published": "2026-12-29T08:00:00Z",
+          "published_kst": "2026-12-29 17:00",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "58b8ed92880d",
+          "cat": "kr",
+          "title": "휴장일 앞둔 코스피, '상승' 피날레 관심… \"美-中 갈등 주목\"",
+          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122916152469257",
+          "source": "머니투데이",
+          "summary": "[내일의전략] 코스피 지수가 5200선을 회복한 가운데 국내 증시 폐장일인 오는 30일에도 상승 마감할 수 있을지 주목된다. 대중 반도체 수출통제법을 둘러싼 미국과 중국 간의 갈등이 투자심리에 어떤 영향을 미칠지가 관전 포인트로 꼽힌다. 29일 코스피는 전 거래일 대비 99.35포인트(1.93%) 오른 5238.44에…",
+          "published": "2026-12-29T07:56:47Z",
+          "published_kst": "2026-12-29 16:56",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "fbe13291f4d7",
+          "cat": "kr",
+          "title": "버핏은 마지막까지 주식 기부…한국선 '5%룰' 세금 폭탄",
+          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122914511014738",
+          "source": "머니투데이",
+          "summary": "[MT리포트]주식 기부의 벽, 가로막힌 사회환원① 32년 전 과세제도에 가로막힌 민간 공익재원 확충 이달 초 별세한 워런 버핏은 생애 마지막까지 공익재단에 주식을 기부하며 부의 사회환원을 실천했다. 그러나 한국에선 32년 전 편법 상속·증여를 막기 위해 강화한 과세제도가 선의의 주식 기부까지 제약하고 있다. 기업인의 주…",
+          "published": "2026-12-29T07:55:00Z",
+          "published_kst": "2026-12-29 16:55",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "77f1b14fc962",
+          "cat": "kr",
+          "title": "국고채 금리 일제히 상승…코스피 반등·외인 매도(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261229149651008",
           "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 곽윤아 기자 = 대표 보안주인 안랩[053800]이 최근 가파른 급등으로 차익실현 유인이 커지자 29일 8거래일 만에 하락 마...",
-          "published": "2026-12-29T06:43:04Z",
-          "published_kst": "2026-12-29 15:43",
+          "summary": "(서울=연합뉴스) 강수지 기자 = 29일 국고채 금리는 증시 반등과 외국인 국채선물 매도 등에 일제히 상승했다.",
+          "published": "2026-12-29T07:49:46Z",
+          "published_kst": "2026-12-29 16:49",
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "c0e0e0924475",
+          "cat": "kr",
+          "title": "300원짜리 300배 부풀려 코스닥 상장까지…무역범죄 4천666억원(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261229085351002",
+          "source": "연합뉴스 경제",
+          "summary": "(세종=연합뉴스) 안채원 기자 = 수출입 실적을 조작해 매출을 부풀린 뒤 주식시장에 부정 상장하거나 정부 지원 대출과 보조금을 부당하게 받은 기...",
+          "published": "2026-12-29T07:42:59Z",
+          "published_kst": "2026-12-29 16:42",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "2cdb5b2d626e",
+          "cat": "kr",
+          "title": "[증시분석] 코스피 5,238 반등, 코스닥 3.27% 급등…외국인은 왜 현물을 팔고 선물을 샀나",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40aEk5bGZuT2EyYnRHM25rZGU0UndzU213VzNTT1ZiS0NZOWE1Vzl5ZHZ5cllycEJMMlMyd1BFNkJlNWV2WEk5THVPM1V4RHI0Vld4T3ZPanZKWnVHeDUwU3FXdG1CVVhNZFlPbW9vWQ?oc=5",
+          "source": "강릉뉴스",
+          "summary": "",
+          "published": "2026-12-29T07:41:28Z",
+          "published_kst": "2026-12-29 16:41",
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "da0f20566c65",
+          "cat": "kr",
+          "title": "국고채 금리 일제히 상승…3년물 연 3.511%",
+          "link": "https://www.yna.co.kr/view/AKR20261229149600008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 29일 국고채 금리가 일제히 상승했다.",
+          "published": "2026-12-29T07:40:25Z",
+          "published_kst": "2026-12-29 16:40",
           "score": 9.0,
           "sent": false
         },
         {
-          "id": "9355592bcaac",
+          "id": "5af1880a751c",
           "cat": "kr",
-          "title": "코스피, 1.93% 반등해 5,200선 회복…코스닥 3%대 급등",
-          "link": "https://www.yna.co.kr/view/AKR20261229134000008",
+          "title": "HLB글로벌 \"계열사 오리지널아카이브 주식 41억원에 취득\"",
+          "link": "https://www.yna.co.kr/view/AKR20261229148300008",
           "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 29일 2% 가까이 오르며 5,200선을 회복했다.",
-          "published": "2026-12-29T06:39:11Z",
-          "published_kst": "2026-12-29 15:39",
-          "score": 9.0,
+          "summary": "(서울=연합뉴스) 코스피 상장사 HLB글로벌[003580]은 전자상거래 소매업 계열사 오리지널아카이브의 주식 2만5천500주를 41억원에 취득한...",
+          "published": "2026-12-29T07:35:29Z",
+          "published_kst": "2026-12-29 16:35",
+          "score": 11.0,
           "sent": false
         },
         {
-          "id": "a0482c7f96f0",
+          "id": "82d72e7d3f66",
           "cat": "kr",
-          "title": "원/달러 환율 5.5원 내린 1330.3원",
-          "link": "https://www.mt.co.kr/economy/2026/12/29/2026122915362381126",
+          "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261229134051008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 29일 전날의 하락을 딛고 2% 가까이 오르며 5,200선을 회복했다.",
+          "published": "2026-12-29T07:34:20Z",
+          "published_kst": "2026-12-29 16:34",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "de95a68bb2ae",
+          "cat": "kr",
+          "title": "개미 우르르 사더니 \"-89% 처참한 성적\"...하반기 ETF 수익률 보니",
+          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915184766981",
           "source": "머니투데이",
-          "summary": "29일 서울외환시장 오후3시30분 주간거래 종가...",
-          "published": "2026-12-29T06:36:39Z",
-          "published_kst": "2026-12-29 15:36",
-          "score": 8.5,
+          "summary": "\"내년 대표 지수 투자 전략 유효…AI 쏠림은 완화해야\" 올해 하반기 개인 투자자가 가장 많이 사들인 ETF(상장지수펀드) 10개가 모두 손실을 냈다. 평균 수익률은 -38.31%(분배금 재투자 기준)로, 'KODEX SK하이닉스단일종목레버리지'는 -89.2%까지 떨어졌다. AI(인공지능) 수익성 우려와 금리 인상 불확…",
+          "published": "2026-12-29T07:24:11Z",
+          "published_kst": "2026-12-29 16:24",
+          "score": 16.5,
           "sent": false
         },
         {
-          "id": "5646104dc696",
+          "id": "f368f3ecacb0",
           "cat": "kr",
-          "title": "[스팟]코스닥 24.10포인트(3.27%) 오른 761.80 마감",
-          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915181852005",
+          "title": "마감｜코스피 5200선 탈환…개인은 대형주, 외국인은 코스닥 샀다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44c1JhTzJLMG42b19WRkRtQlktVDdZZERZdWtVRnpXU0lqNWp6ZVRWb3h1aUhYbXBWTDIzTV9pUmNGQlFqcnZqdnJuWi0wZFpDaDJhMTRQdjdCNmczTjF6WGNjNkVNd2hL?oc=5",
+          "source": "OBC 뉴스",
+          "summary": "",
+          "published": "2026-12-29T07:21:46Z",
+          "published_kst": "2026-12-29 16:21",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "838aac921579",
+          "cat": "kr",
+          "title": "개미 '사자' 힘입어 코스피 5200선 회복… 美 쿠바 공습에도 1%대 ↑",
+          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915222257421",
           "source": "머니투데이",
-          "summary": "29일 코스닥 마감....",
-          "published": "2026-12-29T06:33:47Z",
-          "published_kst": "2026-12-29 15:33",
-          "score": 8.5,
+          "summary": "[마감시황] 미국의 쿠바 공습 등 대외 불확실성에도 코스피 지수가 5200선을 회복했다. 개인 투자자가 5200억원대 순매수로 전환하며 지수 상승을 이끌었다. 29일 코스피는 전 거래일 대비 99.35포인트(1.93%) 오른 5238.44에 거래를 마쳤다. 간밤 뉴욕 주요 3대 지수는 일제히 하락 마감했다. 도널드 트럼…",
+          "published": "2026-12-29T07:21:03Z",
+          "published_kst": "2026-12-29 16:21",
+          "score": 14.5,
           "sent": false
         },
         {
-          "id": "0d12e9317d5b",
+          "id": "a29e0ccc551c",
           "cat": "kr",
-          "title": "[스팟]코스피 99.35포인트(1.93%) 오른 5238.44 마감",
-          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915173813459",
+          "title": "올해 코스닥 신규상장 줄었지만…AI·방산 약진, 기술특례 비중 최고",
+          "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915593216572",
           "source": "머니투데이",
-          "summary": "29일 코스피 마감....",
-          "published": "2026-12-29T06:33:22Z",
-          "published_kst": "2026-12-29 15:33",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "7357319fa037",
-          "cat": "kr",
-          "title": "[외환] 원/달러 환율 5.5원 내린 1,330.3원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261229131400002",
-          "source": "연합뉴스 경제",
-          "summary": "(",
-          "published": "2026-12-29T06:31:56Z",
-          "published_kst": "2026-12-29 15:31",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "49550549f1fd",
-          "cat": "kr",
-          "title": "\"K-우주산업 엔진으로 자리매김\"…한화에어로, 페리지 엔진 도입",
-          "link": "https://www.mt.co.kr/future/2026/12/29/2026122911180373753",
-          "source": "머니투데이",
-          "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 우주 모빌리티 기업 페리지에어로스페이스(페리지)가 한화에어로스페이스의 독자 발사체 'HLV(Hanwha Launch Vehicle)' 상단에 들어갈 3톤급 액체 메탄엔진을 공급한다고 29일 밝혔다.…",
-          "published": "2026-12-29T06:30:00Z",
-          "published_kst": "2026-12-29 15:30",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "41e88b70562b",
-          "cat": "kr",
-          "title": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-          "link": "https://www.yna.co.kr/view/AKR20261229087700073",
-          "source": "연합뉴스 경제",
-          "summary": "(도쿄=연합뉴스) 조성미 특파원 = 올해 일본 정부가 엔화의 급격한 가치 하락을 막기 위해 외환 시장에 개입하며 쓴 자금이 최소 27조엔(약 2...",
-          "published": "2026-12-29T02:52:05Z",
-          "published_kst": "2026-12-29 11:52",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "72761b561968",
-          "cat": "kr",
-          "title": "국고채 금리 일제히 상승…3년물 장중 연 3.506%",
-          "link": "https://www.yna.co.kr/view/AKR20261229088800008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 29일 국고채 금리가 일제히 상승하고 있다.",
-          "published": "2026-12-29T02:41:01Z",
-          "published_kst": "2026-12-29 11:41",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "c131397f578a",
-          "cat": "kr",
-          "title": "'미중 반도체 전운' 선반영? 코스피·코스닥 1%대 강세",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnQk9IdlBCa25zTEJwX3BtZmdLenZzWUVCbEVFQXdQeWFoMElGeTVFMzBNYnAxeDdYS0l2elh5LTZXUXl0M0RlalJTVlhNSkFCTUE?oc=5",
-          "source": "매일경제 마켓",
-          "summary": "",
-          "published": "2026-12-29T02:26:32Z",
-          "published_kst": "2026-12-29 11:26",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "83e22354db8d",
-          "cat": "kr",
-          "title": "올해 코스닥 신규 상장 12년만 최저…AI·방산·우주 기업↑",
-          "link": "https://www.yna.co.kr/view/AKR20261229056500008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 곽윤아 기자 = 올해 코스닥 시장에 신규 상장한 기업이 65개사 그쳐 2014년 이후 최저치를 기록했다.",
-          "published": "2026-12-29T01:19:30Z",
-          "published_kst": "2026-12-29 10:19",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "7518c386a93a",
-          "cat": "kr",
-          "title": "‘무지성 매수’ 나선 기관···2026년 ‘코스피 5000’ 방어전 성공하나",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55WjI2eVMtZndDVUFSWmJMSE03c09lS0RkVnRkeWdfYnY2NEl2a2NIYnItME5pWGRlb0pubHNNM053Ym04aVl3TzdrXzJpTkRmTW1WbEtieXFzNWFEdl9RcC1sdWI3WGxZM2h4TURUc3dqd9IBdkFVX3lxTE51cVkyT0pTaHJMX25vMnBLTHE4b3RBdDNlckRWU1dQaEk0YWhqOU9lYlNhWUVVWHJLbzdyVWwwbGZFcUVmTzBrM05HZkhaengyLWJzejFiZjdhX2lHQW5nNVRzekVxUGZMRUFKMVc4T2pTM1lnV1E?oc=5",
-          "source": "시사저널e",
-          "summary": "",
-          "published": "2026-12-29T01:08:01Z",
-          "published_kst": "2026-12-29 10:08",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "eea2ddee19bf",
-          "cat": "kr",
-          "title": "코스피, 반도체주 강세에 1%대 반등…5,200선 회복",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56UE9DWVhZRnhfTVYwVEJoQ2cxRDhuZ1BaRlNPaTVHbC1PSHpET1dSZm5KNVMwZ0JoMGg3ZkZDZzlUbjJLTDNWZmVsX292bExuZnpBcXVHN0tDTE5oY1N0NVNUZkxPTFRMN2dIU3NnRXjSAXRBVV95cUxQZWRYbFNzU29mcEZTTW9FRnpUVHQzOV9ORHAtcWotWXBKM21xdURiNjJSOFBjUmRTMzU0ZDV4dDJGeGdLcVdnc0ZKQmx4a1ZUUndnMkVlbDhPU2hFYW5RaGVqa2gxUklpMHd3N0NMcmE5bzAtdw?oc=5",
-          "source": "산경투데이",
-          "summary": "",
-          "published": "2026-12-29T01:05:02Z",
-          "published_kst": "2026-12-29 10:05",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "49fbfa83915b",
-          "cat": "kr",
-          "title": "올해 개미 29조원 손실…코스피 7764 넘어야 본전",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTZQR09yUWcteGswNDdqYktvazZaOW1YdGtrQllINjZZWGlmR1ZDdkNsVVJpc2tHaUdTMHpEdnRMelpReHJiT1dPaUJOWmJscVNFMWNTYThYcTY3Q09CLXZVYnJJQUVuR2MyN29hNEJwMUFfVXJqYkhOTHV6RnJQSw?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-29T01:04:58Z",
-          "published_kst": "2026-12-29 10:04",
-          "score": 4.0,
+          "summary": "올해 코스닥시장 신규 상장기업(스팩 제외)은 65곳으로 지난해(84곳)보다 22.6% 줄며 2014년 이후 12년 만에 가장 적었다. 반면 기술특례상장 기업은 32곳으로 전체의 49.2%를 차지해 제도를 전 업종으로 넓힌 이후 가장 높은 비중을 기록했다. AI(인공지능)·방산·우주항공 기업도 16곳이 상장해 비중이 2년…",
+          "published": "2026-12-29T07:16:04Z",
+          "published_kst": "2026-12-29 16:16",
+          "score": 10.5,
           "sent": false
         }
       ]
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "d3cbbdd4d466",
+          "cat": "us",
+          "title": "Japan stocks higher at close of trade; Nikkei 225 up 1.31%",
+          "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-131-5105776",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-29T07:00:05Z",
+          "published_kst": "2026-12-29 16:00",
+          "score": 9.0,
+          "sent": false
+        },
+        {
           "id": "4eba0d948ee7",
           "cat": "us",
           "title": "Why is Ahnlab stock sliding today?",
@@ -432,7 +444,7 @@
           "summary": "",
           "published": "2026-12-29T06:45:14Z",
           "published_kst": "2026-12-29 15:45",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -444,7 +456,7 @@
           "summary": "",
           "published": "2026-12-29T06:44:42Z",
           "published_kst": "2026-12-29 15:44",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -456,7 +468,7 @@
           "summary": "",
           "published": "2026-12-29T06:41:12Z",
           "published_kst": "2026-12-29 15:41",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -468,7 +480,7 @@
           "summary": "",
           "published": "2026-12-29T06:40:38Z",
           "published_kst": "2026-12-29 15:40",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -480,7 +492,7 @@
           "summary": "",
           "published": "2026-12-29T06:40:12Z",
           "published_kst": "2026-12-29 15:40",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -492,7 +504,7 @@
           "summary": "",
           "published": "2026-12-29T06:39:01Z",
           "published_kst": "2026-12-29 15:39",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -504,19 +516,7 @@
           "summary": "",
           "published": "2026-12-29T06:38:35Z",
           "published_kst": "2026-12-29 15:38",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "52ccc88f0ae5",
-          "cat": "us",
-          "title": "Why is SPML Infra stock rallying today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-spml-infra-stock-rallying-today-93CH-5105764",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T06:36:16Z",
-          "published_kst": "2026-12-29 15:36",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -528,19 +528,7 @@
           "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
           "published": "2026-12-29T06:20:47Z",
           "published_kst": "2026-12-29 15:20",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "9fbeec58980e",
-          "cat": "us",
-          "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
-          "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-29T06:15:44Z",
-          "published_kst": "2026-12-29 15:15",
-          "score": 10.5,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -552,7 +540,7 @@
           "summary": "",
           "published": "2026-12-29T04:51:25Z",
           "published_kst": "2026-12-29 13:51",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -590,11 +578,299 @@
           "published_kst": "2026-12-29 08:27",
           "score": 3.0,
           "sent": false
+        },
+        {
+          "id": "6533e3f3f853",
+          "cat": "us",
+          "title": "엔비디아·마이크론 거래대금 370억달러… AI 반도체에 뭉칫돈 몰렸다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mdl9PMF9ldTNfZ0dmQ0hyTHlzb1dEM25HcWI2RGtocC1VdUNfZ2o4NmFZSXFDazhXYUhjcEphMjVndzZ2cVRrb3pSUE1HTmNvWWNoYVNjdl9DTGM5OUhLT0R4ei03QTdUOVJIQXJzMlBJems?oc=5",
+          "source": "핀포인트뉴스",
+          "summary": "",
+          "published": "2026-12-28T22:53:03Z",
+          "published_kst": "2026-12-29 07:53",
+          "score": 5.0,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "c16dfe689ed6",
+      "cat": "coin",
+      "title": "이더리움, 양자내성 합의체계 대규모 실증 돌입",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SWWY4UkJENWhjU3VtSFNTTjBwOTdaYk5aVlc2OG45Q3NUT013d2VzQUp5YlRsYjZseHRhV0V1d3BRT01yckJVblBYcUcyaFpFTU9sUERTank?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-29T08:00:17Z",
+      "published_kst": "2026-12-29 17:00",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "3543e2eabc3e",
+      "cat": "kr",
+      "title": "[마감시황] 배당락에도 코스피 1.93% 반등…개인 순매수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHb3JpM3RoVzZ5eXZSUzBKamc5eS1GcDIwLTRUM095YWF6azExak5XSXQzbmFGZ01NT2otSE5DOEltVnpQMzM1bXY4V1g3N1ZSdHhDRkQ3NW5YZVhJb3Z4dVJVcFpoT0lR?oc=5",
+      "source": "자본시장뉴스",
+      "summary": "",
+      "published": "2026-12-29T08:00:00Z",
+      "published_kst": "2026-12-29 17:00",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "f614c00c724c",
+      "cat": "kr",
+      "title": "삼성전자, 美 테일러 2나노 양산 채비…수율·양산 관리 인력 뽑는다",
+      "link": "https://www.mt.co.kr/industry/2026/12/29/2026122915174537357",
+      "source": "머니투데이",
+      "summary": "2나노 기술 이관·공정 구축 관리 인력 채용...2나노 공급 부족에 빅테크 수주 기대감↑ 삼성전자가 내년 미국 텍사스주 테일러 팹(공장)의 본격적인 가동을 앞두고 2나노(㎚·10억분의 1m) 공정의 양산 준비에 속도를 낸다. 첨단공정 기술 이관부터 수율 개선, 생산량 확대까지 양산 전반을 책임질 전문 인력 확보에 나섰다…",
+      "published": "2026-12-29T08:00:00Z",
+      "published_kst": "2026-12-29 17:00",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "58b8ed92880d",
+      "cat": "kr",
+      "title": "휴장일 앞둔 코스피, '상승' 피날레 관심… \"美-中 갈등 주목\"",
+      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122916152469257",
+      "source": "머니투데이",
+      "summary": "[내일의전략] 코스피 지수가 5200선을 회복한 가운데 국내 증시 폐장일인 오는 30일에도 상승 마감할 수 있을지 주목된다. 대중 반도체 수출통제법을 둘러싼 미국과 중국 간의 갈등이 투자심리에 어떤 영향을 미칠지가 관전 포인트로 꼽힌다. 29일 코스피는 전 거래일 대비 99.35포인트(1.93%) 오른 5238.44에…",
+      "published": "2026-12-29T07:56:47Z",
+      "published_kst": "2026-12-29 16:56",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "fbe13291f4d7",
+      "cat": "kr",
+      "title": "버핏은 마지막까지 주식 기부…한국선 '5%룰' 세금 폭탄",
+      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122914511014738",
+      "source": "머니투데이",
+      "summary": "[MT리포트]주식 기부의 벽, 가로막힌 사회환원① 32년 전 과세제도에 가로막힌 민간 공익재원 확충 이달 초 별세한 워런 버핏은 생애 마지막까지 공익재단에 주식을 기부하며 부의 사회환원을 실천했다. 그러나 한국에선 32년 전 편법 상속·증여를 막기 위해 강화한 과세제도가 선의의 주식 기부까지 제약하고 있다. 기업인의 주…",
+      "published": "2026-12-29T07:55:00Z",
+      "published_kst": "2026-12-29 16:55",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "77f1b14fc962",
+      "cat": "kr",
+      "title": "국고채 금리 일제히 상승…코스피 반등·외인 매도(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261229149651008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 강수지 기자 = 29일 국고채 금리는 증시 반등과 외국인 국채선물 매도 등에 일제히 상승했다.",
+      "published": "2026-12-29T07:49:46Z",
+      "published_kst": "2026-12-29 16:49",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "a79c550ce98f",
+      "cat": "coin",
+      "title": "미국 비트코인 ETF, 3거래일 연속 순유입…블랙록·피델리티가 쌍끌이",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rRE5PRXJuMUcwNS0yRXpnaVJNSXVWaDduNU1ST0I2bmFWNWpWYlN1em1jankwMWwwN3hFUjNFUU1TaDJsbUhtZzd1RjhuaHdFRmJPd0I0WE0?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-29T07:48:00Z",
+      "published_kst": "2026-12-29 16:48",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "c0e0e0924475",
+      "cat": "kr",
+      "title": "300원짜리 300배 부풀려 코스닥 상장까지…무역범죄 4천666억원(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261229085351002",
+      "source": "연합뉴스 경제",
+      "summary": "(세종=연합뉴스) 안채원 기자 = 수출입 실적을 조작해 매출을 부풀린 뒤 주식시장에 부정 상장하거나 정부 지원 대출과 보조금을 부당하게 받은 기...",
+      "published": "2026-12-29T07:42:59Z",
+      "published_kst": "2026-12-29 16:42",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "2cdb5b2d626e",
+      "cat": "kr",
+      "title": "[증시분석] 코스피 5,238 반등, 코스닥 3.27% 급등…외국인은 왜 현물을 팔고 선물을 샀나",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40aEk5bGZuT2EyYnRHM25rZGU0UndzU213VzNTT1ZiS0NZOWE1Vzl5ZHZ5cllycEJMMlMyd1BFNkJlNWV2WEk5THVPM1V4RHI0Vld4T3ZPanZKWnVHeDUwU3FXdG1CVVhNZFlPbW9vWQ?oc=5",
+      "source": "강릉뉴스",
+      "summary": "",
+      "published": "2026-12-29T07:41:28Z",
+      "published_kst": "2026-12-29 16:41",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "da0f20566c65",
+      "cat": "kr",
+      "title": "국고채 금리 일제히 상승…3년물 연 3.511%",
+      "link": "https://www.yna.co.kr/view/AKR20261229149600008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 29일 국고채 금리가 일제히 상승했다.",
+      "published": "2026-12-29T07:40:25Z",
+      "published_kst": "2026-12-29 16:40",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "5af1880a751c",
+      "cat": "kr",
+      "title": "HLB글로벌 \"계열사 오리지널아카이브 주식 41억원에 취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261229148300008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 코스피 상장사 HLB글로벌[003580]은 전자상거래 소매업 계열사 오리지널아카이브의 주식 2만5천500주를 41억원에 취득한...",
+      "published": "2026-12-29T07:35:29Z",
+      "published_kst": "2026-12-29 16:35",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "82d72e7d3f66",
+      "cat": "kr",
+      "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261229134051008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 29일 전날의 하락을 딛고 2% 가까이 오르며 5,200선을 회복했다.",
+      "published": "2026-12-29T07:34:20Z",
+      "published_kst": "2026-12-29 16:34",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "2313c65ffe4c",
+      "cat": "coin",
+      "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines",
+      "link": "https://cryptoslate.com/vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigger-fines/",
+      "source": "CryptoSlate",
+      "summary": "The Dec. 24 license puts the six-month mark in June 2027 for potential penalties on trades outside licensed providers. Read the full story on CryptoSlate Understand the crypto sto…",
+      "published": "2026-12-29T07:30:22Z",
+      "published_kst": "2026-12-29 16:30",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "9609cef5eae0",
+      "cat": "coin",
+      "title": "[분석] 비트코인 투자자 55일 연속 손실 실현…단기 보유자 손실은 감소",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yZzhFWUdRODFpMTZmZkNrNTdLNUlWb0tlNW1aOFJlZENUUnFMNGhXQy1sNlRfTjhGMjNpRW05VG5CSDhDUDcwQ0UtR1FrM1ph?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-29T07:25:54Z",
+      "published_kst": "2026-12-29 16:25",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "de95a68bb2ae",
+      "cat": "kr",
+      "title": "개미 우르르 사더니 \"-89% 처참한 성적\"...하반기 ETF 수익률 보니",
+      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915184766981",
+      "source": "머니투데이",
+      "summary": "\"내년 대표 지수 투자 전략 유효…AI 쏠림은 완화해야\" 올해 하반기 개인 투자자가 가장 많이 사들인 ETF(상장지수펀드) 10개가 모두 손실을 냈다. 평균 수익률은 -38.31%(분배금 재투자 기준)로, 'KODEX SK하이닉스단일종목레버리지'는 -89.2%까지 떨어졌다. AI(인공지능) 수익성 우려와 금리 인상 불확…",
+      "published": "2026-12-29T07:24:11Z",
+      "published_kst": "2026-12-29 16:24",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "f368f3ecacb0",
+      "cat": "kr",
+      "title": "마감｜코스피 5200선 탈환…개인은 대형주, 외국인은 코스닥 샀다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44c1JhTzJLMG42b19WRkRtQlktVDdZZERZdWtVRnpXU0lqNWp6ZVRWb3h1aUhYbXBWTDIzTV9pUmNGQlFqcnZqdnJuWi0wZFpDaDJhMTRQdjdCNmczTjF6WGNjNkVNd2hL?oc=5",
+      "source": "OBC 뉴스",
+      "summary": "",
+      "published": "2026-12-29T07:21:46Z",
+      "published_kst": "2026-12-29 16:21",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "838aac921579",
+      "cat": "kr",
+      "title": "개미 '사자' 힘입어 코스피 5200선 회복… 美 쿠바 공습에도 1%대 ↑",
+      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915222257421",
+      "source": "머니투데이",
+      "summary": "[마감시황] 미국의 쿠바 공습 등 대외 불확실성에도 코스피 지수가 5200선을 회복했다. 개인 투자자가 5200억원대 순매수로 전환하며 지수 상승을 이끌었다. 29일 코스피는 전 거래일 대비 99.35포인트(1.93%) 오른 5238.44에 거래를 마쳤다. 간밤 뉴욕 주요 3대 지수는 일제히 하락 마감했다. 도널드 트럼…",
+      "published": "2026-12-29T07:21:03Z",
+      "published_kst": "2026-12-29 16:21",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "4b48b27a10f0",
+      "cat": "coin",
+      "title": "[2026 결산] 입법 표류에 역대급 해킹까지…디지털자산 시장의 혹독한 한 해",
+      "link": "https://www.blockmedia.co.kr/archives/1184575?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "2026년 디지털자산 시장은 입법 지연과 대형 보안 사고, 가격 하락이 겹치며 글자 그대로 다사다난한 한해를 보냈다. 국내에서는 업권의 틀을 짤 디지털자산법이 거래소 대주주 지분 제한과 원화 스테이블코인 발행 주체 논란에 막혀 해를 넘기게 됐다. 여기에 빗썸의 비트코인 오지급 사고와 바이낸스의 역대 최대 규모 해킹, 공…",
+      "published": "2026-12-29T07:20:47Z",
+      "published_kst": "2026-12-29 16:20",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "a29e0ccc551c",
+      "cat": "kr",
+      "title": "올해 코스닥 신규상장 줄었지만…AI·방산 약진, 기술특례 비중 최고",
+      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915593216572",
+      "source": "머니투데이",
+      "summary": "올해 코스닥시장 신규 상장기업(스팩 제외)은 65곳으로 지난해(84곳)보다 22.6% 줄며 2014년 이후 12년 만에 가장 적었다. 반면 기술특례상장 기업은 32곳으로 전체의 49.2%를 차지해 제도를 전 업종으로 넓힌 이후 가장 높은 비중을 기록했다. AI(인공지능)·방산·우주항공 기업도 16곳이 상장해 비중이 2년…",
+      "published": "2026-12-29T07:16:04Z",
+      "published_kst": "2026-12-29 16:16",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "bcb6d784cd9b",
+      "cat": "coin",
+      "title": "에이브, 켈프다오 해킹 수습에 4만ETH 투입…8개월 만에 부실채권 해소 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1184600?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "탈중앙화금융(DeFi·디파이) 대출 프로토콜 에이브(AAVE)가 지난 4월 발생한 켈프다오(Kelp DAO) 해킹 사태로 인한 부실채권을 해소하기 위해 최대 3만9639개의 이더리움(ETH)을 투입한다. 외신 더블록에 따르면 에이브 다오(DAO)는 디파이 업계 공동 피해 복구 협의체인 ‘디파이 유나이티드(DeFi Uni…",
+      "published": "2026-12-29T07:00:55Z",
+      "published_kst": "2026-12-29 16:00",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "d3cbbdd4d466",
+      "cat": "us",
+      "title": "Japan stocks higher at close of trade; Nikkei 225 up 1.31%",
+      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-131-5105776",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-29T07:00:05Z",
+      "published_kst": "2026-12-29 16:00",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "ce0c868cde9e",
+      "cat": "coin",
+      "title": "양자컴퓨터에 비트코인 빼앗길라…개발자들이 내놓은 새로운 방어책은?",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93cUo1dTlOZmFiSks1dmJMQXAwTmQyYkNMUC1udHlKaWY3TkFINzVvQ3hfUUl5TnduV29YS3lqbUUzQThwMFhHMWtn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-29T06:53:00Z",
+      "published_kst": "2026-12-29 15:53",
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "157411b7c074",
+      "cat": "coin",
+      "title": "쿠바 공습 충격 딛고 살아난 비트코인…XRP는 나 홀로 역주행",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2elZEU20zbDBRbmNjUFhCMEJLLUtubnJFQUxQQ191b21HRm83RnJBaVpaR1JSVTdxV2NPamp0Z2Z1UmJvQWNEZ1Jn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-29T06:49:00Z",
+      "published_kst": "2026-12-29 15:49",
+      "score": 11.5,
+      "sent": false
+    },
     {
       "id": "4eba0d948ee7",
       "cat": "us",
@@ -604,7 +880,7 @@
       "summary": "",
       "published": "2026-12-29T06:45:14Z",
       "published_kst": "2026-12-29 15:45",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -616,19 +892,7 @@
       "summary": "",
       "published": "2026-12-29T06:44:42Z",
       "published_kst": "2026-12-29 15:44",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "84b4b2e2b058",
-      "cat": "kr",
-      "title": "[특징주] 안랩, 8거래일만에 하락 마감…코스닥 시총 9위(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261229042051008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 곽윤아 기자 = 대표 보안주인 안랩[053800]이 최근 가파른 급등으로 차익실현 유인이 커지자 29일 8거래일 만에 하락 마...",
-      "published": "2026-12-29T06:43:04Z",
-      "published_kst": "2026-12-29 15:43",
-      "score": 9.0,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -640,7 +904,7 @@
       "summary": "",
       "published": "2026-12-29T06:41:12Z",
       "published_kst": "2026-12-29 15:41",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -652,7 +916,7 @@
       "summary": "",
       "published": "2026-12-29T06:40:38Z",
       "published_kst": "2026-12-29 15:40",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -664,19 +928,7 @@
       "summary": "",
       "published": "2026-12-29T06:40:12Z",
       "published_kst": "2026-12-29 15:40",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "9355592bcaac",
-      "cat": "kr",
-      "title": "코스피, 1.93% 반등해 5,200선 회복…코스닥 3%대 급등",
-      "link": "https://www.yna.co.kr/view/AKR20261229134000008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 29일 2% 가까이 오르며 5,200선을 회복했다.",
-      "published": "2026-12-29T06:39:11Z",
-      "published_kst": "2026-12-29 15:39",
-      "score": 9.0,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -688,7 +940,7 @@
       "summary": "",
       "published": "2026-12-29T06:39:01Z",
       "published_kst": "2026-12-29 15:39",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -700,7 +952,7 @@
       "summary": "",
       "published": "2026-12-29T06:38:35Z",
       "published_kst": "2026-12-29 15:38",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -712,67 +964,7 @@
       "summary": "코스피가 개인의 저가 매수세에 힘입어 하루 만에 5200선을 회복했다. 미국의 대중국 반도체 수출 규제 강화 우려에도 삼성전자와 SK하이닉스가 동반 반등했다. 코스닥은 바이오와 이차전지주 강세에 3% 넘게 급등했다. 29일 한국거래소에 따르면 코스피는 전 거래일보다 99.35포인트(1.93%) 오른 5238.44에 거래…",
       "published": "2026-12-29T06:38:25Z",
       "published_kst": "2026-12-29 15:38",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "a0482c7f96f0",
-      "cat": "kr",
-      "title": "원/달러 환율 5.5원 내린 1330.3원",
-      "link": "https://www.mt.co.kr/economy/2026/12/29/2026122915362381126",
-      "source": "머니투데이",
-      "summary": "29일 서울외환시장 오후3시30분 주간거래 종가...",
-      "published": "2026-12-29T06:36:39Z",
-      "published_kst": "2026-12-29 15:36",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "52ccc88f0ae5",
-      "cat": "us",
-      "title": "Why is SPML Infra stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-spml-infra-stock-rallying-today-93CH-5105764",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T06:36:16Z",
-      "published_kst": "2026-12-29 15:36",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "5646104dc696",
-      "cat": "kr",
-      "title": "[스팟]코스닥 24.10포인트(3.27%) 오른 761.80 마감",
-      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915181852005",
-      "source": "머니투데이",
-      "summary": "29일 코스닥 마감....",
-      "published": "2026-12-29T06:33:47Z",
-      "published_kst": "2026-12-29 15:33",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "0d12e9317d5b",
-      "cat": "kr",
-      "title": "[스팟]코스피 99.35포인트(1.93%) 오른 5238.44 마감",
-      "link": "https://www.mt.co.kr/stock/2026/12/29/2026122915173813459",
-      "source": "머니투데이",
-      "summary": "29일 코스피 마감....",
-      "published": "2026-12-29T06:33:22Z",
-      "published_kst": "2026-12-29 15:33",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "7357319fa037",
-      "cat": "kr",
-      "title": "[외환] 원/달러 환율 5.5원 내린 1,330.3원(15:30 기준가)",
-      "link": "https://www.yna.co.kr/view/AKR20261229131400002",
-      "source": "연합뉴스 경제",
-      "summary": "(",
-      "published": "2026-12-29T06:31:56Z",
-      "published_kst": "2026-12-29 15:31",
-      "score": 7.0,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -784,19 +976,7 @@
       "summary": "",
       "published": "2026-12-29T06:30:08Z",
       "published_kst": "2026-12-29 15:30",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "49550549f1fd",
-      "cat": "kr",
-      "title": "\"K-우주산업 엔진으로 자리매김\"…한화에어로, 페리지 엔진 도입",
-      "link": "https://www.mt.co.kr/future/2026/12/29/2026122911180373753",
-      "source": "머니투데이",
-      "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 우주 모빌리티 기업 페리지에어로스페이스(페리지)가 한화에어로스페이스의 독자 발사체 'HLV(Hanwha Launch Vehicle)' 상단에 들어갈 3톤급 액체 메탄엔진을 공급한다고 29일 밝혔다.…",
-      "published": "2026-12-29T06:30:00Z",
-      "published_kst": "2026-12-29 15:30",
-      "score": 8.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -808,19 +988,7 @@
       "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
       "published": "2026-12-29T06:20:47Z",
       "published_kst": "2026-12-29 15:20",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "9fbeec58980e",
-      "cat": "us",
-      "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-29T06:15:44Z",
-      "published_kst": "2026-12-29 15:15",
-      "score": 10.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -832,7 +1000,7 @@
       "summary": "금융당국이 내년 1월부터 금융회사가 송금·결제 등 금융서비스에 블록체인을 활용할 수 있도록 망분리 규제 완화에 나선다. 스테이블코인을 활용한 서비스는 관련 입법이 진행 중인 점을 고려해 이번 규제 특례 대상에서 제외했다. 금융위원회는 29일 금융회사가 다양한 금융업무에 블록체인 기술을 시험적으로 도입할 수 있도록 혁신금…",
       "published": "2026-12-29T06:15:35Z",
       "published_kst": "2026-12-29 15:15",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -844,7 +1012,7 @@
       "summary": "Under an optional IRS rule, brokers combine qualifying sales for the annual test and then report each stablecoin separately. Read the full story on CryptoSlate Understand the cryp…",
       "published": "2026-12-29T06:10:25Z",
       "published_kst": "2026-12-29 15:10",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -856,7 +1024,7 @@
       "summary": "",
       "published": "2026-12-29T06:05:31Z",
       "published_kst": "2026-12-29 15:05",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -868,102 +1036,6 @@
       "summary": "",
       "published": "2026-12-29T06:04:02Z",
       "published_kst": "2026-12-29 15:04",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "8213ddbf9ccd",
-      "cat": "coin",
-      "title": "비트코인(BTC) 43% 날아갔다…금은 17%",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qMWZTUFRWMFk1TDVMT0ZvLXhsMXRNUlRjZmVOeTAwcjIyODFQeWlSTkJGeDZDeFVDUGhkSXZyWEY5V1VXYU9jRGlB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-29T06:03:11Z",
-      "published_kst": "2026-12-29 15:03",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "2aed923bb7fc",
-      "cat": "coin",
-      "title": "공정위, 디지털자산 유동성 공급 허용 추진…거래소 쏠림 완화",
-      "link": "https://www.blockmedia.co.kr/archives/1184595?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "정부가 대형 디지털자산(가상자산) 거래소로의 투자자 쏠림 현상을 완화하기 위해 유동성공급자(LP) 제도 도입을 추진한다. 중소 거래소의 유동성 확보를 지원하고 신규 상장 직후 가격이 급등락하는 이른바 ‘상장빔’에 따른 투자자 피해를 줄이겠다는 취지다. 공정거래위원회는 29일 금융위원회 등 관계 부처와 협의를 거쳐 디지털…",
-      "published": "2026-12-29T05:56:55Z",
-      "published_kst": "2026-12-29 14:56",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "d0d2147cd426",
-      "cat": "coin",
-      "title": "비트코인, 아시아 증시 반등에 $49,000 돌파…현물 수요는 부진",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wR2RxZF9mVnBkMkZRb29JVGVOU3BRcTBTNGlvMm5hNGJuQVR0MHN2SWlycmszT2F5QUM0ak9jbHJ2YjF3TVdGMzVhazRSNGF5NnQ5RFFWZTBHVDlMSU9PTERpalpsVFRRaU9SNXlNN3VHdUk?oc=5",
-      "source": "Investing.com 한국어",
-      "summary": "",
-      "published": "2026-12-29T05:53:00Z",
-      "published_kst": "2026-12-29 14:53",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "5431ffaa7d45",
-      "cat": "coin",
-      "title": "비트코인 양자보안 강화 속도...하드웨어 지갑에도 적용 제안",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wei1DT3cyZVIxWGw1RGNtVGJESWl1VUtucUF2THYwNHVJMlg4QmF3LXZuTENnRUZRMGh4cW0zeV93cFJ2aWc0cXNxQXl5TDFISW5YS200MEhDT0VOZGNfN1ctNkl3cGhHTjhGM1hWYWFBUQ?oc=5",
-      "source": "디지털애셋",
-      "summary": "",
-      "published": "2026-12-29T05:45:00Z",
-      "published_kst": "2026-12-29 14:45",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "b531cad2dd67",
-      "cat": "coin",
-      "title": "[ETF 플로우] 비트코인(BTC) ETF 1,964억 3일째 순유입…이더리움(ETH)은 유출 전환",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pRFFGa0JJTEFUQTNDeXRDenVoc0FHRjFPR09kLXc3TUpKSHBWUkkyUXdtbG14bzZaYy1hYkFma0doNDg5M1U4T1RR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-29T05:31:06Z",
-      "published_kst": "2026-12-29 14:31",
-      "score": 13.5,
-      "sent": false
-    },
-    {
-      "id": "28377aa92739",
-      "cat": "coin",
-      "title": "알트코인 86개 중 46개는 반토막…포트폴리오로 비트코인 이긴 건 ‘딱 하나’",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40SmFXWTljMnFPN05KMW9Lem1zM0tKWW1lRzJWWUdLSEtqTFVwWGQ2U0tZWUZIV0tfQ1BqbDctRVBqeV9xQmdRenJUMUUwV1pyM1JTb3ZGNmM?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-29T05:30:10Z",
-      "published_kst": "2026-12-29 14:30",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "6e60cc1b9a99",
-      "cat": "coin",
-      "title": "美 이더리움 현물 ETF, 129억원 순유출…그레이스케일서 자금 이탈",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pLTFfSWdkd1dvLWZoRFpyNThpNlZrUDZXVUF0MDZxTmo5Wi1rUDlRemVwVG8wNDhjb3ZwNjdTdGJfZEJ1bzFROWkwUWhtc1F2?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-29T05:26:17Z",
-      "published_kst": "2026-12-29 14:26",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "772ec5c09894",
-      "cat": "coin",
-      "title": "美 쿠바 공습에 비트코인 다시 5만달러 아래로…주식보다 더 흔들렸다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JUHphZlNUbHJBSE1mOW5tY2t2TENfUndscjRVdkpXU0h6V2pfcUNOVVpBcUhSanFjV3MwTjFaWU9rOXRBVGN3bkpBQnhjUkhSQkg1bnZn?oc=5",
-      "source": "중앙일보",
-      "summary": "",
-      "published": "2026-12-29T05:22:35Z",
-      "published_kst": "2026-12-29 14:22",
       "score": 9.5,
       "sent": false
     },
@@ -976,90 +1048,6 @@
       "summary": "",
       "published": "2026-12-29T04:51:25Z",
       "published_kst": "2026-12-29 13:51",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "41e88b70562b",
-      "cat": "kr",
-      "title": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-      "link": "https://www.yna.co.kr/view/AKR20261229087700073",
-      "source": "연합뉴스 경제",
-      "summary": "(도쿄=연합뉴스) 조성미 특파원 = 올해 일본 정부가 엔화의 급격한 가치 하락을 막기 위해 외환 시장에 개입하며 쓴 자금이 최소 27조엔(약 2...",
-      "published": "2026-12-29T02:52:05Z",
-      "published_kst": "2026-12-29 11:52",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "72761b561968",
-      "cat": "kr",
-      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.506%",
-      "link": "https://www.yna.co.kr/view/AKR20261229088800008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 29일 국고채 금리가 일제히 상승하고 있다.",
-      "published": "2026-12-29T02:41:01Z",
-      "published_kst": "2026-12-29 11:41",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "c131397f578a",
-      "cat": "kr",
-      "title": "'미중 반도체 전운' 선반영? 코스피·코스닥 1%대 강세",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnQk9IdlBCa25zTEJwX3BtZmdLenZzWUVCbEVFQXdQeWFoMElGeTVFMzBNYnAxeDdYS0l2elh5LTZXUXl0M0RlalJTVlhNSkFCTUE?oc=5",
-      "source": "매일경제 마켓",
-      "summary": "",
-      "published": "2026-12-29T02:26:32Z",
-      "published_kst": "2026-12-29 11:26",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "83e22354db8d",
-      "cat": "kr",
-      "title": "올해 코스닥 신규 상장 12년만 최저…AI·방산·우주 기업↑",
-      "link": "https://www.yna.co.kr/view/AKR20261229056500008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 곽윤아 기자 = 올해 코스닥 시장에 신규 상장한 기업이 65개사 그쳐 2014년 이후 최저치를 기록했다.",
-      "published": "2026-12-29T01:19:30Z",
-      "published_kst": "2026-12-29 10:19",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "7518c386a93a",
-      "cat": "kr",
-      "title": "‘무지성 매수’ 나선 기관···2026년 ‘코스피 5000’ 방어전 성공하나",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55WjI2eVMtZndDVUFSWmJMSE03c09lS0RkVnRkeWdfYnY2NEl2a2NIYnItME5pWGRlb0pubHNNM053Ym04aVl3TzdrXzJpTkRmTW1WbEtieXFzNWFEdl9RcC1sdWI3WGxZM2h4TURUc3dqd9IBdkFVX3lxTE51cVkyT0pTaHJMX25vMnBLTHE4b3RBdDNlckRWU1dQaEk0YWhqOU9lYlNhWUVVWHJLbzdyVWwwbGZFcUVmTzBrM05HZkhaengyLWJzejFiZjdhX2lHQW5nNVRzekVxUGZMRUFKMVc4T2pTM1lnV1E?oc=5",
-      "source": "시사저널e",
-      "summary": "",
-      "published": "2026-12-29T01:08:01Z",
-      "published_kst": "2026-12-29 10:08",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "eea2ddee19bf",
-      "cat": "kr",
-      "title": "코스피, 반도체주 강세에 1%대 반등…5,200선 회복",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56UE9DWVhZRnhfTVYwVEJoQ2cxRDhuZ1BaRlNPaTVHbC1PSHpET1dSZm5KNVMwZ0JoMGg3ZkZDZzlUbjJLTDNWZmVsX292bExuZnpBcXVHN0tDTE5oY1N0NVNUZkxPTFRMN2dIU3NnRXjSAXRBVV95cUxQZWRYbFNzU29mcEZTTW9FRnpUVHQzOV9ORHAtcWotWXBKM21xdURiNjJSOFBjUmRTMzU0ZDV4dDJGeGdLcVdnc0ZKQmx4a1ZUUndnMkVlbDhPU2hFYW5RaGVqa2gxUklpMHd3N0NMcmE5bzAtdw?oc=5",
-      "source": "산경투데이",
-      "summary": "",
-      "published": "2026-12-29T01:05:02Z",
-      "published_kst": "2026-12-29 10:05",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "49fbfa83915b",
-      "cat": "kr",
-      "title": "올해 개미 29조원 손실…코스피 7764 넘어야 본전",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTZQR09yUWcteGswNDdqYktvazZaOW1YdGtrQllINjZZWGlmR1ZDdkNsVVJpc2tHaUdTMHpEdnRMelpReHJiT1dPaUJOWmJscVNFMWNTYThYcTY3Q09CLXZVYnJJQUVuR2MyN29hNEJwMUFfVXJqYkhOTHV6RnJQSw?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-29T01:04:58Z",
-      "published_kst": "2026-12-29 10:04",
       "score": 4.0,
       "sent": false
     },
@@ -1097,6 +1085,18 @@
       "published": "2026-12-28T23:27:46Z",
       "published_kst": "2026-12-29 08:27",
       "score": 3.0,
+      "sent": false
+    },
+    {
+      "id": "6533e3f3f853",
+      "cat": "us",
+      "title": "엔비디아·마이크론 거래대금 370억달러… AI 반도체에 뭉칫돈 몰렸다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mdl9PMF9ldTNfZ0dmQ0hyTHlzb1dEM25HcWI2RGtocC1VdUNfZ2o4NmFZSXFDazhXYUhjcEphMjVndzZ2cVRrb3pSUE1HTmNvWWNoYVNjdl9DTGM5OUhLT0R4ei03QTdUOVJIQXJzMlBJems?oc=5",
+      "source": "핀포인트뉴스",
+      "summary": "",
+      "published": "2026-12-28T22:53:03Z",
+      "published_kst": "2026-12-29 07:53",
+      "score": 5.0,
       "sent": false
     }
   ],
