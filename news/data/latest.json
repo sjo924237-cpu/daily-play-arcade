@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-30T17:37:30Z",
-  "generated_at_kst": "2026-12-31 02:37",
+  "generated_at": "2026-12-30T18:39:51Z",
+  "generated_at_kst": "2026-12-31 03:39",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48626.0,
-        "krw": 64933717,
-        "change_24h": 0.95
+        "usd": 48431.0,
+        "krw": 64664660,
+        "change_24h": 1.21
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1567.4,
-        "krw": 2093053,
-        "change_24h": 1.72
+        "usd": 1562.9,
+        "krw": 2086791,
+        "change_24h": 1.99
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.34,
-        "krw": 79237,
-        "change_24h": -0.34
+        "usd": 58.86,
+        "krw": 78591,
+        "change_24h": -0.19
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.75,
-        "krw": 995,
-        "change_24h": -0.58
+        "usd": 0.74,
+        "krw": 994,
+        "change_24h": -0.12
       }
     ],
     "fx": {
-      "usd_krw": 1335.45,
-      "change_pct": 0.32
+      "usd_krw": 1335.06,
+      "change_pct": 0.3
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7346.02,
-        "change_pct": -0.64
+        "value": 7331.37,
+        "change_pct": -0.84
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24771.15,
-        "change_pct": -0.66
+        "value": 24694.15,
+        "change_pct": -0.97
       }
     ],
-    "updated_at": "2026-12-30T17:37:54Z"
+    "updated_at": "2026-12-30T18:40:18Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,102 @@
       "count": 14,
       "items": [
         {
+          "id": "97f99ab142cd",
+          "cat": "coin",
+          "title": "트럼프 \"푸틴, 전쟁 끝내고 평화 원해\"…비트코인 4만9000달러 회복·유가 하락",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NllRUTBQRHRvdDd0Nm9ocjFEUmJ1YWFDT3ROYWtlVUZESy1IdVZEYm95ek5jQ0hoOTRaOUtaU0JtNzMtd2NwYVZVWlFHcmFU?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-30T18:25:55Z",
+          "published_kst": "2026-12-31 03:25",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "47c15237779a",
+          "cat": "coin",
+          "title": "Bittensor co-founder pledges to repay users after $39M hack",
+          "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
+          "published": "2026-12-30T18:25:50Z",
+          "published_kst": "2026-12-31 03:25",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "55e1911c52ea",
+          "cat": "coin",
+          "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
+          "link": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
+          "source": "CryptoSlate",
+          "summary": "When the assistant skipped a closer look at personal files, answer accuracy fell 18.2 percentage points in a controlled test. Read the full story on CryptoSlate Understand the cry…",
+          "published": "2026-12-30T18:00:06Z",
+          "published_kst": "2026-12-31 03:00",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "259776845fda",
+          "cat": "coin",
+          "title": "연준 의사록 앞두고 다우 360포인트↓…비트코인 반등",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTlpLTUc0STdLQ213alhoTExqR0tubUYzdFU3T29oLWM3R2hRRV9rVDktbjktMWw3YmZGbUYwSmdMMHVfQkFrekJYZzh0MWs4c3RhWndvRng?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-30T17:56:47Z",
+          "published_kst": "2026-12-31 02:56",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "62ecadcee0ff",
+          "cat": "coin",
+          "title": "비트코인 채굴 난이도, 17년 만에 첫 연간 하락",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcFVpWUc5enRvanBicm1XV0VNRjlyVUloQUxmbjd6TzMzRm85dWp1YzVBWThlbHJMZUVET3l6bHNvcThRTzR3ZEJlV1JlOXNNMmRpUUpWS3ZEM0dxX1RHdURnSzhyN2FXOVR4cg?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-30T17:54:30Z",
+          "published_kst": "2026-12-31 02:54",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "29f021e1756b",
+          "cat": "coin",
+          "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+          "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+          "source": "Decrypt",
+          "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+          "published": "2026-12-30T17:46:32Z",
+          "published_kst": "2026-12-31 02:46",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "cda17cc9f13f",
+          "cat": "coin",
+          "title": "글로벌 상장사 가상화폐 매집 행보 엇갈려",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OY2piY3g1VDg2ZjNRZTdXNEtSNWpvZC1PbGR3alRJUUxVQm9WdFZDNEVxazlfWExGdkhUMlA1bHdWaTlBY1B6QWtvNUF4dWk3NGdFUlR2N0YzM0NvcGFQYzF5WUs5eDZoLUtuMQ?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-30T17:43:45Z",
+          "published_kst": "2026-12-31 02:43",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "205e26f7ac86",
+          "cat": "coin",
+          "title": "이더리움, 양자 내성 보안 기술 메인넷 도입…부테린 \"현 단계는 임시방편\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXYk5NSk96Zld1Zkp1R2xYN1NkNF9nb0M4SjRTNl9xdmU4c2YzNXFNT3cxNFlYdEtpT0xwenFPOU5LNGc4YldkZHl6SU5OUFVJ?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-30T17:39:31Z",
+          "published_kst": "2026-12-31 02:39",
+          "score": 7.5,
+          "sent": false
+        },
+        {
           "id": "01b08f08ab12",
           "cat": "coin",
           "title": "The Trillion-Dollar Haircut",
@@ -80,7 +176,7 @@
           "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowe…",
           "published": "2026-12-30T17:35:00Z",
           "published_kst": "2026-12-31 02:35",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -92,7 +188,7 @@
           "summary": "",
           "published": "2026-12-30T17:23:44Z",
           "published_kst": "2026-12-31 02:23",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
           "published": "2026-12-30T17:22:18Z",
           "published_kst": "2026-12-31 02:22",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -116,19 +212,7 @@
           "summary": "",
           "published": "2026-12-30T17:16:39Z",
           "published_kst": "2026-12-31 02:16",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "cd20c901c188",
-          "cat": "coin",
-          "title": "비트코인·금 상관계수 14년 만에 최고 기록 후 약화",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15SUhraU5iREt3WUQ3WkJIVkdfbDFJWEpYVnk2UzNwZ0lhZWdrRVp1WkJwTlFsUUJtMUtHZmEzRmcycTJNNmJlSGFVWlRTR2tPSVVqbGhkdjZmZEhHeFAzRU12aHJqVlR0VnVpSw?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-30T17:07:16Z",
-          "published_kst": "2026-12-31 02:07",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -140,7 +224,7 @@
           "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted dema…",
           "published": "2026-12-30T17:01:02Z",
           "published_kst": "2026-12-31 02:01",
-          "score": 14.5,
+          "score": 13.0,
           "sent": true
         },
         {
@@ -152,91 +236,7 @@
           "summary": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the…",
           "published": "2026-12-30T17:00:50Z",
           "published_kst": "2026-12-31 02:00",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "cf97c2a2dbc9",
-          "cat": "coin",
-          "title": "비트코인 연말연시 상승 공식 없나 ‘최근 11년 중 6차례 하락’",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96OEVPZnZMSmExckFIekt1NEg3RzFXTTNPWXpRdmpXQ1U1eWpYY0xScU5jWHZaamR5RVBsZDB5elY1WEhPZTFLUEZZMnl0bG90RE1ldEFUU3lONnFuWEZMaU9jTXI4M3dUQnZpdg?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-30T16:59:39Z",
-          "published_kst": "2026-12-31 01:59",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "ea9853c8290a",
-          "cat": "coin",
-          "title": "비트코인 4만8000달러 방어…FOMC 의사록 촉각",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFNGZicnJuVzN2Sk1faERwZkFtenNlWkVEUm5KeVBGclN4VGNVTERWUm1ZSk55RmJMdWJwU2cwYWhVT3pWWlJ5dlpidk8zT3MyeTNrTFZib1U?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-30T16:40:14Z",
-          "published_kst": "2026-12-31 01:40",
-          "score": 12.5,
-          "sent": true
-        },
-        {
-          "id": "b2600373dec9",
-          "cat": "coin",
-          "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-          "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-          "source": "Decrypt",
-          "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
-          "published": "2026-12-30T16:36:58Z",
-          "published_kst": "2026-12-31 01:36",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "ac48ee2d400c",
-          "cat": "coin",
-          "title": "2027년 비트코인 최대 9만달러 전망…사상 최고가 넘을 변수는",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pQzdBX3QyNUxWbGJrc2RXRjJrU1ppaC1qZk1mMkIwcmh2Q2N4MXZJS2c1ZVpBTFoxSTdCQmZ4aWd3bmFtLXpoQjRPZDVDRmpjTXZ6a1VwRGhVZENRQUh0czZxLWpQRGtmcm9hUTZmTTRXaFk?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2026-12-30T16:35:50Z",
-          "published_kst": "2026-12-31 01:35",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "70b1cc75ecda",
-          "cat": "coin",
-          "title": "코인베이스, 비트코인 무기한 선물 '스왑' 재분류 위기…청산소 확보·증거금 부담↑",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoNERZS2tFZVVBT0ljLXZPam5HS1lCZ001aEdkRG1LaWYtOXFYYm9jdEVOVTJFZWlyNExIZFdRelgyenpLWG5ldkxJZ2hDMFha?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-30T16:35:44Z",
-          "published_kst": "2026-12-31 01:35",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "266648bcaa25",
-          "cat": "coin",
-          "title": "Abraxas Capital, 크라켄 입금분 82% 웃도는 비트코인 2,919개 빼냈다",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zbVhDNkNaSklFRDFrazNRaF9PVTg5UVpWcmI4engwc0Z5LWJraXdTLXlXOGxkSXpjdHFMbnhhUE45Y0dKYVI5UnhtM0R0UUxYRDZVNFpB?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2026-12-30T16:24:00Z",
-          "published_kst": "2026-12-31 01:24",
-          "score": 9.5,
-          "sent": true
-        },
-        {
-          "id": "bd24e8990542",
-          "cat": "coin",
-          "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-          "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-          "published": "2026-12-30T16:21:32Z",
-          "published_kst": "2026-12-31 01:21",
-          "score": 7.0,
+          "score": 7.5,
           "sent": false
         }
       ]
@@ -424,75 +424,75 @@
       "count": 14,
       "items": [
         {
-          "id": "38b701d63e26",
+          "id": "3b9c5ca7cdc0",
           "cat": "us",
-          "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.06%",
-          "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-006-5107648",
+          "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performe…",
+          "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+          "published": "2026-12-30T18:34:00Z",
+          "published_kst": "2026-12-31 03:34",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "1704537abc90",
+          "cat": "us",
+          "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
+          "link": "https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-30T17:09:11Z",
-          "published_kst": "2026-12-31 02:09",
+          "published": "2026-12-30T18:29:11Z",
+          "published_kst": "2026-12-31 03:29",
           "score": 10.5,
           "sent": true
         },
         {
-          "id": "22b2d6428d44",
+          "id": "e5c5e83650fe",
           "cat": "us",
-          "title": "Spain stocks higher at close of trade; IBEX 35 up 0.05%",
-          "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-005-5107647",
+          "title": "Why is PBT Land and Minerals stock surging today?",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-pbt-land-and-minerals-stock-surging-today-93CH-5107691",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-30T17:08:44Z",
-          "published_kst": "2026-12-31 02:08",
+          "published": "2026-12-30T18:10:12Z",
+          "published_kst": "2026-12-31 03:10",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "74559bcf25ec",
+          "cat": "us",
+          "title": "PBT Land and Minerals stock rises on $250M buyback plan",
+          "link": "https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T18:05:12Z",
+          "published_kst": "2026-12-31 03:05",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "59cf0d1c9c5e",
+          "cat": "us",
+          "title": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T18:01:59Z",
+          "published_kst": "2026-12-31 03:01",
           "score": 10.5,
           "sent": false
         },
         {
-          "id": "cad8cb39d065",
+          "id": "b082e5ff4a2b",
           "cat": "us",
-          "title": "Portugal stocks higher at close of trade; PSI up 0.09%",
-          "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-009-5107646",
-          "source": "Investing.com",
+          "title": "Haoxin Holdings, Nasdaq 최저주가 요건 다시 충족",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EWXh5V19fOVNydnR6TEFKcTJMU09XMGtTYkotNFhEbnVhRW82Zkw4SVdMMTZ4OEhiZm9wck8xZHptZ0gycV82ZGlOVnJQb2V2TFVwNXB0SlZ0bmxjdnVON1BSRVlfNW5BdXN6RGlpSkU?oc=5",
+          "source": "Investing.com 한국어",
           "summary": "",
-          "published": "2026-12-30T17:08:19Z",
-          "published_kst": "2026-12-31 02:08",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "212c5085431b",
-          "cat": "us",
-          "title": "Netherlands stocks higher at close of trade; AEX up 0.10%",
-          "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-010-5107645",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T17:07:49Z",
-          "published_kst": "2026-12-31 02:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "dfb4c8252670",
-          "cat": "us",
-          "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 0.28%",
-          "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-028-5107644",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T17:07:21Z",
-          "published_kst": "2026-12-31 02:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "a800da7fed02",
-          "cat": "us",
-          "title": "Germany stocks higher at close of trade; DAX up 0.35%",
-          "link": "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-035-5107643",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T17:06:24Z",
-          "published_kst": "2026-12-31 02:06",
-          "score": 10.5,
+          "published": "2026-12-30T17:29:00Z",
+          "published_kst": "2026-12-31 02:29",
+          "score": 5.5,
           "sent": false
         },
         {
@@ -504,7 +504,7 @@
           "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
           "published": "2026-12-30T17:01:00Z",
           "published_kst": "2026-12-31 02:01",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -516,32 +516,20 @@
           "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried…",
           "published": "2026-12-30T16:41:00Z",
           "published_kst": "2026-12-31 01:41",
-          "score": 12.5,
+          "score": 11.0,
           "sent": true
         },
         {
-          "id": "32837c227db3",
+          "id": "818954fd085c",
           "cat": "us",
-          "title": "Millions in Great Britain risk too-high energy bills if they fail to read meters this week",
+          "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
           "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
           "source": "The Guardian Business",
-          "summary": "The 4m-plus households on standard tariffs who do not have smart meters are urged to take action Millions of Britons risk paying higher energy bills than they need to in the new y…",
+          "summary": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they n…",
           "published": "2026-12-30T16:02:53Z",
           "published_kst": "2026-12-31 01:02",
           "score": 5.5,
           "sent": false
-        },
-        {
-          "id": "d3cb5e3eb800",
-          "cat": "us",
-          "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
-          "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-          "published": "2026-12-30T15:33:00Z",
-          "published_kst": "2026-12-31 00:33",
-          "score": 9.0,
-          "sent": true
         },
         {
           "id": "c3b56913aff0",
@@ -590,6 +578,18 @@
           "published_kst": "2026-12-30 22:33",
           "score": 6.0,
           "sent": false
+        },
+        {
+          "id": "7e5178a7cac9",
+          "cat": "us",
+          "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+          "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+          "source": "CNBC Top News",
+          "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+          "published": "2026-12-30T13:25:09Z",
+          "published_kst": "2026-12-30 22:25",
+          "score": 4.0,
+          "sent": false
         }
       ]
     }
@@ -620,6 +620,102 @@
       "sent": false
     },
     {
+      "id": "3b9c5ca7cdc0",
+      "cat": "us",
+      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performe…",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+      "published": "2026-12-30T18:34:00Z",
+      "published_kst": "2026-12-31 03:34",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "1704537abc90",
+      "cat": "us",
+      "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
+      "link": "https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T18:29:11Z",
+      "published_kst": "2026-12-31 03:29",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "97f99ab142cd",
+      "cat": "coin",
+      "title": "트럼프 \"푸틴, 전쟁 끝내고 평화 원해\"…비트코인 4만9000달러 회복·유가 하락",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NllRUTBQRHRvdDd0Nm9ocjFEUmJ1YWFDT3ROYWtlVUZESy1IdVZEYm95ek5jQ0hoOTRaOUtaU0JtNzMtd2NwYVZVWlFHcmFU?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-30T18:25:55Z",
+      "published_kst": "2026-12-31 03:25",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "47c15237779a",
+      "cat": "coin",
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
+      "published": "2026-12-30T18:25:50Z",
+      "published_kst": "2026-12-31 03:25",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "e5c5e83650fe",
+      "cat": "us",
+      "title": "Why is PBT Land and Minerals stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-pbt-land-and-minerals-stock-surging-today-93CH-5107691",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T18:10:12Z",
+      "published_kst": "2026-12-31 03:10",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "74559bcf25ec",
+      "cat": "us",
+      "title": "PBT Land and Minerals stock rises on $250M buyback plan",
+      "link": "https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T18:05:12Z",
+      "published_kst": "2026-12-31 03:05",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "59cf0d1c9c5e",
+      "cat": "us",
+      "title": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T18:01:59Z",
+      "published_kst": "2026-12-31 03:01",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "55e1911c52ea",
+      "cat": "coin",
+      "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
+      "link": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
+      "source": "CryptoSlate",
+      "summary": "When the assistant skipped a closer look at personal files, answer accuracy fell 18.2 percentage points in a controlled test. Read the full story on CryptoSlate Understand the cry…",
+      "published": "2026-12-30T18:00:06Z",
+      "published_kst": "2026-12-31 03:00",
+      "score": 7.0,
+      "sent": false
+    },
+    {
       "id": "8cbf369c37a8",
       "cat": "kr",
       "title": "씽크풀, 키움 영웅문S# 무료 ‘AI 투자 챗봇’ 개편…주식부터 펀드·채권까지 한 창에서",
@@ -629,6 +725,30 @@
       "published": "2026-12-30T17:57:09Z",
       "published_kst": "2026-12-31 02:57",
       "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "259776845fda",
+      "cat": "coin",
+      "title": "연준 의사록 앞두고 다우 360포인트↓…비트코인 반등",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTlpLTUc0STdLQ213alhoTExqR0tubUYzdFU3T29oLWM3R2hRRV9rVDktbjktMWw3YmZGbUYwSmdMMHVfQkFrekJYZzh0MWs4c3RhWndvRng?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T17:56:47Z",
+      "published_kst": "2026-12-31 02:56",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "62ecadcee0ff",
+      "cat": "coin",
+      "title": "비트코인 채굴 난이도, 17년 만에 첫 연간 하락",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcFVpWUc5enRvanBicm1XV0VNRjlyVUloQUxmbjd6TzMzRm85dWp1YzVBWThlbHJMZUVET3l6bHNvcThRTzR3ZEJlV1JlOXNNMmRpUUpWS3ZEM0dxX1RHdURnSzhyN2FXOVR4cg?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-30T17:54:30Z",
+      "published_kst": "2026-12-31 02:54",
+      "score": 11.0,
       "sent": false
     },
     {
@@ -656,6 +776,42 @@
       "sent": false
     },
     {
+      "id": "29f021e1756b",
+      "cat": "coin",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "source": "Decrypt",
+      "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+      "published": "2026-12-30T17:46:32Z",
+      "published_kst": "2026-12-31 02:46",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "cda17cc9f13f",
+      "cat": "coin",
+      "title": "글로벌 상장사 가상화폐 매집 행보 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OY2piY3g1VDg2ZjNRZTdXNEtSNWpvZC1PbGR3alRJUUxVQm9WdFZDNEVxazlfWExGdkhUMlA1bHdWaTlBY1B6QWtvNUF4dWk3NGdFUlR2N0YzM0NvcGFQYzF5WUs5eDZoLUtuMQ?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-30T17:43:45Z",
+      "published_kst": "2026-12-31 02:43",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "205e26f7ac86",
+      "cat": "coin",
+      "title": "이더리움, 양자 내성 보안 기술 메인넷 도입…부테린 \"현 단계는 임시방편\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXYk5NSk96Zld1Zkp1R2xYN1NkNF9nb0M4SjRTNl9xdmU4c2YzNXFNT3cxNFlYdEtpT0xwenFPOU5LNGc4YldkZHl6SU5OUFVJ?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-30T17:39:31Z",
+      "published_kst": "2026-12-31 02:39",
+      "score": 7.5,
+      "sent": false
+    },
+    {
       "id": "01b08f08ab12",
       "cat": "coin",
       "title": "The Trillion-Dollar Haircut",
@@ -664,7 +820,19 @@
       "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowe…",
       "published": "2026-12-30T17:35:00Z",
       "published_kst": "2026-12-31 02:35",
-      "score": 10.5,
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "b082e5ff4a2b",
+      "cat": "us",
+      "title": "Haoxin Holdings, Nasdaq 최저주가 요건 다시 충족",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EWXh5V19fOVNydnR6TEFKcTJMU09XMGtTYkotNFhEbnVhRW82Zkw4SVdMMTZ4OEhiZm9wck8xZHptZ0gycV82ZGlOVnJQb2V2TFVwNXB0SlZ0bmxjdnVON1BSRVlfNW5BdXN6RGlpSkU?oc=5",
+      "source": "Investing.com 한국어",
+      "summary": "",
+      "published": "2026-12-30T17:29:00Z",
+      "published_kst": "2026-12-31 02:29",
+      "score": 5.5,
       "sent": false
     },
     {
@@ -676,7 +844,7 @@
       "summary": "",
       "published": "2026-12-30T17:23:44Z",
       "published_kst": "2026-12-31 02:23",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,7 +856,7 @@
       "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
       "published": "2026-12-30T17:22:18Z",
       "published_kst": "2026-12-31 02:22",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -700,91 +868,7 @@
       "summary": "",
       "published": "2026-12-30T17:16:39Z",
       "published_kst": "2026-12-31 02:16",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "38b701d63e26",
-      "cat": "us",
-      "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.06%",
-      "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-006-5107648",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T17:09:11Z",
-      "published_kst": "2026-12-31 02:09",
-      "score": 10.5,
-      "sent": true
-    },
-    {
-      "id": "22b2d6428d44",
-      "cat": "us",
-      "title": "Spain stocks higher at close of trade; IBEX 35 up 0.05%",
-      "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-005-5107647",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T17:08:44Z",
-      "published_kst": "2026-12-31 02:08",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "cad8cb39d065",
-      "cat": "us",
-      "title": "Portugal stocks higher at close of trade; PSI up 0.09%",
-      "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-009-5107646",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T17:08:19Z",
-      "published_kst": "2026-12-31 02:08",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "212c5085431b",
-      "cat": "us",
-      "title": "Netherlands stocks higher at close of trade; AEX up 0.10%",
-      "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-010-5107645",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T17:07:49Z",
-      "published_kst": "2026-12-31 02:07",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "dfb4c8252670",
-      "cat": "us",
-      "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 0.28%",
-      "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-028-5107644",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T17:07:21Z",
-      "published_kst": "2026-12-31 02:07",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "cd20c901c188",
-      "cat": "coin",
-      "title": "비트코인·금 상관계수 14년 만에 최고 기록 후 약화",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15SUhraU5iREt3WUQ3WkJIVkdfbDFJWEpYVnk2UzNwZ0lhZWdrRVp1WkJwTlFsUUJtMUtHZmEzRmcycTJNNmJlSGFVWlRTR2tPSVVqbGhkdjZmZEhHeFAzRU12aHJqVlR0VnVpSw?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-30T17:07:16Z",
-      "published_kst": "2026-12-31 02:07",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "a800da7fed02",
-      "cat": "us",
-      "title": "Germany stocks higher at close of trade; DAX up 0.35%",
-      "link": "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-035-5107643",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T17:06:24Z",
-      "published_kst": "2026-12-31 02:06",
-      "score": 10.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -796,7 +880,7 @@
       "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted dema…",
       "published": "2026-12-30T17:01:02Z",
       "published_kst": "2026-12-31 02:01",
-      "score": 14.5,
+      "score": 13.0,
       "sent": true
     },
     {
@@ -808,7 +892,7 @@
       "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
       "published": "2026-12-30T17:01:00Z",
       "published_kst": "2026-12-31 02:01",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -820,19 +904,7 @@
       "summary": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the…",
       "published": "2026-12-30T17:00:50Z",
       "published_kst": "2026-12-31 02:00",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "cf97c2a2dbc9",
-      "cat": "coin",
-      "title": "비트코인 연말연시 상승 공식 없나 ‘최근 11년 중 6차례 하락’",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96OEVPZnZMSmExckFIekt1NEg3RzFXTTNPWXpRdmpXQ1U1eWpYY0xScU5jWHZaamR5RVBsZDB5elY1WEhPZTFLUEZZMnl0bG90RE1ldEFUU3lONnFuWEZMaU9jTXI4M3dUQnZpdg?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-30T16:59:39Z",
-      "published_kst": "2026-12-31 01:59",
-      "score": 11.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -844,104 +916,20 @@
       "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried…",
       "published": "2026-12-30T16:41:00Z",
       "published_kst": "2026-12-31 01:41",
-      "score": 12.5,
+      "score": 11.0,
       "sent": true
     },
     {
-      "id": "ea9853c8290a",
-      "cat": "coin",
-      "title": "비트코인 4만8000달러 방어…FOMC 의사록 촉각",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFNGZicnJuVzN2Sk1faERwZkFtenNlWkVEUm5KeVBGclN4VGNVTERWUm1ZSk55RmJMdWJwU2cwYWhVT3pWWlJ5dlpidk8zT3MyeTNrTFZib1U?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-30T16:40:14Z",
-      "published_kst": "2026-12-31 01:40",
-      "score": 12.5,
-      "sent": true
-    },
-    {
-      "id": "b2600373dec9",
-      "cat": "coin",
-      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-      "source": "Decrypt",
-      "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
-      "published": "2026-12-30T16:36:58Z",
-      "published_kst": "2026-12-31 01:36",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "ac48ee2d400c",
-      "cat": "coin",
-      "title": "2027년 비트코인 최대 9만달러 전망…사상 최고가 넘을 변수는",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pQzdBX3QyNUxWbGJrc2RXRjJrU1ppaC1qZk1mMkIwcmh2Q2N4MXZJS2c1ZVpBTFoxSTdCQmZ4aWd3bmFtLXpoQjRPZDVDRmpjTXZ6a1VwRGhVZENRQUh0czZxLWpQRGtmcm9hUTZmTTRXaFk?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2026-12-30T16:35:50Z",
-      "published_kst": "2026-12-31 01:35",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "70b1cc75ecda",
-      "cat": "coin",
-      "title": "코인베이스, 비트코인 무기한 선물 '스왑' 재분류 위기…청산소 확보·증거금 부담↑",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoNERZS2tFZVVBT0ljLXZPam5HS1lCZ001aEdkRG1LaWYtOXFYYm9jdEVOVTJFZWlyNExIZFdRelgyenpLWG5ldkxJZ2hDMFha?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-30T16:35:44Z",
-      "published_kst": "2026-12-31 01:35",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "266648bcaa25",
-      "cat": "coin",
-      "title": "Abraxas Capital, 크라켄 입금분 82% 웃도는 비트코인 2,919개 빼냈다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zbVhDNkNaSklFRDFrazNRaF9PVTg5UVpWcmI4engwc0Z5LWJraXdTLXlXOGxkSXpjdHFMbnhhUE45Y0dKYVI5UnhtM0R0UUxYRDZVNFpB?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2026-12-30T16:24:00Z",
-      "published_kst": "2026-12-31 01:24",
-      "score": 9.5,
-      "sent": true
-    },
-    {
-      "id": "bd24e8990542",
-      "cat": "coin",
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-      "published": "2026-12-30T16:21:32Z",
-      "published_kst": "2026-12-31 01:21",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "32837c227db3",
+      "id": "818954fd085c",
       "cat": "us",
-      "title": "Millions in Great Britain risk too-high energy bills if they fail to read meters this week",
+      "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
       "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
       "source": "The Guardian Business",
-      "summary": "The 4m-plus households on standard tariffs who do not have smart meters are urged to take action Millions of Britons risk paying higher energy bills than they need to in the new y…",
+      "summary": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they n…",
       "published": "2026-12-30T16:02:53Z",
       "published_kst": "2026-12-31 01:02",
       "score": 5.5,
       "sent": false
-    },
-    {
-      "id": "d3cb5e3eb800",
-      "cat": "us",
-      "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
-      "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-      "published": "2026-12-30T15:33:00Z",
-      "published_kst": "2026-12-31 00:33",
-      "score": 9.0,
-      "sent": true
     },
     {
       "id": "c3b56913aff0",
@@ -1001,6 +989,18 @@
       "published": "2026-12-30T13:33:31Z",
       "published_kst": "2026-12-30 22:33",
       "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "7e5178a7cac9",
+      "cat": "us",
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "source": "CNBC Top News",
+      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "published": "2026-12-30T13:25:09Z",
+      "published_kst": "2026-12-30 22:25",
+      "score": 4.0,
       "sent": false
     },
     {
