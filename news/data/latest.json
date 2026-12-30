@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-30T03:45:28Z",
-  "generated_at_kst": "2026-12-30 12:45",
+  "generated_at": "2026-12-30T04:48:58Z",
+  "generated_at_kst": "2026-12-30 13:48",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48092.0,
-        "krw": 64253128,
-        "change_24h": -2.09
+        "usd": 47904.0,
+        "krw": 63974566,
+        "change_24h": -2.61
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1543.28,
-        "krw": 2061895,
-        "change_24h": -2.55
+        "usd": 1542.18,
+        "krw": 2059541,
+        "change_24h": -2.54
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.26,
-        "krw": 79175,
-        "change_24h": -1.79
+        "usd": 59.04,
+        "krw": 78848,
+        "change_24h": -1.94
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 1002,
-        "change_24h": -2.96
+        "krw": 998,
+        "change_24h": -3.17
       }
     ],
     "fx": {
-      "usd_krw": 1334.88,
-      "change_pct": 0.28
+      "usd_krw": 1335.13,
+      "change_pct": 0.3
     },
     "indices": [
       {
         "symbol": "KOSPI",
         "name": "코스피",
-        "value": 5167.46,
-        "change_pct": -1.35
+        "value": 5149.56,
+        "change_pct": -1.7
       },
       {
         "symbol": "KOSDAQ",
         "name": "코스닥",
-        "value": 774.17,
-        "change_pct": 1.62
+        "value": 771.26,
+        "change_pct": 1.24
       },
       {
         "symbol": "SPX",
@@ -62,7 +62,7 @@
         "change_pct": -0.61
       }
     ],
-    "updated_at": "2026-12-30T03:45:54Z"
+    "updated_at": "2026-12-30T04:49:21Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,126 @@
       "count": 14,
       "items": [
         {
+          "id": "4523eafffbfd",
+          "cat": "coin",
+          "title": "두나무·네이버, 기업결합 불허에 주식교환 계약 다시 논의한다",
+          "link": "https://www.blockmedia.co.kr/archives/1185091?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "두나무와 네이버파이낸셜이 공정거래위원회의 기업결합 불허 결정에 따라 기존 포괄적 주식교환 계약을 재협의하기로 했다. 이에 내년 3월로 예정됐던 주식교환 일정과 교환비율을 비롯해 두나무의 감자 규모와 일정도 다시 논의할 예정이다. 두나무는 30일 금융감독원 전자공시시스템을 통해 주식교환·이전 결정과 감자 결정에 관한 주요…",
+          "published": "2026-12-30T04:35:28Z",
+          "published_kst": "2026-12-30 13:35",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "d1991d348372",
+          "cat": "coin",
+          "title": "코인베이스, 크리스마스 해킹 피해액 8750만달러 공식 발표",
+          "link": "https://www.blockmedia.co.kr/archives/1185090?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국 최대 디지털자산 거래소 코인베이스가 크리스마스에 발생한 해킹 사고로 약 8750만달러(약 1169억원)의 손실을 입었다고 공식 발표했다. 공격자가 지난해 5월부터 관련 취약점을 시험해 온 정황도 확인됐다. 코인베이스는 29일(현지시각) 공식 블로그를 통해 지난 25일 발생한 해킹 사고의 피해 규모와 공격 방식, 후…",
+          "published": "2026-12-30T04:30:50Z",
+          "published_kst": "2026-12-30 13:30",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "ac48ee2d400c",
+          "cat": "coin",
+          "title": "2027년 비트코인 최대 9만달러 전망…사상 최고가 넘을 변수는",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pQzdBX3QyNUxWbGJrc2RXRjJrU1ppaC1qZk1mMkIwcmh2Q2N4MXZJS2c1ZVpBTFoxSTdCQmZ4aWd3bmFtLXpoQjRPZDVDRmpjTXZ6a1VwRGhVZENRQUh0czZxLWpQRGtmcm9hUTZmTTRXaFk?oc=5",
+          "source": "디지털투데이",
+          "summary": "",
+          "published": "2026-12-30T04:30:00Z",
+          "published_kst": "2026-12-30 13:30",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "3f8bbcadf153",
+          "cat": "coin",
+          "title": "이더리움·솔라나 ETF 1월 28일 끝…청산은 2월 4일",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10OC1OTVlFcmQwMGJFakZBbW9yZEwzellXQzBfdHlELUZpY2pJSDhMejdCcndldmZiSEJyeVN0UHdkMy14anp1VmdB?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-30T04:27:36Z",
+          "published_kst": "2026-12-30 13:27",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "ed727ac26a95",
+          "cat": "coin",
+          "title": "아서 헤이즈 \"오픈AI·앤트로픽 사업성 의문…비트코인·금 선호\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZjloLUJSTU1tRDl3WVRQbE1hb2hqaGVPNUZUcXA5aGtyUHVBeVlSRDN3bkgyZDM5Sm9VYmMtVUp6UlFkVGYzMXVLblNTM1dM?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-30T04:25:35Z",
+          "published_kst": "2026-12-30 13:25",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "db72967928be",
+          "cat": "coin",
+          "title": "비트코인·XRP 울고 지캐시 웃고…2026년 암호화폐 시장 희비",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtaEdWSTE4REt4RWI3Tk05NldTQ3A0QmxWUWI4ME1PQVlWX2RybnoxWmNzbUxXcFNSSW1sZnNaMjE3ejhNU0ZDT1c1RmZGdTBFdDdwMjJHSENHc0RMSXJfWldjV1VXTC14T21JU0FDeHo3a00?oc=5",
+          "source": "디지털투데이",
+          "summary": "",
+          "published": "2026-12-30T04:05:00Z",
+          "published_kst": "2026-12-30 13:05",
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "2cc0fc7c31b6",
+          "cat": "coin",
+          "title": "디파이앱(HOME) 13.13% 급등…업비트 원화마켓 69% 종목은 하락",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hM1ZkSm9RdG0zbXUxbHgwQ2VDbjRTTThVZF9rWGNtanVRM1JaUS1wSXZpXzRsNEM4VmNOamxENlo4M0FNcndsNXF3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-30T04:01:13Z",
+          "published_kst": "2026-12-30 13:01",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "325d848408f6",
+          "cat": "coin",
+          "title": "[청산 리포트] 비트코인(BTC) 롱 79% 청산…세 코인 하루 12,543만달러",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzajJKLXhkMmJCdWpSbDhEZjE1YU5YSlAzeThELTc1MTRLa3RtbUZQOHFLNXNWLUNfb0hzcjBXRmxxVElXSTVpT2lR?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-30T04:00:52Z",
+          "published_kst": "2026-12-30 13:00",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "c39328299aa1",
+          "cat": "coin",
+          "title": "지니어스법 임박…’PYUSD 발행사’ 팍소스·피델리티 등 7개사 인가 신청",
+          "link": "https://www.blockmedia.co.kr/archives/1185083?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행을 앞두고 주요 스테이블코인 발행사들이 잇따라 연방 당국에 사업 인가를 신청했다. 특히 페이팔의 달러 기반 스테이블코인 발행사인 팍소스(Paxos)가 인가 신청에 나서면서 기존 스테이블코인 시장의 연방 규제체계 편입이 본격화하는 모습이다. 30일 미국 통화감…",
+          "published": "2026-12-30T04:00:51Z",
+          "published_kst": "2026-12-30 13:00",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "95e4375fc96d",
+          "cat": "coin",
+          "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+          "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+          "published": "2026-12-30T03:58:16Z",
+          "published_kst": "2026-12-30 12:58",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "e12aeec1b031",
           "cat": "coin",
           "title": "네이버·두나무, 공정위 기업결합 불허에 “깊은 유감…글로벌 시장 도전 기회 제한”",
@@ -80,19 +200,19 @@
           "summary": "네이버와 네이버파이낸셜, 두나무가 공정거래위원회의 기업결합 불허 결정에 깊은 유감을 표했다. 글로벌 디지털자산 시장의 주도권 경쟁이 치열해지는 상황에서 국내 기업들이 역량을 결집해 해외 시장에 진출할 기회가 제한됐다는 입장이다. 3사는 30일 공동 입장문을 통해 “이번 결정으로 불발된 기업결합은 급변하는 글로벌 디지털자…",
           "published": "2026-12-30T03:35:48Z",
           "published_kst": "2026-12-30 12:35",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
           "id": "0b51a70c673e",
           "cat": "coin",
           "title": "해킹당한 이니시아, 결국 자체 블록체인 접는다…이더리움으로 이전",
-          "link": "https://www.blockmedia.co.kr/archives/1185041?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nOTJMVElEV2tJYUpId2tRZkNza0JKU2RncHc4cUdpUS1Rd1pacmxNZmtBcUNMSmR1RVNabXJkSkdUZVJERlNtbWZ5N0NZWmZDajh1dlkwTlc?oc=5",
           "source": "블록미디어",
-          "summary": "두 달도 채 되지 않는 기간 세 차례 해킹을 당한 레이어1 블록체인 프로젝트 이니시아(INIT)가 결국 자체 네트워크 운영을 포기한다. 인공지능(AI)을 활용한 해킹 공격이 증가하면서 독립적인 블록체인의 보안을 유지하는 데 드는 비용을 감당하기 어렵다는 판단에서다. 29일(현지시각) 이니시아는 공식 엑스(X·옛 트위터)…",
+          "summary": "",
           "published": "2026-12-30T03:15:00Z",
           "published_kst": "2026-12-30 12:15",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -104,7 +224,7 @@
           "summary": "Aave Tracker showed the Ethereum Core market could take about 60,000 more LINK, shared by new depositors and existing borrowers. Read the full story on CryptoSlate Understand the…",
           "published": "2026-12-30T03:10:35Z",
           "published_kst": "2026-12-30 12:10",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -116,127 +236,7 @@
           "summary": "",
           "published": "2026-12-30T03:04:52Z",
           "published_kst": "2026-12-30 12:04",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "ecc9a7177901",
-          "cat": "coin",
-          "title": "[오후 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,193달러, 이더리움 1,544달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCM3hOX0RhTU5FOV9DOGNyUEQtTmxZUkFqaUFRWkgtVTdmTjRWQ0JyS25kLVNOZE54a09wUU85cDY1T211U1hFT2N0bFVmM3lIUFVueEtLOC3SAV5BVV95cUxNR3R3eFNtUjhLQUpCVFp6R09YM09UYWpJeDRDUzVxWWNwQjltQUFMMHc4NnI3aVRwcnVCbmpoR0JWVHNCanJrOGlDc1M2Z256RTB4Rm1KZVRtdjJKV1JR?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2026-12-30T03:01:41Z",
-          "published_kst": "2026-12-30 12:01",
-          "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "22bafab5f6fe",
-          "cat": "coin",
-          "title": "공정위, 네이버파이낸셜·두나무 결합 불허… “원화 스테이블코인 독점 우려”",
-          "link": "https://www.blockmedia.co.kr/archives/1185018?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "공정거래위원회가 네이버파이낸셜과 국내 최대 디지털자산 거래소 업비트 운영사 두나무의 기업결합을 불허했다. 국내 간편결제와 디지털자산 거래 시장에서 각각 1위를 차지한 양사가 결합하면 기존 시장지배력이 한층 강화되고 향후 원화 스테이블코인 발행부터 유통, 결제에 이르는 전 과정까지 장악할 수 있다는 판단에서다. 공정위는…",
-          "published": "2026-12-30T03:00:25Z",
-          "published_kst": "2026-12-30 12:00",
-          "score": 14.5,
-          "sent": false
-        },
-        {
-          "id": "82c02569dadf",
-          "cat": "coin",
-          "title": "라이트코인 이달 41% 반등⋯큰손 매집·반감기 기대에 추가 상승할까",
-          "link": "https://www.blockmedia.co.kr/archives/1185001?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "라이트코인(LTC)이 12월 저점 대비 한때 41% 가까이 상승하며 배경에 관심이 쏠린다. 대형 투자자들의 매집 움직임과 선물시장의 숏 포지션 청산이 반등에 힘을 보탠 것으로 풀이된다. 다만 현물 수요가 뚜렷하게 회복되지 않아 추세 전환을 단정하기는 이르다는 분석이다. 30일(현지시각) 디지털자산 시세 플랫폼 코인마켓캡…",
-          "published": "2026-12-30T02:34:26Z",
-          "published_kst": "2026-12-30 11:34",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "d48c4e640294",
-          "cat": "coin",
-          "title": "비트코인(BTC) 국채 5%에 밀렸다…4만 8,000달러 내줬다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ISko0eU1YTTkwZzRqdl9nWjlSQ2R6SXBjcFE3RDl2UW5kbnA5SHVOR3VmTDZ4bHoxaXhfbkljaVlQR0hWMjh6LVZB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-30T02:32:59Z",
-          "published_kst": "2026-12-30 11:32",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "154d0b59ef31",
-          "cat": "coin",
-          "title": "비트코인 ETF, 사흘간 4억달러 몰렸지만…첫 연간 순유출 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pQ1dIMWNrcE1senFLd0NkU29jaEs0Y2loUzM3ZVpnNlJacklycUZXNlhzX1E5ZWZ0R1dxZ0diY2M0cUQxV3Zfdm5pbkFrbW5sMi1XOElsRVNaaHRfY0p1QzNlM3g2dDJWVVdoWGtPQVdnd0E?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2026-12-30T02:20:50Z",
-          "published_kst": "2026-12-30 11:20",
           "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "24bcf200b038",
-          "cat": "coin",
-          "title": "미국 은행권 비트코인 ETF 보유량, 헤지펀드 처음 추월",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BWFVvV3lpbmRWMjZNRmg4MXU2OVZOUnNZWlVKYTdvb1NxUHdrZHVkblV6RHRaa0g4NDI0aG94WHIzazZKNWh4LTNxLXNlVjNPY0V2MFJCcWk2R3JzNXE2RldNSHJURG8?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-30T02:20:16Z",
-          "published_kst": "2026-12-30 11:20",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "39a9706bd289",
-          "cat": "coin",
-          "title": "비트코인, 사상 첫 하루 트랜잭션 100만건 돌파…배경에는 ‘밈코인 발행’",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBURmNyZG0zVlNQT2pUUFM5eFNSdXNENFpiMXVNZTRfLWFBSXBjYUZZOTBtWnVKdm1qLUQxZjlPMHVJaUU3MWRzZ0tUME1zY1NUMUZvTXhQOUg?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-30T02:20:12Z",
-          "published_kst": "2026-12-30 11:20",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "2cc572809e36",
-          "cat": "coin",
-          "title": "카사시우스 실물 비트코인, 단일 보유자 16일간 1012BTC 환수 추정",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05bWp4SkhDd05HNW9NT3prMDlVTTNNXzJsbWNxdlpCNThfbHdFeDVOWjhtQjJrVk40YVhMbTZQa1BZYzZVa29IVHk4S3NpenFl?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-30T02:17:53Z",
-          "published_kst": "2026-12-30 11:17",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "863f5d0ca273",
-          "cat": "coin",
-          "title": "[서학개미 레이더] 스트래티지, 4,047억 모아 비트코인 0개…우선주 되샀다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PXzJzQmFKbE9VOWJfQ3ZKbjNvTFBYU2RBVVFpTGpaY054WmtNOHVleEJRLWNJdzBzZEhyczhtREhmOWFMWXFibE53?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-30T02:02:55Z",
-          "published_kst": "2026-12-30 11:02",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "a82b9b4e46ab",
-          "cat": "coin",
-          "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-          "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
-          "published": "2026-12-30T01:54:18Z",
-          "published_kst": "2026-12-30 10:54",
-          "score": 5.0,
           "sent": false
         }
       ]
@@ -248,6 +248,18 @@
       "count": 14,
       "items": [
         {
+          "id": "f8562dd65f48",
+          "cat": "kr",
+          "title": "\"느슨한 리프팅 실, 초음파로 조인다\"…카카오벤처스가 점찍은 이곳",
+          "link": "https://www.mt.co.kr/future/2026/12/30/2026123009354876594",
+          "source": "머니투데이",
+          "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 초음파 조절형 의료기기 스타트업 튜너블바이오시스템즈가 프리시드 투자를 유치했다고 30일 밝혔다. 이번 라운드는 카카오벤처스가 투자를 주도했으며 500글로벌, 마크앤컴퍼니, 테일벤처스, 헤리티지그룹,…",
+          "published": "2026-12-30T04:21:00Z",
+          "published_kst": "2026-12-30 13:21",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "12b212515f4a",
           "cat": "kr",
           "title": "제미나이 해킹, 쿠바 위기…긴장한 亞 증시 투자자들[Asia오전]",
@@ -256,7 +268,7 @@
           "summary": "31일 연준 FOMC 의사록 증시 변수 30일(현지시간) 아시아 주요 증시는 보합세를 보이고 있다. 이날 일본 도쿄증시를 대표하는 닛케이225 지수는 전일 종가 대비 0.38% 상승한 6만0985.36에 오전 거래를 마쳤다. AI(인공지능), 반도체 관련 종목에서 매도세가 우세했으나 자동차, 해운 종목에서 매수세가 붙어…",
           "published": "2026-12-30T03:32:29Z",
           "published_kst": "2026-12-30 12:32",
-          "score": 16.5,
+          "score": 15.0,
           "sent": false
         },
         {
@@ -268,7 +280,7 @@
           "summary": "",
           "published": "2026-12-30T03:08:31Z",
           "published_kst": "2026-12-30 12:08",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -280,7 +292,7 @@
           "summary": "(세종=연합뉴스) 이대희 기자 = 네이버·카카오·구글 등 주요 포털·간편결제 사업자가 개인정보 유출이나 서비스 장애가 발생했을 때 사업자의 책임...",
           "published": "2026-12-30T03:00:12Z",
           "published_kst": "2026-12-30 12:00",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -344,18 +356,6 @@
           "sent": false
         },
         {
-          "id": "a08023498047",
-          "cat": "kr",
-          "title": "한화에어로스페이스, '천검' 출하식…\"기술 자립 이정표\"",
-          "link": "https://www.mt.co.kr/industry/2026/12/30/2026123011010739865",
-          "source": "머니투데이",
-          "summary": "한화에어로스페이스는 '천검' 출하식을 열었다고 30일 밝혔다. 지난 29일 충북 보은사업장에서 열린 출하식 행사엔 방위사업청, 국방과학연구소, 국방기술품질원, 육군 등 유관기관 관계자 등이 참석했다. 천검은 민관군이 협력해 국내 독자 기술로 완성한 대전차 유도미사일이다. 주·야간 운용이 가능하다. 유선 광섬유 데이터링크…",
-          "published": "2026-12-30T02:05:12Z",
-          "published_kst": "2026-12-30 11:05",
-          "score": 9.0,
-          "sent": false
-        },
-        {
           "id": "7ddf933afadd",
           "cat": "kr",
           "title": "\"나의 실수\" \"이번엔 다를 줄 알았다\"…애널리스트의 이례적 '증시 반성문'",
@@ -364,7 +364,7 @@
           "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 올해 사상 처음으로 '9천피'(9,000)를 찍고 사실상 반토막 수준으로 급락한 가운데 신영증권[00...",
           "published": "2026-12-30T01:26:08Z",
           "published_kst": "2026-12-30 10:26",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -376,7 +376,7 @@
           "summary": "(서울=연합뉴스) 곽윤아 기자 = 한국거래소는 새해의 첫 거래일인 다음 달 4일 오전 9시 한국거래소 서울사옥에서 '2027년도 증권·파생상품시...",
           "published": "2026-12-30T00:49:52Z",
           "published_kst": "2026-12-30 09:49",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -412,7 +412,7 @@
           "summary": "",
           "published": "2026-12-29T22:00:05Z",
           "published_kst": "2026-12-30 07:00",
-          "score": 7.5,
+          "score": 6.5,
           "sent": false
         }
       ]
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "66635786139e",
+          "cat": "us",
+          "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
+          "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T03:36:24Z",
+          "published_kst": "2026-12-30 12:36",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "1b7e27e33fe0",
           "cat": "us",
           "title": "엔비디아 주가, 연간 20% 넘게 하락한 건 과거 단 4차례···이후 어떻게 움직였나?",
@@ -432,7 +444,7 @@
           "summary": "",
           "published": "2026-12-30T02:48:45Z",
           "published_kst": "2026-12-30 11:48",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -444,7 +456,7 @@
           "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
           "published": "2026-12-30T01:33:00Z",
           "published_kst": "2026-12-30 10:33",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -528,7 +540,7 @@
           "summary": "",
           "published": "2026-12-29T21:58:48Z",
           "published_kst": "2026-12-30 06:58",
-          "score": 6.0,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -578,23 +590,155 @@
           "published_kst": "2026-12-30 02:58",
           "score": 3.0,
           "sent": false
-        },
-        {
-          "id": "f62579bb7f5a",
-          "cat": "us",
-          "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-          "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
-          "published": "2026-12-29T17:26:00Z",
-          "published_kst": "2026-12-30 02:26",
-          "score": 12.5,
-          "sent": true
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "4523eafffbfd",
+      "cat": "coin",
+      "title": "두나무·네이버, 기업결합 불허에 주식교환 계약 다시 논의한다",
+      "link": "https://www.blockmedia.co.kr/archives/1185091?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "두나무와 네이버파이낸셜이 공정거래위원회의 기업결합 불허 결정에 따라 기존 포괄적 주식교환 계약을 재협의하기로 했다. 이에 내년 3월로 예정됐던 주식교환 일정과 교환비율을 비롯해 두나무의 감자 규모와 일정도 다시 논의할 예정이다. 두나무는 30일 금융감독원 전자공시시스템을 통해 주식교환·이전 결정과 감자 결정에 관한 주요…",
+      "published": "2026-12-30T04:35:28Z",
+      "published_kst": "2026-12-30 13:35",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "d1991d348372",
+      "cat": "coin",
+      "title": "코인베이스, 크리스마스 해킹 피해액 8750만달러 공식 발표",
+      "link": "https://www.blockmedia.co.kr/archives/1185090?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국 최대 디지털자산 거래소 코인베이스가 크리스마스에 발생한 해킹 사고로 약 8750만달러(약 1169억원)의 손실을 입었다고 공식 발표했다. 공격자가 지난해 5월부터 관련 취약점을 시험해 온 정황도 확인됐다. 코인베이스는 29일(현지시각) 공식 블로그를 통해 지난 25일 발생한 해킹 사고의 피해 규모와 공격 방식, 후…",
+      "published": "2026-12-30T04:30:50Z",
+      "published_kst": "2026-12-30 13:30",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "ac48ee2d400c",
+      "cat": "coin",
+      "title": "2027년 비트코인 최대 9만달러 전망…사상 최고가 넘을 변수는",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pQzdBX3QyNUxWbGJrc2RXRjJrU1ppaC1qZk1mMkIwcmh2Q2N4MXZJS2c1ZVpBTFoxSTdCQmZ4aWd3bmFtLXpoQjRPZDVDRmpjTXZ6a1VwRGhVZENRQUh0czZxLWpQRGtmcm9hUTZmTTRXaFk?oc=5",
+      "source": "디지털투데이",
+      "summary": "",
+      "published": "2026-12-30T04:30:00Z",
+      "published_kst": "2026-12-30 13:30",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "3f8bbcadf153",
+      "cat": "coin",
+      "title": "이더리움·솔라나 ETF 1월 28일 끝…청산은 2월 4일",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10OC1OTVlFcmQwMGJFakZBbW9yZEwzellXQzBfdHlELUZpY2pJSDhMejdCcndldmZiSEJyeVN0UHdkMy14anp1VmdB?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-30T04:27:36Z",
+      "published_kst": "2026-12-30 13:27",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "ed727ac26a95",
+      "cat": "coin",
+      "title": "아서 헤이즈 \"오픈AI·앤트로픽 사업성 의문…비트코인·금 선호\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZjloLUJSTU1tRDl3WVRQbE1hb2hqaGVPNUZUcXA5aGtyUHVBeVlSRDN3bkgyZDM5Sm9VYmMtVUp6UlFkVGYzMXVLblNTM1dM?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-30T04:25:35Z",
+      "published_kst": "2026-12-30 13:25",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "f8562dd65f48",
+      "cat": "kr",
+      "title": "\"느슨한 리프팅 실, 초음파로 조인다\"…카카오벤처스가 점찍은 이곳",
+      "link": "https://www.mt.co.kr/future/2026/12/30/2026123009354876594",
+      "source": "머니투데이",
+      "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 초음파 조절형 의료기기 스타트업 튜너블바이오시스템즈가 프리시드 투자를 유치했다고 30일 밝혔다. 이번 라운드는 카카오벤처스가 투자를 주도했으며 500글로벌, 마크앤컴퍼니, 테일벤처스, 헤리티지그룹,…",
+      "published": "2026-12-30T04:21:00Z",
+      "published_kst": "2026-12-30 13:21",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "db72967928be",
+      "cat": "coin",
+      "title": "비트코인·XRP 울고 지캐시 웃고…2026년 암호화폐 시장 희비",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtaEdWSTE4REt4RWI3Tk05NldTQ3A0QmxWUWI4ME1PQVlWX2RybnoxWmNzbUxXcFNSSW1sZnNaMjE3ejhNU0ZDT1c1RmZGdTBFdDdwMjJHSENHc0RMSXJfWldjV1VXTC14T21JU0FDeHo3a00?oc=5",
+      "source": "디지털투데이",
+      "summary": "",
+      "published": "2026-12-30T04:05:00Z",
+      "published_kst": "2026-12-30 13:05",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "2cc0fc7c31b6",
+      "cat": "coin",
+      "title": "디파이앱(HOME) 13.13% 급등…업비트 원화마켓 69% 종목은 하락",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hM1ZkSm9RdG0zbXUxbHgwQ2VDbjRTTThVZF9rWGNtanVRM1JaUS1wSXZpXzRsNEM4VmNOamxENlo4M0FNcndsNXF3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-30T04:01:13Z",
+      "published_kst": "2026-12-30 13:01",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "325d848408f6",
+      "cat": "coin",
+      "title": "[청산 리포트] 비트코인(BTC) 롱 79% 청산…세 코인 하루 12,543만달러",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzajJKLXhkMmJCdWpSbDhEZjE1YU5YSlAzeThELTc1MTRLa3RtbUZQOHFLNXNWLUNfb0hzcjBXRmxxVElXSTVpT2lR?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-30T04:00:52Z",
+      "published_kst": "2026-12-30 13:00",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "c39328299aa1",
+      "cat": "coin",
+      "title": "지니어스법 임박…’PYUSD 발행사’ 팍소스·피델리티 등 7개사 인가 신청",
+      "link": "https://www.blockmedia.co.kr/archives/1185083?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행을 앞두고 주요 스테이블코인 발행사들이 잇따라 연방 당국에 사업 인가를 신청했다. 특히 페이팔의 달러 기반 스테이블코인 발행사인 팍소스(Paxos)가 인가 신청에 나서면서 기존 스테이블코인 시장의 연방 규제체계 편입이 본격화하는 모습이다. 30일 미국 통화감…",
+      "published": "2026-12-30T04:00:51Z",
+      "published_kst": "2026-12-30 13:00",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "95e4375fc96d",
+      "cat": "coin",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+      "published": "2026-12-30T03:58:16Z",
+      "published_kst": "2026-12-30 12:58",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "66635786139e",
+      "cat": "us",
+      "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T03:36:24Z",
+      "published_kst": "2026-12-30 12:36",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "e12aeec1b031",
       "cat": "coin",
@@ -604,7 +748,7 @@
       "summary": "네이버와 네이버파이낸셜, 두나무가 공정거래위원회의 기업결합 불허 결정에 깊은 유감을 표했다. 글로벌 디지털자산 시장의 주도권 경쟁이 치열해지는 상황에서 국내 기업들이 역량을 결집해 해외 시장에 진출할 기회가 제한됐다는 입장이다. 3사는 30일 공동 입장문을 통해 “이번 결정으로 불발된 기업결합은 급변하는 글로벌 디지털자…",
       "published": "2026-12-30T03:35:48Z",
       "published_kst": "2026-12-30 12:35",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -616,19 +760,19 @@
       "summary": "31일 연준 FOMC 의사록 증시 변수 30일(현지시간) 아시아 주요 증시는 보합세를 보이고 있다. 이날 일본 도쿄증시를 대표하는 닛케이225 지수는 전일 종가 대비 0.38% 상승한 6만0985.36에 오전 거래를 마쳤다. AI(인공지능), 반도체 관련 종목에서 매도세가 우세했으나 자동차, 해운 종목에서 매수세가 붙어…",
       "published": "2026-12-30T03:32:29Z",
       "published_kst": "2026-12-30 12:32",
-      "score": 16.5,
+      "score": 15.0,
       "sent": false
     },
     {
       "id": "0b51a70c673e",
       "cat": "coin",
       "title": "해킹당한 이니시아, 결국 자체 블록체인 접는다…이더리움으로 이전",
-      "link": "https://www.blockmedia.co.kr/archives/1185041?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nOTJMVElEV2tJYUpId2tRZkNza0JKU2RncHc4cUdpUS1Rd1pacmxNZmtBcUNMSmR1RVNabXJkSkdUZVJERlNtbWZ5N0NZWmZDajh1dlkwTlc?oc=5",
       "source": "블록미디어",
-      "summary": "두 달도 채 되지 않는 기간 세 차례 해킹을 당한 레이어1 블록체인 프로젝트 이니시아(INIT)가 결국 자체 네트워크 운영을 포기한다. 인공지능(AI)을 활용한 해킹 공격이 증가하면서 독립적인 블록체인의 보안을 유지하는 데 드는 비용을 감당하기 어렵다는 판단에서다. 29일(현지시각) 이니시아는 공식 엑스(X·옛 트위터)…",
+      "summary": "",
       "published": "2026-12-30T03:15:00Z",
       "published_kst": "2026-12-30 12:15",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -640,7 +784,7 @@
       "summary": "Aave Tracker showed the Ethereum Core market could take about 60,000 more LINK, shared by new depositors and existing borrowers. Read the full story on CryptoSlate Understand the…",
       "published": "2026-12-30T03:10:35Z",
       "published_kst": "2026-12-30 12:10",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -652,7 +796,7 @@
       "summary": "",
       "published": "2026-12-30T03:08:31Z",
       "published_kst": "2026-12-30 12:08",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -664,31 +808,7 @@
       "summary": "",
       "published": "2026-12-30T03:04:52Z",
       "published_kst": "2026-12-30 12:04",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "ecc9a7177901",
-      "cat": "coin",
-      "title": "[오후 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,193달러, 이더리움 1,544달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCM3hOX0RhTU5FOV9DOGNyUEQtTmxZUkFqaUFRWkgtVTdmTjRWQ0JyS25kLVNOZE54a09wUU85cDY1T211U1hFT2N0bFVmM3lIUFVueEtLOC3SAV5BVV95cUxNR3R3eFNtUjhLQUpCVFp6R09YM09UYWpJeDRDUzVxWWNwQjltQUFMMHc4NnI3aVRwcnVCbmpoR0JWVHNCanJrOGlDc1M2Z256RTB4Rm1KZVRtdjJKV1JR?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2026-12-30T03:01:41Z",
-      "published_kst": "2026-12-30 12:01",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "22bafab5f6fe",
-      "cat": "coin",
-      "title": "공정위, 네이버파이낸셜·두나무 결합 불허… “원화 스테이블코인 독점 우려”",
-      "link": "https://www.blockmedia.co.kr/archives/1185018?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "공정거래위원회가 네이버파이낸셜과 국내 최대 디지털자산 거래소 업비트 운영사 두나무의 기업결합을 불허했다. 국내 간편결제와 디지털자산 거래 시장에서 각각 1위를 차지한 양사가 결합하면 기존 시장지배력이 한층 강화되고 향후 원화 스테이블코인 발행부터 유통, 결제에 이르는 전 과정까지 장악할 수 있다는 판단에서다. 공정위는…",
-      "published": "2026-12-30T03:00:25Z",
-      "published_kst": "2026-12-30 12:00",
-      "score": 14.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -700,7 +820,7 @@
       "summary": "(세종=연합뉴스) 이대희 기자 = 네이버·카카오·구글 등 주요 포털·간편결제 사업자가 개인정보 유출이나 서비스 장애가 발생했을 때 사업자의 책임...",
       "published": "2026-12-30T03:00:12Z",
       "published_kst": "2026-12-30 12:00",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -712,7 +832,7 @@
       "summary": "",
       "published": "2026-12-30T02:48:45Z",
       "published_kst": "2026-12-30 11:48",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -728,30 +848,6 @@
       "sent": false
     },
     {
-      "id": "82c02569dadf",
-      "cat": "coin",
-      "title": "라이트코인 이달 41% 반등⋯큰손 매집·반감기 기대에 추가 상승할까",
-      "link": "https://www.blockmedia.co.kr/archives/1185001?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "라이트코인(LTC)이 12월 저점 대비 한때 41% 가까이 상승하며 배경에 관심이 쏠린다. 대형 투자자들의 매집 움직임과 선물시장의 숏 포지션 청산이 반등에 힘을 보탠 것으로 풀이된다. 다만 현물 수요가 뚜렷하게 회복되지 않아 추세 전환을 단정하기는 이르다는 분석이다. 30일(현지시각) 디지털자산 시세 플랫폼 코인마켓캡…",
-      "published": "2026-12-30T02:34:26Z",
-      "published_kst": "2026-12-30 11:34",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "d48c4e640294",
-      "cat": "coin",
-      "title": "비트코인(BTC) 국채 5%에 밀렸다…4만 8,000달러 내줬다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ISko0eU1YTTkwZzRqdl9nWjlSQ2R6SXBjcFE3RDl2UW5kbnA5SHVOR3VmTDZ4bHoxaXhfbkljaVlQR0hWMjh6LVZB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-30T02:32:59Z",
-      "published_kst": "2026-12-30 11:32",
-      "score": 11.5,
-      "sent": false
-    },
-    {
       "id": "80e3e770007e",
       "cat": "kr",
       "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
@@ -761,54 +857,6 @@
       "published": "2026-12-30T02:32:06Z",
       "published_kst": "2026-12-30 11:32",
       "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "154d0b59ef31",
-      "cat": "coin",
-      "title": "비트코인 ETF, 사흘간 4억달러 몰렸지만…첫 연간 순유출 눈앞",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pQ1dIMWNrcE1senFLd0NkU29jaEs0Y2loUzM3ZVpnNlJacklycUZXNlhzX1E5ZWZ0R1dxZ0diY2M0cUQxV3Zfdm5pbkFrbW5sMi1XOElsRVNaaHRfY0p1QzNlM3g2dDJWVVdoWGtPQVdnd0E?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2026-12-30T02:20:50Z",
-      "published_kst": "2026-12-30 11:20",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "24bcf200b038",
-      "cat": "coin",
-      "title": "미국 은행권 비트코인 ETF 보유량, 헤지펀드 처음 추월",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BWFVvV3lpbmRWMjZNRmg4MXU2OVZOUnNZWlVKYTdvb1NxUHdrZHVkblV6RHRaa0g4NDI0aG94WHIzazZKNWh4LTNxLXNlVjNPY0V2MFJCcWk2R3JzNXE2RldNSHJURG8?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-30T02:20:16Z",
-      "published_kst": "2026-12-30 11:20",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "39a9706bd289",
-      "cat": "coin",
-      "title": "비트코인, 사상 첫 하루 트랜잭션 100만건 돌파…배경에는 ‘밈코인 발행’",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBURmNyZG0zVlNQT2pUUFM5eFNSdXNENFpiMXVNZTRfLWFBSXBjYUZZOTBtWnVKdm1qLUQxZjlPMHVJaUU3MWRzZ0tUME1zY1NUMUZvTXhQOUg?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-30T02:20:12Z",
-      "published_kst": "2026-12-30 11:20",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "2cc572809e36",
-      "cat": "coin",
-      "title": "카사시우스 실물 비트코인, 단일 보유자 16일간 1012BTC 환수 추정",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05bWp4SkhDd05HNW9NT3prMDlVTTNNXzJsbWNxdlpCNThfbHdFeDVOWjhtQjJrVk40YVhMbTZQa1BZYzZVa29IVHk4S3NpenFl?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-30T02:17:53Z",
-      "published_kst": "2026-12-30 11:17",
-      "score": 11.5,
       "sent": false
     },
     {
@@ -848,42 +896,6 @@
       "sent": false
     },
     {
-      "id": "a08023498047",
-      "cat": "kr",
-      "title": "한화에어로스페이스, '천검' 출하식…\"기술 자립 이정표\"",
-      "link": "https://www.mt.co.kr/industry/2026/12/30/2026123011010739865",
-      "source": "머니투데이",
-      "summary": "한화에어로스페이스는 '천검' 출하식을 열었다고 30일 밝혔다. 지난 29일 충북 보은사업장에서 열린 출하식 행사엔 방위사업청, 국방과학연구소, 국방기술품질원, 육군 등 유관기관 관계자 등이 참석했다. 천검은 민관군이 협력해 국내 독자 기술로 완성한 대전차 유도미사일이다. 주·야간 운용이 가능하다. 유선 광섬유 데이터링크…",
-      "published": "2026-12-30T02:05:12Z",
-      "published_kst": "2026-12-30 11:05",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "863f5d0ca273",
-      "cat": "coin",
-      "title": "[서학개미 레이더] 스트래티지, 4,047억 모아 비트코인 0개…우선주 되샀다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PXzJzQmFKbE9VOWJfQ3ZKbjNvTFBYU2RBVVFpTGpaY054WmtNOHVleEJRLWNJdzBzZEhyczhtREhmOWFMWXFibE53?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-30T02:02:55Z",
-      "published_kst": "2026-12-30 11:02",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "a82b9b4e46ab",
-      "cat": "coin",
-      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-      "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
-      "published": "2026-12-30T01:54:18Z",
-      "published_kst": "2026-12-30 10:54",
-      "score": 5.0,
-      "sent": false
-    },
-    {
       "id": "abd18a61d03f",
       "cat": "us",
       "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
@@ -892,7 +904,7 @@
       "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
       "published": "2026-12-30T01:33:00Z",
       "published_kst": "2026-12-30 10:33",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -904,7 +916,7 @@
       "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 올해 사상 처음으로 '9천피'(9,000)를 찍고 사실상 반토막 수준으로 급락한 가운데 신영증권[00...",
       "published": "2026-12-30T01:26:08Z",
       "published_kst": "2026-12-30 10:26",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -916,7 +928,7 @@
       "summary": "(서울=연합뉴스) 곽윤아 기자 = 한국거래소는 새해의 첫 거래일인 다음 달 4일 오전 9시 한국거래소 서울사옥에서 '2027년도 증권·파생상품시...",
       "published": "2026-12-30T00:49:52Z",
       "published_kst": "2026-12-30 09:49",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -1024,7 +1036,7 @@
       "summary": "",
       "published": "2026-12-29T22:00:05Z",
       "published_kst": "2026-12-30 07:00",
-      "score": 7.5,
+      "score": 6.5,
       "sent": false
     },
     {
@@ -1036,7 +1048,7 @@
       "summary": "",
       "published": "2026-12-29T21:58:48Z",
       "published_kst": "2026-12-30 06:58",
-      "score": 6.0,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -1086,18 +1098,6 @@
       "published_kst": "2026-12-30 02:58",
       "score": 3.0,
       "sent": false
-    },
-    {
-      "id": "f62579bb7f5a",
-      "cat": "us",
-      "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-      "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
-      "published": "2026-12-29T17:26:00Z",
-      "published_kst": "2026-12-30 02:26",
-      "score": 12.5,
-      "sent": true
     }
   ],
   "footer_links": [
