@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-30T18:39:51Z",
-  "generated_at_kst": "2026-12-31 03:39",
+  "generated_at": "2026-12-30T19:43:47Z",
+  "generated_at_kst": "2026-12-31 04:43",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48431.0,
-        "krw": 64664660,
-        "change_24h": 1.21
+        "usd": 48236.0,
+        "krw": 64450652,
+        "change_24h": 0.99
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1562.9,
-        "krw": 2086791,
-        "change_24h": 1.99
+        "usd": 1552.88,
+        "krw": 2074876,
+        "change_24h": 1.85
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.86,
-        "krw": 78591,
-        "change_24h": -0.19
+        "usd": 58.51,
+        "krw": 78179,
+        "change_24h": -0.42
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.74,
-        "krw": 994,
-        "change_24h": -0.12
+        "krw": 991,
+        "change_24h": -0.5
       }
     ],
     "fx": {
-      "usd_krw": 1335.06,
-      "change_pct": 0.3
+      "usd_krw": 1335.77,
+      "change_pct": 0.35
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7331.37,
-        "change_pct": -0.84
+        "value": 7309.23,
+        "change_pct": -1.14
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24694.15,
-        "change_pct": -0.97
+        "value": 24606.83,
+        "change_pct": -1.32
       }
     ],
-    "updated_at": "2026-12-30T18:40:18Z"
+    "updated_at": "2026-12-30T19:44:10Z"
   },
   "categories": {
     "coin": {
@@ -72,171 +72,171 @@
       "count": 14,
       "items": [
         {
-          "id": "97f99ab142cd",
+          "id": "c774843ca09a",
           "cat": "coin",
-          "title": "트럼프 \"푸틴, 전쟁 끝내고 평화 원해\"…비트코인 4만9000달러 회복·유가 하락",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NllRUTBQRHRvdDd0Nm9ocjFEUmJ1YWFDT3ROYWtlVUZESy1IdVZEYm95ek5jQ0hoOTRaOUtaU0JtNzMtd2NwYVZVWlFHcmFU?oc=5",
+          "title": "이더리움, 올해 54% 급락·최고가 대비 72%↓…양자 보안 대응·메인넷 확장에 승부수",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85VjNSd1lOSzRmQWQ0ZUhMaWJfcHdNMGRXTUk5R29GQzlTNzRsRWI1QUpjWW9FRjZYZHBkaE5aZ1NxUENuTzB1X0MwdGE5S0p3?oc=5",
           "source": "블루밍비트",
           "summary": "",
-          "published": "2026-12-30T18:25:55Z",
-          "published_kst": "2026-12-31 03:25",
-          "score": 11.0,
-          "sent": true
-        },
-        {
-          "id": "47c15237779a",
-          "cat": "coin",
-          "title": "Bittensor co-founder pledges to repay users after $39M hack",
-          "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
-          "published": "2026-12-30T18:25:50Z",
-          "published_kst": "2026-12-31 03:25",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "55e1911c52ea",
-          "cat": "coin",
-          "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
-          "link": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
-          "source": "CryptoSlate",
-          "summary": "When the assistant skipped a closer look at personal files, answer accuracy fell 18.2 percentage points in a controlled test. Read the full story on CryptoSlate Understand the cry…",
-          "published": "2026-12-30T18:00:06Z",
-          "published_kst": "2026-12-31 03:00",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "259776845fda",
-          "cat": "coin",
-          "title": "연준 의사록 앞두고 다우 360포인트↓…비트코인 반등",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTlpLTUc0STdLQ213alhoTExqR0tubUYzdFU3T29oLWM3R2hRRV9rVDktbjktMWw3YmZGbUYwSmdMMHVfQkFrekJYZzh0MWs4c3RhWndvRng?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-30T17:56:47Z",
-          "published_kst": "2026-12-31 02:56",
-          "score": 12.5,
-          "sent": true
-        },
-        {
-          "id": "62ecadcee0ff",
-          "cat": "coin",
-          "title": "비트코인 채굴 난이도, 17년 만에 첫 연간 하락",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcFVpWUc5enRvanBicm1XV0VNRjlyVUloQUxmbjd6TzMzRm85dWp1YzVBWThlbHJMZUVET3l6bHNvcThRTzR3ZEJlV1JlOXNNMmRpUUpWS3ZEM0dxX1RHdURnSzhyN2FXOVR4cg?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-30T17:54:30Z",
-          "published_kst": "2026-12-31 02:54",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "29f021e1756b",
-          "cat": "coin",
-          "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-          "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-          "source": "Decrypt",
-          "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-          "published": "2026-12-30T17:46:32Z",
-          "published_kst": "2026-12-31 02:46",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "cda17cc9f13f",
-          "cat": "coin",
-          "title": "글로벌 상장사 가상화폐 매집 행보 엇갈려",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OY2piY3g1VDg2ZjNRZTdXNEtSNWpvZC1PbGR3alRJUUxVQm9WdFZDNEVxazlfWExGdkhUMlA1bHdWaTlBY1B6QWtvNUF4dWk3NGdFUlR2N0YzM0NvcGFQYzF5WUs5eDZoLUtuMQ?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-30T17:43:45Z",
-          "published_kst": "2026-12-31 02:43",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "205e26f7ac86",
-          "cat": "coin",
-          "title": "이더리움, 양자 내성 보안 기술 메인넷 도입…부테린 \"현 단계는 임시방편\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXYk5NSk96Zld1Zkp1R2xYN1NkNF9nb0M4SjRTNl9xdmU4c2YzNXFNT3cxNFlYdEtpT0xwenFPOU5LNGc4YldkZHl6SU5OUFVJ?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-30T17:39:31Z",
-          "published_kst": "2026-12-31 02:39",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "01b08f08ab12",
-          "cat": "coin",
-          "title": "The Trillion-Dollar Haircut",
-          "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
-          "source": "The Block",
-          "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowe…",
-          "published": "2026-12-30T17:35:00Z",
-          "published_kst": "2026-12-31 02:35",
+          "published": "2026-12-30T19:29:17Z",
+          "published_kst": "2026-12-31 04:29",
           "score": 9.0,
           "sent": false
         },
         {
-          "id": "25060c8b7796",
+          "id": "7d76adeb9e85",
           "cat": "coin",
-          "title": "비트코인, 거래 건수 비슷해도 블록 사용률 38% vs 100%…증인 데이터가 핵심",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFRE9xand5Z0t4dXRuSEVrc0FLOFVLam1oMHR0UlRnRUhuSVBlLWdhaUJKV0I1NzZQMlN0SGJoNk5oZllEZG50QjdHUjVYNUh3?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-30T17:23:44Z",
-          "published_kst": "2026-12-31 02:23",
-          "score": 9.5,
+          "title": "트럼프 대통령, 전쟁·암살 베팅 금지법 서명",
+          "link": "https://www.blockmedia.co.kr/archives/1185401?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 트럼프 대통령이 연방 규제를 받는 예측시장 플랫폼에서 전쟁과 암살 등 인명 피해와 연관된 계약을 전면 금지하는 법안에 공식 서명했다. 이번에 제정된 이른바 ‘사망 베팅 방지법(DEATH BETS Act)’은 국가 안보를 위협하고 비극을 상품화하는 행위를 차단하기 위한 초당적 조치로 추진됐다. 전…",
+          "published": "2026-12-30T19:24:15Z",
+          "published_kst": "2026-12-31 04:24",
+          "score": 6.5,
           "sent": false
         },
         {
-          "id": "b106e68c1b4b",
+          "id": "fdd56b1830a5",
           "cat": "coin",
-          "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
-          "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
-          "source": "The Block",
-          "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
-          "published": "2026-12-30T17:22:18Z",
-          "published_kst": "2026-12-31 02:22",
+          "title": "미 뉴욕주, 스테이블코인 규제 정비…지니어스법 시행 대비",
+          "link": "https://www.blockmedia.co.kr/archives/1185384?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국 뉴욕주가 내년 1월 연방 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행을 앞두고 관련 규정을 개편했다. 준비자산 관리와 위험관리 기준을 강화하는 한편 일정 요건을 충족하는 스테이블코인의 상장 절차는 간소화했다. 30일(현지시각) 더블록에 따르면 뉴욕주 금융서비스국(NYDFS)은 이날 기존 스테이블코인…",
+          "published": "2026-12-30T19:17:26Z",
+          "published_kst": "2026-12-31 04:17",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "c9f499366f7a",
+          "cat": "coin",
+          "title": "올해 두각 나타낸 가상화폐 프로젝트는",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QdmhhVVFuVFRBNmt5M3RuMEJrTDU0Z2FqWThwOE9GdkpTZjNaNU9FZWR6aER2dkN3bnF4OHNCZ1JkUUJ6dy1kS3VndXZ0MF8zR0w1eWxsNmd2aTN6U2pKQmFrUnZHY3dnSlZKOQ?oc=5",
+          "source": "경향게임스",
+          "summary": "",
+          "published": "2026-12-30T19:17:13Z",
+          "published_kst": "2026-12-31 04:17",
           "score": 7.0,
           "sent": false
         },
         {
-          "id": "9ddd058b28ef",
+          "id": "e2900c527ee3",
           "cat": "coin",
-          "title": "CME \"비트코인 무기한 선물은 스왑\"…코인베이스 청산 파트너 구해야 하나",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tcnI5UldYanNpRWNoeFJKbUJOSThQR3lYbmlESWxrOElxWExsRjZaYnNucWhPRTRqNVhIRVdiYTNINkF0ejJtdWM0RUhnMkZldFYzRVZfV0ZOTmUtNWRUR3gwMWJzb1E?oc=5",
-          "source": "제민일보",
+          "title": "[연준 의사록] 미 연준 추가 긴축 시사…다우 5만 하회·비트코인 4.8만달러",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yQ1VjUmlPSUhXUUNQMTNEVVRqd2FneERKM2xzZkZtTXNnbzJ6Y3ZOWlJWaTd6NUt4eHRpcTAtT0RnMnU5YkROSnpMZ3ZtUy1NZDFmOUlIdVA?oc=5",
+          "source": "블록미디어",
           "summary": "",
-          "published": "2026-12-30T17:16:39Z",
-          "published_kst": "2026-12-31 02:16",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "ff4725cfcbad",
-          "cat": "coin",
-          "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-          "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-          "source": "Decrypt",
-          "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted dema…",
-          "published": "2026-12-30T17:01:02Z",
-          "published_kst": "2026-12-31 02:01",
-          "score": 13.0,
+          "published": "2026-12-30T19:15:44Z",
+          "published_kst": "2026-12-31 04:15",
+          "score": 12.5,
           "sent": true
         },
         {
-          "id": "48ea2d7d5ea1",
+          "id": "7b147c413363",
           "cat": "coin",
-          "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
-          "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
-          "source": "CryptoSlate",
-          "summary": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the…",
-          "published": "2026-12-30T17:00:50Z",
-          "published_kst": "2026-12-31 02:00",
-          "score": 7.5,
+          "title": "하이퍼리퀴드 고래, 비트코인 매수 포지션 6500만달러로 확대",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TUxIME5hTDI3RVplbzJuSjlzc3NoUGJ4OHhQeWpPSDhONGRRMzltNDdtZUhiaHE3bTVJSUlmaTgtYXRrR1BoSVMwYnFwYWdMdE5IZzM2d2Q?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-30T19:15:28Z",
+          "published_kst": "2026-12-31 04:15",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "8c972bbcf664",
+          "cat": "coin",
+          "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+          "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+          "source": "The Block",
+          "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+          "published": "2026-12-30T19:13:50Z",
+          "published_kst": "2026-12-31 04:13",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "3b66dde250ed",
+          "cat": "coin",
+          "title": "스페이스X, 그록에 클로드 무단 학습…적발 후 중단",
+          "link": "https://www.blockmedia.co.kr/archives/1185359?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "일론 머스크가 이끄는 스페이스X(SPCX)가 경쟁사 앤트로픽(앤스로픽)의 인공지능(AI) 모델 클로드를 이용해 자체 AI 챗봇 그록(Grok)을 몰래 학습시키다 적발돼 관련 프로젝트를 중단한 것으로 알려졌다. 30일(현지시각) 야후파이낸스가 뉴욕타임스(NYT)를 인용한 보도에 따르면 앤트로픽은 지난달 스페이스X 직원들이…",
+          "published": "2026-12-30T19:12:25Z",
+          "published_kst": "2026-12-31 04:12",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "47b8facb654f",
+          "cat": "coin",
+          "title": "규제자냐 응원단장이냐…미 CFTC, 예측시장 옹호 논란",
+          "link": "https://www.blockmedia.co.kr/archives/1185373?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "도널드 트럼프 미국 대통령이 임명한 마이클 셀리그 상품선물거래위원회(CFTC) 위원장이 예측시장 확대에 적극적으로 나서면서 규제기관의 중립성을 둘러싼 논란이 커지고 있다. 스포츠 베팅을 둘러싼 주정부와의 관할권 분쟁은 전통 금융시장으로까지 확산하고 있다. 29일(현지시각) 블룸버그 비즈니스위크에 따르면 올해 37세인 셀…",
+          "published": "2026-12-30T19:12:24Z",
+          "published_kst": "2026-12-31 04:12",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "3e7ed02db6f3",
+          "cat": "coin",
+          "title": "사토시 비트코인 111만개, 게임기로 채굴했을까",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GZEFKYTZ1SnZ6Qk9Ud0pkU3p5T29CZi02UUhfZkhNbTFxUFJRYldFSC1GMzJwQXltREYxRnJ0VUx3b3Z2NjBjaWYzRVl2MFQwY3ptOWtmRU4?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-30T19:10:04Z",
+          "published_kst": "2026-12-31 04:10",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "acf4fba135ac",
+          "cat": "coin",
+          "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+          "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+          "published": "2026-12-30T19:09:45Z",
+          "published_kst": "2026-12-31 04:09",
+          "score": 14.5,
+          "sent": true
+        },
+        {
+          "id": "214efaaa89b5",
+          "cat": "coin",
+          "title": "올해 비트코인 최장 약세장…“비트코인, 18세 앞두고 중년의 위기”",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KaFY2N2h2TnhrSlZ6dDBRMFpvQWtRSUVOcm5kR242dDd2b2hIemxOb0R5ampTSWJiSzByLVZZeEVURU83bm9obUhtZC1JZ3FuU0ttdUpMMm0?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-30T19:07:40Z",
+          "published_kst": "2026-12-31 04:07",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "7aa879a55855",
+          "cat": "coin",
+          "title": "오라클, 오픈AI 칩 구매에 브로드컴서 160억달러 차입 추진",
+          "link": "https://www.blockmedia.co.kr/archives/1185319?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국 클라우드 기업 오라클(ORCL)이 오픈AI의 자체 인공지능(AI) 반도체 구매를 위해 브로드컴(AVGO)으로부터 최대 160억달러를 차입할 것으로 알려졌다. 오라클이 반도체를 직접 구매해 소유하고 오픈AI에 연산 능력을 임대하는 방식이다. 30일(현지시각) 크립토폴리탄이 미국 기술 전문매체 디인포메이션을 인용한 보…",
+          "published": "2026-12-30T19:05:46Z",
+          "published_kst": "2026-12-31 04:05",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "f31c724721c4",
+          "cat": "coin",
+          "title": "좀비가 세상을 점령해도 비트코인은 살아남을까",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9URjFrV0JXSTZwUk1VRmxXY1l5RmhGeTVGNEZmaDF5ZFpnVndMMkF6UzZpejJJNndMTVc2bGI2NG94LTZkYy1jWG1lX1M2bmNvYWk0OUt4VHE?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-30T19:03:42Z",
+          "published_kst": "2026-12-31 04:03",
+          "score": 12.5,
           "sent": false
         }
       ]
@@ -272,6 +272,54 @@
           "sent": false
         },
         {
+          "id": "3fffdb035f60",
+          "cat": "kr",
+          "title": "현대차·기아 '주춤'… 새해 승부수 '신차'",
+          "link": "https://www.mt.co.kr/industry/2026/12/31/2026123019262769462",
+          "source": "머니투데이",
+          "summary": "올해 판매목표 달성 난항… 원화강세에 수익성 우려도 하이브리드·전기차 필두, 美·유럽 등 글로벌 시장 공략 현대자동차·기아의 올해 판매목표 달성이 쉽지 않을 전망이다. 원화강세와 원자재 부담이 겹치면서 수익성도 내년 상반기까지 부진이 예상된다. 현대차그룹은 내년에 공격적인 신차출시로 판매를 늘리고 수익성도 높인다는 목표…",
+          "published": "2026-12-30T19:10:00Z",
+          "published_kst": "2026-12-31 04:10",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "a0ca91c3f147",
+          "cat": "kr",
+          "title": "4214 → 9114 → 5177… 롤러코스피에도 올 수익률 'G20 1위'",
+          "link": "https://www.mt.co.kr/stock/2026/12/31/2026123019512345062",
+          "source": "머니투데이",
+          "summary": "코스피 올해 22.87% 상승 반도체·정책發 폭등, 업종 쏠림·AI우려 속 급등락 반복 시장 안전핀 발동도 '최다'… 개인 126조3000억 순매수 올해 국내 증시는 유례없는 상승장과 폭락장을 모두 경험했다. 사상 처음으로 9000선을 돌파한 코스피지수가 불과 5개월 만에 4600선까지 추락했다. 양대 시장에서 사이드카…",
+          "published": "2026-12-30T19:05:00Z",
+          "published_kst": "2026-12-31 04:05",
+          "score": 16.5,
+          "sent": true
+        },
+        {
+          "id": "d06faea0ad52",
+          "cat": "kr",
+          "title": "코스피 절반이 삼전닉스…AI가 바꾼 부의 지도",
+          "link": "https://www.mt.co.kr/stock/2026/12/31/2026122214510034763",
+          "source": "머니투데이",
+          "summary": "[AI 사피엔스 시대]국내 시총 비중 최고 57%…이익 68% 두 종목 몫 AI 효과 업종별 갈려…RA 이용자 수익률 우위 AI(인공지능)가 일상과 산업의 경계를 허물면서 주식시장에서 부의 지형도 달라졌다. AI 산업 성장의 핵심인 반도체 기업들이 국내 증시 시가총액의 절반 이상을 차지하는 유례없는 쏠림 현상이 나타났다…",
+          "published": "2026-12-30T19:01:00Z",
+          "published_kst": "2026-12-31 04:01",
+          "score": 16.5,
+          "sent": true
+        },
+        {
+          "id": "86afcb822c2e",
+          "cat": "kr",
+          "title": "[사설] 최악의 롤러코스터 증시가 주는 교훈",
+          "link": "https://www.mt.co.kr/opinion/2026/12/31/2026123015464974061",
+          "source": "머니투데이",
+          "summary": "올해 국내 증시는 천당과 지옥을 오간 급등락 장이었다. 4200선에서 출발한 코스피는 연일 신고치를 경신하며 6월 9400선 부근까지 치솟았다. 하반기 급락세로 돌아 11월 4600선까지 밀렸다가 폐장일인 30일 5200을 밑돌며 한 해를 마감했다. 코스닥은 930선에서 출발해 1200대를 찍은 뒤 780에 못미치면서…",
+          "published": "2026-12-30T19:00:00Z",
+          "published_kst": "2026-12-31 04:00",
+          "score": 12.5,
+          "sent": false
+        },
+        {
           "id": "8cbf369c37a8",
           "cat": "kr",
           "title": "씽크풀, 키움 영웅문S# 무료 ‘AI 투자 챗봇’ 개편…주식부터 펀드·채권까지 한 창에서",
@@ -280,7 +328,7 @@
           "summary": "주식과 금융상품으로 나뉘어 있던 채팅창 하나로 통합…영웅문S# 이용자면 누구나 무료 상품명을 몰라도 목적과 기간만 말하면 ETF, 펀드, 채권, RP, ELS 안내 특징 종목과 시..",
           "published": "2026-12-30T17:57:09Z",
           "published_kst": "2026-12-31 02:57",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -292,7 +340,7 @@
           "summary": "HBM용 TC 본더 전세계 1위 733억원 자사주 전격 지급 12월31일 주식 계좌에 입고 곽동신 회장 “임직원 노력 덕”한미반도체가 임직원에게 총 733억원(12월 29일 종가 ..",
           "published": "2026-12-30T17:50:51Z",
           "published_kst": "2026-12-31 02:50",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -304,7 +352,7 @@
           "summary": "",
           "published": "2026-12-30T17:48:30Z",
           "published_kst": "2026-12-31 02:48",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -366,54 +414,6 @@
           "published_kst": "2026-12-30 18:52",
           "score": 11.0,
           "sent": false
-        },
-        {
-          "id": "783307bb776a",
-          "cat": "kr",
-          "title": "'고려아연 유상증자 의혹' 최윤범 회장 무혐의…수사 2년 만",
-          "link": "https://www.mt.co.kr/society/2026/12/30/2026123018021727101",
-          "source": "머니투데이",
-          "summary": "관계자 5명 모두 불기소 고려아연의 유상증자를 둘러싼 불공정거래 의혹을 수사해 온 공소청이 최윤범 고려아연 회장에 대해 무혐의 처분했다. 서울남부지방공소청 중대범죄기소1부(부장검사 신동환)는 30일 자본시장과 금융투자업에 관한 법률 위반 혐의를 받는 최 회장 등 사건 관계자 5명에 대해 불기소 처분했다고 밝혔다. 공소청…",
-          "published": "2026-12-30T09:19:59Z",
-          "published_kst": "2026-12-30 18:19",
-          "score": 4.5,
-          "sent": false
-        },
-        {
-          "id": "bf3333bb0497",
-          "cat": "kr",
-          "title": "공소청, '부당 유상증자 의혹' 최윤범 고려아연 회장 불기소",
-          "link": "https://www.yna.co.kr/view/AKR20261230165500004",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 김채린 기자 = 경영권 분쟁 과정에서 유상증자 계획을 은폐했다는 의혹을 받은 최윤범 고려아연 회장이 불기소 처분을 받았다.",
-          "published": "2026-12-30T09:04:27Z",
-          "published_kst": "2026-12-30 18:04",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "c55bb7d1c396",
-          "cat": "kr",
-          "title": "[마감시황] 12/30 폐장일 코스피 -1.16%, 코스닥 +2.27%",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXltLS12ZGtIR3FKa1FScGRJUHdGMllHa3UwOVBILTREZ01oVGFrNFRyeDhuY3hEZVJKYUxNTmRCalVYTFN5V0VLT0pNV3hUNWlLaXVLY0dSdXhtTFM4UTVpeWZ5eGJGcHAxdUZJWlZsTEJ3R1d5V1ExbWF6U1RhQ0FXTVRhbGg5MXBienJaMGg?oc=5",
-          "source": "네이버 프리미엄콘텐츠",
-          "summary": "",
-          "published": "2026-12-30T08:57:00Z",
-          "published_kst": "2026-12-30 17:57",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "9cf2c039918e",
-          "cat": "kr",
-          "title": "따로 놀던 공장 데이터와 ERP, 하나로 잇는다…포스코DX·더존비즈온 협력",
-          "link": "https://www.mt.co.kr/tech/2026/12/30/2026123017322851677",
-          "source": "머니투데이",
-          "summary": "포스코DX와 더존비즈온이 피지컬 AI와 에이전틱 AI를 ERP와 융합해 제조기업의 AX 지원에 나선다고 30일 밝혔다. 양사는 이날 서울 중구 더존을지타워에서 '피지컬AI·ERP 결합 공동사업 추진'을 위한 업무협약을 체결했다. 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장을 비롯한 사업 관계자들이 참석했…",
-          "published": "2026-12-30T08:40:47Z",
-          "published_kst": "2026-12-30 17:40",
-          "score": 4.5,
-          "sent": false
         }
       ]
     },
@@ -424,63 +424,123 @@
       "count": 14,
       "items": [
         {
+          "id": "a8817a7294f7",
+          "cat": "us",
+          "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+          "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+          "source": "CNBC Top News",
+          "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+          "published": "2026-12-30T19:43:41Z",
+          "published_kst": "2026-12-31 04:43",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "8b6a6ac2fead",
+          "cat": "us",
+          "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+          "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+          "source": "CNBC Top News",
+          "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+          "published": "2026-12-30T19:43:26Z",
+          "published_kst": "2026-12-31 04:43",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "3b9c5ca7cdc0",
           "cat": "us",
           "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performe…",
           "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
           "source": "MarketWatch",
           "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-          "published": "2026-12-30T18:34:00Z",
-          "published_kst": "2026-12-31 03:34",
+          "published": "2026-12-30T19:41:00Z",
+          "published_kst": "2026-12-31 04:41",
           "score": 12.5,
           "sent": true
         },
         {
-          "id": "1704537abc90",
+          "id": "b11a1c7daf23",
           "cat": "us",
-          "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
-          "link": "https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T18:29:11Z",
-          "published_kst": "2026-12-31 03:29",
-          "score": 10.5,
-          "sent": true
-        },
-        {
-          "id": "e5c5e83650fe",
-          "cat": "us",
-          "title": "Why is PBT Land and Minerals stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-pbt-land-and-minerals-stock-surging-today-93CH-5107691",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T18:10:12Z",
-          "published_kst": "2026-12-31 03:10",
-          "score": 8.5,
+          "title": "Treasury yields inch lower as investors assess Fed minutes",
+          "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "source": "CNBC Top News",
+          "summary": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+          "published": "2026-12-30T19:23:38Z",
+          "published_kst": "2026-12-31 04:23",
+          "score": 11.0,
           "sent": false
         },
         {
-          "id": "74559bcf25ec",
+          "id": "4adc67493b1d",
           "cat": "us",
-          "title": "PBT Land and Minerals stock rises on $250M buyback plan",
-          "link": "https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T18:05:12Z",
-          "published_kst": "2026-12-31 03:05",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "59cf0d1c9c5e",
-          "cat": "us",
-          "title": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
+          "title": "Wall Street slightly extends losses after Fed minutes, Santa rally under threat",
           "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-30T18:01:59Z",
-          "published_kst": "2026-12-31 03:01",
+          "published": "2026-12-30T19:11:38Z",
+          "published_kst": "2026-12-31 04:11",
           "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "991c582564c3",
+          "cat": "us",
+          "title": "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show",
+          "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to sen…",
+          "published": "2026-12-30T19:10:00Z",
+          "published_kst": "2026-12-31 04:10",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "acabd5ebbc37",
+          "cat": "us",
+          "title": "Cisco, Rubrik among market cap stock movers on Wednesday",
+          "link": "https://www.investing.com/news/stock-market-news/cisco-rubrik-among-market-cap-stock-movers-on-wednesday-93CH-5107726",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T19:05:36Z",
+          "published_kst": "2026-12-31 04:05",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "2ed427b86688",
+          "cat": "us",
+          "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+          "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
+          "published": "2026-12-30T19:01:00Z",
+          "published_kst": "2026-12-31 04:01",
+          "score": 12.5,
+          "sent": true
+        },
+        {
+          "id": "c8a34ee8db9c",
+          "cat": "us",
+          "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+          "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T19:00:43Z",
+          "published_kst": "2026-12-31 04:00",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "5bf107b1c915",
+          "cat": "us",
+          "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
+          "link": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T18:52:54Z",
+          "published_kst": "2026-12-31 03:52",
+          "score": 8.5,
           "sent": false
         },
         {
@@ -496,30 +556,6 @@
           "sent": false
         },
         {
-          "id": "1106d32d660f",
-          "cat": "us",
-          "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-          "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
-          "published": "2026-12-30T17:01:00Z",
-          "published_kst": "2026-12-31 02:01",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "f89532d23ff9",
-          "cat": "us",
-          "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-          "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried…",
-          "published": "2026-12-30T16:41:00Z",
-          "published_kst": "2026-12-31 01:41",
-          "score": 11.0,
-          "sent": true
-        },
-        {
           "id": "818954fd085c",
           "cat": "us",
           "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
@@ -528,7 +564,7 @@
           "summary": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they n…",
           "published": "2026-12-30T16:02:53Z",
           "published_kst": "2026-12-31 01:02",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -544,18 +580,6 @@
           "sent": false
         },
         {
-          "id": "53fd9e61268c",
-          "cat": "us",
-          "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-          "source": "CNBC Top News",
-          "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-          "published": "2026-12-30T13:48:35Z",
-          "published_kst": "2026-12-30 22:48",
-          "score": 8.0,
-          "sent": false
-        },
-        {
           "id": "ce8a7d459b36",
           "cat": "us",
           "title": "S&P 500 ‘데드크로스’에도…美 주가지수 선물 소폭 상승｜Global Money Club",
@@ -564,31 +588,7 @@
           "summary": "",
           "published": "2026-12-30T13:38:43Z",
           "published_kst": "2026-12-30 22:38",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "61173d6b11d4",
-          "cat": "us",
-          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-          "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-          "source": "CNBC Top News",
-          "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-          "published": "2026-12-30T13:33:31Z",
-          "published_kst": "2026-12-30 22:33",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "7e5178a7cac9",
-          "cat": "us",
-          "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-          "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-          "source": "CNBC Top News",
-          "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-          "published": "2026-12-30T13:25:09Z",
-          "published_kst": "2026-12-30 22:25",
-          "score": 4.0,
+          "score": 7.0,
           "sent": false
         }
       ]
@@ -620,99 +620,339 @@
       "sent": false
     },
     {
+      "id": "a8817a7294f7",
+      "cat": "us",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "source": "CNBC Top News",
+      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "published": "2026-12-30T19:43:41Z",
+      "published_kst": "2026-12-31 04:43",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "8b6a6ac2fead",
+      "cat": "us",
+      "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "source": "CNBC Top News",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "published": "2026-12-30T19:43:26Z",
+      "published_kst": "2026-12-31 04:43",
+      "score": 7.0,
+      "sent": false
+    },
+    {
       "id": "3b9c5ca7cdc0",
       "cat": "us",
       "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performe…",
       "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-      "published": "2026-12-30T18:34:00Z",
-      "published_kst": "2026-12-31 03:34",
+      "published": "2026-12-30T19:41:00Z",
+      "published_kst": "2026-12-31 04:41",
       "score": 12.5,
       "sent": true
     },
     {
-      "id": "1704537abc90",
-      "cat": "us",
-      "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
-      "link": "https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T18:29:11Z",
-      "published_kst": "2026-12-31 03:29",
-      "score": 10.5,
-      "sent": true
-    },
-    {
-      "id": "97f99ab142cd",
+      "id": "c774843ca09a",
       "cat": "coin",
-      "title": "트럼프 \"푸틴, 전쟁 끝내고 평화 원해\"…비트코인 4만9000달러 회복·유가 하락",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NllRUTBQRHRvdDd0Nm9ocjFEUmJ1YWFDT3ROYWtlVUZESy1IdVZEYm95ek5jQ0hoOTRaOUtaU0JtNzMtd2NwYVZVWlFHcmFU?oc=5",
+      "title": "이더리움, 올해 54% 급락·최고가 대비 72%↓…양자 보안 대응·메인넷 확장에 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85VjNSd1lOSzRmQWQ0ZUhMaWJfcHdNMGRXTUk5R29GQzlTNzRsRWI1QUpjWW9FRjZYZHBkaE5aZ1NxUENuTzB1X0MwdGE5S0p3?oc=5",
       "source": "블루밍비트",
       "summary": "",
-      "published": "2026-12-30T18:25:55Z",
-      "published_kst": "2026-12-31 03:25",
-      "score": 11.0,
-      "sent": true
+      "published": "2026-12-30T19:29:17Z",
+      "published_kst": "2026-12-31 04:29",
+      "score": 9.0,
+      "sent": false
     },
     {
-      "id": "47c15237779a",
+      "id": "7d76adeb9e85",
       "cat": "coin",
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
-      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
-      "published": "2026-12-30T18:25:50Z",
-      "published_kst": "2026-12-31 03:25",
+      "title": "트럼프 대통령, 전쟁·암살 베팅 금지법 서명",
+      "link": "https://www.blockmedia.co.kr/archives/1185401?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 트럼프 대통령이 연방 규제를 받는 예측시장 플랫폼에서 전쟁과 암살 등 인명 피해와 연관된 계약을 전면 금지하는 법안에 공식 서명했다. 이번에 제정된 이른바 ‘사망 베팅 방지법(DEATH BETS Act)’은 국가 안보를 위협하고 비극을 상품화하는 행위를 차단하기 위한 초당적 조치로 추진됐다. 전…",
+      "published": "2026-12-30T19:24:15Z",
+      "published_kst": "2026-12-31 04:24",
       "score": 6.5,
       "sent": false
     },
     {
-      "id": "e5c5e83650fe",
+      "id": "b11a1c7daf23",
       "cat": "us",
-      "title": "Why is PBT Land and Minerals stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-pbt-land-and-minerals-stock-surging-today-93CH-5107691",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T18:10:12Z",
-      "published_kst": "2026-12-31 03:10",
-      "score": 8.5,
+      "title": "Treasury yields inch lower as investors assess Fed minutes",
+      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "source": "CNBC Top News",
+      "summary": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+      "published": "2026-12-30T19:23:38Z",
+      "published_kst": "2026-12-31 04:23",
+      "score": 11.0,
       "sent": false
     },
     {
-      "id": "74559bcf25ec",
-      "cat": "us",
-      "title": "PBT Land and Minerals stock rises on $250M buyback plan",
-      "link": "https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T18:05:12Z",
-      "published_kst": "2026-12-31 03:05",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "59cf0d1c9c5e",
-      "cat": "us",
-      "title": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T18:01:59Z",
-      "published_kst": "2026-12-31 03:01",
+      "id": "fdd56b1830a5",
+      "cat": "coin",
+      "title": "미 뉴욕주, 스테이블코인 규제 정비…지니어스법 시행 대비",
+      "link": "https://www.blockmedia.co.kr/archives/1185384?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국 뉴욕주가 내년 1월 연방 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행을 앞두고 관련 규정을 개편했다. 준비자산 관리와 위험관리 기준을 강화하는 한편 일정 요건을 충족하는 스테이블코인의 상장 절차는 간소화했다. 30일(현지시각) 더블록에 따르면 뉴욕주 금융서비스국(NYDFS)은 이날 기존 스테이블코인…",
+      "published": "2026-12-30T19:17:26Z",
+      "published_kst": "2026-12-31 04:17",
       "score": 10.5,
       "sent": false
     },
     {
-      "id": "55e1911c52ea",
+      "id": "c9f499366f7a",
       "cat": "coin",
-      "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
-      "link": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
-      "source": "CryptoSlate",
-      "summary": "When the assistant skipped a closer look at personal files, answer accuracy fell 18.2 percentage points in a controlled test. Read the full story on CryptoSlate Understand the cry…",
-      "published": "2026-12-30T18:00:06Z",
-      "published_kst": "2026-12-31 03:00",
+      "title": "올해 두각 나타낸 가상화폐 프로젝트는",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QdmhhVVFuVFRBNmt5M3RuMEJrTDU0Z2FqWThwOE9GdkpTZjNaNU9FZWR6aER2dkN3bnF4OHNCZ1JkUUJ6dy1kS3VndXZ0MF8zR0w1eWxsNmd2aTN6U2pKQmFrUnZHY3dnSlZKOQ?oc=5",
+      "source": "경향게임스",
+      "summary": "",
+      "published": "2026-12-30T19:17:13Z",
+      "published_kst": "2026-12-31 04:17",
       "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "e2900c527ee3",
+      "cat": "coin",
+      "title": "[연준 의사록] 미 연준 추가 긴축 시사…다우 5만 하회·비트코인 4.8만달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yQ1VjUmlPSUhXUUNQMTNEVVRqd2FneERKM2xzZkZtTXNnbzJ6Y3ZOWlJWaTd6NUt4eHRpcTAtT0RnMnU5YkROSnpMZ3ZtUy1NZDFmOUlIdVA?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T19:15:44Z",
+      "published_kst": "2026-12-31 04:15",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "7b147c413363",
+      "cat": "coin",
+      "title": "하이퍼리퀴드 고래, 비트코인 매수 포지션 6500만달러로 확대",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TUxIME5hTDI3RVplbzJuSjlzc3NoUGJ4OHhQeWpPSDhONGRRMzltNDdtZUhiaHE3bTVJSUlmaTgtYXRrR1BoSVMwYnFwYWdMdE5IZzM2d2Q?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T19:15:28Z",
+      "published_kst": "2026-12-31 04:15",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "8c972bbcf664",
+      "cat": "coin",
+      "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+      "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+      "source": "The Block",
+      "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+      "published": "2026-12-30T19:13:50Z",
+      "published_kst": "2026-12-31 04:13",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "3b66dde250ed",
+      "cat": "coin",
+      "title": "스페이스X, 그록에 클로드 무단 학습…적발 후 중단",
+      "link": "https://www.blockmedia.co.kr/archives/1185359?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "일론 머스크가 이끄는 스페이스X(SPCX)가 경쟁사 앤트로픽(앤스로픽)의 인공지능(AI) 모델 클로드를 이용해 자체 AI 챗봇 그록(Grok)을 몰래 학습시키다 적발돼 관련 프로젝트를 중단한 것으로 알려졌다. 30일(현지시각) 야후파이낸스가 뉴욕타임스(NYT)를 인용한 보도에 따르면 앤트로픽은 지난달 스페이스X 직원들이…",
+      "published": "2026-12-30T19:12:25Z",
+      "published_kst": "2026-12-31 04:12",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "47b8facb654f",
+      "cat": "coin",
+      "title": "규제자냐 응원단장이냐…미 CFTC, 예측시장 옹호 논란",
+      "link": "https://www.blockmedia.co.kr/archives/1185373?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "도널드 트럼프 미국 대통령이 임명한 마이클 셀리그 상품선물거래위원회(CFTC) 위원장이 예측시장 확대에 적극적으로 나서면서 규제기관의 중립성을 둘러싼 논란이 커지고 있다. 스포츠 베팅을 둘러싼 주정부와의 관할권 분쟁은 전통 금융시장으로까지 확산하고 있다. 29일(현지시각) 블룸버그 비즈니스위크에 따르면 올해 37세인 셀…",
+      "published": "2026-12-30T19:12:24Z",
+      "published_kst": "2026-12-31 04:12",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "4adc67493b1d",
+      "cat": "us",
+      "title": "Wall Street slightly extends losses after Fed minutes, Santa rally under threat",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T19:11:38Z",
+      "published_kst": "2026-12-31 04:11",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "3e7ed02db6f3",
+      "cat": "coin",
+      "title": "사토시 비트코인 111만개, 게임기로 채굴했을까",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GZEFKYTZ1SnZ6Qk9Ud0pkU3p5T29CZi02UUhfZkhNbTFxUFJRYldFSC1GMzJwQXltREYxRnJ0VUx3b3Z2NjBjaWYzRVl2MFQwY3ptOWtmRU4?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T19:10:04Z",
+      "published_kst": "2026-12-31 04:10",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "3fffdb035f60",
+      "cat": "kr",
+      "title": "현대차·기아 '주춤'… 새해 승부수 '신차'",
+      "link": "https://www.mt.co.kr/industry/2026/12/31/2026123019262769462",
+      "source": "머니투데이",
+      "summary": "올해 판매목표 달성 난항… 원화강세에 수익성 우려도 하이브리드·전기차 필두, 美·유럽 등 글로벌 시장 공략 현대자동차·기아의 올해 판매목표 달성이 쉽지 않을 전망이다. 원화강세와 원자재 부담이 겹치면서 수익성도 내년 상반기까지 부진이 예상된다. 현대차그룹은 내년에 공격적인 신차출시로 판매를 늘리고 수익성도 높인다는 목표…",
+      "published": "2026-12-30T19:10:00Z",
+      "published_kst": "2026-12-31 04:10",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "991c582564c3",
+      "cat": "us",
+      "title": "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show",
+      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to sen…",
+      "published": "2026-12-30T19:10:00Z",
+      "published_kst": "2026-12-31 04:10",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "acf4fba135ac",
+      "cat": "coin",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+      "published": "2026-12-30T19:09:45Z",
+      "published_kst": "2026-12-31 04:09",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "214efaaa89b5",
+      "cat": "coin",
+      "title": "올해 비트코인 최장 약세장…“비트코인, 18세 앞두고 중년의 위기”",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KaFY2N2h2TnhrSlZ6dDBRMFpvQWtRSUVOcm5kR242dDd2b2hIemxOb0R5ampTSWJiSzByLVZZeEVURU83bm9obUhtZC1JZ3FuU0ttdUpMMm0?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T19:07:40Z",
+      "published_kst": "2026-12-31 04:07",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "7aa879a55855",
+      "cat": "coin",
+      "title": "오라클, 오픈AI 칩 구매에 브로드컴서 160억달러 차입 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1185319?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국 클라우드 기업 오라클(ORCL)이 오픈AI의 자체 인공지능(AI) 반도체 구매를 위해 브로드컴(AVGO)으로부터 최대 160억달러를 차입할 것으로 알려졌다. 오라클이 반도체를 직접 구매해 소유하고 오픈AI에 연산 능력을 임대하는 방식이다. 30일(현지시각) 크립토폴리탄이 미국 기술 전문매체 디인포메이션을 인용한 보…",
+      "published": "2026-12-30T19:05:46Z",
+      "published_kst": "2026-12-31 04:05",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "acabd5ebbc37",
+      "cat": "us",
+      "title": "Cisco, Rubrik among market cap stock movers on Wednesday",
+      "link": "https://www.investing.com/news/stock-market-news/cisco-rubrik-among-market-cap-stock-movers-on-wednesday-93CH-5107726",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T19:05:36Z",
+      "published_kst": "2026-12-31 04:05",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "a0ca91c3f147",
+      "cat": "kr",
+      "title": "4214 → 9114 → 5177… 롤러코스피에도 올 수익률 'G20 1위'",
+      "link": "https://www.mt.co.kr/stock/2026/12/31/2026123019512345062",
+      "source": "머니투데이",
+      "summary": "코스피 올해 22.87% 상승 반도체·정책發 폭등, 업종 쏠림·AI우려 속 급등락 반복 시장 안전핀 발동도 '최다'… 개인 126조3000억 순매수 올해 국내 증시는 유례없는 상승장과 폭락장을 모두 경험했다. 사상 처음으로 9000선을 돌파한 코스피지수가 불과 5개월 만에 4600선까지 추락했다. 양대 시장에서 사이드카…",
+      "published": "2026-12-30T19:05:00Z",
+      "published_kst": "2026-12-31 04:05",
+      "score": 16.5,
+      "sent": true
+    },
+    {
+      "id": "f31c724721c4",
+      "cat": "coin",
+      "title": "좀비가 세상을 점령해도 비트코인은 살아남을까",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9URjFrV0JXSTZwUk1VRmxXY1l5RmhGeTVGNEZmaDF5ZFpnVndMMkF6UzZpejJJNndMTVc2bGI2NG94LTZkYy1jWG1lX1M2bmNvYWk0OUt4VHE?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T19:03:42Z",
+      "published_kst": "2026-12-31 04:03",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "d06faea0ad52",
+      "cat": "kr",
+      "title": "코스피 절반이 삼전닉스…AI가 바꾼 부의 지도",
+      "link": "https://www.mt.co.kr/stock/2026/12/31/2026122214510034763",
+      "source": "머니투데이",
+      "summary": "[AI 사피엔스 시대]국내 시총 비중 최고 57%…이익 68% 두 종목 몫 AI 효과 업종별 갈려…RA 이용자 수익률 우위 AI(인공지능)가 일상과 산업의 경계를 허물면서 주식시장에서 부의 지형도 달라졌다. AI 산업 성장의 핵심인 반도체 기업들이 국내 증시 시가총액의 절반 이상을 차지하는 유례없는 쏠림 현상이 나타났다…",
+      "published": "2026-12-30T19:01:00Z",
+      "published_kst": "2026-12-31 04:01",
+      "score": 16.5,
+      "sent": true
+    },
+    {
+      "id": "2ed427b86688",
+      "cat": "us",
+      "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+      "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
+      "published": "2026-12-30T19:01:00Z",
+      "published_kst": "2026-12-31 04:01",
+      "score": 12.5,
+      "sent": true
+    },
+    {
+      "id": "c8a34ee8db9c",
+      "cat": "us",
+      "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+      "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T19:00:43Z",
+      "published_kst": "2026-12-31 04:00",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "86afcb822c2e",
+      "cat": "kr",
+      "title": "[사설] 최악의 롤러코스터 증시가 주는 교훈",
+      "link": "https://www.mt.co.kr/opinion/2026/12/31/2026123015464974061",
+      "source": "머니투데이",
+      "summary": "올해 국내 증시는 천당과 지옥을 오간 급등락 장이었다. 4200선에서 출발한 코스피는 연일 신고치를 경신하며 6월 9400선 부근까지 치솟았다. 하반기 급락세로 돌아 11월 4600선까지 밀렸다가 폐장일인 30일 5200을 밑돌며 한 해를 마감했다. 코스닥은 930선에서 출발해 1200대를 찍은 뒤 780에 못미치면서…",
+      "published": "2026-12-30T19:00:00Z",
+      "published_kst": "2026-12-31 04:00",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "5bf107b1c915",
+      "cat": "us",
+      "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T18:52:54Z",
+      "published_kst": "2026-12-31 03:52",
+      "score": 8.5,
       "sent": false
     },
     {
@@ -724,31 +964,7 @@
       "summary": "주식과 금융상품으로 나뉘어 있던 채팅창 하나로 통합…영웅문S# 이용자면 누구나 무료 상품명을 몰라도 목적과 기간만 말하면 ETF, 펀드, 채권, RP, ELS 안내 특징 종목과 시..",
       "published": "2026-12-30T17:57:09Z",
       "published_kst": "2026-12-31 02:57",
-      "score": 14.5,
-      "sent": false
-    },
-    {
-      "id": "259776845fda",
-      "cat": "coin",
-      "title": "연준 의사록 앞두고 다우 360포인트↓…비트코인 반등",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTlpLTUc0STdLQ213alhoTExqR0tubUYzdFU3T29oLWM3R2hRRV9rVDktbjktMWw3YmZGbUYwSmdMMHVfQkFrekJYZzh0MWs4c3RhWndvRng?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-30T17:56:47Z",
-      "published_kst": "2026-12-31 02:56",
-      "score": 12.5,
-      "sent": true
-    },
-    {
-      "id": "62ecadcee0ff",
-      "cat": "coin",
-      "title": "비트코인 채굴 난이도, 17년 만에 첫 연간 하락",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcFVpWUc5enRvanBicm1XV0VNRjlyVUloQUxmbjd6TzMzRm85dWp1YzVBWThlbHJMZUVET3l6bHNvcThRTzR3ZEJlV1JlOXNNMmRpUUpWS3ZEM0dxX1RHdURnSzhyN2FXOVR4cg?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-30T17:54:30Z",
-      "published_kst": "2026-12-31 02:54",
-      "score": 11.0,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -760,7 +976,7 @@
       "summary": "HBM용 TC 본더 전세계 1위 733억원 자사주 전격 지급 12월31일 주식 계좌에 입고 곽동신 회장 “임직원 노력 덕”한미반도체가 임직원에게 총 733억원(12월 29일 종가 ..",
       "published": "2026-12-30T17:50:51Z",
       "published_kst": "2026-12-31 02:50",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -772,55 +988,7 @@
       "summary": "",
       "published": "2026-12-30T17:48:30Z",
       "published_kst": "2026-12-31 02:48",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "29f021e1756b",
-      "cat": "coin",
-      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-      "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-      "source": "Decrypt",
-      "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-      "published": "2026-12-30T17:46:32Z",
-      "published_kst": "2026-12-31 02:46",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "cda17cc9f13f",
-      "cat": "coin",
-      "title": "글로벌 상장사 가상화폐 매집 행보 엇갈려",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OY2piY3g1VDg2ZjNRZTdXNEtSNWpvZC1PbGR3alRJUUxVQm9WdFZDNEVxazlfWExGdkhUMlA1bHdWaTlBY1B6QWtvNUF4dWk3NGdFUlR2N0YzM0NvcGFQYzF5WUs5eDZoLUtuMQ?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-30T17:43:45Z",
-      "published_kst": "2026-12-31 02:43",
       "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "205e26f7ac86",
-      "cat": "coin",
-      "title": "이더리움, 양자 내성 보안 기술 메인넷 도입…부테린 \"현 단계는 임시방편\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXYk5NSk96Zld1Zkp1R2xYN1NkNF9nb0M4SjRTNl9xdmU4c2YzNXFNT3cxNFlYdEtpT0xwenFPOU5LNGc4YldkZHl6SU5OUFVJ?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-30T17:39:31Z",
-      "published_kst": "2026-12-31 02:39",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "01b08f08ab12",
-      "cat": "coin",
-      "title": "The Trillion-Dollar Haircut",
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
-      "source": "The Block",
-      "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowe…",
-      "published": "2026-12-30T17:35:00Z",
-      "published_kst": "2026-12-31 02:35",
-      "score": 9.0,
       "sent": false
     },
     {
@@ -836,90 +1004,6 @@
       "sent": false
     },
     {
-      "id": "25060c8b7796",
-      "cat": "coin",
-      "title": "비트코인, 거래 건수 비슷해도 블록 사용률 38% vs 100%…증인 데이터가 핵심",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFRE9xand5Z0t4dXRuSEVrc0FLOFVLam1oMHR0UlRnRUhuSVBlLWdhaUJKV0I1NzZQMlN0SGJoNk5oZllEZG50QjdHUjVYNUh3?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-30T17:23:44Z",
-      "published_kst": "2026-12-31 02:23",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "b106e68c1b4b",
-      "cat": "coin",
-      "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
-      "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
-      "source": "The Block",
-      "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
-      "published": "2026-12-30T17:22:18Z",
-      "published_kst": "2026-12-31 02:22",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "9ddd058b28ef",
-      "cat": "coin",
-      "title": "CME \"비트코인 무기한 선물은 스왑\"…코인베이스 청산 파트너 구해야 하나",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tcnI5UldYanNpRWNoeFJKbUJOSThQR3lYbmlESWxrOElxWExsRjZaYnNucWhPRTRqNVhIRVdiYTNINkF0ejJtdWM0RUhnMkZldFYzRVZfV0ZOTmUtNWRUR3gwMWJzb1E?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-30T17:16:39Z",
-      "published_kst": "2026-12-31 02:16",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "ff4725cfcbad",
-      "cat": "coin",
-      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-      "source": "Decrypt",
-      "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted dema…",
-      "published": "2026-12-30T17:01:02Z",
-      "published_kst": "2026-12-31 02:01",
-      "score": 13.0,
-      "sent": true
-    },
-    {
-      "id": "1106d32d660f",
-      "cat": "us",
-      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
-      "published": "2026-12-30T17:01:00Z",
-      "published_kst": "2026-12-31 02:01",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "48ea2d7d5ea1",
-      "cat": "coin",
-      "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
-      "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
-      "source": "CryptoSlate",
-      "summary": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the…",
-      "published": "2026-12-30T17:00:50Z",
-      "published_kst": "2026-12-31 02:00",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "f89532d23ff9",
-      "cat": "us",
-      "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried…",
-      "published": "2026-12-30T16:41:00Z",
-      "published_kst": "2026-12-31 01:41",
-      "score": 11.0,
-      "sent": true
-    },
-    {
       "id": "818954fd085c",
       "cat": "us",
       "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
@@ -928,7 +1012,7 @@
       "summary": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they n…",
       "published": "2026-12-30T16:02:53Z",
       "published_kst": "2026-12-31 01:02",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -956,18 +1040,6 @@
       "sent": false
     },
     {
-      "id": "53fd9e61268c",
-      "cat": "us",
-      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "source": "CNBC Top News",
-      "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-      "published": "2026-12-30T13:48:35Z",
-      "published_kst": "2026-12-30 22:48",
-      "score": 8.0,
-      "sent": false
-    },
-    {
       "id": "ce8a7d459b36",
       "cat": "us",
       "title": "S&P 500 ‘데드크로스’에도…美 주가지수 선물 소폭 상승｜Global Money Club",
@@ -976,31 +1048,7 @@
       "summary": "",
       "published": "2026-12-30T13:38:43Z",
       "published_kst": "2026-12-30 22:38",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "61173d6b11d4",
-      "cat": "us",
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "source": "CNBC Top News",
-      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "published": "2026-12-30T13:33:31Z",
-      "published_kst": "2026-12-30 22:33",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "7e5178a7cac9",
-      "cat": "us",
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "source": "CNBC Top News",
-      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-      "published": "2026-12-30T13:25:09Z",
-      "published_kst": "2026-12-30 22:25",
-      "score": 4.0,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -1050,54 +1098,6 @@
       "published_kst": "2026-12-30 18:52",
       "score": 11.0,
       "sent": false
-    },
-    {
-      "id": "783307bb776a",
-      "cat": "kr",
-      "title": "'고려아연 유상증자 의혹' 최윤범 회장 무혐의…수사 2년 만",
-      "link": "https://www.mt.co.kr/society/2026/12/30/2026123018021727101",
-      "source": "머니투데이",
-      "summary": "관계자 5명 모두 불기소 고려아연의 유상증자를 둘러싼 불공정거래 의혹을 수사해 온 공소청이 최윤범 고려아연 회장에 대해 무혐의 처분했다. 서울남부지방공소청 중대범죄기소1부(부장검사 신동환)는 30일 자본시장과 금융투자업에 관한 법률 위반 혐의를 받는 최 회장 등 사건 관계자 5명에 대해 불기소 처분했다고 밝혔다. 공소청…",
-      "published": "2026-12-30T09:19:59Z",
-      "published_kst": "2026-12-30 18:19",
-      "score": 4.5,
-      "sent": false
-    },
-    {
-      "id": "bf3333bb0497",
-      "cat": "kr",
-      "title": "공소청, '부당 유상증자 의혹' 최윤범 고려아연 회장 불기소",
-      "link": "https://www.yna.co.kr/view/AKR20261230165500004",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 김채린 기자 = 경영권 분쟁 과정에서 유상증자 계획을 은폐했다는 의혹을 받은 최윤범 고려아연 회장이 불기소 처분을 받았다.",
-      "published": "2026-12-30T09:04:27Z",
-      "published_kst": "2026-12-30 18:04",
-      "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "c55bb7d1c396",
-      "cat": "kr",
-      "title": "[마감시황] 12/30 폐장일 코스피 -1.16%, 코스닥 +2.27%",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXltLS12ZGtIR3FKa1FScGRJUHdGMllHa3UwOVBILTREZ01oVGFrNFRyeDhuY3hEZVJKYUxNTmRCalVYTFN5V0VLT0pNV3hUNWlLaXVLY0dSdXhtTFM4UTVpeWZ5eGJGcHAxdUZJWlZsTEJ3R1d5V1ExbWF6U1RhQ0FXTVRhbGg5MXBienJaMGg?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "summary": "",
-      "published": "2026-12-30T08:57:00Z",
-      "published_kst": "2026-12-30 17:57",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "9cf2c039918e",
-      "cat": "kr",
-      "title": "따로 놀던 공장 데이터와 ERP, 하나로 잇는다…포스코DX·더존비즈온 협력",
-      "link": "https://www.mt.co.kr/tech/2026/12/30/2026123017322851677",
-      "source": "머니투데이",
-      "summary": "포스코DX와 더존비즈온이 피지컬 AI와 에이전틱 AI를 ERP와 융합해 제조기업의 AX 지원에 나선다고 30일 밝혔다. 양사는 이날 서울 중구 더존을지타워에서 '피지컬AI·ERP 결합 공동사업 추진'을 위한 업무협약을 체결했다. 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장을 비롯한 사업 관계자들이 참석했…",
-      "published": "2026-12-30T08:40:47Z",
-      "published_kst": "2026-12-30 17:40",
-      "score": 4.5,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 4,
-    "candidates": 4,
+    "sent_this_run": 6,
+    "candidates": 6,
     "first_run": false,
     "errors": []
   }
