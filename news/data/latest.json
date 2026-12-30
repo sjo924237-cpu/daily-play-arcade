@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-30T09:43:24Z",
-  "generated_at_kst": "2026-12-30 18:43",
+  "generated_at": "2026-12-30T10:40:07Z",
+  "generated_at_kst": "2026-12-30 19:40",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48655.0,
-        "krw": 64828250,
-        "change_24h": 0.05
+        "usd": 48537.0,
+        "krw": 64714674,
+        "change_24h": 0.23
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1573.43,
-        "krw": 2096472,
-        "change_24h": 1.05
+        "usd": 1570.74,
+        "krw": 2094295,
+        "change_24h": 1.16
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.41,
-        "krw": 80491,
-        "change_24h": 1.11
+        "usd": 60.14,
+        "krw": 80187,
+        "change_24h": 0.89
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.76,
-        "krw": 1007,
-        "change_24h": -0.61
+        "usd": 0.75,
+        "krw": 1005,
+        "change_24h": -0.49
       }
     ],
     "fx": {
-      "usd_krw": 1332.33,
-      "change_pct": 0.09
+      "usd_krw": 1333.22,
+      "change_pct": 0.16
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -0.61
       }
     ],
-    "updated_at": "2026-12-30T09:43:51Z"
+    "updated_at": "2026-12-30T10:40:35Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,102 @@
       "count": 14,
       "items": [
         {
+          "id": "a8023c972273",
+          "cat": "coin",
+          "title": "[코인시황] 비트코인, 4만8000달러선 회복…\"폭등의 시대 저무나\"",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uMENsenBIMjdQMk1FYjQyYUstRWw3SWw5a0RGZ2hjaHNHWFN5X1p1U0pPODRoWmsyVEhnMkpCRzJoLWFaWUl0VHF4S0lxNUxiWnRESUtTSFlnNXZV?oc=5",
+          "source": "뉴스핌",
+          "summary": "",
+          "published": "2026-12-30T10:36:00Z",
+          "published_kst": "2026-12-30 19:36",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "b5890eb9e6b1",
+          "cat": "coin",
+          "title": "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
+          "link": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
+          "source": "CryptoSlate",
+          "summary": "The injunction suspends Bitnomial’s stock approval but leaves the exchange’s proposed role in Payward’s US Hyperliquid markets open. Read the full story on CryptoSlate Understand…",
+          "published": "2026-12-30T10:31:01Z",
+          "published_kst": "2026-12-30 19:31",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "96d5c9825953",
+          "cat": "coin",
+          "title": "비트코인 급등락은 월가에 달렸다?…블랙록 ETF 옵션, 거래소 4곳 맞먹어",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15Nk8tbW5ZVEFGaGMzaGpKNW5xTGJ5aGl6VnVHVHZYeG9wVm0yYm50SktsU3dUVUV3QTdGRnlQQllKYURhX2xxaC1NcmF2OTQxa2JOdi1hMXg?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-30T10:30:57Z",
+          "published_kst": "2026-12-30 19:30",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "cc9e135aaf69",
+          "cat": "coin",
+          "title": "[빗썸] 비트텐서(TAO) 거래유의종목 지정",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLZ09MZTJ6ZThLbzZQYTlJdHhXekU4YkxqSmg4Wlc2UU1HRjJxUFk4ZEZmODFrOUphbEJHdGsteG15aVBLU2RkbGFqOHk4NXVa?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-30T10:30:31Z",
+          "published_kst": "2026-12-30 19:30",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "38da4aeb8a86",
+          "cat": "coin",
+          "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+          "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+          "published": "2026-12-30T10:25:56Z",
+          "published_kst": "2026-12-30 19:25",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "8e3550bdd05a",
+          "cat": "coin",
+          "title": "[코인 예측] 비트코인(BTC) 4만 7,500달러 추락 확률 48%…하루 새 11%p 하락",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oSHp5X2RVSkVWT2UwbHV4djJaWVNieGFNMzUzQ1RqN2pJbnNSVVl6LTJOTGtFNTdvV0p1cFVvYUg5bjlNZHY0Vnhn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-30T10:02:27Z",
+          "published_kst": "2026-12-30 19:02",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "3f941fbaa949",
+          "cat": "coin",
+          "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+          "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+          "published": "2026-12-30T10:01:06Z",
+          "published_kst": "2026-12-30 19:01",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "799d2e993626",
+          "cat": "coin",
+          "title": "4대 거래소 비트코인 김프 평균 '0.84%'",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxQkg1M3RMWHVRT0VhNzNHYi1qelZ3VTRPZVVxRzNfY0lEMWVQaXZReWxhUGZ5SGFaSFE3TnhjYkRyLTN0T3UxQzJZQlVFT3lvcnAyRmZ1ZGFxWm1FVHJoOTQ3OUtkcGluTW1QRnBXX1ZlZw?oc=5",
+          "source": "디지털애셋",
+          "summary": "",
+          "published": "2026-12-30T10:00:00Z",
+          "published_kst": "2026-12-30 19:00",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "bc5277d1e356",
           "cat": "coin",
           "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7",
@@ -80,7 +176,7 @@
           "summary": "The Ethereum Foundation warns that an outdated node can propose a block its peers reject, weeks before Glamsterdam changes how builders compete. Read the full story on CryptoSlate…",
           "published": "2026-12-30T09:31:59Z",
           "published_kst": "2026-12-30 18:31",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +188,43 @@
           "summary": "30일 코스피는 외국인과 기관의 동반 매도세에 1.16% 하락하며 5100선에서 올해 거래를 마쳤다. 비트코인(BTC)은 4만8600달러대에서 보합 흐름을 보였고, 미국 비트코인·이더리움 현물 상장지수펀드(ETF)에서는 자금이 동반 유출됐다. 국내에서는 공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 불허했다. 국내…",
           "published": "2026-12-30T09:20:52Z",
           "published_kst": "2026-12-30 18:20",
-          "score": 16.5,
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "fefdddf4c245",
+          "cat": "coin",
+          "title": "BTC 시세: 쿠바 관련 우려로 채권금리 오르자 비트코인·금 하락…ZEC 7% 급등",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjVvNXRYMkVfY2RJQ0lOY28yNDhwWWJvMmV5ZGVvUG0wT01hMUQ4VFdrazNHM3lFckxrb3REWkk1M25SUFVWaE1QLUdOYnJOMGVIblgydUJLNEt2NTBsZTBCdmRUNmF0RkFJc21hVUYydlk0S3BwTnJGLXVUalNqMUVsZ3JsbTI0RHhLT2tWN05ZTVRRek5FVGxGcmZNeFhIdlJ0Z2NLaXZrLXZCakgwZ0JfcjhPYWNmV1dhYU05SG91Zw?oc=5",
+          "source": "CoinDesk",
+          "summary": "",
+          "published": "2026-12-30T09:18:49Z",
+          "published_kst": "2026-12-30 18:18",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "8c8042c7ba79",
+          "cat": "coin",
+          "title": "비트코인 내년 상반기도 4만~5만弗 박스권…美 연준·양자 내성 대응이 변수",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWm9JQUtBQURBZHM1RkMtcHlHbU9RalBqeHJNSFhKYUF0TjRKM2Jua20zaXJnWVdGS3VYSHB3elRobFpXTkN6QWdNdGpCVmZxakHSAVNBVV95cUxNQVQ5dnBVRGlSYm1NSG10ZXVROUVSTnNWcmFadTUzb1kzYXFsYTUzOHdaVkl1X3NLM3VoeENnVkxYTWlIZXQ2VTdtSHVJYkhfV1h5MA?oc=5",
+          "source": "서울경제",
+          "summary": "",
+          "published": "2026-12-30T09:14:01Z",
+          "published_kst": "2026-12-30 18:14",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "1d506e0865a9",
+          "cat": "coin",
+          "title": "비트코인 가격 반등 강세…진짜 랠리 수개월 후",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ma2NuWndBcTJ3Vk9YckxYTHlOWkZFeDk3SndTR25SLWhOQTc3Z21oSmpVZEVtcHFTUWRzWkYyeHNBcVY4NDZ1ZjRSZUNEQ0RrSXYyWGN1Y0MyODZhTXNGdjJZRHRodDhaci1CWVgzbW9KeHFSSUcw?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2026-12-30T09:08:19Z",
+          "published_kst": "2026-12-30 18:08",
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,139 +236,7 @@
           "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
           "published": "2026-12-30T09:01:02Z",
           "published_kst": "2026-12-30 18:01",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "60c5db7ffcae",
-          "cat": "coin",
-          "title": "비텐서, 520억원 규모 TAO 이동⋯해킹 의혹에 거래소 4곳 입출금 중단",
-          "link": "https://www.blockmedia.co.kr/archives/1185210?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "분산형 인공지능(AI) 네트워크 비텐서(Bittensor)의 5개 계정에서 약 22만9000TAO가 외부 지갑으로 이동한 정황이 포착됐다. 당시 시세로 약 3900만달러(약 520억원) 규모다. 해킹 여부는 확인되지 않았지만, 관련 지갑의 매도와 네트워크 블록 생성 중단이 이어지면서 거래소 4곳이 TAO 입출금을 중단했…",
-          "published": "2026-12-30T08:30:23Z",
-          "published_kst": "2026-12-30 17:30",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "57f409d3e260",
-          "cat": "coin",
-          "title": "비트코인(BTC), 올해는 '반토막'...전문가들이 본 내년 목표가는?",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ESVZZTEpiT3dIVDVCa1Ewc3ZpQUZkWUV0MGNLRXBfMUxGeS1kYS15UU1tRXJEUFBSN1hqUHZ5WExHbGthekYzb2tB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-30T08:30:00Z",
-          "published_kst": "2026-12-30 17:30",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "eabda0407b88",
-          "cat": "coin",
-          "title": "일부 분석가, 비트코인 $10만 전망…베터들 신뢰 안 해",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UWnlaSnhtTm9pRWtSWnJoUFM0MFUtZFJyOHRPWW01d0FCdFVCU1dvWXZNZ0UzYUdqTkl6SlVjRTk1X0Rqb2pOTFgtRm53LVFmaW9YLUlieURucFR5d0pHNTJjbVM1aGtrUXRDcmxDajU?oc=5",
-          "source": "BeInCrypto",
-          "summary": "",
-          "published": "2026-12-30T08:28:35Z",
-          "published_kst": "2026-12-30 17:28",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "cb1ab02cab32",
-          "cat": "coin",
-          "title": "고래 비트코인 보유량 증가세…마라재단 \"양자 우려에 따른 이동 가능성\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYYTJvaGVYSl8wRS1NcGwxUWZIMkpZN2U0QWl2ME9rZmJDOHBRUTV1Z0dKV2NmdklYZUR4OHZlTDR0dWR5YUlWd2JEb2pldUxw?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-30T08:27:17Z",
-          "published_kst": "2026-12-30 17:27",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "d3ac4c75e8d8",
-          "cat": "coin",
-          "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-          "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
-          "published": "2026-12-30T08:09:35Z",
-          "published_kst": "2026-12-30 17:09",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "3f6a0c047026",
-          "cat": "coin",
-          "title": "[데일리픽] 2026년 알트코인 투자 성적표…석탄화력 퇴출에 ESS 역할 확대",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xOEloY0F6bDZnb0lRMW9HZXdJNUJlbDhMYjdOY1lqZTBsWG1YRWRMNjZ3REtUTXZjdTNzcGRLdjlIQl91ZDM0eDhJWjFWbDROZDFONlQtaENZbHhIOWhWMTNlSVZxOTcwTTdqVEdSV3EweU0?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2026-12-30T08:05:00Z",
-          "published_kst": "2026-12-30 17:05",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "90e72466ca20",
-          "cat": "coin",
-          "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-          "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
-          "published": "2026-12-30T07:44:17Z",
-          "published_kst": "2026-12-30 16:44",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "9cfb7874d8d5",
-          "cat": "coin",
-          "title": "[ETF 특징주] 168% 올랐던 비트코인 ETF, 3년 만에 '원점'",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ19wZUN6WGxsdFRSTXM3elIxLWpnSHM5NFlWRVdzeTliVXJBQWYzUXlSWHUwYm9PZjFpQWlMUldCVlZSZHVJb2U3cTdBQkpPeVpsTHRueGJ3OWZj?oc=5",
-          "source": "뉴스핌",
-          "summary": "",
-          "published": "2026-12-30T07:33:00Z",
-          "published_kst": "2026-12-30 16:33",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "1d259902982a",
-          "cat": "coin",
-          "title": "21셰어즈, 美 ETF 15개 중 9개 청산⋯도지·이더리움·솔라나도 포함",
-          "link": "https://www.blockmedia.co.kr/archives/1185154?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "21셰어즈(21Shares)가 미국 시장에 상장한 디지털자산(가상자산) 상장지수펀드(ETF) 3종을 추가로 폐쇄·청산한다. 앞서 발표한 6종에 이어 이더리움과 솔라나, 도지코인 ETF까지 대상에 포함했다. 이번 조치로 21셰어즈의 미국 상장 ETF 15개 가운데 9개가 청산 절차를 밟게 된다. 21셰어즈는 29일(현지시…",
-          "published": "2026-12-30T07:30:13Z",
-          "published_kst": "2026-12-30 16:30",
-          "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "34b20ecf366b",
-          "cat": "coin",
-          "title": "코인 대신 자사주 사들이는 '큰손'들…스트래티지, 비트코인 매입액 10배 투입",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSkZmZ3hjZWNjUFBtRGE4ZEplazVDN1FTdjBHV3hCSTI0RzlKZEpIWHRIMENaVVN0UXp4TFRXYTlHeHh2dmVQVTY4N0hULW9QaC1FVVNrTURrdGc2a2NfUldtNWg0UQ?oc=5",
-          "source": "뉴스1",
-          "summary": "",
-          "published": "2026-12-30T07:26:30Z",
-          "published_kst": "2026-12-30 16:26",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "19c6084c6264",
-          "cat": "coin",
-          "title": "[영상] 2027년 비트코인 최고가 경신 6가지 조건",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zWnR4MGx2dEpfVFBPc0Jpb0JYTnU3SGxTeVNVTW0tTnByNmVMeVpXTWlKNWFMNmZocVNNeHIyZzJmeEtaZjk4Ti14aGVQS01ycGpZS1BVNGF6WTRwc0VlZjNqYnBycFJkSG1nTXYtNXBldw?oc=5",
-          "source": "디지털애셋",
-          "summary": "",
-          "published": "2026-12-30T06:45:00Z",
-          "published_kst": "2026-12-30 15:45",
-          "score": 9.5,
+          "score": 11.0,
           "sent": false
         }
       ]
@@ -248,6 +248,42 @@
       "count": 14,
       "items": [
         {
+          "id": "7e40b3b321d4",
+          "cat": "kr",
+          "title": "[종목상담 주식민원처리반] 中 배터리 생산능력 조정 방침에 강세 '미래나노텍'",
+          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123018527066909",
+          "source": "머니투데이",
+          "summary": "▶ 진행 - 신유정 앵커 ▶ 출연 - 박진섭 MTNW 어드바이저 ▶▶▶ 박진섭의 황금선 투자 ▶ 황금선 급등 종목 BEST5 에코프로머티 > 中 공급과잉 완화 그룹 수익성 개선 기대에 ↑ 페스카로 > 해킹 방지 자동차관리법 개정안 발의에 급등 한국피아이엠 > 북미 로봇기업 공급망 진입 무상증자 결정 서진시스템 > ESS…",
+          "published": "2026-12-30T10:11:34Z",
+          "published_kst": "2026-12-30 19:11",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "aec2e9e9691a",
+          "cat": "kr",
+          "title": "[종목상담 주식민원처리반] 美 통신사 위성 직접 연결 소식 스페이스X 호재 '루미르'",
+          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123018297056673",
+          "source": "머니투데이",
+          "summary": "▶ 진행 - 신유정 앵커 ▶ 출연 - 제시카 MTNW 어드바이저 ▶▶▶ 제시카의 라스트 콜 애프터 마켓 특징주 ① >>> 강원에너지 - 中 희토류 통제 수혜 자회사 흡수합병에 '上' - 눌림목 진입… 목표 12000원, 손절 8800원 애프터 마켓 특징주 ② >>> 미래에셋벤처투자 - 스페이스X '루나링크' 추진에 주목…",
+          "published": "2026-12-30T09:56:22Z",
+          "published_kst": "2026-12-30 18:56",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "28b3c0bcb63d",
+          "cat": "kr",
+          "title": "코스닥 2.27% 오르며 폐장…에코프로비엠 9.96% 급등, 삼성SDI는 1조원대 미국 배터리사 인수 결정",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84blFIVFQxUTlocEwzTjcxaDFEbkQwY2xET0xpaUZiYS1BWVoybm1BbFozVVZLTUxHck8wVmJsUGdXdlJPUzBxdzlkTW4yOTBWT3dfVnlielN6VGtrNU95N2FjSk1hazVERTB4VUdMRDBzQQ?oc=5",
+          "source": "https://www.newscenterkorea.com/",
+          "summary": "",
+          "published": "2026-12-30T09:55:04Z",
+          "published_kst": "2026-12-30 18:55",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "783307bb776a",
           "cat": "kr",
           "title": "'고려아연 유상증자 의혹' 최윤범 회장 무혐의…수사 2년 만",
@@ -256,7 +292,7 @@
           "summary": "관계자 5명 모두 불기소 고려아연의 유상증자를 둘러싼 불공정거래 의혹을 수사해 온 공소청이 최윤범 고려아연 회장에 대해 무혐의 처분했다. 서울남부지방공소청 중대범죄기소1부(부장검사 신동환)는 30일 자본시장과 금융투자업에 관한 법률 위반 혐의를 받는 최 회장 등 사건 관계자 5명에 대해 불기소 처분했다고 밝혔다. 공소청…",
           "published": "2026-12-30T09:19:59Z",
           "published_kst": "2026-12-30 18:19",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -268,7 +304,7 @@
           "summary": "(서울=연합뉴스) 김채린 기자 = 경영권 분쟁 과정에서 유상증자 계획을 은폐했다는 의혹을 받은 최윤범 고려아연 회장이 불기소 처분을 받았다.",
           "published": "2026-12-30T09:04:27Z",
           "published_kst": "2026-12-30 18:04",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -368,18 +404,6 @@
           "sent": false
         },
         {
-          "id": "743bb64c9130",
-          "cat": "kr",
-          "title": "반도체 열풍에 9672조원 오갔는데… 연말 코스피는 '거래 가뭄'",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014062765822",
-          "source": "머니투데이",
-          "summary": "코스피, 일평균 거래대금 6개월 연속 감소… 코스닥은 12월 한 달 새 42% 증가 올해 반도체 열풍에 힘입어 국내 증시 거래대금이 지난해의 두 배 수준으로 불어났다. 올 상반기 사상 최고치 행진을 경신하며 주식 열풍이 분 영향이다. 하반기 들어선 투자 심리가 위축되면서 일평균 거래대금이 50조원대에서 15조원대로 뚝…",
-          "published": "2026-12-30T07:48:51Z",
-          "published_kst": "2026-12-30 16:48",
-          "score": 15.0,
-          "sent": false
-        },
-        {
           "id": "c96d81fe4e15",
           "cat": "kr",
           "title": "국고채 금리 대체로 하락…외인 선물 매수 영향(종합)",
@@ -389,30 +413,6 @@
           "published": "2026-12-30T07:48:13Z",
           "published_kst": "2026-12-30 16:48",
           "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "3f5bbe22832f",
-          "cat": "kr",
-          "title": "포스코 회장 후보군 33명 확정…추후 20여명 롱리스트 압축",
-          "link": "https://www.mt.co.kr/industry/2026/12/30/2026123016384620200",
-          "source": "머니투데이",
-          "summary": "포스코홀딩스 회장후보추천위원회는 포스코그룹 신임 회장 내부 후보군을 포함해 총 33명의 내부·외부 후보군 구성을 완료했다고 30일 밝혔다. 회추위는 지난 17일부터 28일까지 진행한 주요주주 추천과 서치펌 공모를 통한 외부후보 모집을 마감했다. 회추위는 이번에 구성된 내부·외부 후보군에 대한 자체심사에 착수했다. 이 중…",
-          "published": "2026-12-30T07:45:33Z",
-          "published_kst": "2026-12-30 16:45",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "0b6a99e608ab",
-          "cat": "kr",
-          "title": "국고채 금리 대체로 하락…3년물 연 3.511%",
-          "link": "https://www.yna.co.kr/view/AKR20261230148500008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 30일 국고채 금리가 대체로 하락했다.",
-          "published": "2026-12-30T07:44:02Z",
-          "published_kst": "2026-12-30 16:44",
-          "score": 7.5,
           "sent": false
         }
       ]
@@ -424,6 +424,42 @@
       "count": 14,
       "items": [
         {
+          "id": "cf2d9bbd974c",
+          "cat": "us",
+          "title": "India stocks lower at close of trade; Nifty 50 down 0.51%",
+          "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T10:30:05Z",
+          "published_kst": "2026-12-30 19:30",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "53fd9e61268c",
+          "cat": "us",
+          "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+          "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "source": "CNBC Top News",
+          "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+          "published": "2026-12-30T10:15:02Z",
+          "published_kst": "2026-12-30 19:15",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "91c33330617b",
+          "cat": "us",
+          "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
+          "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+          "source": "The Guardian Business",
+          "summary": "Nikkei and Kospi indices both post double-digit gains, after their final trading day of 2026 In London, the stock market is ending the year on the front foot. The FTSE 100 index o…",
+          "published": "2026-12-30T10:00:22Z",
+          "published_kst": "2026-12-30 19:00",
+          "score": 9.0,
+          "sent": false
+        },
+        {
           "id": "19be91c08a4c",
           "cat": "us",
           "title": "Indonesia stocks higher at close of trade; IDX Composite Index up 0.60%",
@@ -432,7 +468,7 @@
           "summary": "",
           "published": "2026-12-30T09:35:03Z",
           "published_kst": "2026-12-30 18:35",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -444,19 +480,7 @@
           "summary": "",
           "published": "2026-12-30T09:31:14Z",
           "published_kst": "2026-12-30 18:31",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "91c33330617b",
-          "cat": "us",
-          "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
-          "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-          "source": "The Guardian Business",
-          "summary": "Nikkei and Kospi indices both post double-digit gains, after their final trading day of 2026 In London, the stock market is ending the year on the front foot. The FTSE 100 index o…",
-          "published": "2026-12-30T09:19:03Z",
-          "published_kst": "2026-12-30 18:19",
-          "score": 9.0,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -468,7 +492,7 @@
           "summary": "",
           "published": "2026-12-30T09:03:12Z",
           "published_kst": "2026-12-30 18:03",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -480,43 +504,7 @@
           "summary": "",
           "published": "2026-12-30T08:57:40Z",
           "published_kst": "2026-12-30 17:57",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "dec28a5f656a",
-          "cat": "us",
-          "title": "Why is Orrön Energy stock surging today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-orron-energy-stock-surging-today-93CH-5107146",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T08:54:11Z",
-          "published_kst": "2026-12-30 17:54",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "d5711af498f8",
-          "cat": "us",
-          "title": "FTSE 100 today: Stocks edge up as defensives offset housing, geopolitical risks",
-          "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-defensives-offset-housing-geopolitical-risks-5107145",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T08:48:10Z",
-          "published_kst": "2026-12-30 17:48",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "53fd9e61268c",
-          "cat": "us",
-          "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-          "source": "CNBC Top News",
-          "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-          "published": "2026-12-30T07:49:43Z",
-          "published_kst": "2026-12-30 16:49",
-          "score": 9.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -590,11 +578,191 @@
           "published_kst": "2026-12-30 09:16",
           "score": 5.0,
           "sent": false
+        },
+        {
+          "id": "c803eb4cd81a",
+          "cat": "us",
+          "title": "\"2월 25일 엔비디아 주가 떨어진다\"…7시간 고민한 AI의 새해 예언",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ1J5UlB2WlJxcUNXd0tIcG1OUzg4YlhGam1VVlM0Szd3YkdwSGd1V2RQbHhBalpnNUtZMkx1TTVqVklNcXF1b2NJZjZRVDAtSDJPRTFGYVpWVDdtMkdLeUwxZU1HcTNlLVRwcFJTcV93TmVrYXZBQXVyM2MxMVRCQw?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-30T00:11:54Z",
+          "published_kst": "2026-12-30 09:11",
+          "score": 3.0,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "a8023c972273",
+      "cat": "coin",
+      "title": "[코인시황] 비트코인, 4만8000달러선 회복…\"폭등의 시대 저무나\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uMENsenBIMjdQMk1FYjQyYUstRWw3SWw5a0RGZ2hjaHNHWFN5X1p1U0pPODRoWmsyVEhnMkpCRzJoLWFaWUl0VHF4S0lxNUxiWnRESUtTSFlnNXZV?oc=5",
+      "source": "뉴스핌",
+      "summary": "",
+      "published": "2026-12-30T10:36:00Z",
+      "published_kst": "2026-12-30 19:36",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "b5890eb9e6b1",
+      "cat": "coin",
+      "title": "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
+      "link": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
+      "source": "CryptoSlate",
+      "summary": "The injunction suspends Bitnomial’s stock approval but leaves the exchange’s proposed role in Payward’s US Hyperliquid markets open. Read the full story on CryptoSlate Understand…",
+      "published": "2026-12-30T10:31:01Z",
+      "published_kst": "2026-12-30 19:31",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "96d5c9825953",
+      "cat": "coin",
+      "title": "비트코인 급등락은 월가에 달렸다?…블랙록 ETF 옵션, 거래소 4곳 맞먹어",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15Nk8tbW5ZVEFGaGMzaGpKNW5xTGJ5aGl6VnVHVHZYeG9wVm0yYm50SktsU3dUVUV3QTdGRnlQQllKYURhX2xxaC1NcmF2OTQxa2JOdi1hMXg?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T10:30:57Z",
+      "published_kst": "2026-12-30 19:30",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "cc9e135aaf69",
+      "cat": "coin",
+      "title": "[빗썸] 비트텐서(TAO) 거래유의종목 지정",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLZ09MZTJ6ZThLbzZQYTlJdHhXekU4YkxqSmg4Wlc2UU1HRjJxUFk4ZEZmODFrOUphbEJHdGsteG15aVBLU2RkbGFqOHk4NXVa?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-30T10:30:31Z",
+      "published_kst": "2026-12-30 19:30",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "cf2d9bbd974c",
+      "cat": "us",
+      "title": "India stocks lower at close of trade; Nifty 50 down 0.51%",
+      "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T10:30:05Z",
+      "published_kst": "2026-12-30 19:30",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "38da4aeb8a86",
+      "cat": "coin",
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+      "published": "2026-12-30T10:25:56Z",
+      "published_kst": "2026-12-30 19:25",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "53fd9e61268c",
+      "cat": "us",
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "source": "CNBC Top News",
+      "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "published": "2026-12-30T10:15:02Z",
+      "published_kst": "2026-12-30 19:15",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7e40b3b321d4",
+      "cat": "kr",
+      "title": "[종목상담 주식민원처리반] 中 배터리 생산능력 조정 방침에 강세 '미래나노텍'",
+      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123018527066909",
+      "source": "머니투데이",
+      "summary": "▶ 진행 - 신유정 앵커 ▶ 출연 - 박진섭 MTNW 어드바이저 ▶▶▶ 박진섭의 황금선 투자 ▶ 황금선 급등 종목 BEST5 에코프로머티 > 中 공급과잉 완화 그룹 수익성 개선 기대에 ↑ 페스카로 > 해킹 방지 자동차관리법 개정안 발의에 급등 한국피아이엠 > 북미 로봇기업 공급망 진입 무상증자 결정 서진시스템 > ESS…",
+      "published": "2026-12-30T10:11:34Z",
+      "published_kst": "2026-12-30 19:11",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "8e3550bdd05a",
+      "cat": "coin",
+      "title": "[코인 예측] 비트코인(BTC) 4만 7,500달러 추락 확률 48%…하루 새 11%p 하락",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oSHp5X2RVSkVWT2UwbHV4djJaWVNieGFNMzUzQ1RqN2pJbnNSVVl6LTJOTGtFNTdvV0p1cFVvYUg5bjlNZHY0Vnhn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-30T10:02:27Z",
+      "published_kst": "2026-12-30 19:02",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "3f941fbaa949",
+      "cat": "coin",
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+      "published": "2026-12-30T10:01:06Z",
+      "published_kst": "2026-12-30 19:01",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "91c33330617b",
+      "cat": "us",
+      "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "source": "The Guardian Business",
+      "summary": "Nikkei and Kospi indices both post double-digit gains, after their final trading day of 2026 In London, the stock market is ending the year on the front foot. The FTSE 100 index o…",
+      "published": "2026-12-30T10:00:22Z",
+      "published_kst": "2026-12-30 19:00",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "799d2e993626",
+      "cat": "coin",
+      "title": "4대 거래소 비트코인 김프 평균 '0.84%'",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxQkg1M3RMWHVRT0VhNzNHYi1qelZ3VTRPZVVxRzNfY0lEMWVQaXZReWxhUGZ5SGFaSFE3TnhjYkRyLTN0T3UxQzJZQlVFT3lvcnAyRmZ1ZGFxWm1FVHJoOTQ3OUtkcGluTW1QRnBXX1ZlZw?oc=5",
+      "source": "디지털애셋",
+      "summary": "",
+      "published": "2026-12-30T10:00:00Z",
+      "published_kst": "2026-12-30 19:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "aec2e9e9691a",
+      "cat": "kr",
+      "title": "[종목상담 주식민원처리반] 美 통신사 위성 직접 연결 소식 스페이스X 호재 '루미르'",
+      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123018297056673",
+      "source": "머니투데이",
+      "summary": "▶ 진행 - 신유정 앵커 ▶ 출연 - 제시카 MTNW 어드바이저 ▶▶▶ 제시카의 라스트 콜 애프터 마켓 특징주 ① >>> 강원에너지 - 中 희토류 통제 수혜 자회사 흡수합병에 '上' - 눌림목 진입… 목표 12000원, 손절 8800원 애프터 마켓 특징주 ② >>> 미래에셋벤처투자 - 스페이스X '루나링크' 추진에 주목…",
+      "published": "2026-12-30T09:56:22Z",
+      "published_kst": "2026-12-30 18:56",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "28b3c0bcb63d",
+      "cat": "kr",
+      "title": "코스닥 2.27% 오르며 폐장…에코프로비엠 9.96% 급등, 삼성SDI는 1조원대 미국 배터리사 인수 결정",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84blFIVFQxUTlocEwzTjcxaDFEbkQwY2xET0xpaUZiYS1BWVoybm1BbFozVVZLTUxHck8wVmJsUGdXdlJPUzBxdzlkTW4yOTBWT3dfVnlielN6VGtrNU95N2FjSk1hazVERTB4VUdMRDBzQQ?oc=5",
+      "source": "https://www.newscenterkorea.com/",
+      "summary": "",
+      "published": "2026-12-30T09:55:04Z",
+      "published_kst": "2026-12-30 18:55",
+      "score": 7.0,
+      "sent": false
+    },
     {
       "id": "19be91c08a4c",
       "cat": "us",
@@ -604,7 +772,7 @@
       "summary": "",
       "published": "2026-12-30T09:35:03Z",
       "published_kst": "2026-12-30 18:35",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -616,7 +784,7 @@
       "summary": "The Ethereum Foundation warns that an outdated node can propose a block its peers reject, weeks before Glamsterdam changes how builders compete. Read the full story on CryptoSlate…",
       "published": "2026-12-30T09:31:59Z",
       "published_kst": "2026-12-30 18:31",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,7 +796,7 @@
       "summary": "",
       "published": "2026-12-30T09:31:14Z",
       "published_kst": "2026-12-30 18:31",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -640,7 +808,7 @@
       "summary": "30일 코스피는 외국인과 기관의 동반 매도세에 1.16% 하락하며 5100선에서 올해 거래를 마쳤다. 비트코인(BTC)은 4만8600달러대에서 보합 흐름을 보였고, 미국 비트코인·이더리움 현물 상장지수펀드(ETF)에서는 자금이 동반 유출됐다. 국내에서는 공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 불허했다. 국내…",
       "published": "2026-12-30T09:20:52Z",
       "published_kst": "2026-12-30 18:20",
-      "score": 16.5,
+      "score": 15.0,
       "sent": false
     },
     {
@@ -652,19 +820,43 @@
       "summary": "관계자 5명 모두 불기소 고려아연의 유상증자를 둘러싼 불공정거래 의혹을 수사해 온 공소청이 최윤범 고려아연 회장에 대해 무혐의 처분했다. 서울남부지방공소청 중대범죄기소1부(부장검사 신동환)는 30일 자본시장과 금융투자업에 관한 법률 위반 혐의를 받는 최 회장 등 사건 관계자 5명에 대해 불기소 처분했다고 밝혔다. 공소청…",
       "published": "2026-12-30T09:19:59Z",
       "published_kst": "2026-12-30 18:19",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
-      "id": "91c33330617b",
-      "cat": "us",
-      "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "source": "The Guardian Business",
-      "summary": "Nikkei and Kospi indices both post double-digit gains, after their final trading day of 2026 In London, the stock market is ending the year on the front foot. The FTSE 100 index o…",
-      "published": "2026-12-30T09:19:03Z",
-      "published_kst": "2026-12-30 18:19",
-      "score": 9.0,
+      "id": "fefdddf4c245",
+      "cat": "coin",
+      "title": "BTC 시세: 쿠바 관련 우려로 채권금리 오르자 비트코인·금 하락…ZEC 7% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjVvNXRYMkVfY2RJQ0lOY28yNDhwWWJvMmV5ZGVvUG0wT01hMUQ4VFdrazNHM3lFckxrb3REWkk1M25SUFVWaE1QLUdOYnJOMGVIblgydUJLNEt2NTBsZTBCdmRUNmF0RkFJc21hVUYydlk0S3BwTnJGLXVUalNqMUVsZ3JsbTI0RHhLT2tWN05ZTVRRek5FVGxGcmZNeFhIdlJ0Z2NLaXZrLXZCakgwZ0JfcjhPYWNmV1dhYU05SG91Zw?oc=5",
+      "source": "CoinDesk",
+      "summary": "",
+      "published": "2026-12-30T09:18:49Z",
+      "published_kst": "2026-12-30 18:18",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "8c8042c7ba79",
+      "cat": "coin",
+      "title": "비트코인 내년 상반기도 4만~5만弗 박스권…美 연준·양자 내성 대응이 변수",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWm9JQUtBQURBZHM1RkMtcHlHbU9RalBqeHJNSFhKYUF0TjRKM2Jua20zaXJnWVdGS3VYSHB3elRobFpXTkN6QWdNdGpCVmZxakHSAVNBVV95cUxNQVQ5dnBVRGlSYm1NSG10ZXVROUVSTnNWcmFadTUzb1kzYXFsYTUzOHdaVkl1X3NLM3VoeENnVkxYTWlIZXQ2VTdtSHVJYkhfV1h5MA?oc=5",
+      "source": "서울경제",
+      "summary": "",
+      "published": "2026-12-30T09:14:01Z",
+      "published_kst": "2026-12-30 18:14",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "1d506e0865a9",
+      "cat": "coin",
+      "title": "비트코인 가격 반등 강세…진짜 랠리 수개월 후",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ma2NuWndBcTJ3Vk9YckxYTHlOWkZFeDk3SndTR25SLWhOQTc3Z21oSmpVZEVtcHFTUWRzWkYyeHNBcVY4NDZ1ZjRSZUNEQ0RrSXYyWGN1Y0MyODZhTXNGdjJZRHRodDhaci1CWVgzbW9KeHFSSUcw?oc=5",
+      "source": "BeInCrypto",
+      "summary": "",
+      "published": "2026-12-30T09:08:19Z",
+      "published_kst": "2026-12-30 18:08",
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +868,7 @@
       "summary": "(서울=연합뉴스) 김채린 기자 = 경영권 분쟁 과정에서 유상증자 계획을 은폐했다는 의혹을 받은 최윤범 고려아연 회장이 불기소 처분을 받았다.",
       "published": "2026-12-30T09:04:27Z",
       "published_kst": "2026-12-30 18:04",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -688,7 +880,7 @@
       "summary": "",
       "published": "2026-12-30T09:03:12Z",
       "published_kst": "2026-12-30 18:03",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -700,7 +892,7 @@
       "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
       "published": "2026-12-30T09:01:02Z",
       "published_kst": "2026-12-30 18:01",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -712,31 +904,7 @@
       "summary": "",
       "published": "2026-12-30T08:57:40Z",
       "published_kst": "2026-12-30 17:57",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "dec28a5f656a",
-      "cat": "us",
-      "title": "Why is Orrön Energy stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-orron-energy-stock-surging-today-93CH-5107146",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T08:54:11Z",
-      "published_kst": "2026-12-30 17:54",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "d5711af498f8",
-      "cat": "us",
-      "title": "FTSE 100 today: Stocks edge up as defensives offset housing, geopolitical risks",
-      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-defensives-offset-housing-geopolitical-risks-5107145",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T08:48:10Z",
-      "published_kst": "2026-12-30 17:48",
-      "score": 10.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -776,54 +944,6 @@
       "sent": false
     },
     {
-      "id": "60c5db7ffcae",
-      "cat": "coin",
-      "title": "비텐서, 520억원 규모 TAO 이동⋯해킹 의혹에 거래소 4곳 입출금 중단",
-      "link": "https://www.blockmedia.co.kr/archives/1185210?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "분산형 인공지능(AI) 네트워크 비텐서(Bittensor)의 5개 계정에서 약 22만9000TAO가 외부 지갑으로 이동한 정황이 포착됐다. 당시 시세로 약 3900만달러(약 520억원) 규모다. 해킹 여부는 확인되지 않았지만, 관련 지갑의 매도와 네트워크 블록 생성 중단이 이어지면서 거래소 4곳이 TAO 입출금을 중단했…",
-      "published": "2026-12-30T08:30:23Z",
-      "published_kst": "2026-12-30 17:30",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "57f409d3e260",
-      "cat": "coin",
-      "title": "비트코인(BTC), 올해는 '반토막'...전문가들이 본 내년 목표가는?",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ESVZZTEpiT3dIVDVCa1Ewc3ZpQUZkWUV0MGNLRXBfMUxGeS1kYS15UU1tRXJEUFBSN1hqUHZ5WExHbGthekYzb2tB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-30T08:30:00Z",
-      "published_kst": "2026-12-30 17:30",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "eabda0407b88",
-      "cat": "coin",
-      "title": "일부 분석가, 비트코인 $10만 전망…베터들 신뢰 안 해",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UWnlaSnhtTm9pRWtSWnJoUFM0MFUtZFJyOHRPWW01d0FCdFVCU1dvWXZNZ0UzYUdqTkl6SlVjRTk1X0Rqb2pOTFgtRm53LVFmaW9YLUlieURucFR5d0pHNTJjbVM1aGtrUXRDcmxDajU?oc=5",
-      "source": "BeInCrypto",
-      "summary": "",
-      "published": "2026-12-30T08:28:35Z",
-      "published_kst": "2026-12-30 17:28",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "cb1ab02cab32",
-      "cat": "coin",
-      "title": "고래 비트코인 보유량 증가세…마라재단 \"양자 우려에 따른 이동 가능성\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYYTJvaGVYSl8wRS1NcGwxUWZIMkpZN2U0QWl2ME9rZmJDOHBRUTV1Z0dKV2NmdklYZUR4OHZlTDR0dWR5YUlWd2JEb2pldUxw?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-30T08:27:17Z",
-      "published_kst": "2026-12-30 17:27",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "60f241562c38",
       "cat": "kr",
       "title": "올해 ETF 순자산, '500조' 찍고 400조대로 마감…수익률은 0.34%",
@@ -848,18 +968,6 @@
       "sent": false
     },
     {
-      "id": "d3ac4c75e8d8",
-      "cat": "coin",
-      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-      "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
-      "published": "2026-12-30T08:09:35Z",
-      "published_kst": "2026-12-30 17:09",
-      "score": 7.0,
-      "sent": false
-    },
-    {
       "id": "a22be0616213",
       "cat": "kr",
       "title": "에넥스, 10억원 제3자배정 유상증자",
@@ -869,18 +977,6 @@
       "published": "2026-12-30T08:08:21Z",
       "published_kst": "2026-12-30 17:08",
       "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "3f6a0c047026",
-      "cat": "coin",
-      "title": "[데일리픽] 2026년 알트코인 투자 성적표…석탄화력 퇴출에 ESS 역할 확대",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xOEloY0F6bDZnb0lRMW9HZXdJNUJlbDhMYjdOY1lqZTBsWG1YRWRMNjZ3REtUTXZjdTNzcGRLdjlIQl91ZDM0eDhJWjFWbDROZDFONlQtaENZbHhIOWhWMTNlSVZxOTcwTTdqVEdSV3EweU0?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2026-12-30T08:05:00Z",
-      "published_kst": "2026-12-30 17:05",
-      "score": 7.5,
       "sent": false
     },
     {
@@ -908,30 +1004,6 @@
       "sent": false
     },
     {
-      "id": "53fd9e61268c",
-      "cat": "us",
-      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "source": "CNBC Top News",
-      "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-      "published": "2026-12-30T07:49:43Z",
-      "published_kst": "2026-12-30 16:49",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "743bb64c9130",
-      "cat": "kr",
-      "title": "반도체 열풍에 9672조원 오갔는데… 연말 코스피는 '거래 가뭄'",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014062765822",
-      "source": "머니투데이",
-      "summary": "코스피, 일평균 거래대금 6개월 연속 감소… 코스닥은 12월 한 달 새 42% 증가 올해 반도체 열풍에 힘입어 국내 증시 거래대금이 지난해의 두 배 수준으로 불어났다. 올 상반기 사상 최고치 행진을 경신하며 주식 열풍이 분 영향이다. 하반기 들어선 투자 심리가 위축되면서 일평균 거래대금이 50조원대에서 15조원대로 뚝…",
-      "published": "2026-12-30T07:48:51Z",
-      "published_kst": "2026-12-30 16:48",
-      "score": 15.0,
-      "sent": false
-    },
-    {
       "id": "c96d81fe4e15",
       "cat": "kr",
       "title": "국고채 금리 대체로 하락…외인 선물 매수 영향(종합)",
@@ -941,90 +1013,6 @@
       "published": "2026-12-30T07:48:13Z",
       "published_kst": "2026-12-30 16:48",
       "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "3f5bbe22832f",
-      "cat": "kr",
-      "title": "포스코 회장 후보군 33명 확정…추후 20여명 롱리스트 압축",
-      "link": "https://www.mt.co.kr/industry/2026/12/30/2026123016384620200",
-      "source": "머니투데이",
-      "summary": "포스코홀딩스 회장후보추천위원회는 포스코그룹 신임 회장 내부 후보군을 포함해 총 33명의 내부·외부 후보군 구성을 완료했다고 30일 밝혔다. 회추위는 지난 17일부터 28일까지 진행한 주요주주 추천과 서치펌 공모를 통한 외부후보 모집을 마감했다. 회추위는 이번에 구성된 내부·외부 후보군에 대한 자체심사에 착수했다. 이 중…",
-      "published": "2026-12-30T07:45:33Z",
-      "published_kst": "2026-12-30 16:45",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "90e72466ca20",
-      "cat": "coin",
-      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-      "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
-      "published": "2026-12-30T07:44:17Z",
-      "published_kst": "2026-12-30 16:44",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "0b6a99e608ab",
-      "cat": "kr",
-      "title": "국고채 금리 대체로 하락…3년물 연 3.511%",
-      "link": "https://www.yna.co.kr/view/AKR20261230148500008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 30일 국고채 금리가 대체로 하락했다.",
-      "published": "2026-12-30T07:44:02Z",
-      "published_kst": "2026-12-30 16:44",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "9cfb7874d8d5",
-      "cat": "coin",
-      "title": "[ETF 특징주] 168% 올랐던 비트코인 ETF, 3년 만에 '원점'",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ19wZUN6WGxsdFRSTXM3elIxLWpnSHM5NFlWRVdzeTliVXJBQWYzUXlSWHUwYm9PZjFpQWlMUldCVlZSZHVJb2U3cTdBQkpPeVpsTHRueGJ3OWZj?oc=5",
-      "source": "뉴스핌",
-      "summary": "",
-      "published": "2026-12-30T07:33:00Z",
-      "published_kst": "2026-12-30 16:33",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "1d259902982a",
-      "cat": "coin",
-      "title": "21셰어즈, 美 ETF 15개 중 9개 청산⋯도지·이더리움·솔라나도 포함",
-      "link": "https://www.blockmedia.co.kr/archives/1185154?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "21셰어즈(21Shares)가 미국 시장에 상장한 디지털자산(가상자산) 상장지수펀드(ETF) 3종을 추가로 폐쇄·청산한다. 앞서 발표한 6종에 이어 이더리움과 솔라나, 도지코인 ETF까지 대상에 포함했다. 이번 조치로 21셰어즈의 미국 상장 ETF 15개 가운데 9개가 청산 절차를 밟게 된다. 21셰어즈는 29일(현지시…",
-      "published": "2026-12-30T07:30:13Z",
-      "published_kst": "2026-12-30 16:30",
-      "score": 15.0,
-      "sent": false
-    },
-    {
-      "id": "34b20ecf366b",
-      "cat": "coin",
-      "title": "코인 대신 자사주 사들이는 '큰손'들…스트래티지, 비트코인 매입액 10배 투입",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSkZmZ3hjZWNjUFBtRGE4ZEplazVDN1FTdjBHV3hCSTI0RzlKZEpIWHRIMENaVVN0UXp4TFRXYTlHeHh2dmVQVTY4N0hULW9QaC1FVVNrTURrdGc2a2NfUldtNWg0UQ?oc=5",
-      "source": "뉴스1",
-      "summary": "",
-      "published": "2026-12-30T07:26:30Z",
-      "published_kst": "2026-12-30 16:26",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "19c6084c6264",
-      "cat": "coin",
-      "title": "[영상] 2027년 비트코인 최고가 경신 6가지 조건",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zWnR4MGx2dEpfVFBPc0Jpb0JYTnU3SGxTeVNVTW0tTnByNmVMeVpXTWlKNWFMNmZocVNNeHIyZzJmeEtaZjk4Ti14aGVQS01ycGpZS1BVNGF6WTRwc0VlZjNqYnBycFJkSG1nTXYtNXBldw?oc=5",
-      "source": "디지털애셋",
-      "summary": "",
-      "published": "2026-12-30T06:45:00Z",
-      "published_kst": "2026-12-30 15:45",
-      "score": 9.5,
       "sent": false
     },
     {
@@ -1097,6 +1085,18 @@
       "published": "2026-12-30T00:16:20Z",
       "published_kst": "2026-12-30 09:16",
       "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "c803eb4cd81a",
+      "cat": "us",
+      "title": "\"2월 25일 엔비디아 주가 떨어진다\"…7시간 고민한 AI의 새해 예언",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ1J5UlB2WlJxcUNXd0tIcG1OUzg4YlhGam1VVlM0Szd3YkdwSGd1V2RQbHhBalpnNUtZMkx1TTVqVklNcXF1b2NJZjZRVDAtSDJPRTFGYVpWVDdtMkdLeUwxZU1HcTNlLVRwcFJTcV93TmVrYXZBQXVyM2MxMVRCQw?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-30T00:11:54Z",
+      "published_kst": "2026-12-30 09:11",
+      "score": 3.0,
       "sent": false
     }
   ],
