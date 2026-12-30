@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-30T06:53:24Z",
-  "generated_at_kst": "2026-12-30 15:53",
+  "generated_at": "2026-12-30T07:58:51Z",
+  "generated_at_kst": "2026-12-30 16:58",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48627.0,
-        "krw": 64828032,
-        "change_24h": -0.65
+        "usd": 48536.0,
+        "krw": 64672769,
+        "change_24h": 0.11
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1570.63,
-        "krw": 2093902,
-        "change_24h": -0.12
+        "usd": 1572.06,
+        "krw": 2094705,
+        "change_24h": 1.1
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.02,
-        "krw": 80014,
-        "change_24h": -0.07
+        "usd": 59.97,
+        "krw": 79911,
+        "change_24h": 0.59
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.75,
-        "krw": 1005,
-        "change_24h": -1.74
+        "usd": 0.76,
+        "krw": 1006,
+        "change_24h": -0.46
       }
     ],
     "fx": {
-      "usd_krw": 1332.24,
-      "change_pct": 0.08
+      "usd_krw": 1332.3,
+      "change_pct": 0.09
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -0.61
       }
     ],
-    "updated_at": "2026-12-30T06:53:52Z"
+    "updated_at": "2026-12-30T07:59:18Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,78 @@
       "count": 14,
       "items": [
         {
+          "id": "90e72466ca20",
+          "cat": "coin",
+          "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+          "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+          "published": "2026-12-30T07:44:17Z",
+          "published_kst": "2026-12-30 16:44",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "9cfb7874d8d5",
+          "cat": "coin",
+          "title": "[ETF 특징주] 168% 올랐던 비트코인 ETF, 3년 만에 '원점'",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ19wZUN6WGxsdFRSTXM3elIxLWpnSHM5NFlWRVdzeTliVXJBQWYzUXlSWHUwYm9PZjFpQWlMUldCVlZSZHVJb2U3cTdBQkpPeVpsTHRueGJ3OWZj?oc=5",
+          "source": "뉴스핌",
+          "summary": "",
+          "published": "2026-12-30T07:33:00Z",
+          "published_kst": "2026-12-30 16:33",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "1d259902982a",
+          "cat": "coin",
+          "title": "21셰어즈, 美 ETF 15개 중 9개 청산⋯도지·이더리움·솔라나도 포함",
+          "link": "https://www.blockmedia.co.kr/archives/1185154?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "21셰어즈(21Shares)가 미국 시장에 상장한 디지털자산(가상자산) 상장지수펀드(ETF) 3종을 추가로 폐쇄·청산한다. 앞서 발표한 6종에 이어 이더리움과 솔라나, 도지코인 ETF까지 대상에 포함했다. 이번 조치로 21셰어즈의 미국 상장 ETF 15개 가운데 9개가 청산 절차를 밟게 된다. 21셰어즈는 29일(현지시…",
+          "published": "2026-12-30T07:30:13Z",
+          "published_kst": "2026-12-30 16:30",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "34b20ecf366b",
+          "cat": "coin",
+          "title": "코인 대신 자사주 사들이는 '큰손'들…스트래티지, 비트코인 매입액 10배 투입",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSkZmZ3hjZWNjUFBtRGE4ZEplazVDN1FTdjBHV3hCSTI0RzlKZEpIWHRIMENaVVN0UXp4TFRXYTlHeHh2dmVQVTY4N0hULW9QaC1FVVNrTURrdGc2a2NfUldtNWg0UQ?oc=5",
+          "source": "뉴스1",
+          "summary": "",
+          "published": "2026-12-30T07:26:30Z",
+          "published_kst": "2026-12-30 16:26",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "342d5d88da01",
+          "cat": "coin",
+          "title": "[코인뉴스] 비트코인, 과거 약세장보다 깊게 빠졌다",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPakRLNTZXNzVpUkpkSldoY0FqR2dDY0N0LW91N3dXNldwVjlKYnlkTmlteVNwdEhTT3ZCTDZheEVjYUIyWG1rUG1DOXF6TWY4U3MtaHc4OUhxNmdKV3JJV0I0Qmg3NXI3UEd0SU91VDJzRkp6NzV3cUVxZmJIYXF4dlFmNFAwSGxYanB0bnZscW1WU1JpWmUtUDRBdm43RlJ2QVB3V3dWSS1RTnhDZnNjNzlNT09tOVZVdVhxdzc5NC00OFFqV3BlSGRGVGpNdUw3cngwS0dOSkZrWUNDVDRlN2FDX18wSXdxZVZmUXZyTkhFV2p0VVBvNDNfS3BLLVA5a2Fpd2sxZFZfVkhMbDd0WFdqcThzVkE?oc=5",
+          "source": "데일리안",
+          "summary": "",
+          "published": "2026-12-30T07:09:00Z",
+          "published_kst": "2026-12-30 16:09",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "19c6084c6264",
+          "cat": "coin",
+          "title": "[영상] 2027년 비트코인 최고가 경신 6가지 조건",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zWnR4MGx2dEpfVFBPc0Jpb0JYTnU3SGxTeVNVTW0tTnByNmVMeVpXTWlKNWFMNmZocVNNeHIyZzJmeEtaZjk4Ti14aGVQS01ycGpZS1BVNGF6WTRwc0VlZjNqYnBycFJkSG1nTXYtNXBldw?oc=5",
+          "source": "디지털애셋",
+          "summary": "",
+          "published": "2026-12-30T06:45:00Z",
+          "published_kst": "2026-12-30 15:45",
+          "score": 9.5,
+          "sent": false
+        },
+        {
           "id": "720523d978c0",
           "cat": "coin",
           "title": "비트코인 하락…미 국채 금리 5% 돌파·ETF 자금 유출 재개",
@@ -80,7 +152,7 @@
           "summary": "",
           "published": "2026-12-30T06:43:00Z",
           "published_kst": "2026-12-30 15:43",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +164,7 @@
           "summary": "코스피가 올해 마지막 거래일에 반도체주 약세와 외국인·기관의 동반 매도에 1% 넘게 하락하며 5100선에서 거래를 마쳤다. 반면 코스닥은 이차전지와 바이오주 강세에 힘입어 2% 넘게 상승했다. 30일 한국거래소에 따르면 코스피는 전 거래일보다 60.64포인트(1.16%) 내린 5177.80에 마감했다. 지수는 전 거래일…",
           "published": "2026-12-30T06:40:51Z",
           "published_kst": "2026-12-30 15:40",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -104,7 +176,7 @@
           "summary": "",
           "published": "2026-12-30T06:31:16Z",
           "published_kst": "2026-12-30 15:31",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -116,7 +188,7 @@
           "summary": "",
           "published": "2026-12-30T06:25:15Z",
           "published_kst": "2026-12-30 15:25",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -128,7 +200,7 @@
           "summary": "",
           "published": "2026-12-30T06:08:45Z",
           "published_kst": "2026-12-30 15:08",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -140,19 +212,7 @@
           "summary": "",
           "published": "2026-12-30T06:04:15Z",
           "published_kst": "2026-12-30 15:04",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "d6b4dba8269e",
-          "cat": "coin",
-          "title": "[시세] 도지코인(DOGE) 0.0467달러 밀렸다…금리·ETF 악재 겹쳐",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zVTdVLXk1MDVWcXFyb3BFT1BOYWNFdmZCcER5U2pjYjV3WkZTWHJPMXg3UFhlV1Y1Q1c2S1FOcUtHNWJzdENfbGpR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-30T06:01:27Z",
-          "published_kst": "2026-12-30 15:01",
-          "score": 11.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -164,7 +224,7 @@
           "summary": "",
           "published": "2026-12-30T06:00:25Z",
           "published_kst": "2026-12-30 15:00",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -176,67 +236,7 @@
           "summary": "",
           "published": "2026-12-30T06:00:01Z",
           "published_kst": "2026-12-30 15:00",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "82be068ac9e2",
-          "cat": "coin",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "published": "2026-12-30T06:00:00Z",
-          "published_kst": "2026-12-30 15:00",
-          "score": 14.5,
-          "sent": false
-        },
-        {
-          "id": "6fde141b3b7c",
-          "cat": "coin",
-          "title": "업비트 거래소에서 금일 가장 주목 받는 가상화폐는…",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeUs3VlhkVXlPdzljREVnUlE5RE9DcXhHZm5fZEtITWhHZDJycjhvNEM0S09DWmZUS1p1LWJYeVpJYzhjQjc4R3N0NUlDV1VMeDQ5emNrSl92eVdnR1ZVaE5XUlZvTVlDbmpudQ?oc=5",
-          "source": "경향게임스",
-          "summary": "",
-          "published": "2026-12-30T05:52:58Z",
-          "published_kst": "2026-12-30 14:52",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "fd4e9911dc42",
-          "cat": "coin",
-          "title": "암호화폐 연말 반등 물거품 되나…비트코인·이더리움·리플 동반 하락 위기",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nQV9ISGdfcTlBWENZRFJWSHlqZzVZZG9MR2tVTWtjZzB2cEJuRGRoTmsxWlVuOXZJX3RnTFg0RzhXWDdkcjdwdzRR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-30T05:48:00Z",
-          "published_kst": "2026-12-30 14:48",
-          "score": 13.5,
-          "sent": false
-        },
-        {
-          "id": "b3efee8160a5",
-          "cat": "coin",
-          "title": "유에스디에이아이, 1억1300만달러 GPU 담보대출 에스크로 예치⋯기관 대출기관 2곳 추가 참여",
-          "link": "https://www.blockmedia.co.kr/archives/1185123?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[블록미디어 황효준 에디터] 온체인 기반 그래픽처리장치(GPU) 담보대출 인프라를 구축하는 유에스디에이아이(USD.AI)가 클라우드넥스젠(CloudNexgen)에 대한 선순위 담보대출 규모를 기존 1억600만달러에서 1억1300만달러로 확대했다. 대출금은 에스크로에 예치됐다. 유에스디에이아이는 X(옛 트위터)를 통해 이…",
-          "published": "2026-12-30T05:40:41Z",
-          "published_kst": "2026-12-30 14:40",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "461854a3e9e4",
-          "cat": "coin",
-          "title": "전쟁에도 금 내렸고 금리 인상 뒤 비트코인 올라…금·비트코인 흔든 2026년 9가지 사건",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kckJvWmlST1VLRGlSMGdXRW1KTUtKTjNzemJpNXQzak9iZjRDNXVPaHR2SGdGUWx5RVhDQ0JOWEFIM3ZjSXZ3c3RVRlBLSklCNWxWTFFvVkJmZmNZcXdB?oc=5",
-          "source": "조세일보",
-          "summary": "",
-          "published": "2026-12-30T05:37:26Z",
-          "published_kst": "2026-12-30 14:37",
-          "score": 9.5,
+          "score": 11.0,
           "sent": false
         }
       ]
@@ -248,170 +248,170 @@
       "count": 14,
       "items": [
         {
-          "id": "535a848a7b23",
+          "id": "743bb64c9130",
           "cat": "kr",
-          "title": "코스피, 1.16% 내린 5,177.80에 올해 마감…개인은 1조원 순매수",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EYWtUQ09FdEMtNF9JR0xSYnRtQ3pJdFhDVHhUb2EzeXdaOWJweUFfTjBodUpxdEktcFNkclVYNzlYMGZlSW82eWVybU5nem4tZFNpOXI1em5fR0FWUTRKZDlQR3pieFF5R1J6WlRwaHLSAXRBVV95cUxNbmJlcnVEbmlTVHBwNkcwX1FudXRoaFVHLXVFZkhyd2hZbG01dWlXNUJNdVRlZHdTLVNtaWRoN3BvdURXQnRnamJBeTQ3LU55Yks4aHB4SkhnQXhGcnY1TUhaaHFNYjBtLURnN3RjeFoxd3p5NQ?oc=5",
-          "source": "연합인포맥스",
-          "summary": "",
-          "published": "2026-12-30T06:39:07Z",
-          "published_kst": "2026-12-30 15:39",
-          "score": 11.0,
+          "title": "반도체 열풍에 9672조원 오갔는데… 연말 코스피는 '거래 가뭄'",
+          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014062765822",
+          "source": "머니투데이",
+          "summary": "코스피, 일평균 거래대금 6개월 연속 감소… 코스닥은 12월 한 달 새 42% 증가 올해 반도체 열풍에 힘입어 국내 증시 거래대금이 지난해의 두 배 수준으로 불어났다. 올 상반기 사상 최고치 행진을 경신하며 주식 열풍이 분 영향이다. 하반기 들어선 투자 심리가 위축되면서 일평균 거래대금이 50조원대에서 15조원대로 뚝…",
+          "published": "2026-12-30T07:48:51Z",
+          "published_kst": "2026-12-30 16:48",
+          "score": 16.5,
           "sent": false
         },
         {
-          "id": "9e3246681703",
+          "id": "c96d81fe4e15",
           "cat": "kr",
-          "title": "IPARK현산 올해 도시정비 6조8천216억원 수주…역대 최고 실적",
-          "link": "https://www.yna.co.kr/view/AKR20261230128900003",
+          "title": "국고채 금리 대체로 하락…외인 선물 매수 영향(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261230148551008",
           "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 오예진 기자 = IPARK현대산업개발은 올해 도시정비사업에서 총 6조8천216억원을 수주하며 역대 최고 실적을 달성했다고 30...",
-          "published": "2026-12-30T06:37:25Z",
-          "published_kst": "2026-12-30 15:37",
+          "summary": "(서울=연합뉴스) 강수지 기자 = 30일 국고채 금리는 대체로 하락했다.",
+          "published": "2026-12-30T07:48:13Z",
+          "published_kst": "2026-12-30 16:48",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "3f5bbe22832f",
+          "cat": "kr",
+          "title": "포스코 회장 후보군 33명 확정…추후 20여명 롱리스트 압축",
+          "link": "https://www.mt.co.kr/industry/2026/12/30/2026123016384620200",
+          "source": "머니투데이",
+          "summary": "포스코홀딩스 회장후보추천위원회는 포스코그룹 신임 회장 내부 후보군을 포함해 총 33명의 내부·외부 후보군 구성을 완료했다고 30일 밝혔다. 회추위는 지난 17일부터 28일까지 진행한 주요주주 추천과 서치펌 공모를 통한 외부후보 모집을 마감했다. 회추위는 이번에 구성된 내부·외부 후보군에 대한 자체심사에 착수했다. 이 중…",
+          "published": "2026-12-30T07:45:33Z",
+          "published_kst": "2026-12-30 16:45",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "0b6a99e608ab",
+          "cat": "kr",
+          "title": "국고채 금리 대체로 하락…3년물 연 3.511%",
+          "link": "https://www.yna.co.kr/view/AKR20261230148500008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 30일 국고채 금리가 대체로 하락했다.",
+          "published": "2026-12-30T07:44:02Z",
+          "published_kst": "2026-12-30 16:44",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "3c65a3adf1cd",
+          "cat": "kr",
+          "title": "시장 경쟁제한 우려?…비현실적 논리에 '반박' 나선 업계",
+          "link": "https://www.mt.co.kr/economy/2026/12/30/2026123014003124940",
+          "source": "머니투데이",
+          "summary": "공정거래위원회가 30일 네이버파이낸셜과 두나무 간 기업결합을 불허한 가운데 업계가 공정위의 판단에 반박하고 나섰다. 공정위가 내세운 논리들이 현실적이지 않은 지적인데다 영업 조건·방식·범위 등을 통제하는 '행태적 조치'로 충분히 방지할 수 있다는 취지에서다. 특히 지난달 공정위 심사관이 경쟁제한 우려를 해소하기 위한 시…",
+          "published": "2026-12-30T07:40:36Z",
+          "published_kst": "2026-12-30 16:40",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "6b103cfc5543",
+          "cat": "kr",
+          "title": "AI 보안 우려 속 코스피 약세마감…전문가 \"저평가주 주목\"",
+          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123016322969645",
+          "source": "머니투데이",
+          "summary": "[내일의 전략] 올해 증시 마지막 거래일인 이날 코스피가 전일 미국 뉴욕증시의 반도체 종목 중심 침체 여파로 약세 마감했다. 개인이 조단위로 주식을 매입했지만 지수 방어에는 실패했다. 증시 전문가들은 내년 1월 저평가 종목에 주목해야한다고 밝혔다. 30일 코스피 지수는 전 거래일 대비 60.64포인트(1.16%) 내린…",
+          "published": "2026-12-30T07:40:31Z",
+          "published_kst": "2026-12-30 16:40",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "ddaadec15611",
+          "cat": "kr",
+          "title": "연말 달러 수급 변화에 환율 반등…외국인 배당금 53억불 변수",
+          "link": "https://www.mt.co.kr/economy/2026/12/30/2026123016123260994",
+          "source": "머니투데이",
+          "summary": "원/달러 환율이 1330원대 초반에서 상승 마감했다. 수출업체의 연말 달러 매도 물량이 상당 부분 소화된 가운데 외국인 배당금 역송금 수요에 대한 경계감이 커지고 있다. 30일 서울 외환시장에서 원/달러 환율은 전 거래일보다 2.7원 오른 1333.0원에 주간 거래를 마쳤다. 글로벌 달러 강세 압력은 여전하다. 주요 6…",
+          "published": "2026-12-30T07:39:46Z",
+          "published_kst": "2026-12-30 16:39",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "d889cdddb36e",
+          "cat": "kr",
+          "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
+          "link": "https://www.yna.co.kr/view/AKR20261230139800002",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 30일 달러 강세 속에 상승했다.",
+          "published": "2026-12-30T07:13:24Z",
+          "published_kst": "2026-12-30 16:13",
           "score": 7.0,
           "sent": false
         },
         {
-          "id": "9db3f4e6d2f1",
+          "id": "db4b8335a74f",
           "cat": "kr",
-          "title": "코스피, 1.16% 내려 5,177로 올해 마감…연간 상승률 22.9%",
-          "link": "https://www.yna.co.kr/view/AKR20261230133700008",
+          "title": "\"개미 1.5조 매수 역부족\"...올해 마지막 거래일, 코스피 '약세 마감'",
+          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015462616538",
+          "source": "머니투데이",
+          "summary": "[마감 시황] 올해 증시 마지막 거래일인 이날 코스피가 약세 마감했다. 전일 미국 뉴욕증시의 반도체 종목 중심 침체 여파가 국내까지 이어진 것으로 분석된다. 개인이 조단위 주식을 매입했지만 외국인과 기관이 동반 이탈했다. 30일 코스피 지수는 전 거래일 대비 60.64포인트(1.16%) 내린 5177.80으로 마감했다.…",
+          "published": "2026-12-30T07:10:16Z",
+          "published_kst": "2026-12-30 16:10",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "f6cfd026c8ef",
+          "cat": "kr",
+          "title": "'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261230133751008",
           "source": "연합뉴스 경제",
           "summary": "(서울=연합뉴스) 곽윤아 기자 = 코스피가 올해 마지막 거래일인 30일 1% 넘게 하락해 5,100대에서 장을 마감했다.",
-          "published": "2026-12-30T06:37:02Z",
-          "published_kst": "2026-12-30 15:37",
+          "published": "2026-12-30T07:07:09Z",
+          "published_kst": "2026-12-30 16:07",
           "score": 7.0,
           "sent": false
         },
         {
-          "id": "7552e90deb1f",
+          "id": "c1a6b321fa3f",
           "cat": "kr",
-          "title": "원/달러 환율, 2.7원 오른 1333.0원 마감",
-          "link": "https://www.mt.co.kr/economy/2026/12/30/2026123015352754441",
-          "source": "머니투데이",
-          "summary": "30일 서울외환시장 오후3시30분 주간거래 종가...",
-          "published": "2026-12-30T06:35:50Z",
-          "published_kst": "2026-12-30 15:35",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "519facdd5f0a",
-          "cat": "kr",
-          "title": "[스팟] 코스닥 17.31포인트(2.27%) 오른 779.11 마감",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015313544867",
-          "source": "머니투데이",
-          "summary": "30일 코스닥 마감....",
-          "published": "2026-12-30T06:33:16Z",
-          "published_kst": "2026-12-30 15:33",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "27a0b9341b1a",
-          "cat": "kr",
-          "title": "현대차·기아, 올해 판매 목표 달성 불투명..내년 신차로 '반등' 노린다",
-          "link": "https://www.mt.co.kr/industry/2026/12/30/2026123015250891067",
-          "source": "머니투데이",
-          "summary": "현대자동차·기아의 올해 판매 목표 달성이 쉽지 않을 전망이다. 원화 강세와 원자재 부담이 겹치면서 수익성도 내년 상반기까지 부진이 예상된다. 현대차그룹은 내년 공격적인 신차 출시로 판매를 늘리고 수익성도 높인다는 목표다. 30일 관련 업계에 따르면 현대차의 올해 1~11월 글로벌 판매량은 355만829대로 지난해 같은…",
-          "published": "2026-12-30T06:33:04Z",
-          "published_kst": "2026-12-30 15:33",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "cba8607cbe16",
-          "cat": "kr",
-          "title": "[스팟] 코스피 60.64포인트(1.16%) 내린 5177.80 마감",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015311323566",
-          "source": "머니투데이",
-          "summary": "30일 코스피 마감....",
-          "published": "2026-12-30T06:31:26Z",
-          "published_kst": "2026-12-30 15:31",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "f08732f46ba1",
-          "cat": "kr",
-          "title": "[외환] 원/달러 환율 2.7원 오른 1,333.0원(15:30 기준가)",
-          "link": "https://www.yna.co.kr/view/AKR20261230131800002",
+          "title": "썸에이지 \"종속회사 챔피언스튜디오 주식 35억원에 추가취득\"",
+          "link": "https://www.yna.co.kr/view/AKR20261230138900008",
           "source": "연합뉴스 경제",
-          "summary": "(",
-          "published": "2026-12-30T06:30:58Z",
-          "published_kst": "2026-12-30 15:30",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "8ac4b86b286a",
-          "cat": "kr",
-          "title": "[더벨]이나인페이, 타발송금 9개월 만에 지난해 연간 실적 넘어",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015239622188",
-          "source": "머니투데이",
-          "summary": "더벨|이 기사는 12월30일(15:21) 자본시장 미디어 '머니투데이 thebell'에 출고된 기사입니다. 코스닥 상장을 추진 중인 이나인페이의 타발송금액이 올해 3분기 만에 지난해 연간 규모를 넘어섰다. 타발송금은 해외에서 국내로 들어오는 송금을 말한다. 베트남발 송금이 성장을 이끌면서 전체 해외송금에서 타발송금이 차…",
-          "published": "2026-12-30T06:25:13Z",
-          "published_kst": "2026-12-30 15:25",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "04682bbc9c8c",
-          "cat": "kr",
-          "title": "쎄니트 \"종속회사 이노그린메탈 주식 80억원에 추가취득\"",
-          "link": "https://www.yna.co.kr/view/AKR20261230128300008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스닥 상장사 쎄니트[037760]는 1차 금속제품 및 금속광물 제조 및 판매 종속회사 이노그린메탈의 주식 106만6천666주...",
-          "published": "2026-12-30T06:15:38Z",
-          "published_kst": "2026-12-30 15:15",
+          "summary": "(서울=연합뉴스) 코스닥 상장사 썸에이지[208640]는 온라인/모바일 게임 개발 및 서비스, 유통 종속회사 챔피언스튜디오의 주식 35만주를 3...",
+          "published": "2026-12-30T07:00:33Z",
+          "published_kst": "2026-12-30 16:00",
           "score": 11.0,
           "sent": false
         },
         {
-          "id": "66d8b5cad606",
+          "id": "bf5fadc2e7ad",
           "cat": "kr",
-          "title": "현대차·기아 올해 판매목표 '빠듯'…내년 하반기 반등 노린다",
-          "link": "https://www.mt.co.kr/industry/2026/12/30/2026123013524430495",
-          "source": "머니투데이",
-          "summary": "현대차와 기아가 올해 판매 목표를 채우기 어려울 전망이다. 원화 강세와 원자재 부담이 겹치면서 수익성도 내년 상반기까지 부진하다가 하반기부터 회복될 것이란 관측이 나온다. 30일 관련 업계에 따르면 현대차의 올해 1~11월 글로벌 판매량은 355만829대로 지난해 같은 기간보다 6.8% 줄었다. 현대차는 지난 10월 생…",
-          "published": "2026-12-30T06:10:02Z",
-          "published_kst": "2026-12-30 15:10",
-          "score": 10.5,
+          "title": "웰크론한텍 \"계열사 아리웰에너지 주식 21억원에 추가취득\"",
+          "link": "https://www.yna.co.kr/view/AKR20261230138100008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 코스닥 상장사 웰크론한텍[076080]은 폐기물종합재활용, 전기발전 공급 및 판매 계열사 아리웰에너지의 주식 21만3천891주...",
+          "published": "2026-12-30T06:55:46Z",
+          "published_kst": "2026-12-30 15:55",
+          "score": 9.5,
           "sent": false
         },
         {
-          "id": "7fd33ad570ab",
+          "id": "30fe3d03e96d",
           "cat": "kr",
-          "title": "펀드·ETF 수익률부터 보수까지 검색...한국펀드평가, '모두의 펀드' 출시",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014565438886",
-          "source": "머니투데이",
-          "summary": "펀드평가사 한국펀드평가가 공모펀드와 ETF(상장지수펀드) 정보를 무료로 검색, 확인할 수 있는 '모두의 펀드' 서비스를 출시한다. 개별 펀드 성과부터 펀드 유형별 평균 성과와 판매사 정보, ETF 성과까지 다양한 정보를 확인할 수 있는 서비스다. 한국펀드평가는 내년 1월 1일 펀드정보서비스 '모두의 펀드'를 정식 오픈한…",
-          "published": "2026-12-30T06:07:04Z",
-          "published_kst": "2026-12-30 15:07",
-          "score": 14.5,
+          "title": "[거래소 외국인] 삼성전자 팔고 LG씨엔에스·포스코퓨처엠 담았다…대형주 수급 엇갈려",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94aE5MVzZQR0tYanJwRERQZEMxYVRrTWFlcUdhOGZWdlgwQzk0ZmtfS3NHUnJCMEFqVkVweG92U1l0YjdVQVV4dDF0TE9vdzdSM3JpRE5MMU1Ddnk3OW0xSDFFVXcwMTFxTnFsRHlfS2V0UzA?oc=5",
+          "source": "핀포인트뉴스",
+          "summary": "",
+          "published": "2026-12-30T06:54:21Z",
+          "published_kst": "2026-12-30 15:54",
+          "score": 13.5,
           "sent": false
         },
         {
-          "id": "7f554ced3731",
+          "id": "846ed20ac28f",
           "cat": "kr",
-          "title": "내년 첫 증시 개장 1월4일 오전 10시…평소보다 1시간 늦춰",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014330814201",
+          "title": "이나인페이, 타발송금 9개월만에 지난해 연간실적 넘었다",
+          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015222758085",
           "source": "머니투데이",
-          "summary": "내년 첫 거래일인 1월4일 국내 증시가 평소보다 1시간 늦은 오전 10시에 개장한다. 한국거래소는 내년 1월4일 오전 9시부터 10시10분까지 서울 여의도 한국거래소 서울사옥 마켓스퀘어 2층 종합홍보관에서 '2027년도 증권·파생상품시장 개장식'을 개최한다고 30일 밝혔다. 개장식 진행에 따라 새해 첫 정규시장 매매는…",
-          "published": "2026-12-30T05:35:22Z",
-          "published_kst": "2026-12-30 14:35",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "dafc2110dc19",
-          "cat": "kr",
-          "title": "아이컴포넌트, ESL 독점 지위로 실적성장… 태양전지 필름 성과 기대",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014255170788",
-          "source": "머니투데이",
-          "summary": "유안타증권은 아이컴포넌트가 전자가격표시기(ESL)용 배리어필름 시장의 독점적 지위를 바탕으로 실적 성장을 이어가는 가운데, 페로브스카이트 태양전지용 배리어필름이 새 성장동력이 될 것이라고 30일 분석했다. 투자의견과 목표주가는 제시하지 않았다. 권명준 유안타증권 연구원은 \"아이컴포넌트는 차세대 에너지 소재 기술을 갖춘…",
-          "published": "2026-12-30T05:28:33Z",
-          "published_kst": "2026-12-30 14:28",
+          "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 코스닥 상장을 추진 중인 이나인페이가 올해 3분기 누적 타발송금액은 5276억원을 기록했다고 30일 밝혔다. 타발송금은 해외에서 국내로 들어오는 송금을 뜻한다. 이는 지난해 연간 실적인 5184억원을…",
+          "published": "2026-12-30T06:54:10Z",
+          "published_kst": "2026-12-30 15:54",
           "score": 11.0,
           "sent": false
         }
@@ -424,6 +424,30 @@
       "count": 14,
       "items": [
         {
+          "id": "53fd9e61268c",
+          "cat": "us",
+          "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+          "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "source": "CNBC Top News",
+          "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+          "published": "2026-12-30T07:49:43Z",
+          "published_kst": "2026-12-30 16:49",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "241b275b1cdd",
+          "cat": "us",
+          "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.48%",
+          "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-048-5107114",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T07:05:03Z",
+          "published_kst": "2026-12-30 16:05",
+          "score": 10.5,
+          "sent": false
+        },
+        {
           "id": "61173d6b11d4",
           "cat": "us",
           "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -432,55 +456,7 @@
           "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
           "published": "2026-12-30T06:23:11Z",
           "published_kst": "2026-12-30 15:23",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "96558240543e",
-          "cat": "us",
-          "title": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
-          "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T06:13:04Z",
-          "published_kst": "2026-12-30 15:13",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "8dc05ece75cf",
-          "cat": "us",
-          "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%",
-          "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-079-5107095",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T06:00:04Z",
-          "published_kst": "2026-12-30 15:00",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "4a69071212aa",
-          "cat": "us",
-          "title": "U.S. stock futures tick higher ahead of Fed minutes",
-          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T05:40:09Z",
-          "published_kst": "2026-12-30 14:40",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "6760ada1c5d7",
-          "cat": "us",
-          "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%",
-          "link": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T05:30:04Z",
-          "published_kst": "2026-12-30 14:30",
-          "score": 11.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -504,7 +480,7 @@
           "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
           "published": "2026-12-30T04:51:27Z",
           "published_kst": "2026-12-30 13:51",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -528,7 +504,7 @@
           "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
           "published": "2026-12-30T01:33:00Z",
           "published_kst": "2026-12-30 10:33",
-          "score": 11.5,
+          "score": 10.5,
           "sent": false
         },
         {
@@ -590,11 +566,299 @@
           "published_kst": "2026-12-30 06:35",
           "score": 7.0,
           "sent": false
+        },
+        {
+          "id": "b074bb6e9905",
+          "cat": "us",
+          "title": "[美특징주]엔비디아, 경쟁 구도 변화 속 주가 하락…고객사들, 구글·AMD 칩 검토 확대",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSE9WWkZsZ2lqNHlpSnF5NEpzaHBOTkpqNUliOTVhM0Q2bVdWdlp3aEtkM1FFRUVLanJzU2hDZDl1VWVFOURVMDRFbjRFbllJZFhpUmtOM09wX2tNN2tNR2JRYklOMTAtc21JNVVjX0lmeW9ETWh5TGk0REE4TVZ4MQ?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-29T21:34:35Z",
+          "published_kst": "2026-12-30 06:34",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "1106d32d660f",
+          "cat": "us",
+          "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+          "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+          "published": "2026-12-29T18:05:00Z",
+          "published_kst": "2026-12-30 03:05",
+          "score": 3.5,
+          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "53fd9e61268c",
+      "cat": "us",
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "source": "CNBC Top News",
+      "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "published": "2026-12-30T07:49:43Z",
+      "published_kst": "2026-12-30 16:49",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "743bb64c9130",
+      "cat": "kr",
+      "title": "반도체 열풍에 9672조원 오갔는데… 연말 코스피는 '거래 가뭄'",
+      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014062765822",
+      "source": "머니투데이",
+      "summary": "코스피, 일평균 거래대금 6개월 연속 감소… 코스닥은 12월 한 달 새 42% 증가 올해 반도체 열풍에 힘입어 국내 증시 거래대금이 지난해의 두 배 수준으로 불어났다. 올 상반기 사상 최고치 행진을 경신하며 주식 열풍이 분 영향이다. 하반기 들어선 투자 심리가 위축되면서 일평균 거래대금이 50조원대에서 15조원대로 뚝…",
+      "published": "2026-12-30T07:48:51Z",
+      "published_kst": "2026-12-30 16:48",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "c96d81fe4e15",
+      "cat": "kr",
+      "title": "국고채 금리 대체로 하락…외인 선물 매수 영향(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261230148551008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 강수지 기자 = 30일 국고채 금리는 대체로 하락했다.",
+      "published": "2026-12-30T07:48:13Z",
+      "published_kst": "2026-12-30 16:48",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "3f5bbe22832f",
+      "cat": "kr",
+      "title": "포스코 회장 후보군 33명 확정…추후 20여명 롱리스트 압축",
+      "link": "https://www.mt.co.kr/industry/2026/12/30/2026123016384620200",
+      "source": "머니투데이",
+      "summary": "포스코홀딩스 회장후보추천위원회는 포스코그룹 신임 회장 내부 후보군을 포함해 총 33명의 내부·외부 후보군 구성을 완료했다고 30일 밝혔다. 회추위는 지난 17일부터 28일까지 진행한 주요주주 추천과 서치펌 공모를 통한 외부후보 모집을 마감했다. 회추위는 이번에 구성된 내부·외부 후보군에 대한 자체심사에 착수했다. 이 중…",
+      "published": "2026-12-30T07:45:33Z",
+      "published_kst": "2026-12-30 16:45",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "90e72466ca20",
+      "cat": "coin",
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+      "published": "2026-12-30T07:44:17Z",
+      "published_kst": "2026-12-30 16:44",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "0b6a99e608ab",
+      "cat": "kr",
+      "title": "국고채 금리 대체로 하락…3년물 연 3.511%",
+      "link": "https://www.yna.co.kr/view/AKR20261230148500008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 30일 국고채 금리가 대체로 하락했다.",
+      "published": "2026-12-30T07:44:02Z",
+      "published_kst": "2026-12-30 16:44",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "3c65a3adf1cd",
+      "cat": "kr",
+      "title": "시장 경쟁제한 우려?…비현실적 논리에 '반박' 나선 업계",
+      "link": "https://www.mt.co.kr/economy/2026/12/30/2026123014003124940",
+      "source": "머니투데이",
+      "summary": "공정거래위원회가 30일 네이버파이낸셜과 두나무 간 기업결합을 불허한 가운데 업계가 공정위의 판단에 반박하고 나섰다. 공정위가 내세운 논리들이 현실적이지 않은 지적인데다 영업 조건·방식·범위 등을 통제하는 '행태적 조치'로 충분히 방지할 수 있다는 취지에서다. 특히 지난달 공정위 심사관이 경쟁제한 우려를 해소하기 위한 시…",
+      "published": "2026-12-30T07:40:36Z",
+      "published_kst": "2026-12-30 16:40",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "6b103cfc5543",
+      "cat": "kr",
+      "title": "AI 보안 우려 속 코스피 약세마감…전문가 \"저평가주 주목\"",
+      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123016322969645",
+      "source": "머니투데이",
+      "summary": "[내일의 전략] 올해 증시 마지막 거래일인 이날 코스피가 전일 미국 뉴욕증시의 반도체 종목 중심 침체 여파로 약세 마감했다. 개인이 조단위로 주식을 매입했지만 지수 방어에는 실패했다. 증시 전문가들은 내년 1월 저평가 종목에 주목해야한다고 밝혔다. 30일 코스피 지수는 전 거래일 대비 60.64포인트(1.16%) 내린…",
+      "published": "2026-12-30T07:40:31Z",
+      "published_kst": "2026-12-30 16:40",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "ddaadec15611",
+      "cat": "kr",
+      "title": "연말 달러 수급 변화에 환율 반등…외국인 배당금 53억불 변수",
+      "link": "https://www.mt.co.kr/economy/2026/12/30/2026123016123260994",
+      "source": "머니투데이",
+      "summary": "원/달러 환율이 1330원대 초반에서 상승 마감했다. 수출업체의 연말 달러 매도 물량이 상당 부분 소화된 가운데 외국인 배당금 역송금 수요에 대한 경계감이 커지고 있다. 30일 서울 외환시장에서 원/달러 환율은 전 거래일보다 2.7원 오른 1333.0원에 주간 거래를 마쳤다. 글로벌 달러 강세 압력은 여전하다. 주요 6…",
+      "published": "2026-12-30T07:39:46Z",
+      "published_kst": "2026-12-30 16:39",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "9cfb7874d8d5",
+      "cat": "coin",
+      "title": "[ETF 특징주] 168% 올랐던 비트코인 ETF, 3년 만에 '원점'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ19wZUN6WGxsdFRSTXM3elIxLWpnSHM5NFlWRVdzeTliVXJBQWYzUXlSWHUwYm9PZjFpQWlMUldCVlZSZHVJb2U3cTdBQkpPeVpsTHRueGJ3OWZj?oc=5",
+      "source": "뉴스핌",
+      "summary": "",
+      "published": "2026-12-30T07:33:00Z",
+      "published_kst": "2026-12-30 16:33",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "1d259902982a",
+      "cat": "coin",
+      "title": "21셰어즈, 美 ETF 15개 중 9개 청산⋯도지·이더리움·솔라나도 포함",
+      "link": "https://www.blockmedia.co.kr/archives/1185154?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "21셰어즈(21Shares)가 미국 시장에 상장한 디지털자산(가상자산) 상장지수펀드(ETF) 3종을 추가로 폐쇄·청산한다. 앞서 발표한 6종에 이어 이더리움과 솔라나, 도지코인 ETF까지 대상에 포함했다. 이번 조치로 21셰어즈의 미국 상장 ETF 15개 가운데 9개가 청산 절차를 밟게 된다. 21셰어즈는 29일(현지시…",
+      "published": "2026-12-30T07:30:13Z",
+      "published_kst": "2026-12-30 16:30",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "34b20ecf366b",
+      "cat": "coin",
+      "title": "코인 대신 자사주 사들이는 '큰손'들…스트래티지, 비트코인 매입액 10배 투입",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSkZmZ3hjZWNjUFBtRGE4ZEplazVDN1FTdjBHV3hCSTI0RzlKZEpIWHRIMENaVVN0UXp4TFRXYTlHeHh2dmVQVTY4N0hULW9QaC1FVVNrTURrdGc2a2NfUldtNWg0UQ?oc=5",
+      "source": "뉴스1",
+      "summary": "",
+      "published": "2026-12-30T07:26:30Z",
+      "published_kst": "2026-12-30 16:26",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "d889cdddb36e",
+      "cat": "kr",
+      "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
+      "link": "https://www.yna.co.kr/view/AKR20261230139800002",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율이 30일 달러 강세 속에 상승했다.",
+      "published": "2026-12-30T07:13:24Z",
+      "published_kst": "2026-12-30 16:13",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "db4b8335a74f",
+      "cat": "kr",
+      "title": "\"개미 1.5조 매수 역부족\"...올해 마지막 거래일, 코스피 '약세 마감'",
+      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015462616538",
+      "source": "머니투데이",
+      "summary": "[마감 시황] 올해 증시 마지막 거래일인 이날 코스피가 약세 마감했다. 전일 미국 뉴욕증시의 반도체 종목 중심 침체 여파가 국내까지 이어진 것으로 분석된다. 개인이 조단위 주식을 매입했지만 외국인과 기관이 동반 이탈했다. 30일 코스피 지수는 전 거래일 대비 60.64포인트(1.16%) 내린 5177.80으로 마감했다.…",
+      "published": "2026-12-30T07:10:16Z",
+      "published_kst": "2026-12-30 16:10",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "342d5d88da01",
+      "cat": "coin",
+      "title": "[코인뉴스] 비트코인, 과거 약세장보다 깊게 빠졌다",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPakRLNTZXNzVpUkpkSldoY0FqR2dDY0N0LW91N3dXNldwVjlKYnlkTmlteVNwdEhTT3ZCTDZheEVjYUIyWG1rUG1DOXF6TWY4U3MtaHc4OUhxNmdKV3JJV0I0Qmg3NXI3UEd0SU91VDJzRkp6NzV3cUVxZmJIYXF4dlFmNFAwSGxYanB0bnZscW1WU1JpWmUtUDRBdm43RlJ2QVB3V3dWSS1RTnhDZnNjNzlNT09tOVZVdVhxdzc5NC00OFFqV3BlSGRGVGpNdUw3cngwS0dOSkZrWUNDVDRlN2FDX18wSXdxZVZmUXZyTkhFV2p0VVBvNDNfS3BLLVA5a2Fpd2sxZFZfVkhMbDd0WFdqcThzVkE?oc=5",
+      "source": "데일리안",
+      "summary": "",
+      "published": "2026-12-30T07:09:00Z",
+      "published_kst": "2026-12-30 16:09",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "f6cfd026c8ef",
+      "cat": "kr",
+      "title": "'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261230133751008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 곽윤아 기자 = 코스피가 올해 마지막 거래일인 30일 1% 넘게 하락해 5,100대에서 장을 마감했다.",
+      "published": "2026-12-30T07:07:09Z",
+      "published_kst": "2026-12-30 16:07",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "241b275b1cdd",
+      "cat": "us",
+      "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.48%",
+      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-048-5107114",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T07:05:03Z",
+      "published_kst": "2026-12-30 16:05",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "c1a6b321fa3f",
+      "cat": "kr",
+      "title": "썸에이지 \"종속회사 챔피언스튜디오 주식 35억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261230138900008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 썸에이지[208640]는 온라인/모바일 게임 개발 및 서비스, 유통 종속회사 챔피언스튜디오의 주식 35만주를 3...",
+      "published": "2026-12-30T07:00:33Z",
+      "published_kst": "2026-12-30 16:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "bf5fadc2e7ad",
+      "cat": "kr",
+      "title": "웰크론한텍 \"계열사 아리웰에너지 주식 21억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261230138100008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 웰크론한텍[076080]은 폐기물종합재활용, 전기발전 공급 및 판매 계열사 아리웰에너지의 주식 21만3천891주...",
+      "published": "2026-12-30T06:55:46Z",
+      "published_kst": "2026-12-30 15:55",
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "30fe3d03e96d",
+      "cat": "kr",
+      "title": "[거래소 외국인] 삼성전자 팔고 LG씨엔에스·포스코퓨처엠 담았다…대형주 수급 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94aE5MVzZQR0tYanJwRERQZEMxYVRrTWFlcUdhOGZWdlgwQzk0ZmtfS3NHUnJCMEFqVkVweG92U1l0YjdVQVV4dDF0TE9vdzdSM3JpRE5MMU1Ddnk3OW0xSDFFVXcwMTFxTnFsRHlfS2V0UzA?oc=5",
+      "source": "핀포인트뉴스",
+      "summary": "",
+      "published": "2026-12-30T06:54:21Z",
+      "published_kst": "2026-12-30 15:54",
+      "score": 13.5,
+      "sent": false
+    },
+    {
+      "id": "846ed20ac28f",
+      "cat": "kr",
+      "title": "이나인페이, 타발송금 9개월만에 지난해 연간실적 넘었다",
+      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015222758085",
+      "source": "머니투데이",
+      "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 코스닥 상장을 추진 중인 이나인페이가 올해 3분기 누적 타발송금액은 5276억원을 기록했다고 30일 밝혔다. 타발송금은 해외에서 국내로 들어오는 송금을 뜻한다. 이는 지난해 연간 실적인 5184억원을…",
+      "published": "2026-12-30T06:54:10Z",
+      "published_kst": "2026-12-30 15:54",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "19c6084c6264",
+      "cat": "coin",
+      "title": "[영상] 2027년 비트코인 최고가 경신 6가지 조건",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zWnR4MGx2dEpfVFBPc0Jpb0JYTnU3SGxTeVNVTW0tTnByNmVMeVpXTWlKNWFMNmZocVNNeHIyZzJmeEtaZjk4Ti14aGVQS01ycGpZS1BVNGF6WTRwc0VlZjNqYnBycFJkSG1nTXYtNXBldw?oc=5",
+      "source": "디지털애셋",
+      "summary": "",
+      "published": "2026-12-30T06:45:00Z",
+      "published_kst": "2026-12-30 15:45",
+      "score": 9.5,
+      "sent": false
+    },
     {
       "id": "720523d978c0",
       "cat": "coin",
@@ -604,7 +868,7 @@
       "summary": "",
       "published": "2026-12-30T06:43:00Z",
       "published_kst": "2026-12-30 15:43",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -616,91 +880,7 @@
       "summary": "코스피가 올해 마지막 거래일에 반도체주 약세와 외국인·기관의 동반 매도에 1% 넘게 하락하며 5100선에서 거래를 마쳤다. 반면 코스닥은 이차전지와 바이오주 강세에 힘입어 2% 넘게 상승했다. 30일 한국거래소에 따르면 코스피는 전 거래일보다 60.64포인트(1.16%) 내린 5177.80에 마감했다. 지수는 전 거래일…",
       "published": "2026-12-30T06:40:51Z",
       "published_kst": "2026-12-30 15:40",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "535a848a7b23",
-      "cat": "kr",
-      "title": "코스피, 1.16% 내린 5,177.80에 올해 마감…개인은 1조원 순매수",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EYWtUQ09FdEMtNF9JR0xSYnRtQ3pJdFhDVHhUb2EzeXdaOWJweUFfTjBodUpxdEktcFNkclVYNzlYMGZlSW82eWVybU5nem4tZFNpOXI1em5fR0FWUTRKZDlQR3pieFF5R1J6WlRwaHLSAXRBVV95cUxNbmJlcnVEbmlTVHBwNkcwX1FudXRoaFVHLXVFZkhyd2hZbG01dWlXNUJNdVRlZHdTLVNtaWRoN3BvdURXQnRnamJBeTQ3LU55Yks4aHB4SkhnQXhGcnY1TUhaaHFNYjBtLURnN3RjeFoxd3p5NQ?oc=5",
-      "source": "연합인포맥스",
-      "summary": "",
-      "published": "2026-12-30T06:39:07Z",
-      "published_kst": "2026-12-30 15:39",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "9e3246681703",
-      "cat": "kr",
-      "title": "IPARK현산 올해 도시정비 6조8천216억원 수주…역대 최고 실적",
-      "link": "https://www.yna.co.kr/view/AKR20261230128900003",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 오예진 기자 = IPARK현대산업개발은 올해 도시정비사업에서 총 6조8천216억원을 수주하며 역대 최고 실적을 달성했다고 30...",
-      "published": "2026-12-30T06:37:25Z",
-      "published_kst": "2026-12-30 15:37",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "9db3f4e6d2f1",
-      "cat": "kr",
-      "title": "코스피, 1.16% 내려 5,177로 올해 마감…연간 상승률 22.9%",
-      "link": "https://www.yna.co.kr/view/AKR20261230133700008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 곽윤아 기자 = 코스피가 올해 마지막 거래일인 30일 1% 넘게 하락해 5,100대에서 장을 마감했다.",
-      "published": "2026-12-30T06:37:02Z",
-      "published_kst": "2026-12-30 15:37",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "7552e90deb1f",
-      "cat": "kr",
-      "title": "원/달러 환율, 2.7원 오른 1333.0원 마감",
-      "link": "https://www.mt.co.kr/economy/2026/12/30/2026123015352754441",
-      "source": "머니투데이",
-      "summary": "30일 서울외환시장 오후3시30분 주간거래 종가...",
-      "published": "2026-12-30T06:35:50Z",
-      "published_kst": "2026-12-30 15:35",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "519facdd5f0a",
-      "cat": "kr",
-      "title": "[스팟] 코스닥 17.31포인트(2.27%) 오른 779.11 마감",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015313544867",
-      "source": "머니투데이",
-      "summary": "30일 코스닥 마감....",
-      "published": "2026-12-30T06:33:16Z",
-      "published_kst": "2026-12-30 15:33",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "27a0b9341b1a",
-      "cat": "kr",
-      "title": "현대차·기아, 올해 판매 목표 달성 불투명..내년 신차로 '반등' 노린다",
-      "link": "https://www.mt.co.kr/industry/2026/12/30/2026123015250891067",
-      "source": "머니투데이",
-      "summary": "현대자동차·기아의 올해 판매 목표 달성이 쉽지 않을 전망이다. 원화 강세와 원자재 부담이 겹치면서 수익성도 내년 상반기까지 부진이 예상된다. 현대차그룹은 내년 공격적인 신차 출시로 판매를 늘리고 수익성도 높인다는 목표다. 30일 관련 업계에 따르면 현대차의 올해 1~11월 글로벌 판매량은 355만829대로 지난해 같은…",
-      "published": "2026-12-30T06:33:04Z",
-      "published_kst": "2026-12-30 15:33",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "cba8607cbe16",
-      "cat": "kr",
-      "title": "[스팟] 코스피 60.64포인트(1.16%) 내린 5177.80 마감",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015311323566",
-      "source": "머니투데이",
-      "summary": "30일 코스피 마감....",
-      "published": "2026-12-30T06:31:26Z",
-      "published_kst": "2026-12-30 15:31",
-      "score": 8.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -712,19 +892,7 @@
       "summary": "",
       "published": "2026-12-30T06:31:16Z",
       "published_kst": "2026-12-30 15:31",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "f08732f46ba1",
-      "cat": "kr",
-      "title": "[외환] 원/달러 환율 2.7원 오른 1,333.0원(15:30 기준가)",
-      "link": "https://www.yna.co.kr/view/AKR20261230131800002",
-      "source": "연합뉴스 경제",
-      "summary": "(",
-      "published": "2026-12-30T06:30:58Z",
-      "published_kst": "2026-12-30 15:30",
-      "score": 7.0,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -736,19 +904,7 @@
       "summary": "",
       "published": "2026-12-30T06:25:15Z",
       "published_kst": "2026-12-30 15:25",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "8ac4b86b286a",
-      "cat": "kr",
-      "title": "[더벨]이나인페이, 타발송금 9개월 만에 지난해 연간 실적 넘어",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123015239622188",
-      "source": "머니투데이",
-      "summary": "더벨|이 기사는 12월30일(15:21) 자본시장 미디어 '머니투데이 thebell'에 출고된 기사입니다. 코스닥 상장을 추진 중인 이나인페이의 타발송금액이 올해 3분기 만에 지난해 연간 규모를 넘어섰다. 타발송금은 해외에서 국내로 들어오는 송금을 말한다. 베트남발 송금이 성장을 이끌면서 전체 해외송금에서 타발송금이 차…",
-      "published": "2026-12-30T06:25:13Z",
-      "published_kst": "2026-12-30 15:25",
-      "score": 12.5,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -760,43 +916,7 @@
       "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
       "published": "2026-12-30T06:23:11Z",
       "published_kst": "2026-12-30 15:23",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "04682bbc9c8c",
-      "cat": "kr",
-      "title": "쎄니트 \"종속회사 이노그린메탈 주식 80억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261230128300008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 쎄니트[037760]는 1차 금속제품 및 금속광물 제조 및 판매 종속회사 이노그린메탈의 주식 106만6천666주...",
-      "published": "2026-12-30T06:15:38Z",
-      "published_kst": "2026-12-30 15:15",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "96558240543e",
-      "cat": "us",
-      "title": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T06:13:04Z",
-      "published_kst": "2026-12-30 15:13",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "66d8b5cad606",
-      "cat": "kr",
-      "title": "현대차·기아 올해 판매목표 '빠듯'…내년 하반기 반등 노린다",
-      "link": "https://www.mt.co.kr/industry/2026/12/30/2026123013524430495",
-      "source": "머니투데이",
-      "summary": "현대차와 기아가 올해 판매 목표를 채우기 어려울 전망이다. 원화 강세와 원자재 부담이 겹치면서 수익성도 내년 상반기까지 부진하다가 하반기부터 회복될 것이란 관측이 나온다. 30일 관련 업계에 따르면 현대차의 올해 1~11월 글로벌 판매량은 355만829대로 지난해 같은 기간보다 6.8% 줄었다. 현대차는 지난 10월 생…",
-      "published": "2026-12-30T06:10:02Z",
-      "published_kst": "2026-12-30 15:10",
-      "score": 10.5,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -808,19 +928,7 @@
       "summary": "",
       "published": "2026-12-30T06:08:45Z",
       "published_kst": "2026-12-30 15:08",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "7fd33ad570ab",
-      "cat": "kr",
-      "title": "펀드·ETF 수익률부터 보수까지 검색...한국펀드평가, '모두의 펀드' 출시",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014565438886",
-      "source": "머니투데이",
-      "summary": "펀드평가사 한국펀드평가가 공모펀드와 ETF(상장지수펀드) 정보를 무료로 검색, 확인할 수 있는 '모두의 펀드' 서비스를 출시한다. 개별 펀드 성과부터 펀드 유형별 평균 성과와 판매사 정보, ETF 성과까지 다양한 정보를 확인할 수 있는 서비스다. 한국펀드평가는 내년 1월 1일 펀드정보서비스 '모두의 펀드'를 정식 오픈한…",
-      "published": "2026-12-30T06:07:04Z",
-      "published_kst": "2026-12-30 15:07",
-      "score": 14.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -832,19 +940,7 @@
       "summary": "",
       "published": "2026-12-30T06:04:15Z",
       "published_kst": "2026-12-30 15:04",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "d6b4dba8269e",
-      "cat": "coin",
-      "title": "[시세] 도지코인(DOGE) 0.0467달러 밀렸다…금리·ETF 악재 겹쳐",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zVTdVLXk1MDVWcXFyb3BFT1BOYWNFdmZCcER5U2pjYjV3WkZTWHJPMXg3UFhlV1Y1Q1c2S1FOcUtHNWJzdENfbGpR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-30T06:01:27Z",
-      "published_kst": "2026-12-30 15:01",
-      "score": 11.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -856,19 +952,7 @@
       "summary": "",
       "published": "2026-12-30T06:00:25Z",
       "published_kst": "2026-12-30 15:00",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "8dc05ece75cf",
-      "cat": "us",
-      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%",
-      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-079-5107095",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T06:00:04Z",
-      "published_kst": "2026-12-30 15:00",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -880,114 +964,6 @@
       "summary": "",
       "published": "2026-12-30T06:00:01Z",
       "published_kst": "2026-12-30 15:00",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "82be068ac9e2",
-      "cat": "coin",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "2026-12-30T06:00:00Z",
-      "published_kst": "2026-12-30 15:00",
-      "score": 14.5,
-      "sent": false
-    },
-    {
-      "id": "6fde141b3b7c",
-      "cat": "coin",
-      "title": "업비트 거래소에서 금일 가장 주목 받는 가상화폐는…",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeUs3VlhkVXlPdzljREVnUlE5RE9DcXhHZm5fZEtITWhHZDJycjhvNEM0S09DWmZUS1p1LWJYeVpJYzhjQjc4R3N0NUlDV1VMeDQ5emNrSl92eVdnR1ZVaE5XUlZvTVlDbmpudQ?oc=5",
-      "source": "경향게임스",
-      "summary": "",
-      "published": "2026-12-30T05:52:58Z",
-      "published_kst": "2026-12-30 14:52",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "fd4e9911dc42",
-      "cat": "coin",
-      "title": "암호화폐 연말 반등 물거품 되나…비트코인·이더리움·리플 동반 하락 위기",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nQV9ISGdfcTlBWENZRFJWSHlqZzVZZG9MR2tVTWtjZzB2cEJuRGRoTmsxWlVuOXZJX3RnTFg0RzhXWDdkcjdwdzRR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-30T05:48:00Z",
-      "published_kst": "2026-12-30 14:48",
-      "score": 13.5,
-      "sent": false
-    },
-    {
-      "id": "b3efee8160a5",
-      "cat": "coin",
-      "title": "유에스디에이아이, 1억1300만달러 GPU 담보대출 에스크로 예치⋯기관 대출기관 2곳 추가 참여",
-      "link": "https://www.blockmedia.co.kr/archives/1185123?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[블록미디어 황효준 에디터] 온체인 기반 그래픽처리장치(GPU) 담보대출 인프라를 구축하는 유에스디에이아이(USD.AI)가 클라우드넥스젠(CloudNexgen)에 대한 선순위 담보대출 규모를 기존 1억600만달러에서 1억1300만달러로 확대했다. 대출금은 에스크로에 예치됐다. 유에스디에이아이는 X(옛 트위터)를 통해 이…",
-      "published": "2026-12-30T05:40:41Z",
-      "published_kst": "2026-12-30 14:40",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "4a69071212aa",
-      "cat": "us",
-      "title": "U.S. stock futures tick higher ahead of Fed minutes",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T05:40:09Z",
-      "published_kst": "2026-12-30 14:40",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "461854a3e9e4",
-      "cat": "coin",
-      "title": "전쟁에도 금 내렸고 금리 인상 뒤 비트코인 올라…금·비트코인 흔든 2026년 9가지 사건",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kckJvWmlST1VLRGlSMGdXRW1KTUtKTjNzemJpNXQzak9iZjRDNXVPaHR2SGdGUWx5RVhDQ0JOWEFIM3ZjSXZ3c3RVRlBLSklCNWxWTFFvVkJmZmNZcXdB?oc=5",
-      "source": "조세일보",
-      "summary": "",
-      "published": "2026-12-30T05:37:26Z",
-      "published_kst": "2026-12-30 14:37",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "7f554ced3731",
-      "cat": "kr",
-      "title": "내년 첫 증시 개장 1월4일 오전 10시…평소보다 1시간 늦춰",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014330814201",
-      "source": "머니투데이",
-      "summary": "내년 첫 거래일인 1월4일 국내 증시가 평소보다 1시간 늦은 오전 10시에 개장한다. 한국거래소는 내년 1월4일 오전 9시부터 10시10분까지 서울 여의도 한국거래소 서울사옥 마켓스퀘어 2층 종합홍보관에서 '2027년도 증권·파생상품시장 개장식'을 개최한다고 30일 밝혔다. 개장식 진행에 따라 새해 첫 정규시장 매매는…",
-      "published": "2026-12-30T05:35:22Z",
-      "published_kst": "2026-12-30 14:35",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "6760ada1c5d7",
-      "cat": "us",
-      "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%",
-      "link": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T05:30:04Z",
-      "published_kst": "2026-12-30 14:30",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "dafc2110dc19",
-      "cat": "kr",
-      "title": "아이컴포넌트, ESL 독점 지위로 실적성장… 태양전지 필름 성과 기대",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014255170788",
-      "source": "머니투데이",
-      "summary": "유안타증권은 아이컴포넌트가 전자가격표시기(ESL)용 배리어필름 시장의 독점적 지위를 바탕으로 실적 성장을 이어가는 가운데, 페로브스카이트 태양전지용 배리어필름이 새 성장동력이 될 것이라고 30일 분석했다. 투자의견과 목표주가는 제시하지 않았다. 권명준 유안타증권 연구원은 \"아이컴포넌트는 차세대 에너지 소재 기술을 갖춘…",
-      "published": "2026-12-30T05:28:33Z",
-      "published_kst": "2026-12-30 14:28",
       "score": 11.0,
       "sent": false
     },
@@ -1012,7 +988,7 @@
       "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
       "published": "2026-12-30T04:51:27Z",
       "published_kst": "2026-12-30 13:51",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -1036,7 +1012,7 @@
       "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
       "published": "2026-12-30T01:33:00Z",
       "published_kst": "2026-12-30 10:33",
-      "score": 11.5,
+      "score": 10.5,
       "sent": false
     },
     {
@@ -1097,6 +1073,30 @@
       "published": "2026-12-29T21:35:05Z",
       "published_kst": "2026-12-30 06:35",
       "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "b074bb6e9905",
+      "cat": "us",
+      "title": "[美특징주]엔비디아, 경쟁 구도 변화 속 주가 하락…고객사들, 구글·AMD 칩 검토 확대",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSE9WWkZsZ2lqNHlpSnF5NEpzaHBOTkpqNUliOTVhM0Q2bVdWdlp3aEtkM1FFRUVLanJzU2hDZDl1VWVFOURVMDRFbjRFbllJZFhpUmtOM09wX2tNN2tNR2JRYklOMTAtc21JNVVjX0lmeW9ETWh5TGk0REE4TVZ4MQ?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-29T21:34:35Z",
+      "published_kst": "2026-12-30 06:34",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "1106d32d660f",
+      "cat": "us",
+      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+      "published": "2026-12-29T18:05:00Z",
+      "published_kst": "2026-12-30 03:05",
+      "score": 3.5,
       "sent": false
     }
   ],
