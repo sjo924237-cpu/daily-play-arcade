@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-30T11:36:08Z",
-  "generated_at_kst": "2026-12-30 20:36",
+  "generated_at": "2026-12-30T12:43:37Z",
+  "generated_at_kst": "2026-12-30 21:43",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48882.0,
-        "krw": 65105565,
-        "change_24h": 1.25
+        "usd": 48688.0,
+        "krw": 64891926,
+        "change_24h": 0.83
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1585.27,
-        "krw": 2111391,
-        "change_24h": 2.36
+        "usd": 1578.19,
+        "krw": 2103438,
+        "change_24h": 2.02
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.6,
-        "krw": 80716,
-        "change_24h": 1.85
+        "usd": 60.35,
+        "krw": 80432,
+        "change_24h": 1.47
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.76,
-        "krw": 1011,
-        "change_24h": 0.47
+        "krw": 1007,
+        "change_24h": 0.22
       }
     ],
     "fx": {
-      "usd_krw": 1331.54,
-      "change_pct": 0.03
+      "usd_krw": 1332.84,
+      "change_pct": 0.13
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -0.61
       }
     ],
-    "updated_at": "2026-12-30T11:36:34Z"
+    "updated_at": "2026-12-30T12:44:03Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,102 @@
       "count": 14,
       "items": [
         {
+          "id": "a9934532f041",
+          "cat": "coin",
+          "title": "이더리움(ETH) 시세 1600달러 돌파할까…1월 7일 업그레이드 앞두고 이목",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EXzBOU3pWT0dwaVp1RHlYOXhvelRRNUZFa0d5dGNzS2liU3k5QXhySXZKR2g4cUJkcFd6bDVnZ2NpelF2YjNEQnNIdmdtQ2FXVVg1NzFNR0ZNNWhPQXdqb0p1VWlYblU?oc=5",
+          "source": "CBC뉴스",
+          "summary": "",
+          "published": "2026-12-30T12:35:43Z",
+          "published_kst": "2026-12-30 21:35",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "aa7ab21aaf92",
+          "cat": "coin",
+          "title": "Bittensor stopped producing blocks, but one wallet kept selling Wrapped TAO on Ethereum",
+          "link": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/",
+          "source": "CryptoSlate",
+          "summary": "Etherscan shows two nearly identical transfers less than 13 minutes apart, leaving the source of the ether unclear. Read the full story on CryptoSlate Understand the crypto storie…",
+          "published": "2026-12-30T12:31:34Z",
+          "published_kst": "2026-12-30 21:31",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "624bbf6a2439",
+          "cat": "coin",
+          "title": "바이낸스 월간 비트코인 유입량, 13개월 만 최대…매도 압력 높아지나",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54UnozU3RGM1ZhTmpnWE5icG9NZEttYktYU2xTZFMwcmludTJ5Y1JRRVNGa1h6WU52bXpFaGRuZ29CWlgwd2ExNTlIM0JWUENMWTBlY0pWQVE?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-30T12:30:47Z",
+          "published_kst": "2026-12-30 21:30",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "24a379e19c91",
+          "cat": "coin",
+          "title": "비트코인 4만 9,000달러 회복 눈앞…새해 5만 달러 재돌파 가능할까",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xSUo0OTdUdHE4MkdqYmRJcTNpVzNJU29BODlvTkxOYWhGTElnQm5kcnJlbUUyUGJySWpHYjBySTYtTDUwRVZGb2x3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-30T12:13:00Z",
+          "published_kst": "2026-12-30 21:13",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "461b4b6d29b4",
+          "cat": "coin",
+          "title": "브라질 비트코인서 빠져나간 BTC 29개, 12월 공개 준비금의 43%…감당 가능할까",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaTUdtUnpPdTFXUmxYTlpjc2JUc0ljbVpnUENpWWdUR1E4OG5oVndFSDVoZXFXMUMyZ1hpc0xfV0pEMTVNME1mcEk0Y0o3cEZON2V0d1RR?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2026-12-30T12:01:00Z",
+          "published_kst": "2026-12-30 21:01",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "858856e0875e",
+          "cat": "coin",
+          "title": "비트코인 거래소 해킹 670만달러, 브라질서 경고 뒤에도 입금 계속됐다",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXRmEwdlNScHdLdnBhdlVXeG5pa2ViaUViQllFaV8zNEN1YWxTLTlpazNYWUZoYlBOdC1GZl9YNW1jeEMwcUJmeW84QnhJaHRGNngxRHNhWmtDbF9FUkxxX0FIRE56Zw?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-30T11:55:41Z",
+          "published_kst": "2026-12-30 20:55",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "c11801808f45",
+          "cat": "coin",
+          "title": "폴리마켓, 연말 전 비트코인 4만 달러 하락 확률 0.55%로 평가",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FV2VfR2dBaGU3RE4tdUw3dV96YVJXWXQ2OHZOZWp6TzFuaUREZFJpbldkOGZFUFVFbXdSUjVuTE5aYzlvenNOQVFmVENCYXBhYk1xMFhydVpJVFI0cS1DaDRqZ3lhSkNnTk90dThzcnVLcjZKRDBjYQ?oc=5",
+          "source": "FinanceFeeds",
+          "summary": "",
+          "published": "2026-12-30T11:45:12Z",
+          "published_kst": "2026-12-30 20:45",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "5e7f8328aee2",
+          "cat": "coin",
+          "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+          "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+          "published": "2026-12-30T11:44:23Z",
+          "published_kst": "2026-12-30 20:44",
+          "score": 10.5,
+          "sent": false
+        },
+        {
           "id": "a3f663c0bbc2",
           "cat": "coin",
           "title": "Brazilian crypto exchange hack exposes the limits of proof of reserves",
@@ -80,7 +176,7 @@
           "summary": "The exchange said it was tracing assets after a wallet incident, leaving customers without a loss estimate or a reopening date. Read the full story on CryptoSlate Understand the c…",
           "published": "2026-12-30T11:31:03Z",
           "published_kst": "2026-12-30 20:31",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -92,7 +188,7 @@
           "summary": "",
           "published": "2026-12-30T11:30:09Z",
           "published_kst": "2026-12-30 20:30",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "",
           "published": "2026-12-30T11:23:44Z",
           "published_kst": "2026-12-30 20:23",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +212,7 @@
           "summary": "",
           "published": "2026-12-30T11:20:00Z",
           "published_kst": "2026-12-30 20:20",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +224,7 @@
           "summary": "",
           "published": "2026-12-30T11:14:50Z",
           "published_kst": "2026-12-30 20:14",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -140,103 +236,7 @@
           "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
           "published": "2026-12-30T11:01:03Z",
           "published_kst": "2026-12-30 20:01",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "cc3278e48e16",
-          "cat": "coin",
-          "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-          "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s…",
-          "published": "2026-12-30T11:00:00Z",
-          "published_kst": "2026-12-30 20:00",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "c36bde99563d",
-          "cat": "coin",
-          "title": "비트코인 낙관론 무너졌다…내년 전망 2.5만달러까지",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wcE81V1FfeHNEb3VQUEt6c2k4VDFmLVF2WV85aWZGTE5hMXZNWkZfa21hOVJRdEVHbEgtTldhS1JadzhPQldVMXVlZnlvNlhCRjNfZHMta19qTzZtcDZsaDRLcm0?oc=5",
-          "source": "포쓰저널",
-          "summary": "",
-          "published": "2026-12-30T10:50:15Z",
-          "published_kst": "2026-12-30 19:50",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "39b90cd4f3c8",
-          "cat": "coin",
-          "title": "아파트에 마약 숨기고 비트코인 챙긴 30대…2심도 실형",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wOTRmOGdDWUdzZDZaOU9EQy1uNXRSdTNCd1Y5MW1HeXlveVF6clBQX18wbU5DZkpkdVN5Ny1tbHJ6VkFiSE9nQ09ZMnVwVzF3OFhfOGJTc19IVHM?oc=5",
-          "source": "KBS 뉴스",
-          "summary": "",
-          "published": "2026-12-30T10:43:00Z",
-          "published_kst": "2026-12-30 19:43",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "a8023c972273",
-          "cat": "coin",
-          "title": "[코인시황] 비트코인, 4만8000달러선 회복…\"폭등의 시대 저무나\"",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uMENsenBIMjdQMk1FYjQyYUstRWw3SWw5a0RGZ2hjaHNHWFN5X1p1U0pPODRoWmsyVEhnMkpCRzJoLWFaWUl0VHF4S0lxNUxiWnRESUtTSFlnNXZV?oc=5",
-          "source": "뉴스핌",
-          "summary": "",
-          "published": "2026-12-30T10:36:00Z",
-          "published_kst": "2026-12-30 19:36",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "b5890eb9e6b1",
-          "cat": "coin",
-          "title": "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
-          "link": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
-          "source": "CryptoSlate",
-          "summary": "The injunction suspends Bitnomial’s stock approval but leaves the exchange’s proposed role in Payward’s US Hyperliquid markets open. Read the full story on CryptoSlate Understand…",
-          "published": "2026-12-30T10:31:01Z",
-          "published_kst": "2026-12-30 19:31",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "96d5c9825953",
-          "cat": "coin",
-          "title": "비트코인 급등락은 월가에 달렸다?…블랙록 ETF 옵션, 거래소 4곳 맞먹어",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15Nk8tbW5ZVEFGaGMzaGpKNW5xTGJ5aGl6VnVHVHZYeG9wVm0yYm50SktsU3dUVUV3QTdGRnlQQllKYURhX2xxaC1NcmF2OTQxa2JOdi1hMXg?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-30T10:30:57Z",
-          "published_kst": "2026-12-30 19:30",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "38da4aeb8a86",
-          "cat": "coin",
-          "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-          "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
-          "published": "2026-12-30T10:25:56Z",
-          "published_kst": "2026-12-30 19:25",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "8e3550bdd05a",
-          "cat": "coin",
-          "title": "[코인 예측] 비트코인(BTC) 4만 7,500달러 추락 확률 48%…하루 새 11%p 하락",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oSHp5X2RVSkVWT2UwbHV4djJaWVNieGFNMzUzQ1RqN2pJbnNSVVl6LTJOTGtFNTdvV0p1cFVvYUg5bjlNZHY0Vnhn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-30T10:02:27Z",
-          "published_kst": "2026-12-30 19:02",
-          "score": 11.5,
+          "score": 9.0,
           "sent": false
         }
       ]
@@ -247,6 +247,42 @@
       "emoji": "🇰🇷",
       "count": 14,
       "items": [
+        {
+          "id": "8cbf369c37a8",
+          "cat": "kr",
+          "title": "씽크풀, 키움 영웅문S# 무료 ‘AI 투자 챗봇’ 개편…주식부터 펀드·채권까지 한 창에서",
+          "link": "https://www.mk.co.kr/news/stock/12246351",
+          "source": "매일경제",
+          "summary": "주식과 금융상품으로 나뉘어 있던 채팅창 하나로 통합…영웅문S# 이용자면 누구나 무료 상품명을 몰라도 목적과 기간만 말하면 ETF, 펀드, 채권, RP, ELS 안내 특징 종목과 시..",
+          "published": "2026-12-30T17:57:09Z",
+          "published_kst": "2026-12-31 02:57",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "48aad127e1e1",
+          "cat": "kr",
+          "title": "주가 2.7배 뛰자 보너스 1.3억 쏜다 … 한미반도체의 화끈한 성과공유",
+          "link": "https://www.mk.co.kr/news/business/12246348",
+          "source": "매일경제",
+          "summary": "HBM용 TC 본더 전세계 1위 733억원 자사주 전격 지급 12월31일 주식 계좌에 입고 곽동신 회장 “임직원 노력 덕”한미반도체가 임직원에게 총 733억원(12월 29일 종가 ..",
+          "published": "2026-12-30T17:50:51Z",
+          "published_kst": "2026-12-31 02:50",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "1362b65da661",
+          "cat": "kr",
+          "title": "[표] 외국환율고시표",
+          "link": "https://www.mk.co.kr/news/economy/12246335",
+          "source": "매일경제",
+          "summary": "",
+          "published": "2026-12-30T17:48:30Z",
+          "published_kst": "2026-12-31 02:48",
+          "score": 8.5,
+          "sent": false
+        },
         {
           "id": "7e40b3b321d4",
           "cat": "kr",
@@ -304,7 +340,7 @@
           "summary": "관계자 5명 모두 불기소 고려아연의 유상증자를 둘러싼 불공정거래 의혹을 수사해 온 공소청이 최윤범 고려아연 회장에 대해 무혐의 처분했다. 서울남부지방공소청 중대범죄기소1부(부장검사 신동환)는 30일 자본시장과 금융투자업에 관한 법률 위반 혐의를 받는 최 회장 등 사건 관계자 5명에 대해 불기소 처분했다고 밝혔다. 공소청…",
           "published": "2026-12-30T09:19:59Z",
           "published_kst": "2026-12-30 18:19",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -316,7 +352,7 @@
           "summary": "(서울=연합뉴스) 김채린 기자 = 경영권 분쟁 과정에서 유상증자 계획을 은폐했다는 의혹을 받은 최윤범 고려아연 회장이 불기소 처분을 받았다.",
           "published": "2026-12-30T09:04:27Z",
           "published_kst": "2026-12-30 18:04",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -328,7 +364,7 @@
           "summary": "포스코DX와 더존비즈온이 피지컬 AI와 에이전틱 AI를 ERP와 융합해 제조기업의 AX 지원에 나선다고 30일 밝혔다. 양사는 이날 서울 중구 더존을지타워에서 '피지컬AI·ERP 결합 공동사업 추진'을 위한 업무협약을 체결했다. 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장을 비롯한 사업 관계자들이 참석했…",
           "published": "2026-12-30T08:40:47Z",
           "published_kst": "2026-12-30 17:40",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -378,42 +414,6 @@
           "published_kst": "2026-12-30 17:19",
           "score": 7.5,
           "sent": false
-        },
-        {
-          "id": "a22be0616213",
-          "cat": "kr",
-          "title": "에넥스, 10억원 제3자배정 유상증자",
-          "link": "https://www.yna.co.kr/view/AKR20261230154100008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스피 상장사 에넥스[011090]는 운영자금 등 10억원을 조달하고자 제3자배정 유상증자를 결정했다고 30일 공시했다.",
-          "published": "2026-12-30T08:08:21Z",
-          "published_kst": "2026-12-30 17:08",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "a1baeffbe714",
-          "cat": "kr",
-          "title": "[마감시황] 폐장일 코스피 5177.80…연간 22% 상승",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80TjVRMzZNOFAtVHVGNUV0NnIxSUlpOXRBSE11clp4NTlIRklYaWtURDJwMENYSE5HRHVYY1MtbEoxRGQyWTFpU1pqV2xPN2VfbnEtejVhUFdjT3h2cURZdTE2a296cldf?oc=5",
-          "source": "자본시장뉴스",
-          "summary": "",
-          "published": "2026-12-30T08:00:00Z",
-          "published_kst": "2026-12-30 17:00",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "886d64e4caa2",
-          "cat": "kr",
-          "title": "엘앤에프 \"인도네시아 법인 주식 797억원어치 취득…지분율 40%\"",
-          "link": "https://www.yna.co.kr/view/AKR20261230151300008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스피 상장사 엘앤에프[066970]는 인도네시아의 비철금속 기초 제조업 업체(PT. Huaneng New Material)의...",
-          "published": "2026-12-30T07:55:32Z",
-          "published_kst": "2026-12-30 16:55",
-          "score": 10.0,
-          "sent": false
         }
       ]
     },
@@ -424,27 +424,15 @@
       "count": 14,
       "items": [
         {
-          "id": "f61532725d37",
+          "id": "e19fea21150c",
           "cat": "us",
-          "title": "What’s next for markets? Analyst shares his outlook for stocks, forex, gold",
-          "link": "https://www.investing.com/news/stock-market-news/whats-next-for-markets-analyst-shares-his-outlook-for-stocks-forex-gold-5107228",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T11:31:09Z",
-          "published_kst": "2026-12-30 20:31",
+          "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+          "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+          "published": "2026-12-30T12:30:00Z",
+          "published_kst": "2026-12-30 21:30",
           "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "5d0b6ebaa5b0",
-          "cat": "us",
-          "title": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
-          "link": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-30T11:13:05Z",
-          "published_kst": "2026-12-30 20:13",
-          "score": 8.5,
           "sent": false
         },
         {
@@ -454,9 +442,33 @@
           "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
           "source": "The Guardian Business",
           "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blu…",
-          "published": "2026-12-30T11:09:01Z",
-          "published_kst": "2026-12-30 20:09",
+          "published": "2026-12-30T12:27:36Z",
+          "published_kst": "2026-12-30 21:27",
           "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "84762797382f",
+          "cat": "us",
+          "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
+          "link": "https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T12:22:23Z",
+          "published_kst": "2026-12-30 21:22",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "624ef3aacf9c",
+          "cat": "us",
+          "title": "4 cybersecurity stocks to buy in the sector’s new golden age",
+          "link": "https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T12:22:07Z",
+          "published_kst": "2026-12-30 21:22",
+          "score": 10.5,
           "sent": false
         },
         {
@@ -465,21 +477,105 @@
           "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
           "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
           "source": "The Guardian Business",
-          "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has taken he…",
-          "published": "2026-12-30T10:49:18Z",
-          "published_kst": "2026-12-30 19:49",
+          "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded…",
+          "published": "2026-12-30T12:18:25Z",
+          "published_kst": "2026-12-30 21:18",
           "score": 7.0,
           "sent": false
         },
         {
-          "id": "cf2d9bbd974c",
+          "id": "6b51290a383c",
           "cat": "us",
-          "title": "India stocks lower at close of trade; Nifty 50 down 0.51%",
-          "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
+          "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+          "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+          "published": "2026-12-30T12:01:00Z",
+          "published_kst": "2026-12-30 21:01",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "de08b04b0c38",
+          "cat": "us",
+          "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+          "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”",
+          "published": "2026-12-30T12:00:00Z",
+          "published_kst": "2026-12-30 21:00",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "8a0015c9a9a6",
+          "cat": "us",
+          "title": "Morgan Stanley Top Pick Calls Back Resilient Earnings And Warn On China Weakness",
+          "link": "https://www.investing.com/news/stock-market-news/morgan-stanley-top-pick-calls-back-resilient-earnings-and-warn-on-china-weakness-5107245",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-30T10:30:05Z",
-          "published_kst": "2026-12-30 19:30",
+          "published": "2026-12-30T11:59:30Z",
+          "published_kst": "2026-12-30 20:59",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "c4cd92c818c1",
+          "cat": "us",
+          "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
+          "link": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T11:54:51Z",
+          "published_kst": "2026-12-30 20:54",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "47f4c73b30a2",
+          "cat": "us",
+          "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+          "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+          "published": "2026-12-30T11:47:00Z",
+          "published_kst": "2026-12-30 20:47",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "86c2b5bb80c3",
+          "cat": "us",
+          "title": "FTSE 100 today: Stocks eye longest win streak of 2026 as consumer shares support",
+          "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-defensives-offset-housing-geopolitical-risks-5107145",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T11:44:09Z",
+          "published_kst": "2026-12-30 20:44",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "7a3247bbeccd",
+          "cat": "us",
+          "title": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T11:38:45Z",
+          "published_kst": "2026-12-30 20:38",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "f61532725d37",
+          "cat": "us",
+          "title": "What’s next for markets? Analyst shares his outlook for stocks, forex, gold",
+          "link": "https://www.investing.com/news/stock-market-news/whats-next-for-markets-analyst-shares-his-outlook-for-stocks-forex-gold-5107228",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-30T11:31:09Z",
+          "published_kst": "2026-12-30 20:31",
           "score": 9.0,
           "sent": false
         },
@@ -494,107 +590,287 @@
           "published_kst": "2026-12-30 19:15",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "d89bbc4ac68f",
-          "cat": "us",
-          "title": "나스닥, 알파벳 주가 하락 속 150p↓···투자심리 위축, 공포·탐욕 지수 ‘중립’ 유지",
-          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPQ0FJTzM0VFJzQjB3VjcwU3RaZWdjdVZ1NWQ2WWo4X2NZRFgxX2plSUJlLWpOeDdoZTNpbkFaRDdIZ3NuandnMkFJWlAyNC1YTkdXUDRjb2JXM2NoR213c3E1YkJ3d2I2MC05TVVqX0xHQkF4SzNPN01fV0w5djY4LS1ibDJVSVFQczNUcmw1MWRHaUhfTHYtZm8zcjdJWUZ5Y3hjQUQ3NVZqOU84WlhsUExJSXphdjFoVXVtLVJ0TjJQeV9oU2NHY1ExLXU0TGF6bm9aZWJtY0RDR1R2ZmEtRGR1T3pLVmlmNTlDY1JkeXBnc1ZLRDZGMWQza3IyWUxmZmYzWHo3YkpsbzdCVU1hRGxiczdZM1EwZGhTeXB6MGxUOFFtcy1vLWFFaGUtZw?oc=5",
-          "source": "Benzinga",
-          "summary": "",
-          "published": "2026-12-30T09:03:12Z",
-          "published_kst": "2026-12-30 18:03",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "61173d6b11d4",
-          "cat": "us",
-          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-          "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-          "source": "CNBC Top News",
-          "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-          "published": "2026-12-30T06:23:11Z",
-          "published_kst": "2026-12-30 15:23",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "21884a6865ee",
-          "cat": "us",
-          "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-          "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-          "source": "CNBC Top News",
-          "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-          "published": "2026-12-30T04:51:27Z",
-          "published_kst": "2026-12-30 13:51",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "1b7e27e33fe0",
-          "cat": "us",
-          "title": "엔비디아 주가, 연간 20% 넘게 하락한 건 과거 단 4차례···이후 어떻게 움직였나?",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPYUd0TUd6aGFIYmV2RmY5dmswQXh6QjZqSlhoLXNYSjJieWViQ0tHZWMtZklJLXFSNFB3bW1hSmxYRXl1SkxKM0hQZk9rdVdoWWYtUWZuRjJqTG5YLWx5RjNhQnEwMml5dFVaT0dsd1F4WEtrWDhqaEE1RXJzNkJTSlREYXFIWXYzUnZPVWpJYWZ2MTA1RG54SlUzR3NkTUFuWFhVcmJnWTd4QTkwMGwzdndUTmVkOVRua0lXMzBQVjU2ZXhtRmRkV19QZEtDZk5FR3JDaEI1ZU00amhtQ3hBVWN4MVgwZGQ4bmcxZmFtZWplaldjVWU2WmtEYnNULUZEQ0NBT2hJT2x6NlVQU05PZnVweWlsTFZDMGNuSlIxSzBIeS1VT0V1OTIwQUs3T1dGZFVEbzJmTHZBNUNRbmd4N1NXLTN2c0VG?oc=5",
-          "source": "Benzinga",
-          "summary": "",
-          "published": "2026-12-30T02:50:23Z",
-          "published_kst": "2026-12-30 11:50",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "abd18a61d03f",
-          "cat": "us",
-          "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-          "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-          "published": "2026-12-30T01:33:00Z",
-          "published_kst": "2026-12-30 10:33",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "4652cf783684",
-          "cat": "us",
-          "title": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
-          "source": "BeInCrypto",
-          "summary": "",
-          "published": "2026-12-30T00:16:20Z",
-          "published_kst": "2026-12-30 09:16",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "c803eb4cd81a",
-          "cat": "us",
-          "title": "\"2월 25일 엔비디아 주가 떨어진다\"…7시간 고민한 AI의 새해 예언",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ1J5UlB2WlJxcUNXd0tIcG1OUzg4YlhGam1VVlM0Szd3YkdwSGd1V2RQbHhBalpnNUtZMkx1TTVqVklNcXF1b2NJZjZRVDAtSDJPRTFGYVpWVDdtMkdLeUwxZU1HcTNlLVRwcFJTcV93TmVrYXZBQXVyM2MxMVRCQw?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-30T00:11:54Z",
-          "published_kst": "2026-12-30 09:11",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "c37e7d007042",
-          "cat": "us",
-          "title": "[속보] 마이크론·엔비디아 주가 동반 하락…뉴욕증시 반도체·AI 관련주 약세",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfbUhpZVFFRnltTzdmNVRJRkdaRVMzcTZwVzN6NDZhTFdtdEFpQ05HanVLdnlQOW5teDlJb1A2Z2VRQklFbGU5OGU1Wm9qOUVCOXNiN0hFdzhzbnR2Mm1Ib2haREllVGN6?oc=5",
-          "source": "CBC뉴스",
-          "summary": "",
-          "published": "2026-12-29T21:58:48Z",
-          "published_kst": "2026-12-30 06:58",
-          "score": 4.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "8cbf369c37a8",
+      "cat": "kr",
+      "title": "씽크풀, 키움 영웅문S# 무료 ‘AI 투자 챗봇’ 개편…주식부터 펀드·채권까지 한 창에서",
+      "link": "https://www.mk.co.kr/news/stock/12246351",
+      "source": "매일경제",
+      "summary": "주식과 금융상품으로 나뉘어 있던 채팅창 하나로 통합…영웅문S# 이용자면 누구나 무료 상품명을 몰라도 목적과 기간만 말하면 ETF, 펀드, 채권, RP, ELS 안내 특징 종목과 시..",
+      "published": "2026-12-30T17:57:09Z",
+      "published_kst": "2026-12-31 02:57",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "48aad127e1e1",
+      "cat": "kr",
+      "title": "주가 2.7배 뛰자 보너스 1.3억 쏜다 … 한미반도체의 화끈한 성과공유",
+      "link": "https://www.mk.co.kr/news/business/12246348",
+      "source": "매일경제",
+      "summary": "HBM용 TC 본더 전세계 1위 733억원 자사주 전격 지급 12월31일 주식 계좌에 입고 곽동신 회장 “임직원 노력 덕”한미반도체가 임직원에게 총 733억원(12월 29일 종가 ..",
+      "published": "2026-12-30T17:50:51Z",
+      "published_kst": "2026-12-31 02:50",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "1362b65da661",
+      "cat": "kr",
+      "title": "[표] 외국환율고시표",
+      "link": "https://www.mk.co.kr/news/economy/12246335",
+      "source": "매일경제",
+      "summary": "",
+      "published": "2026-12-30T17:48:30Z",
+      "published_kst": "2026-12-31 02:48",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "a9934532f041",
+      "cat": "coin",
+      "title": "이더리움(ETH) 시세 1600달러 돌파할까…1월 7일 업그레이드 앞두고 이목",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EXzBOU3pWT0dwaVp1RHlYOXhvelRRNUZFa0d5dGNzS2liU3k5QXhySXZKR2g4cUJkcFd6bDVnZ2NpelF2YjNEQnNIdmdtQ2FXVVg1NzFNR0ZNNWhPQXdqb0p1VWlYblU?oc=5",
+      "source": "CBC뉴스",
+      "summary": "",
+      "published": "2026-12-30T12:35:43Z",
+      "published_kst": "2026-12-30 21:35",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "aa7ab21aaf92",
+      "cat": "coin",
+      "title": "Bittensor stopped producing blocks, but one wallet kept selling Wrapped TAO on Ethereum",
+      "link": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/",
+      "source": "CryptoSlate",
+      "summary": "Etherscan shows two nearly identical transfers less than 13 minutes apart, leaving the source of the ether unclear. Read the full story on CryptoSlate Understand the crypto storie…",
+      "published": "2026-12-30T12:31:34Z",
+      "published_kst": "2026-12-30 21:31",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "624bbf6a2439",
+      "cat": "coin",
+      "title": "바이낸스 월간 비트코인 유입량, 13개월 만 최대…매도 압력 높아지나",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54UnozU3RGM1ZhTmpnWE5icG9NZEttYktYU2xTZFMwcmludTJ5Y1JRRVNGa1h6WU52bXpFaGRuZ29CWlgwd2ExNTlIM0JWUENMWTBlY0pWQVE?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T12:30:47Z",
+      "published_kst": "2026-12-30 21:30",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "e19fea21150c",
+      "cat": "us",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "published": "2026-12-30T12:30:00Z",
+      "published_kst": "2026-12-30 21:30",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "fd0cf5e1fb02",
+      "cat": "us",
+      "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "source": "The Guardian Business",
+      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blu…",
+      "published": "2026-12-30T12:27:36Z",
+      "published_kst": "2026-12-30 21:27",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "84762797382f",
+      "cat": "us",
+      "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
+      "link": "https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T12:22:23Z",
+      "published_kst": "2026-12-30 21:22",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "624ef3aacf9c",
+      "cat": "us",
+      "title": "4 cybersecurity stocks to buy in the sector’s new golden age",
+      "link": "https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T12:22:07Z",
+      "published_kst": "2026-12-30 21:22",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "e906ab98a8c3",
+      "cat": "us",
+      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+      "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+      "source": "The Guardian Business",
+      "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded…",
+      "published": "2026-12-30T12:18:25Z",
+      "published_kst": "2026-12-30 21:18",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "24a379e19c91",
+      "cat": "coin",
+      "title": "비트코인 4만 9,000달러 회복 눈앞…새해 5만 달러 재돌파 가능할까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xSUo0OTdUdHE4MkdqYmRJcTNpVzNJU29BODlvTkxOYWhGTElnQm5kcnJlbUUyUGJySWpHYjBySTYtTDUwRVZGb2x3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-30T12:13:00Z",
+      "published_kst": "2026-12-30 21:13",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "461b4b6d29b4",
+      "cat": "coin",
+      "title": "브라질 비트코인서 빠져나간 BTC 29개, 12월 공개 준비금의 43%…감당 가능할까",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaTUdtUnpPdTFXUmxYTlpjc2JUc0ljbVpnUENpWWdUR1E4OG5oVndFSDVoZXFXMUMyZ1hpc0xfV0pEMTVNME1mcEk0Y0o3cEZON2V0d1RR?oc=5",
+      "source": "위키트리",
+      "summary": "",
+      "published": "2026-12-30T12:01:00Z",
+      "published_kst": "2026-12-30 21:01",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "6b51290a383c",
+      "cat": "us",
+      "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+      "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+      "published": "2026-12-30T12:01:00Z",
+      "published_kst": "2026-12-30 21:01",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "de08b04b0c38",
+      "cat": "us",
+      "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+      "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”",
+      "published": "2026-12-30T12:00:00Z",
+      "published_kst": "2026-12-30 21:00",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "8a0015c9a9a6",
+      "cat": "us",
+      "title": "Morgan Stanley Top Pick Calls Back Resilient Earnings And Warn On China Weakness",
+      "link": "https://www.investing.com/news/stock-market-news/morgan-stanley-top-pick-calls-back-resilient-earnings-and-warn-on-china-weakness-5107245",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T11:59:30Z",
+      "published_kst": "2026-12-30 20:59",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "858856e0875e",
+      "cat": "coin",
+      "title": "비트코인 거래소 해킹 670만달러, 브라질서 경고 뒤에도 입금 계속됐다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXRmEwdlNScHdLdnBhdlVXeG5pa2ViaUViQllFaV8zNEN1YWxTLTlpazNYWUZoYlBOdC1GZl9YNW1jeEMwcUJmeW84QnhJaHRGNngxRHNhWmtDbF9FUkxxX0FIRE56Zw?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-30T11:55:41Z",
+      "published_kst": "2026-12-30 20:55",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "c4cd92c818c1",
+      "cat": "us",
+      "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
+      "link": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T11:54:51Z",
+      "published_kst": "2026-12-30 20:54",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "47f4c73b30a2",
+      "cat": "us",
+      "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+      "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+      "published": "2026-12-30T11:47:00Z",
+      "published_kst": "2026-12-30 20:47",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "c11801808f45",
+      "cat": "coin",
+      "title": "폴리마켓, 연말 전 비트코인 4만 달러 하락 확률 0.55%로 평가",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FV2VfR2dBaGU3RE4tdUw3dV96YVJXWXQ2OHZOZWp6TzFuaUREZFJpbldkOGZFUFVFbXdSUjVuTE5aYzlvenNOQVFmVENCYXBhYk1xMFhydVpJVFI0cS1DaDRqZ3lhSkNnTk90dThzcnVLcjZKRDBjYQ?oc=5",
+      "source": "FinanceFeeds",
+      "summary": "",
+      "published": "2026-12-30T11:45:12Z",
+      "published_kst": "2026-12-30 20:45",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "5e7f8328aee2",
+      "cat": "coin",
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+      "published": "2026-12-30T11:44:23Z",
+      "published_kst": "2026-12-30 20:44",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "86c2b5bb80c3",
+      "cat": "us",
+      "title": "FTSE 100 today: Stocks eye longest win streak of 2026 as consumer shares support",
+      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-defensives-offset-housing-geopolitical-risks-5107145",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T11:44:09Z",
+      "published_kst": "2026-12-30 20:44",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "7a3247bbeccd",
+      "cat": "us",
+      "title": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-30T11:38:45Z",
+      "published_kst": "2026-12-30 20:38",
+      "score": 9.0,
+      "sent": false
+    },
     {
       "id": "f61532725d37",
       "cat": "us",
@@ -604,7 +880,7 @@
       "summary": "",
       "published": "2026-12-30T11:31:09Z",
       "published_kst": "2026-12-30 20:31",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -616,7 +892,7 @@
       "summary": "The exchange said it was tracing assets after a wallet incident, leaving customers without a loss estimate or a reopening date. Read the full story on CryptoSlate Understand the c…",
       "published": "2026-12-30T11:31:03Z",
       "published_kst": "2026-12-30 20:31",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -628,7 +904,7 @@
       "summary": "",
       "published": "2026-12-30T11:30:09Z",
       "published_kst": "2026-12-30 20:30",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -640,7 +916,7 @@
       "summary": "",
       "published": "2026-12-30T11:23:44Z",
       "published_kst": "2026-12-30 20:23",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -652,7 +928,7 @@
       "summary": "",
       "published": "2026-12-30T11:20:00Z",
       "published_kst": "2026-12-30 20:20",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,31 +940,7 @@
       "summary": "",
       "published": "2026-12-30T11:14:50Z",
       "published_kst": "2026-12-30 20:14",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "5d0b6ebaa5b0",
-      "cat": "us",
-      "title": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
-      "link": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T11:13:05Z",
-      "published_kst": "2026-12-30 20:13",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "fd0cf5e1fb02",
-      "cat": "us",
-      "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "source": "The Guardian Business",
-      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blu…",
-      "published": "2026-12-30T11:09:01Z",
-      "published_kst": "2026-12-30 20:09",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -700,115 +952,7 @@
       "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
       "published": "2026-12-30T11:01:03Z",
       "published_kst": "2026-12-30 20:01",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "cc3278e48e16",
-      "cat": "coin",
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s…",
-      "published": "2026-12-30T11:00:00Z",
-      "published_kst": "2026-12-30 20:00",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "c36bde99563d",
-      "cat": "coin",
-      "title": "비트코인 낙관론 무너졌다…내년 전망 2.5만달러까지",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wcE81V1FfeHNEb3VQUEt6c2k4VDFmLVF2WV85aWZGTE5hMXZNWkZfa21hOVJRdEVHbEgtTldhS1JadzhPQldVMXVlZnlvNlhCRjNfZHMta19qTzZtcDZsaDRLcm0?oc=5",
-      "source": "포쓰저널",
-      "summary": "",
-      "published": "2026-12-30T10:50:15Z",
-      "published_kst": "2026-12-30 19:50",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "e906ab98a8c3",
-      "cat": "us",
-      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-      "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-      "source": "The Guardian Business",
-      "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has taken he…",
-      "published": "2026-12-30T10:49:18Z",
-      "published_kst": "2026-12-30 19:49",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "39b90cd4f3c8",
-      "cat": "coin",
-      "title": "아파트에 마약 숨기고 비트코인 챙긴 30대…2심도 실형",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wOTRmOGdDWUdzZDZaOU9EQy1uNXRSdTNCd1Y5MW1HeXlveVF6clBQX18wbU5DZkpkdVN5Ny1tbHJ6VkFiSE9nQ09ZMnVwVzF3OFhfOGJTc19IVHM?oc=5",
-      "source": "KBS 뉴스",
-      "summary": "",
-      "published": "2026-12-30T10:43:00Z",
-      "published_kst": "2026-12-30 19:43",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "a8023c972273",
-      "cat": "coin",
-      "title": "[코인시황] 비트코인, 4만8000달러선 회복…\"폭등의 시대 저무나\"",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uMENsenBIMjdQMk1FYjQyYUstRWw3SWw5a0RGZ2hjaHNHWFN5X1p1U0pPODRoWmsyVEhnMkpCRzJoLWFaWUl0VHF4S0lxNUxiWnRESUtTSFlnNXZV?oc=5",
-      "source": "뉴스핌",
-      "summary": "",
-      "published": "2026-12-30T10:36:00Z",
-      "published_kst": "2026-12-30 19:36",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "b5890eb9e6b1",
-      "cat": "coin",
-      "title": "US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched",
-      "link": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
-      "source": "CryptoSlate",
-      "summary": "The injunction suspends Bitnomial’s stock approval but leaves the exchange’s proposed role in Payward’s US Hyperliquid markets open. Read the full story on CryptoSlate Understand…",
-      "published": "2026-12-30T10:31:01Z",
-      "published_kst": "2026-12-30 19:31",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "96d5c9825953",
-      "cat": "coin",
-      "title": "비트코인 급등락은 월가에 달렸다?…블랙록 ETF 옵션, 거래소 4곳 맞먹어",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15Nk8tbW5ZVEFGaGMzaGpKNW5xTGJ5aGl6VnVHVHZYeG9wVm0yYm50SktsU3dUVUV3QTdGRnlQQllKYURhX2xxaC1NcmF2OTQxa2JOdi1hMXg?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-30T10:30:57Z",
-      "published_kst": "2026-12-30 19:30",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "cf2d9bbd974c",
-      "cat": "us",
-      "title": "India stocks lower at close of trade; Nifty 50 down 0.51%",
-      "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-30T10:30:05Z",
-      "published_kst": "2026-12-30 19:30",
       "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "38da4aeb8a86",
-      "cat": "coin",
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
-      "published": "2026-12-30T10:25:56Z",
-      "published_kst": "2026-12-30 19:25",
-      "score": 7.0,
       "sent": false
     },
     {
@@ -833,18 +977,6 @@
       "published": "2026-12-30T10:11:34Z",
       "published_kst": "2026-12-30 19:11",
       "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "8e3550bdd05a",
-      "cat": "coin",
-      "title": "[코인 예측] 비트코인(BTC) 4만 7,500달러 추락 확률 48%…하루 새 11%p 하락",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oSHp5X2RVSkVWT2UwbHV4djJaWVNieGFNMzUzQ1RqN2pJbnNSVVl6LTJOTGtFNTdvV0p1cFVvYUg5bjlNZHY0Vnhn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-30T10:02:27Z",
-      "published_kst": "2026-12-30 19:02",
-      "score": 11.5,
       "sent": false
     },
     {
@@ -892,7 +1024,7 @@
       "summary": "관계자 5명 모두 불기소 고려아연의 유상증자를 둘러싼 불공정거래 의혹을 수사해 온 공소청이 최윤범 고려아연 회장에 대해 무혐의 처분했다. 서울남부지방공소청 중대범죄기소1부(부장검사 신동환)는 30일 자본시장과 금융투자업에 관한 법률 위반 혐의를 받는 최 회장 등 사건 관계자 5명에 대해 불기소 처분했다고 밝혔다. 공소청…",
       "published": "2026-12-30T09:19:59Z",
       "published_kst": "2026-12-30 18:19",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -904,19 +1036,7 @@
       "summary": "(서울=연합뉴스) 김채린 기자 = 경영권 분쟁 과정에서 유상증자 계획을 은폐했다는 의혹을 받은 최윤범 고려아연 회장이 불기소 처분을 받았다.",
       "published": "2026-12-30T09:04:27Z",
       "published_kst": "2026-12-30 18:04",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "d89bbc4ac68f",
-      "cat": "us",
-      "title": "나스닥, 알파벳 주가 하락 속 150p↓···투자심리 위축, 공포·탐욕 지수 ‘중립’ 유지",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPQ0FJTzM0VFJzQjB3VjcwU3RaZWdjdVZ1NWQ2WWo4X2NZRFgxX2plSUJlLWpOeDdoZTNpbkFaRDdIZ3NuandnMkFJWlAyNC1YTkdXUDRjb2JXM2NoR213c3E1YkJ3d2I2MC05TVVqX0xHQkF4SzNPN01fV0w5djY4LS1ibDJVSVFQczNUcmw1MWRHaUhfTHYtZm8zcjdJWUZ5Y3hjQUQ3NVZqOU84WlhsUExJSXphdjFoVXVtLVJ0TjJQeV9oU2NHY1ExLXU0TGF6bm9aZWJtY0RDR1R2ZmEtRGR1T3pLVmlmNTlDY1JkeXBnc1ZLRDZGMWQza3IyWUxmZmYzWHo3YkpsbzdCVU1hRGxiczdZM1EwZGhTeXB6MGxUOFFtcy1vLWFFaGUtZw?oc=5",
-      "source": "Benzinga",
-      "summary": "",
-      "published": "2026-12-30T09:03:12Z",
-      "published_kst": "2026-12-30 18:03",
-      "score": 7.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -928,7 +1048,7 @@
       "summary": "포스코DX와 더존비즈온이 피지컬 AI와 에이전틱 AI를 ERP와 융합해 제조기업의 AX 지원에 나선다고 30일 밝혔다. 양사는 이날 서울 중구 더존을지타워에서 '피지컬AI·ERP 결합 공동사업 추진'을 위한 업무협약을 체결했다. 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장을 비롯한 사업 관계자들이 참석했…",
       "published": "2026-12-30T08:40:47Z",
       "published_kst": "2026-12-30 17:40",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -977,126 +1097,6 @@
       "published": "2026-12-30T08:19:39Z",
       "published_kst": "2026-12-30 17:19",
       "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "a22be0616213",
-      "cat": "kr",
-      "title": "에넥스, 10억원 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261230154100008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스피 상장사 에넥스[011090]는 운영자금 등 10억원을 조달하고자 제3자배정 유상증자를 결정했다고 30일 공시했다.",
-      "published": "2026-12-30T08:08:21Z",
-      "published_kst": "2026-12-30 17:08",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "a1baeffbe714",
-      "cat": "kr",
-      "title": "[마감시황] 폐장일 코스피 5177.80…연간 22% 상승",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80TjVRMzZNOFAtVHVGNUV0NnIxSUlpOXRBSE11clp4NTlIRklYaWtURDJwMENYSE5HRHVYY1MtbEoxRGQyWTFpU1pqV2xPN2VfbnEtejVhUFdjT3h2cURZdTE2a296cldf?oc=5",
-      "source": "자본시장뉴스",
-      "summary": "",
-      "published": "2026-12-30T08:00:00Z",
-      "published_kst": "2026-12-30 17:00",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "886d64e4caa2",
-      "cat": "kr",
-      "title": "엘앤에프 \"인도네시아 법인 주식 797억원어치 취득…지분율 40%\"",
-      "link": "https://www.yna.co.kr/view/AKR20261230151300008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스피 상장사 엘앤에프[066970]는 인도네시아의 비철금속 기초 제조업 업체(PT. Huaneng New Material)의...",
-      "published": "2026-12-30T07:55:32Z",
-      "published_kst": "2026-12-30 16:55",
-      "score": 10.0,
-      "sent": false
-    },
-    {
-      "id": "61173d6b11d4",
-      "cat": "us",
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "source": "CNBC Top News",
-      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "published": "2026-12-30T06:23:11Z",
-      "published_kst": "2026-12-30 15:23",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "21884a6865ee",
-      "cat": "us",
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "source": "CNBC Top News",
-      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "published": "2026-12-30T04:51:27Z",
-      "published_kst": "2026-12-30 13:51",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "1b7e27e33fe0",
-      "cat": "us",
-      "title": "엔비디아 주가, 연간 20% 넘게 하락한 건 과거 단 4차례···이후 어떻게 움직였나?",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPYUd0TUd6aGFIYmV2RmY5dmswQXh6QjZqSlhoLXNYSjJieWViQ0tHZWMtZklJLXFSNFB3bW1hSmxYRXl1SkxKM0hQZk9rdVdoWWYtUWZuRjJqTG5YLWx5RjNhQnEwMml5dFVaT0dsd1F4WEtrWDhqaEE1RXJzNkJTSlREYXFIWXYzUnZPVWpJYWZ2MTA1RG54SlUzR3NkTUFuWFhVcmJnWTd4QTkwMGwzdndUTmVkOVRua0lXMzBQVjU2ZXhtRmRkV19QZEtDZk5FR3JDaEI1ZU00amhtQ3hBVWN4MVgwZGQ4bmcxZmFtZWplaldjVWU2WmtEYnNULUZEQ0NBT2hJT2x6NlVQU05PZnVweWlsTFZDMGNuSlIxSzBIeS1VT0V1OTIwQUs3T1dGZFVEbzJmTHZBNUNRbmd4N1NXLTN2c0VG?oc=5",
-      "source": "Benzinga",
-      "summary": "",
-      "published": "2026-12-30T02:50:23Z",
-      "published_kst": "2026-12-30 11:50",
-      "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "abd18a61d03f",
-      "cat": "us",
-      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-      "published": "2026-12-30T01:33:00Z",
-      "published_kst": "2026-12-30 10:33",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "4652cf783684",
-      "cat": "us",
-      "title": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
-      "source": "BeInCrypto",
-      "summary": "",
-      "published": "2026-12-30T00:16:20Z",
-      "published_kst": "2026-12-30 09:16",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "c803eb4cd81a",
-      "cat": "us",
-      "title": "\"2월 25일 엔비디아 주가 떨어진다\"…7시간 고민한 AI의 새해 예언",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ1J5UlB2WlJxcUNXd0tIcG1OUzg4YlhGam1VVlM0Szd3YkdwSGd1V2RQbHhBalpnNUtZMkx1TTVqVklNcXF1b2NJZjZRVDAtSDJPRTFGYVpWVDdtMkdLeUwxZU1HcTNlLVRwcFJTcV93TmVrYXZBQXVyM2MxMVRCQw?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-30T00:11:54Z",
-      "published_kst": "2026-12-30 09:11",
-      "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "c37e7d007042",
-      "cat": "us",
-      "title": "[속보] 마이크론·엔비디아 주가 동반 하락…뉴욕증시 반도체·AI 관련주 약세",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfbUhpZVFFRnltTzdmNVRJRkdaRVMzcTZwVzN6NDZhTFdtdEFpQ05HanVLdnlQOW5teDlJb1A2Z2VRQklFbGU5OGU1Wm9qOUVCOXNiN0hFdzhzbnR2Mm1Ib2haREllVGN6?oc=5",
-      "source": "CBC뉴스",
-      "summary": "",
-      "published": "2026-12-29T21:58:48Z",
-      "published_kst": "2026-12-30 06:58",
-      "score": 4.0,
       "sent": false
     }
   ],
