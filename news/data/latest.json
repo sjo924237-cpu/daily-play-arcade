@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-30T01:55:10Z",
-  "generated_at_kst": "2026-12-30 10:55",
+  "generated_at": "2026-12-30T02:43:57Z",
+  "generated_at_kst": "2026-12-30 11:43",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48206.0,
-        "krw": 64423135,
-        "change_24h": -1.58
+        "usd": 48041.0,
+        "krw": 64187016,
+        "change_24h": -1.87
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1541.27,
-        "krw": 2059758,
-        "change_24h": -2.04
+        "usd": 1539.48,
+        "krw": 2056870,
+        "change_24h": -2.15
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.49,
-        "krw": 79505,
-        "change_24h": -0.78
+        "usd": 59.21,
+        "krw": 79111,
+        "change_24h": -1.34
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 1003,
-        "change_24h": -2.45
+        "krw": 1001,
+        "change_24h": -2.55
       }
     ],
     "fx": {
-      "usd_krw": 1336.1,
-      "change_pct": 0.37
+      "usd_krw": 1335.83,
+      "change_pct": 0.35
     },
     "indices": [
       {
         "symbol": "KOSPI",
         "name": "코스피",
-        "value": 5167.81,
-        "change_pct": -1.35
+        "value": 5156.79,
+        "change_pct": -1.56
       },
       {
         "symbol": "KOSDAQ",
         "name": "코스닥",
-        "value": 770.0,
-        "change_pct": 1.08
+        "value": 769.96,
+        "change_pct": 1.07
       },
       {
         "symbol": "SPX",
@@ -62,7 +62,7 @@
         "change_pct": -0.61
       }
     ],
-    "updated_at": "2026-12-30T01:55:37Z"
+    "updated_at": "2026-12-30T02:44:23Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,102 @@
       "count": 14,
       "items": [
         {
+          "id": "82c02569dadf",
+          "cat": "coin",
+          "title": "라이트코인 이달 41% 반등⋯큰손 매집·반감기 기대에 추가 상승할까",
+          "link": "https://www.blockmedia.co.kr/archives/1185001?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "라이트코인(LTC)이 12월 저점 대비 한때 41% 가까이 상승하며 배경에 관심이 쏠린다. 대형 투자자들의 매집 움직임과 선물시장의 숏 포지션 청산이 반등에 힘을 보탠 것으로 풀이된다. 다만 현물 수요가 뚜렷하게 회복되지 않아 추세 전환을 단정하기는 이르다는 분석이다. 30일(현지시각) 디지털자산 시세 플랫폼 코인마켓캡…",
+          "published": "2026-12-30T02:34:26Z",
+          "published_kst": "2026-12-30 11:34",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "d48c4e640294",
+          "cat": "coin",
+          "title": "비트코인(BTC) 국채 5%에 밀렸다…4만 8,000달러 내줬다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ISko0eU1YTTkwZzRqdl9nWjlSQ2R6SXBjcFE3RDl2UW5kbnA5SHVOR3VmTDZ4bHoxaXhfbkljaVlQR0hWMjh6LVZB?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-30T02:32:59Z",
+          "published_kst": "2026-12-30 11:32",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "154d0b59ef31",
+          "cat": "coin",
+          "title": "비트코인 ETF, 사흘간 4억달러 몰렸지만…첫 연간 순유출 눈앞",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pQ1dIMWNrcE1senFLd0NkU29jaEs0Y2loUzM3ZVpnNlJacklycUZXNlhzX1E5ZWZ0R1dxZ0diY2M0cUQxV3Zfdm5pbkFrbW5sMi1XOElsRVNaaHRfY0p1QzNlM3g2dDJWVVdoWGtPQVdnd0E?oc=5",
+          "source": "디지털투데이",
+          "summary": "",
+          "published": "2026-12-30T02:20:50Z",
+          "published_kst": "2026-12-30 11:20",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "24bcf200b038",
+          "cat": "coin",
+          "title": "미국 은행권 비트코인 ETF 보유량, 헤지펀드 처음 추월",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BWFVvV3lpbmRWMjZNRmg4MXU2OVZOUnNZWlVKYTdvb1NxUHdrZHVkblV6RHRaa0g4NDI0aG94WHIzazZKNWh4LTNxLXNlVjNPY0V2MFJCcWk2R3JzNXE2RldNSHJURG8?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-30T02:20:16Z",
+          "published_kst": "2026-12-30 11:20",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "39a9706bd289",
+          "cat": "coin",
+          "title": "비트코인, 사상 첫 하루 트랜잭션 100만건 돌파…배경에는 ‘밈코인 발행’",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBURmNyZG0zVlNQT2pUUFM5eFNSdXNENFpiMXVNZTRfLWFBSXBjYUZZOTBtWnVKdm1qLUQxZjlPMHVJaUU3MWRzZ0tUME1zY1NUMUZvTXhQOUg?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-30T02:20:12Z",
+          "published_kst": "2026-12-30 11:20",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "2cc572809e36",
+          "cat": "coin",
+          "title": "카사시우스 실물 비트코인, 단일 보유자 16일간 1012BTC 환수 추정",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05bWp4SkhDd05HNW9NT3prMDlVTTNNXzJsbWNxdlpCNThfbHdFeDVOWjhtQjJrVk40YVhMbTZQa1BZYzZVa29IVHk4S3NpenFl?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-30T02:17:53Z",
+          "published_kst": "2026-12-30 11:17",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "863f5d0ca273",
+          "cat": "coin",
+          "title": "[서학개미 레이더] 스트래티지, 4,047억 모아 비트코인 0개…우선주 되샀다",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PXzJzQmFKbE9VOWJfQ3ZKbjNvTFBYU2RBVVFpTGpaY054WmtNOHVleEJRLWNJdzBzZEhyczhtREhmOWFMWXFibE53?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-30T02:02:55Z",
+          "published_kst": "2026-12-30 11:02",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "a82b9b4e46ab",
+          "cat": "coin",
+          "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+          "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+          "published": "2026-12-30T01:54:18Z",
+          "published_kst": "2026-12-30 10:54",
+          "score": 6.5,
+          "sent": false
+        },
+        {
           "id": "a4cb67321c61",
           "cat": "coin",
           "title": "Claude collected hardware serial numbers and VPN information in fraud detection tests",
@@ -80,7 +176,7 @@
           "summary": "The company says it is deleting device data separately and will keep information where required by law. Read the full story on CryptoSlate Understand the crypto stories that matte…",
           "published": "2026-12-30T01:40:17Z",
           "published_kst": "2026-12-30 10:40",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -92,7 +188,7 @@
           "summary": "",
           "published": "2026-12-30T01:35:15Z",
           "published_kst": "2026-12-30 10:35",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "",
           "published": "2026-12-30T01:32:30Z",
           "published_kst": "2026-12-30 10:32",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +212,7 @@
           "summary": "",
           "published": "2026-12-30T01:28:23Z",
           "published_kst": "2026-12-30 10:28",
-          "score": 5.0,
+          "score": 3.5,
           "sent": false
         },
         {
@@ -128,7 +224,7 @@
           "summary": "",
           "published": "2026-12-30T01:25:00Z",
           "published_kst": "2026-12-30 10:25",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -140,103 +236,7 @@
           "summary": "미국 연방법원이 개별 주식 기반 무기한 선물 거래에 제동을 걸자 미국 상품선물거래위원회(CFTC)가 즉각 항소 방침을 밝혔다. 29일(현지시각) 코인데스크와 더블록 등에 따르면 미국 뉴욕 남부연방지방법원의 로나 스코필드 판사는 CFTC가 칼시(Kalshi), 코인베이스(Coinbase), 비트노미얼(Bitnomial)에…",
           "published": "2026-12-30T01:15:23Z",
           "published_kst": "2026-12-30 10:15",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "b1b30248f637",
-          "cat": "coin",
-          "title": "비트코인 현물 매수세 돌아오나…실현 시총은 '뚝'",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3SlFWSDRaRXBLX0Z6QWRmTFFVMUJtS3ptS1NKZXNveU9oVjVaNXY4aFo5WFRkanpoSlBvQnVhX0VEandRWHFMNzJwUEZDU0tkNnUycmZESE5CQU1yWEJSbDdpOEIxaVN0ajFYTW5DQWd4eHc?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2026-12-30T01:11:55Z",
-          "published_kst": "2026-12-30 10:11",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "397e5e0727ac",
-          "cat": "coin",
-          "title": "비트코인 약세장 길어지나…비트와이즈 \"역사적 저평가 구간\"",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhMEhtNWhoS1N1bzZBelRndHNtV0RjVGlWcGdPQzlLNkNwZzE4aUFFQXlFYk9LNEI4ZGV0UFRNM3JBTWRHZkp5ZXZvbWg2Q1YzbGZQakF0dVJQbEZxR1daX3F2X2g3STVmZFEzQkxFVTFpMG8?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2026-12-30T01:11:00Z",
-          "published_kst": "2026-12-30 10:11",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "1ccee4641d06",
-          "cat": "coin",
-          "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
-          "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
-          "source": "The Block",
-          "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
-          "published": "2026-12-30T01:07:39Z",
-          "published_kst": "2026-12-30 10:07",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "2f5ed85c8f89",
-          "cat": "coin",
-          "title": "[종합] 구글 ‘제미나이’ 핵심 코드 해커에 넘어가…AI 안전장치 우회 우려",
-          "link": "https://www.blockmedia.co.kr/archives/1184945?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "구글의 인공지능(AI) 모델 제미나이의 핵심 코드가 해커에게 넘어갔다. 코드에 모델의 내부 작동 방식과 안전 통제 구조를 파악할 정보가 담겼다면 악의적인 공격자가 이를 분석해 AI 안전장치 우회를 시도할 가능성도 배제할 수 없다는 우려다 구글은 29일(현지시각) 공식 보안 블로그를 통해 지난 24~25일 독립형 클라우드…",
-          "published": "2026-12-30T01:05:58Z",
-          "published_kst": "2026-12-30 10:05",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "973a46963aa4",
-          "cat": "coin",
-          "title": "비트코인 내년 목표가, 6만 5,000~25만 달러로 갈렸다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQVlBaMll0TVpKMncxUUhDM1NlNnJZTlRBdy1yOU85bm56VTlsOWREdzA0eG9FUEl4YTlXNVlxeHhNdlpodkpENXpR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-30T01:05:11Z",
-          "published_kst": "2026-12-30 10:05",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "717fb2f8fc0b",
-          "cat": "coin",
-          "title": "JP모건, 비트코인 ETF 하락에도 수익 주는 채권 발행 추진",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLTjFtdHZTTnFRTlBLUTdXeF84MlhjRTlwbFNjQlY1VzBydjVsYTdrdzdXYVdWaVoxT2VzU3NGSkFoQVNZVGgxY3RUSmxtTWxWSVZCak5Yd29tbHNLVFBpbEhEYVFzWmRJdk1UeVU2Z193dw?oc=5",
-          "source": "디지털애셋",
-          "summary": "",
-          "published": "2026-12-30T01:00:00Z",
-          "published_kst": "2026-12-30 10:00",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "e31a4103e6d8",
-          "cat": "coin",
-          "title": "비트코인 양자 대응 속도…'BIP-360' 지갑 표준안 등장",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2NGVLWXFLLUFnaV83NlVpQ2l6Uk5Ob2pVYjlWVGlVN0JiTlJlVFZaTDQyaEtHZmFUc2lPbWZOTmJwYkxxekF3bU02TzRKTHVhQ1RieUFJLTBLX1pYb0t5anFUU1NrQ2ZfcnZndWVhaVVVVW8?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2026-12-30T00:38:49Z",
-          "published_kst": "2026-12-30 09:38",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "51fa83d38213",
-          "cat": "coin",
-          "title": "비트코인 연말 반등 끝났나…차익 실현 쏟아지면 4만 달러 위험",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xLS1nWlJSZzFUcnFJdUlGcmNiSXdaZlQ1eFF4WkJDdV9KWVVQR0VQaHp3YjVsaU5vQTZTQ2tndmxmTFNENnNvdGdR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-30T00:17:00Z",
-          "published_kst": "2026-12-30 09:17",
-          "score": 9.5,
+          "score": 9.0,
           "sent": false
         }
       ]
@@ -248,6 +248,66 @@
       "count": 14,
       "items": [
         {
+          "id": "80e3e770007e",
+          "cat": "kr",
+          "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+          "link": "https://www.yna.co.kr/view/AKR20261230089400003",
+          "source": "연합뉴스 경제",
+          "summary": "(세종=연합뉴스) 오진송 기자 = 동부건설은 SK하이닉스와 3천213억원 규모의 용인 Y2 생산부속시설 및 345kV(킬로볼트)변전소 건설공사 ...",
+          "published": "2026-12-30T02:32:06Z",
+          "published_kst": "2026-12-30 11:32",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "7ec37a00cc74",
+          "cat": "kr",
+          "title": "노타, 삼성전자와 AI 소프트웨어 개발·공급 계약 체결",
+          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123010443118362",
+          "source": "머니투데이",
+          "summary": "AI(인공지능) 경량화·최적화 기술기업 노타가 삼성전자와 AI 소프트웨어 개발·공급 계약을 체결했다. 삼성전자의 모바일 애플리케이션 프로세서(AP) '엑시노스 2400'부터 이어온 기술 협력이 차세대 AP인 '엑시노스 2700'까지 이어진 것으로 보인다. 노타는 지난 29일 삼성전자와 이 같은 내용의 계약을 체결했다고…",
+          "published": "2026-12-30T02:14:30Z",
+          "published_kst": "2026-12-30 11:14",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "3e1105115c8f",
+          "cat": "kr",
+          "title": "코스피, 장중 1%대 약세 지속 5,100대…코스닥 1% 안팎 강세",
+          "link": "https://www.yna.co.kr/view/AKR20261230082700008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 곽윤아 기자 = 코스피가 30일 장중 1%대의 하락세가 이어지며 5,100대에서 등락하고 있다.",
+          "published": "2026-12-30T02:11:44Z",
+          "published_kst": "2026-12-30 11:11",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "8b18120543f2",
+          "cat": "kr",
+          "title": "[증시 PICK] 삼성전자·SK하이닉스 팔던 외국인, 삼성SDI는 1400억 샀다…12% 급등세 이어갈까",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pN1Q5c2J0WmlCOHZPOTRGNk1FendpdklRNk84enZrYTlRUnVpUjh6NUtZWFE3eWtnQS1HTW1sRTRtT291SnBRR2JjWXc2akRBMFAzQkhCcFN4Z0hxYlAtTlRST1VETTFfRlFMZG1R?oc=5",
+          "source": "데일리25",
+          "summary": "",
+          "published": "2026-12-30T02:09:49Z",
+          "published_kst": "2026-12-30 11:09",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "a08023498047",
+          "cat": "kr",
+          "title": "한화에어로스페이스, '천검' 출하식…\"기술 자립 이정표\"",
+          "link": "https://www.mt.co.kr/industry/2026/12/30/2026123011010739865",
+          "source": "머니투데이",
+          "summary": "한화에어로스페이스는 '천검' 출하식을 열었다고 30일 밝혔다. 지난 29일 충북 보은사업장에서 열린 출하식 행사엔 방위사업청, 국방과학연구소, 국방기술품질원, 육군 등 유관기관 관계자 등이 참석했다. 천검은 민관군이 협력해 국내 독자 기술로 완성한 대전차 유도미사일이다. 주·야간 운용이 가능하다. 유선 광섬유 데이터링크…",
+          "published": "2026-12-30T02:05:12Z",
+          "published_kst": "2026-12-30 11:05",
+          "score": 10.5,
+          "sent": false
+        },
+        {
           "id": "7ddf933afadd",
           "cat": "kr",
           "title": "\"나의 실수\" \"이번엔 다를 줄 알았다\"…애널리스트의 이례적 '증시 반성문'",
@@ -256,7 +316,7 @@
           "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 올해 사상 처음으로 '9천피'(9,000)를 찍고 사실상 반토막 수준으로 급락한 가운데 신영증권[00...",
           "published": "2026-12-30T01:26:08Z",
           "published_kst": "2026-12-30 10:26",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -268,7 +328,7 @@
           "summary": "SK하이닉스 용인 공사 현장에서 일하는 한 건설근로자가 5개월간 받은 급여를 공개해 화제다. 초보 근로자인 그가 공개한 세전 급여는 3000만원이 넘었다. 지난 26일 유튜브 채널 '태국부인 셔터맨'에는 '용인 SK하이닉스 초보 노가다 5개월 총급여 얼마를 받았을까요? 용인은 화이트 크리스마스입니다'라는 제목의 영상이…",
           "published": "2026-12-30T01:23:57Z",
           "published_kst": "2026-12-30 10:23",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -280,7 +340,7 @@
           "summary": "(종합) 지난달 전산업 생산이 증가세로 전환했지만 소매판매와 설비투자는 2개월 연속 감소했다. 특히 재화 소비를 보여주는 소매판매는 올해 하반기 들어 9월을 제외하고 매달 감소했다. 기준금리 인상과 주가 하락 등의 영향으로 풀이된다. 국가데이터처가 30일 발표한 '2026년 11월 산업활동동향'에 따르면 지난달 소매판매…",
           "published": "2026-12-30T01:12:05Z",
           "published_kst": "2026-12-30 10:12",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -292,31 +352,7 @@
           "summary": "[특징주] 30일 장 초반 포스코인터내셔널이 6%대 상승했다. 가스전 지분 인수에 따른 향후 실적 기대감이 매수세로 이어졌다. 이날 오전 9시 56분 기준 포스코인터내셔널은 전 거래일 대비 3800원(6.92%) 오른 5만 8700원에 거래되고 있다. 지난 23일 포스코인터내셔널이 영국의 하버 에너지, 인도네시아 안다만…",
           "published": "2026-12-30T01:02:46Z",
           "published_kst": "2026-12-30 10:02",
-          "score": 14.5,
-          "sent": false
-        },
-        {
-          "id": "78e3adcbbe5d",
-          "cat": "kr",
-          "title": "[더벨]에쓰씨엔지니어링 최대주주 반도홀딩스, 120억 CB 주식 전환",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123009569623565",
-          "source": "머니투데이",
-          "summary": "더벨|이 기사는 12월30일(09:56) 자본시장 미디어 '머니투데이 thebell'에 출고된 기사입니다. 플랜트 설계·조달·시공(EPC) 전문기업 에쓰씨엔지니어링의 최대주주가 보유한 전환사채를 모두 주식으로 전환한다. 반도홀딩스의 지분율은 두 배 가까이 늘어 40%를 넘어서게 된다. 에쓰씨엔지니어링은 최대주주인 반도홀…",
-          "published": "2026-12-30T00:59:05Z",
-          "published_kst": "2026-12-30 09:59",
-          "score": 14.5,
-          "sent": false
-        },
-        {
-          "id": "b59485eef8ef",
-          "cat": "kr",
-          "title": "삼성전자, 'CES 2027'서 오디세이 게이밍 모니터 6종 공개",
-          "link": "https://www.mt.co.kr/industry/2026/12/30/2026123008593137764",
-          "source": "머니투데이",
-          "summary": "해상도·주사율 자유롭게 전환…차세대 패널로 화질 개선 삼성전자가 다음달 4일(현지시간) 미국 라스베이거스에서 열리는 '더 퍼스트룩'(The First Look) 행사에서 2027년형 '오디세이 게이밍 모니터' 라인업을 공개한다고 30일 밝혔다. 신제품은 △57형 오디세이 네오 G9(Neo G9) △45형 오디세이 OLE…",
-          "published": "2026-12-30T00:54:39Z",
-          "published_kst": "2026-12-30 09:54",
-          "score": 7.0,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -329,18 +365,6 @@
           "published": "2026-12-30T00:49:52Z",
           "published_kst": "2026-12-30 09:49",
           "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "8244b5f4b1ed",
-          "cat": "kr",
-          "title": "현대차·기아, '엔진 결함' 주장 美 주정부 등과 8000만달러 지급 합의",
-          "link": "https://www.mt.co.kr/industry/2026/12/30/2026123009402550912",
-          "source": "머니투데이",
-          "summary": "현대자동차·기아가 엔진 결함에 따른 화재 발생 가능성이 있는 차량의 리콜 조치가 늦었다고 주장한 미국 50개 주정부 및 워싱턴D.C.와 8000만달러(약 1065억원) 지급에 합의했다. 30일 자동차 업계와 AP통신 등 외신에 따르면 현대차·기아는 일부 차량 엔진 관련 주정부들의 조사 종결을 위해 미국 50개 주정부,…",
-          "published": "2026-12-30T00:45:57Z",
-          "published_kst": "2026-12-30 09:45",
-          "score": 9.0,
           "sent": false
         },
         {
@@ -368,51 +392,27 @@
           "sent": false
         },
         {
-          "id": "4d78bfadbe7f",
+          "id": "551a84779e45",
           "cat": "kr",
-          "title": "동부건설, 연간 반도체 수주 1조 돌파…SK하이닉스 전 사업장 참여",
-          "link": "https://www.mt.co.kr/estate/2026/12/30/2026123009032563413",
-          "source": "머니투데이",
-          "summary": "동부건설이 SK하이닉스 용인 반도체 클러스터 건설공사를 수주하며 올해 반도체 산업시설 수주액이 1조원을 돌파했다. 동부건설은 SK하이닉스와 경기 용인시 처인구 원삼면 용인 반도체 클러스터에 조성되는 '용인 Y2 생산부속시설 및 345kV 변전소 건설공사' 계약을 체결했다고 30일 밝혔다. 계약금액은 약 3213억원으로…",
-          "published": "2026-12-30T00:25:13Z",
-          "published_kst": "2026-12-30 09:25",
-          "score": 9.0,
+          "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
+          "link": "https://www.yna.co.kr/view/AKR20261230027400003",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 송정은 기자 = 삼성전자는 2027년형 '오디세이 게이밍 모니터' 신제품 라인업을 다음 달 4일(현지시간) 미국 라스베이거스에...",
+          "published": "2026-12-29T23:39:25Z",
+          "published_kst": "2026-12-30 08:39",
+          "score": 4.0,
           "sent": false
         },
         {
-          "id": "172ec4ea44a4",
+          "id": "4e4c304f512e",
           "cat": "kr",
-          "title": "美 뉴욕증시 약세 여파…코스피·코스닥 장초반 약세",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123009150883398",
-          "source": "머니투데이",
-          "summary": "양대증시가 장초반 하락 출발했다. 간밤 미국 증시가 AI(인공지능) 모델 코드 유출, 미국 정치권의 규제 강화 가능성 등으로 약세 마감하면서 국내 증시까지 영향을 미친 것으로 분석된다. 30일 오전 9시 4분 현재 코스피 지수는 전 거래일 대비 75.45포인트(1.44%) 하락한 5162.99를 나타내고 있다. 코스피는…",
-          "published": "2026-12-30T00:22:01Z",
-          "published_kst": "2026-12-30 09:22",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "11bd49d3c97d",
-          "cat": "kr",
-          "title": "2026년 증시 마지막 거래일, 삼전닉스 동반 하락…불확실성 여전",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123009135228786",
-          "source": "머니투데이",
-          "summary": "[특징주] 2026년 증시 거래 마지막 날 삼성전자와 SK하이닉스가 하락 중이다. 간밤 미국 증시에서 반도체주가 하락한 탓으로 보인다. 30일 오전 9시10분 현재 삼성전자는 전날 대비 4900원(2.71%) 내린 17만6200원에 거래되고 있다. SK하이닉스는 4만1000원(3.54%) 내린 111만6000원을 나타내…",
-          "published": "2026-12-30T00:15:25Z",
-          "published_kst": "2026-12-30 09:15",
-          "score": 15.0,
-          "sent": false
-        },
-        {
-          "id": "4da381c3c7ed",
-          "cat": "kr",
-          "title": "\"금호타이어, 호남 반도체 클러스터 입주 협약식에 주가 반등 기대\"-대신",
-          "link": "https://www.mt.co.kr/stock/2026/12/30/2026123008162937111",
-          "source": "머니투데이",
-          "summary": "대신증권이 30일 금호타이어에 대해 내년 1월 호남권 반도체 클러스터 입주 협약식을 계기로 주가가 단기 반등할 것으로 전망했다. 목표주가 8000원과 투자의견 '매수'를 유지했다. 금호타이어는 지난 6월29일 정부의 호남 반도체 산업단지 조성 계획 발표로 63% 급등하며 8140원까지 올랐던 주가가 하락했다. 전일 종가…",
-          "published": "2026-12-30T00:05:34Z",
-          "published_kst": "2026-12-30 09:05",
-          "score": 13.0,
+          "title": "한화증권 \"中 태양광 구조조정…국내 기업 실적 개선 기대\"",
+          "link": "https://www.yna.co.kr/view/AKR20261230026400008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 곽윤아 기자 = 한화투자증권[003530]은 30일 중국 정부의 태양광 분야 생산량 조절 방침으로 국내 태양광 관련 기업의 실...",
+          "published": "2026-12-29T23:33:29Z",
+          "published_kst": "2026-12-30 08:33",
+          "score": 8.0,
           "sent": false
         }
       ]
@@ -432,7 +432,7 @@
           "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
           "published": "2026-12-30T01:33:00Z",
           "published_kst": "2026-12-30 10:33",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -492,7 +492,7 @@
           "summary": "",
           "published": "2026-12-29T23:23:00Z",
           "published_kst": "2026-12-30 08:23",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -596,6 +596,162 @@
   },
   "items": [
     {
+      "id": "82c02569dadf",
+      "cat": "coin",
+      "title": "라이트코인 이달 41% 반등⋯큰손 매집·반감기 기대에 추가 상승할까",
+      "link": "https://www.blockmedia.co.kr/archives/1185001?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "라이트코인(LTC)이 12월 저점 대비 한때 41% 가까이 상승하며 배경에 관심이 쏠린다. 대형 투자자들의 매집 움직임과 선물시장의 숏 포지션 청산이 반등에 힘을 보탠 것으로 풀이된다. 다만 현물 수요가 뚜렷하게 회복되지 않아 추세 전환을 단정하기는 이르다는 분석이다. 30일(현지시각) 디지털자산 시세 플랫폼 코인마켓캡…",
+      "published": "2026-12-30T02:34:26Z",
+      "published_kst": "2026-12-30 11:34",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "d48c4e640294",
+      "cat": "coin",
+      "title": "비트코인(BTC) 국채 5%에 밀렸다…4만 8,000달러 내줬다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ISko0eU1YTTkwZzRqdl9nWjlSQ2R6SXBjcFE3RDl2UW5kbnA5SHVOR3VmTDZ4bHoxaXhfbkljaVlQR0hWMjh6LVZB?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-30T02:32:59Z",
+      "published_kst": "2026-12-30 11:32",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "80e3e770007e",
+      "cat": "kr",
+      "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+      "link": "https://www.yna.co.kr/view/AKR20261230089400003",
+      "source": "연합뉴스 경제",
+      "summary": "(세종=연합뉴스) 오진송 기자 = 동부건설은 SK하이닉스와 3천213억원 규모의 용인 Y2 생산부속시설 및 345kV(킬로볼트)변전소 건설공사 ...",
+      "published": "2026-12-30T02:32:06Z",
+      "published_kst": "2026-12-30 11:32",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "154d0b59ef31",
+      "cat": "coin",
+      "title": "비트코인 ETF, 사흘간 4억달러 몰렸지만…첫 연간 순유출 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pQ1dIMWNrcE1senFLd0NkU29jaEs0Y2loUzM3ZVpnNlJacklycUZXNlhzX1E5ZWZ0R1dxZ0diY2M0cUQxV3Zfdm5pbkFrbW5sMi1XOElsRVNaaHRfY0p1QzNlM3g2dDJWVVdoWGtPQVdnd0E?oc=5",
+      "source": "디지털투데이",
+      "summary": "",
+      "published": "2026-12-30T02:20:50Z",
+      "published_kst": "2026-12-30 11:20",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "24bcf200b038",
+      "cat": "coin",
+      "title": "미국 은행권 비트코인 ETF 보유량, 헤지펀드 처음 추월",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BWFVvV3lpbmRWMjZNRmg4MXU2OVZOUnNZWlVKYTdvb1NxUHdrZHVkblV6RHRaa0g4NDI0aG94WHIzazZKNWh4LTNxLXNlVjNPY0V2MFJCcWk2R3JzNXE2RldNSHJURG8?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-30T02:20:16Z",
+      "published_kst": "2026-12-30 11:20",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "39a9706bd289",
+      "cat": "coin",
+      "title": "비트코인, 사상 첫 하루 트랜잭션 100만건 돌파…배경에는 ‘밈코인 발행’",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBURmNyZG0zVlNQT2pUUFM5eFNSdXNENFpiMXVNZTRfLWFBSXBjYUZZOTBtWnVKdm1qLUQxZjlPMHVJaUU3MWRzZ0tUME1zY1NUMUZvTXhQOUg?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-30T02:20:12Z",
+      "published_kst": "2026-12-30 11:20",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "2cc572809e36",
+      "cat": "coin",
+      "title": "카사시우스 실물 비트코인, 단일 보유자 16일간 1012BTC 환수 추정",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05bWp4SkhDd05HNW9NT3prMDlVTTNNXzJsbWNxdlpCNThfbHdFeDVOWjhtQjJrVk40YVhMbTZQa1BZYzZVa29IVHk4S3NpenFl?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-30T02:17:53Z",
+      "published_kst": "2026-12-30 11:17",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "7ec37a00cc74",
+      "cat": "kr",
+      "title": "노타, 삼성전자와 AI 소프트웨어 개발·공급 계약 체결",
+      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123010443118362",
+      "source": "머니투데이",
+      "summary": "AI(인공지능) 경량화·최적화 기술기업 노타가 삼성전자와 AI 소프트웨어 개발·공급 계약을 체결했다. 삼성전자의 모바일 애플리케이션 프로세서(AP) '엑시노스 2400'부터 이어온 기술 협력이 차세대 AP인 '엑시노스 2700'까지 이어진 것으로 보인다. 노타는 지난 29일 삼성전자와 이 같은 내용의 계약을 체결했다고…",
+      "published": "2026-12-30T02:14:30Z",
+      "published_kst": "2026-12-30 11:14",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "3e1105115c8f",
+      "cat": "kr",
+      "title": "코스피, 장중 1%대 약세 지속 5,100대…코스닥 1% 안팎 강세",
+      "link": "https://www.yna.co.kr/view/AKR20261230082700008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 곽윤아 기자 = 코스피가 30일 장중 1%대의 하락세가 이어지며 5,100대에서 등락하고 있다.",
+      "published": "2026-12-30T02:11:44Z",
+      "published_kst": "2026-12-30 11:11",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "8b18120543f2",
+      "cat": "kr",
+      "title": "[증시 PICK] 삼성전자·SK하이닉스 팔던 외국인, 삼성SDI는 1400억 샀다…12% 급등세 이어갈까",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pN1Q5c2J0WmlCOHZPOTRGNk1FendpdklRNk84enZrYTlRUnVpUjh6NUtZWFE3eWtnQS1HTW1sRTRtT291SnBRR2JjWXc2akRBMFAzQkhCcFN4Z0hxYlAtTlRST1VETTFfRlFMZG1R?oc=5",
+      "source": "데일리25",
+      "summary": "",
+      "published": "2026-12-30T02:09:49Z",
+      "published_kst": "2026-12-30 11:09",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "a08023498047",
+      "cat": "kr",
+      "title": "한화에어로스페이스, '천검' 출하식…\"기술 자립 이정표\"",
+      "link": "https://www.mt.co.kr/industry/2026/12/30/2026123011010739865",
+      "source": "머니투데이",
+      "summary": "한화에어로스페이스는 '천검' 출하식을 열었다고 30일 밝혔다. 지난 29일 충북 보은사업장에서 열린 출하식 행사엔 방위사업청, 국방과학연구소, 국방기술품질원, 육군 등 유관기관 관계자 등이 참석했다. 천검은 민관군이 협력해 국내 독자 기술로 완성한 대전차 유도미사일이다. 주·야간 운용이 가능하다. 유선 광섬유 데이터링크…",
+      "published": "2026-12-30T02:05:12Z",
+      "published_kst": "2026-12-30 11:05",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "863f5d0ca273",
+      "cat": "coin",
+      "title": "[서학개미 레이더] 스트래티지, 4,047억 모아 비트코인 0개…우선주 되샀다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PXzJzQmFKbE9VOWJfQ3ZKbjNvTFBYU2RBVVFpTGpaY054WmtNOHVleEJRLWNJdzBzZEhyczhtREhmOWFMWXFibE53?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-30T02:02:55Z",
+      "published_kst": "2026-12-30 11:02",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "a82b9b4e46ab",
+      "cat": "coin",
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+      "published": "2026-12-30T01:54:18Z",
+      "published_kst": "2026-12-30 10:54",
+      "score": 6.5,
+      "sent": false
+    },
+    {
       "id": "a4cb67321c61",
       "cat": "coin",
       "title": "Claude collected hardware serial numbers and VPN information in fraud detection tests",
@@ -604,7 +760,7 @@
       "summary": "The company says it is deleting device data separately and will keep information where required by law. Read the full story on CryptoSlate Understand the crypto stories that matte…",
       "published": "2026-12-30T01:40:17Z",
       "published_kst": "2026-12-30 10:40",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -616,7 +772,7 @@
       "summary": "",
       "published": "2026-12-30T01:35:15Z",
       "published_kst": "2026-12-30 10:35",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,7 +784,7 @@
       "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
       "published": "2026-12-30T01:33:00Z",
       "published_kst": "2026-12-30 10:33",
-      "score": 14.5,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -640,7 +796,7 @@
       "summary": "",
       "published": "2026-12-30T01:32:30Z",
       "published_kst": "2026-12-30 10:32",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -652,7 +808,7 @@
       "summary": "",
       "published": "2026-12-30T01:28:23Z",
       "published_kst": "2026-12-30 10:28",
-      "score": 5.0,
+      "score": 3.5,
       "sent": false
     },
     {
@@ -664,7 +820,7 @@
       "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 올해 사상 처음으로 '9천피'(9,000)를 찍고 사실상 반토막 수준으로 급락한 가운데 신영증권[00...",
       "published": "2026-12-30T01:26:08Z",
       "published_kst": "2026-12-30 10:26",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +832,7 @@
       "summary": "",
       "published": "2026-12-30T01:25:00Z",
       "published_kst": "2026-12-30 10:25",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,7 +844,7 @@
       "summary": "SK하이닉스 용인 공사 현장에서 일하는 한 건설근로자가 5개월간 받은 급여를 공개해 화제다. 초보 근로자인 그가 공개한 세전 급여는 3000만원이 넘었다. 지난 26일 유튜브 채널 '태국부인 셔터맨'에는 '용인 SK하이닉스 초보 노가다 5개월 총급여 얼마를 받았을까요? 용인은 화이트 크리스마스입니다'라는 제목의 영상이…",
       "published": "2026-12-30T01:23:57Z",
       "published_kst": "2026-12-30 10:23",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -700,7 +856,7 @@
       "summary": "미국 연방법원이 개별 주식 기반 무기한 선물 거래에 제동을 걸자 미국 상품선물거래위원회(CFTC)가 즉각 항소 방침을 밝혔다. 29일(현지시각) 코인데스크와 더블록 등에 따르면 미국 뉴욕 남부연방지방법원의 로나 스코필드 판사는 CFTC가 칼시(Kalshi), 코인베이스(Coinbase), 비트노미얼(Bitnomial)에…",
       "published": "2026-12-30T01:15:23Z",
       "published_kst": "2026-12-30 10:15",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -712,66 +868,6 @@
       "summary": "(종합) 지난달 전산업 생산이 증가세로 전환했지만 소매판매와 설비투자는 2개월 연속 감소했다. 특히 재화 소비를 보여주는 소매판매는 올해 하반기 들어 9월을 제외하고 매달 감소했다. 기준금리 인상과 주가 하락 등의 영향으로 풀이된다. 국가데이터처가 30일 발표한 '2026년 11월 산업활동동향'에 따르면 지난달 소매판매…",
       "published": "2026-12-30T01:12:05Z",
       "published_kst": "2026-12-30 10:12",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "b1b30248f637",
-      "cat": "coin",
-      "title": "비트코인 현물 매수세 돌아오나…실현 시총은 '뚝'",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3SlFWSDRaRXBLX0Z6QWRmTFFVMUJtS3ptS1NKZXNveU9oVjVaNXY4aFo5WFRkanpoSlBvQnVhX0VEandRWHFMNzJwUEZDU0tkNnUycmZESE5CQU1yWEJSbDdpOEIxaVN0ajFYTW5DQWd4eHc?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2026-12-30T01:11:55Z",
-      "published_kst": "2026-12-30 10:11",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "397e5e0727ac",
-      "cat": "coin",
-      "title": "비트코인 약세장 길어지나…비트와이즈 \"역사적 저평가 구간\"",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhMEhtNWhoS1N1bzZBelRndHNtV0RjVGlWcGdPQzlLNkNwZzE4aUFFQXlFYk9LNEI4ZGV0UFRNM3JBTWRHZkp5ZXZvbWg2Q1YzbGZQakF0dVJQbEZxR1daX3F2X2g3STVmZFEzQkxFVTFpMG8?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2026-12-30T01:11:00Z",
-      "published_kst": "2026-12-30 10:11",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "1ccee4641d06",
-      "cat": "coin",
-      "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
-      "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
-      "source": "The Block",
-      "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
-      "published": "2026-12-30T01:07:39Z",
-      "published_kst": "2026-12-30 10:07",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "2f5ed85c8f89",
-      "cat": "coin",
-      "title": "[종합] 구글 ‘제미나이’ 핵심 코드 해커에 넘어가…AI 안전장치 우회 우려",
-      "link": "https://www.blockmedia.co.kr/archives/1184945?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "구글의 인공지능(AI) 모델 제미나이의 핵심 코드가 해커에게 넘어갔다. 코드에 모델의 내부 작동 방식과 안전 통제 구조를 파악할 정보가 담겼다면 악의적인 공격자가 이를 분석해 AI 안전장치 우회를 시도할 가능성도 배제할 수 없다는 우려다 구글은 29일(현지시각) 공식 보안 블로그를 통해 지난 24~25일 독립형 클라우드…",
-      "published": "2026-12-30T01:05:58Z",
-      "published_kst": "2026-12-30 10:05",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "973a46963aa4",
-      "cat": "coin",
-      "title": "비트코인 내년 목표가, 6만 5,000~25만 달러로 갈렸다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQVlBaMll0TVpKMncxUUhDM1NlNnJZTlRBdy1yOU85bm56VTlsOWREdzA0eG9FUEl4YTlXNVlxeHhNdlpodkpENXpR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-30T01:05:11Z",
-      "published_kst": "2026-12-30 10:05",
       "score": 11.0,
       "sent": false
     },
@@ -784,43 +880,7 @@
       "summary": "[특징주] 30일 장 초반 포스코인터내셔널이 6%대 상승했다. 가스전 지분 인수에 따른 향후 실적 기대감이 매수세로 이어졌다. 이날 오전 9시 56분 기준 포스코인터내셔널은 전 거래일 대비 3800원(6.92%) 오른 5만 8700원에 거래되고 있다. 지난 23일 포스코인터내셔널이 영국의 하버 에너지, 인도네시아 안다만…",
       "published": "2026-12-30T01:02:46Z",
       "published_kst": "2026-12-30 10:02",
-      "score": 14.5,
-      "sent": false
-    },
-    {
-      "id": "717fb2f8fc0b",
-      "cat": "coin",
-      "title": "JP모건, 비트코인 ETF 하락에도 수익 주는 채권 발행 추진",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLTjFtdHZTTnFRTlBLUTdXeF84MlhjRTlwbFNjQlY1VzBydjVsYTdrdzdXYVdWaVoxT2VzU3NGSkFoQVNZVGgxY3RUSmxtTWxWSVZCak5Yd29tbHNLVFBpbEhEYVFzWmRJdk1UeVU2Z193dw?oc=5",
-      "source": "디지털애셋",
-      "summary": "",
-      "published": "2026-12-30T01:00:00Z",
-      "published_kst": "2026-12-30 10:00",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "78e3adcbbe5d",
-      "cat": "kr",
-      "title": "[더벨]에쓰씨엔지니어링 최대주주 반도홀딩스, 120억 CB 주식 전환",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123009569623565",
-      "source": "머니투데이",
-      "summary": "더벨|이 기사는 12월30일(09:56) 자본시장 미디어 '머니투데이 thebell'에 출고된 기사입니다. 플랜트 설계·조달·시공(EPC) 전문기업 에쓰씨엔지니어링의 최대주주가 보유한 전환사채를 모두 주식으로 전환한다. 반도홀딩스의 지분율은 두 배 가까이 늘어 40%를 넘어서게 된다. 에쓰씨엔지니어링은 최대주주인 반도홀…",
-      "published": "2026-12-30T00:59:05Z",
-      "published_kst": "2026-12-30 09:59",
-      "score": 14.5,
-      "sent": false
-    },
-    {
-      "id": "b59485eef8ef",
-      "cat": "kr",
-      "title": "삼성전자, 'CES 2027'서 오디세이 게이밍 모니터 6종 공개",
-      "link": "https://www.mt.co.kr/industry/2026/12/30/2026123008593137764",
-      "source": "머니투데이",
-      "summary": "해상도·주사율 자유롭게 전환…차세대 패널로 화질 개선 삼성전자가 다음달 4일(현지시간) 미국 라스베이거스에서 열리는 '더 퍼스트룩'(The First Look) 행사에서 2027년형 '오디세이 게이밍 모니터' 라인업을 공개한다고 30일 밝혔다. 신제품은 △57형 오디세이 네오 G9(Neo G9) △45형 오디세이 OLE…",
-      "published": "2026-12-30T00:54:39Z",
-      "published_kst": "2026-12-30 09:54",
-      "score": 7.0,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -836,18 +896,6 @@
       "sent": false
     },
     {
-      "id": "8244b5f4b1ed",
-      "cat": "kr",
-      "title": "현대차·기아, '엔진 결함' 주장 美 주정부 등과 8000만달러 지급 합의",
-      "link": "https://www.mt.co.kr/industry/2026/12/30/2026123009402550912",
-      "source": "머니투데이",
-      "summary": "현대자동차·기아가 엔진 결함에 따른 화재 발생 가능성이 있는 차량의 리콜 조치가 늦었다고 주장한 미국 50개 주정부 및 워싱턴D.C.와 8000만달러(약 1065억원) 지급에 합의했다. 30일 자동차 업계와 AP통신 등 외신에 따르면 현대차·기아는 일부 차량 엔진 관련 주정부들의 조사 종결을 위해 미국 50개 주정부,…",
-      "published": "2026-12-30T00:45:57Z",
-      "published_kst": "2026-12-30 09:45",
-      "score": 9.0,
-      "sent": false
-    },
-    {
       "id": "163c53523a3e",
       "cat": "kr",
       "title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
@@ -857,18 +905,6 @@
       "published": "2026-12-30T00:40:17Z",
       "published_kst": "2026-12-30 09:40",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "e31a4103e6d8",
-      "cat": "coin",
-      "title": "비트코인 양자 대응 속도…'BIP-360' 지갑 표준안 등장",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2NGVLWXFLLUFnaV83NlVpQ2l6Uk5Ob2pVYjlWVGlVN0JiTlJlVFZaTDQyaEtHZmFUc2lPbWZOTmJwYkxxekF3bU02TzRKTHVhQ1RieUFJLTBLX1pYb0t5anFUU1NrQ2ZfcnZndWVhaVVVVW8?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2026-12-30T00:38:49Z",
-      "published_kst": "2026-12-30 09:38",
-      "score": 9.5,
       "sent": false
     },
     {
@@ -884,42 +920,6 @@
       "sent": false
     },
     {
-      "id": "4d78bfadbe7f",
-      "cat": "kr",
-      "title": "동부건설, 연간 반도체 수주 1조 돌파…SK하이닉스 전 사업장 참여",
-      "link": "https://www.mt.co.kr/estate/2026/12/30/2026123009032563413",
-      "source": "머니투데이",
-      "summary": "동부건설이 SK하이닉스 용인 반도체 클러스터 건설공사를 수주하며 올해 반도체 산업시설 수주액이 1조원을 돌파했다. 동부건설은 SK하이닉스와 경기 용인시 처인구 원삼면 용인 반도체 클러스터에 조성되는 '용인 Y2 생산부속시설 및 345kV 변전소 건설공사' 계약을 체결했다고 30일 밝혔다. 계약금액은 약 3213억원으로…",
-      "published": "2026-12-30T00:25:13Z",
-      "published_kst": "2026-12-30 09:25",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "172ec4ea44a4",
-      "cat": "kr",
-      "title": "美 뉴욕증시 약세 여파…코스피·코스닥 장초반 약세",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123009150883398",
-      "source": "머니투데이",
-      "summary": "양대증시가 장초반 하락 출발했다. 간밤 미국 증시가 AI(인공지능) 모델 코드 유출, 미국 정치권의 규제 강화 가능성 등으로 약세 마감하면서 국내 증시까지 영향을 미친 것으로 분석된다. 30일 오전 9시 4분 현재 코스피 지수는 전 거래일 대비 75.45포인트(1.44%) 하락한 5162.99를 나타내고 있다. 코스피는…",
-      "published": "2026-12-30T00:22:01Z",
-      "published_kst": "2026-12-30 09:22",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "51fa83d38213",
-      "cat": "coin",
-      "title": "비트코인 연말 반등 끝났나…차익 실현 쏟아지면 4만 달러 위험",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xLS1nWlJSZzFUcnFJdUlGcmNiSXdaZlQ1eFF4WkJDdV9KWVVQR0VQaHp3YjVsaU5vQTZTQ2tndmxmTFNENnNvdGdR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-30T00:17:00Z",
-      "published_kst": "2026-12-30 09:17",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "4652cf783684",
       "cat": "us",
       "title": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
@@ -932,18 +932,6 @@
       "sent": false
     },
     {
-      "id": "11bd49d3c97d",
-      "cat": "kr",
-      "title": "2026년 증시 마지막 거래일, 삼전닉스 동반 하락…불확실성 여전",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123009135228786",
-      "source": "머니투데이",
-      "summary": "[특징주] 2026년 증시 거래 마지막 날 삼성전자와 SK하이닉스가 하락 중이다. 간밤 미국 증시에서 반도체주가 하락한 탓으로 보인다. 30일 오전 9시10분 현재 삼성전자는 전날 대비 4900원(2.71%) 내린 17만6200원에 거래되고 있다. SK하이닉스는 4만1000원(3.54%) 내린 111만6000원을 나타내…",
-      "published": "2026-12-30T00:15:25Z",
-      "published_kst": "2026-12-30 09:15",
-      "score": 15.0,
-      "sent": false
-    },
-    {
       "id": "c803eb4cd81a",
       "cat": "us",
       "title": "\"2월 25일 엔비디아 주가 떨어진다\"…7시간 고민한 AI의 새해 예언",
@@ -953,18 +941,6 @@
       "published": "2026-12-30T00:11:54Z",
       "published_kst": "2026-12-30 09:11",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "4da381c3c7ed",
-      "cat": "kr",
-      "title": "\"금호타이어, 호남 반도체 클러스터 입주 협약식에 주가 반등 기대\"-대신",
-      "link": "https://www.mt.co.kr/stock/2026/12/30/2026123008162937111",
-      "source": "머니투데이",
-      "summary": "대신증권이 30일 금호타이어에 대해 내년 1월 호남권 반도체 클러스터 입주 협약식을 계기로 주가가 단기 반등할 것으로 전망했다. 목표주가 8000원과 투자의견 '매수'를 유지했다. 금호타이어는 지난 6월29일 정부의 호남 반도체 산업단지 조성 계획 발표로 63% 급등하며 8140원까지 올랐던 주가가 하락했다. 전일 종가…",
-      "published": "2026-12-30T00:05:34Z",
-      "published_kst": "2026-12-30 09:05",
-      "score": 13.0,
       "sent": false
     },
     {
@@ -992,6 +968,30 @@
       "sent": false
     },
     {
+      "id": "551a84779e45",
+      "cat": "kr",
+      "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
+      "link": "https://www.yna.co.kr/view/AKR20261230027400003",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 송정은 기자 = 삼성전자는 2027년형 '오디세이 게이밍 모니터' 신제품 라인업을 다음 달 4일(현지시간) 미국 라스베이거스에...",
+      "published": "2026-12-29T23:39:25Z",
+      "published_kst": "2026-12-30 08:39",
+      "score": 4.0,
+      "sent": false
+    },
+    {
+      "id": "4e4c304f512e",
+      "cat": "kr",
+      "title": "한화증권 \"中 태양광 구조조정…국내 기업 실적 개선 기대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261230026400008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 곽윤아 기자 = 한화투자증권[003530]은 30일 중국 정부의 태양광 분야 생산량 조절 방침으로 국내 태양광 관련 기업의 실...",
+      "published": "2026-12-29T23:33:29Z",
+      "published_kst": "2026-12-30 08:33",
+      "score": 8.0,
+      "sent": false
+    },
+    {
       "id": "ed43a65735e4",
       "cat": "us",
       "title": "아이온큐 주가 13% 급등…S&P 중형주 지수 편입",
@@ -1000,7 +1000,7 @@
       "summary": "",
       "published": "2026-12-29T23:23:00Z",
       "published_kst": "2026-12-30 08:23",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
