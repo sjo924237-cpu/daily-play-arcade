@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-31T18:06:10Z",
-  "generated_at_kst": "2027-01-01 03:06",
+  "generated_at": "2026-12-31T19:16:25Z",
+  "generated_at_kst": "2027-01-01 04:16",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49078.0,
-        "krw": 65318157,
-        "change_24h": 1.55
+        "usd": 49099.0,
+        "krw": 65347683,
+        "change_24h": 1.62
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1580.2,
-        "krw": 2103104,
-        "change_24h": 1.67
+        "usd": 1579.38,
+        "krw": 2102046,
+        "change_24h": 1.34
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.31,
-        "krw": 78934,
-        "change_24h": 0.99
+        "usd": 59.12,
+        "krw": 78679,
+        "change_24h": 0.68
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.74,
-        "krw": 981,
-        "change_24h": -0.81
+        "usd": 0.73,
+        "krw": 978,
+        "change_24h": -1.08
       }
     ],
     "fx": {
-      "usd_krw": 1330.16,
-      "change_pct": -0.34
+      "usd_krw": 1330.31,
+      "change_pct": -0.33
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7232.48,
-        "change_pct": -1.35
+        "value": 7240.9,
+        "change_pct": -1.24
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24339.09,
-        "change_pct": -1.58
+        "value": 24387.01,
+        "change_pct": -1.39
       }
     ],
-    "updated_at": "2026-12-31T18:06:34Z"
+    "updated_at": "2026-12-31T19:16:50Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,162 @@
       "count": 14,
       "items": [
         {
+          "id": "70853b7f19fb",
+          "cat": "coin",
+          "title": "리피오, 해킹 여파 내부 및 클라우드 시스템까지 노출… 고객 정보 유출 여부는 ‘신중’",
+          "link": "https://www.blockmedia.co.kr/archives/1185789?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 라틴 아메리카 디지털자산 플랫폼 리피오(Ripio)가 최근 발생한 해킹 사고와 관련해 내부 시스템과 클라우드 운영 환경까지 공격자에 노출된 것으로 확인됐다. 당초 최고경영자의 해명과 달리 규제 당국에는 더욱 신중한 입장을 전달한 것으로 나타났다. 규제 당국에 제출된 보고서의 실체 아르헨티나 매체…",
+          "published": "2026-12-31T19:15:29Z",
+          "published_kst": "2027-01-01 04:15",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "cb93ae1cdc60",
+          "cat": "coin",
+          "title": "WSJ “비트코인, 모든 시험에서 낙제…남은 건 투기뿐”",
+          "link": "https://www.blockmedia.co.kr/archives/1185776?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "비트코인(BTC)이 탄생 18주년을 앞두고 디지털 결제수단부터 인플레이션 헤지, 안전자산에 이르기까지 그동안 내세웠던 역할을 제대로 입증하지 못했다는 비판이 나왔다. 월스트리트저널(WSJ)은 31일(현지시각) 세바스티안 펠레헤로 칼럼니스트가 작성한 ‘비트코인은 모든 시험에서 낙제했다(Bitcoin Has Flunked…",
+          "published": "2026-12-31T19:12:01Z",
+          "published_kst": "2027-01-01 04:12",
+          "score": 16.5,
+          "sent": true
+        },
+        {
+          "id": "e589de99100c",
+          "cat": "coin",
+          "title": "미 국채금리 11일째 상승…비트코인 내년 1월 시험대",
+          "link": "https://www.blockmedia.co.kr/archives/1185769?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국 장기 국채금리가 36년 만에 최장 연속 상승 기록과 어깨를 나란히 한 가운데 스탠더드앤드푸어스(S&P)500지수도 6년 연속 연말 마지막 거래일 하락을 눈앞에 뒀다. 비트코인(BTC)은 채권시장 불안에도 반등했지만 내년 1월 미국 연방준비제도(Fed·연준)의 추가 금리 인상 가능성이 변수로 떠올랐다. 31일(현지시…",
+          "published": "2026-12-31T19:10:12Z",
+          "published_kst": "2027-01-01 04:10",
+          "score": 14.5,
+          "sent": true
+        },
+        {
+          "id": "24256a1626b6",
+          "cat": "coin",
+          "title": "메타 AI 수장 “인간은 너무 멍청해”…녹취 유출에 사과",
+          "link": "https://www.blockmedia.co.kr/archives/1185759?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "메타의 인공지능(AI) 사업을 총괄하는 알렉산더 왕 최고AI책임자(CAIO)가 인간의 지적 능력을 비하하고 AI가 기업가를 대체할 것이라는 취지로 발언한 녹취가 공개되면서 논란에 휩싸였다. 소수의 빅테크 기업이 전 세계 부를 흡수할 가능성도 언급했다. 지난 30일(현지시각) 디크립트에 따르면 왕은 올해 여름 스타트업 창…",
+          "published": "2026-12-31T19:07:56Z",
+          "published_kst": "2027-01-01 04:07",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "27663faff7d5",
+          "cat": "coin",
+          "title": "미 핀센, MEXC 자금이체 금지 내년 2월로 재연기",
+          "link": "https://www.blockmedia.co.kr/archives/1185752?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국 재무부 산하 금융범죄단속네트워크(FinCEN·핀센)가 글로벌 디지털자산 거래소 MEXC에 대한 자금이체 금지 조치 시행을 내년 2월8일로 연기했다. 이번이 두 번째 30일 유예다. 31일(현지시각) 크립토폴리탄에 따르면 핀센은 전날 수정 명령을 통해 내년 1월9일로 예정됐던 MEXC 관련 자금이체 금지 조치의 시행…",
+          "published": "2026-12-31T19:05:25Z",
+          "published_kst": "2027-01-01 04:05",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "58918bbf8517",
+          "cat": "coin",
+          "title": "세일러 “2140년 비트코인 발행 끝나도 네트워크 더 강해진다”",
+          "link": "https://www.blockmedia.co.kr/archives/1185746?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 대표적인 비트코인(BTC) 강세론자인 마이클 세일러 스트래티지 회장이 마지막 비트코인이 채굴되는 2140년에도 네트워크가 정상적으로 작동하며 보안은 더욱 강화될 것이라고 전망했다. 비트코인 창시자 사토시 나카모토의 것으로 추정되는 비트코인도 이동하지 않을 것으로 내다봤다. 31일(현지시각) 비트…",
+          "published": "2026-12-31T19:03:07Z",
+          "published_kst": "2027-01-01 04:03",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "dc9f42e259b8",
+          "cat": "coin",
+          "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+          "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+          "source": "The Block",
+          "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+          "published": "2026-12-31T19:01:38Z",
+          "published_kst": "2027-01-01 04:01",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "bb5c27bac2f9",
+          "cat": "coin",
+          "title": "트론, 내년 1월25일까지 노드 의무 업그레이드",
+          "link": "https://www.blockmedia.co.kr/archives/1185741?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "블록체인 플랫폼 트론(TRON)이 거래 보안과 네트워크 운영 효율성을 강화하기 위한 의무 업그레이드에 나섰다. 자체 내장형 거래소인 뱅코르(Bancor)의 단계적 폐쇄 방안도 추진한다. 31일(현지시각) 크립토폴리탄에 따르면 트론 개발자 커뮤니티는 지난 21일 새로운 노드 운영 소프트웨어인 ‘그레이트보야지(GreatVo…",
+          "published": "2026-12-31T19:01:14Z",
+          "published_kst": "2027-01-01 04:01",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "0c55de795b2b",
+          "cat": "coin",
+          "title": "비트코인 3배 수익 낸 서동주…미국선 부동산, 한국선 주식 투자로 '폭망'",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkp3LTdGYjlXd1RUeTRId1VVc21hY3R3UWJQa1VIOVhCbEU0REZ0d0NkTzJNSll3bXRJN0xlZ1R6dUlrSTd2SFd3bDJhLUZ4c0JKYVduUTREbEtyMThmQ0ZVVEM?oc=5",
+          "source": "뉴스1",
+          "summary": "",
+          "published": "2026-12-31T19:00:00Z",
+          "published_kst": "2027-01-01 04:00",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "e9fd3af04b53",
+          "cat": "coin",
+          "title": "美 CME 비트코인 선물 미결제약정, 크리스마스 연휴 7% 감소…방향성 베팅은 오히려 증가",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tR29tQ1NIbWtjbkF2aFlCMElDdnJXUEF3YnhHNkMyMDJDS0NWemZNblVLTkpEUFJ3SW0yOF9jcXdFbTNBMEU0bUFsLU8xdXAw?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-31T18:51:01Z",
+          "published_kst": "2027-01-01 03:51",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "945ffe923543",
+          "cat": "coin",
+          "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
+          "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
+          "source": "CryptoSlate",
+          "summary": "Bithumb recorded just 1,541 XRP sold at that price while Upbit showed more available to sellers after eight trades. Read the full story on CryptoSlate Understand the crypto storie…",
+          "published": "2026-12-31T18:45:41Z",
+          "published_kst": "2027-01-01 03:45",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "3845f4e1161f",
+          "cat": "coin",
+          "title": "이란 공습 우려에 다우 710p 하락…비트코인 4만9000달러 방어",
+          "link": "https://www.blockmedia.co.kr/archives/1185811?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕증시가 미국의 이란 추가 공습 가능성과 국제유가 급등 여파로 나흘 연속 하락세를 이어갔다. 반면 비트코인은 장중 5만1000달러를 돌파한 뒤 상승폭을 일부 반납했지만 뉴욕증시와 차별화된 흐름을 나타냈다. CNBC에 따르면, 뉴욕증시 오후 1시 무렵…",
+          "published": "2026-12-31T18:18:06Z",
+          "published_kst": "2027-01-01 03:18",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "4257e25b6ebf",
+          "cat": "coin",
+          "title": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding",
+          "link": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/",
+          "source": "CryptoSlate",
+          "summary": "The slide on Bitstamp was five times the median hourly move over the previous 30 hours. Read the full story on CryptoSlate Understand the crypto stories that matter and what to wa…",
+          "published": "2026-12-31T18:15:01Z",
+          "published_kst": "2027-01-01 03:15",
+          "score": 7.5,
+          "sent": false
+        },
+        {
           "id": "900c63f3c66c",
           "cat": "coin",
           "title": "비트코인 20대 노트.2",
@@ -80,162 +236,6 @@
           "summary": "",
           "published": "2026-12-31T18:05:18Z",
           "published_kst": "2027-01-01 03:05",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "af7ca31e6ff2",
-          "cat": "coin",
-          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-          "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-          "source": "Decrypt",
-          "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
-          "published": "2026-12-31T18:01:03Z",
-          "published_kst": "2027-01-01 03:01",
-          "score": 14.5,
-          "sent": true
-        },
-        {
-          "id": "6a990aac3470",
-          "cat": "coin",
-          "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-          "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
-          "published": "2026-12-31T18:00:00Z",
-          "published_kst": "2027-01-01 03:00",
-          "score": 14.5,
-          "sent": false
-        },
-        {
-          "id": "2a1dc0021c44",
-          "cat": "coin",
-          "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
-          "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
-          "source": "CryptoSlate",
-          "summary": "Including Micro futures reduced the gain outside reported spreads to just 0.3% in bitcoin terms over Christmas. Read the full story on CryptoSlate Understand the crypto stories th…",
-          "published": "2026-12-31T17:45:07Z",
-          "published_kst": "2027-01-01 02:45",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "c11bc14edd1b",
-          "cat": "coin",
-          "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
-          "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
-          "source": "The Block",
-          "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
-          "published": "2026-12-31T17:41:02Z",
-          "published_kst": "2027-01-01 02:41",
-          "score": 6.5,
-          "sent": false
-        },
-        {
-          "id": "3c35e908c756",
-          "cat": "coin",
-          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-          "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
-          "published": "2026-12-31T17:32:01Z",
-          "published_kst": "2027-01-01 02:32",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "47d3cafa1d60",
-          "cat": "coin",
-          "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
-          "link": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 리플이 미국 연방 신탁은행 인가를 획득하면서 엑스알피(XRP)의 연방준비제도(Fed·연준) 결제망 진입 가능성에 관심이 쏠리고 있다. 다만 이번 인가의 직접적인 수혜는 달러 기반 스테이블코인 리플USD(RLUSD)와 디지털자산(가상자산) 수탁 사업에 집중될 것이라는 분석이 나왔다. 31일(현지시…",
-          "published": "2026-12-31T17:26:53Z",
-          "published_kst": "2027-01-01 02:26",
-          "score": 16.5,
-          "sent": true
-        },
-        {
-          "id": "d25b516976f4",
-          "cat": "coin",
-          "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
-          "link": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
-          "source": "CryptoSlate",
-          "summary": "Bitcoin developers made a concession half an hour before the rally began. It may explain why investors took heart on a day the US government urged companies to move away from the…",
-          "published": "2026-12-31T17:15:27Z",
-          "published_kst": "2027-01-01 02:15",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "65fc81b4e7a5",
-          "cat": "coin",
-          "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
-          "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-          "source": "The Block",
-          "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the…",
-          "published": "2026-12-31T17:00:00Z",
-          "published_kst": "2027-01-01 02:00",
-          "score": 13.0,
-          "sent": true
-        },
-        {
-          "id": "0e8681ea5d4c",
-          "cat": "coin",
-          "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-          "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
-          "published": "2026-12-31T16:59:29Z",
-          "published_kst": "2027-01-01 01:59",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "e92173b8dd63",
-          "cat": "coin",
-          "title": "비트코인, 4만9000달러선도 일시 반납…상승분 대부분 반납",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VdnB5UWdVMzI1QnNpX1o3RHI2RWEwRXBYQkpfZDFteUwwS09PNnVNVGJZVmk3T19FUDRqMDVieFNiZHA1NndDbXJiLWV3TTZX?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-31T16:59:14Z",
-          "published_kst": "2027-01-01 01:59",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "5069e7f08af4",
-          "cat": "coin",
-          "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
-          "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
-          "source": "CryptoSlate",
-          "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling…",
-          "published": "2026-12-31T16:45:02Z",
-          "published_kst": "2027-01-01 01:45",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "c61422332936",
-          "cat": "coin",
-          "title": "세일러 \"2140년 마지막 비트코인 채굴 후에도 네트워크는 더욱 강해질 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0Rkw4V2JuSWtLYUE1MmEyVUFBcXFMMzBfZDJ2NERIdGJ2NzJ2N3phRG4zVkpHY0ZfNzRIYVc5NUVMaXZfQ21Nc2hFZTZpbjdC?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-31T16:39:31Z",
-          "published_kst": "2027-01-01 01:39",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "d791b4365089",
-          "cat": "coin",
-          "title": "비트코인 현물 ETF, 12월 순유출 15억 달러로 급감…11월 62억 달러의 4분의 1",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QY0FvUk9rcTBKRzdEYXRNeEdHQUxjWkFocTB0cEZjNHMyTVBKYndxZDhRWFRHcVhvNm1XcElMcjBNa1pUSkJMWF9oUS1RdXRFQkpMWjlB?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2026-12-31T16:05:00Z",
-          "published_kst": "2027-01-01 01:05",
           "score": 9.5,
           "sent": false
         }
@@ -268,7 +268,7 @@
           "summary": "",
           "published": "2026-12-31T17:08:57Z",
           "published_kst": "2027-01-01 02:08",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -352,7 +352,7 @@
           "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
           "published": "2026-12-31T07:09:57Z",
           "published_kst": "2026-12-31 16:09",
-          "score": 3.0,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -364,7 +364,7 @@
           "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
           "published": "2026-12-31T07:06:16Z",
           "published_kst": "2026-12-31 16:06",
-          "score": 7.0,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -376,7 +376,7 @@
           "summary": "(",
           "published": "2026-12-31T06:32:09Z",
           "published_kst": "2026-12-31 15:32",
-          "score": 3.0,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -424,6 +424,42 @@
       "count": 14,
       "items": [
         {
+          "id": "138731a2be28",
+          "cat": "us",
+          "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
+          "link": "https://www.investing.com/news/stock-market-news/jetblue-and-frontier-plunge-over-11-as-oils-surge-hits-airline-and-cruise-stocks-5109014",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T18:56:05Z",
+          "published_kst": "2027-01-01 03:56",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "7768204f8975",
+          "cat": "us",
+          "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+          "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+          "published": "2026-12-31T18:43:00Z",
+          "published_kst": "2027-01-01 03:43",
+          "score": 10.5,
+          "sent": true
+        },
+        {
+          "id": "6e926590b27e",
+          "cat": "us",
+          "title": "How the stock market has been transformed heading into 2027",
+          "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+          "published": "2026-12-31T18:16:00Z",
+          "published_kst": "2027-01-01 03:16",
+          "score": 9.0,
+          "sent": false
+        },
+        {
           "id": "6b5aff38864f",
           "cat": "us",
           "title": "Copper prices surge as Trump puts 15% tariff on refined product",
@@ -432,7 +468,7 @@
           "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
           "published": "2026-12-31T18:04:43Z",
           "published_kst": "2027-01-01 03:04",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -444,7 +480,7 @@
           "summary": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
           "published": "2026-12-31T17:56:19Z",
           "published_kst": "2027-01-01 02:56",
-          "score": 9.0,
+          "score": 7.5,
           "sent": true
         },
         {
@@ -457,18 +493,6 @@
           "published": "2026-12-31T17:02:05Z",
           "published_kst": "2027-01-01 02:02",
           "score": 7.5,
-          "sent": true
-        },
-        {
-          "id": "bca405f011dd",
-          "cat": "us",
-          "title": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-          "link": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Among the S&P 500’s worst 15 performers of 2026, Wall Street analysts expect four to roar back by over 50% in 2027.",
-          "published": "2026-12-31T16:43:00Z",
-          "published_kst": "2027-01-01 01:43",
-          "score": 15.0,
           "sent": true
         },
         {
@@ -492,7 +516,7 @@
           "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
           "published": "2026-12-31T16:15:11Z",
           "published_kst": "2027-01-01 01:15",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -504,7 +528,7 @@
           "summary": "Freight rates from the Persian Gulf to Asia exploded to more than $1 million per day in the fall as Iran escalated attacks on tankers transiting Hormuz.",
           "published": "2026-12-31T16:06:09Z",
           "published_kst": "2027-01-01 01:06",
-          "score": 3.5,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -516,7 +540,7 @@
           "summary": "",
           "published": "2026-12-31T16:00:04Z",
           "published_kst": "2027-01-01 01:00",
-          "score": 9.0,
+          "score": 7.5,
           "sent": true
         },
         {
@@ -528,7 +552,7 @@
           "summary": "Josh Brown explains Verisign’s stock breakout, how the .com and .net registry makes money and the price levels he’s watching.",
           "published": "2026-12-31T16:00:01Z",
           "published_kst": "2027-01-01 01:00",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -540,7 +564,7 @@
           "summary": "",
           "published": "2026-12-31T15:59:00Z",
           "published_kst": "2027-01-01 00:59",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -552,19 +576,7 @@
           "summary": "",
           "published": "2026-12-31T15:56:58Z",
           "published_kst": "2027-01-01 00:56",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "335c3efc40c4",
-          "cat": "us",
-          "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-          "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T15:54:23Z",
-          "published_kst": "2027-01-01 00:54",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -576,19 +588,7 @@
           "summary": "",
           "published": "2026-12-31T15:42:00Z",
           "published_kst": "2027-01-01 00:42",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "7449c44cce80",
-          "cat": "us",
-          "title": "Energy bills jump: how to switch providers and is it worth it?",
-          "link": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
-          "source": "The Guardian Business",
-          "summary": "It is possible to move to a better tariff and save money despite the 26% price rise in January Millions of UK households face ‘intolerable’ rise in energy bills Energy price cap e…",
-          "published": "2026-12-31T15:08:33Z",
-          "published_kst": "2027-01-01 00:08",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         }
       ]
@@ -608,6 +608,198 @@
       "sent": true
     },
     {
+      "id": "70853b7f19fb",
+      "cat": "coin",
+      "title": "리피오, 해킹 여파 내부 및 클라우드 시스템까지 노출… 고객 정보 유출 여부는 ‘신중’",
+      "link": "https://www.blockmedia.co.kr/archives/1185789?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 라틴 아메리카 디지털자산 플랫폼 리피오(Ripio)가 최근 발생한 해킹 사고와 관련해 내부 시스템과 클라우드 운영 환경까지 공격자에 노출된 것으로 확인됐다. 당초 최고경영자의 해명과 달리 규제 당국에는 더욱 신중한 입장을 전달한 것으로 나타났다. 규제 당국에 제출된 보고서의 실체 아르헨티나 매체…",
+      "published": "2026-12-31T19:15:29Z",
+      "published_kst": "2027-01-01 04:15",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "cb93ae1cdc60",
+      "cat": "coin",
+      "title": "WSJ “비트코인, 모든 시험에서 낙제…남은 건 투기뿐”",
+      "link": "https://www.blockmedia.co.kr/archives/1185776?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "비트코인(BTC)이 탄생 18주년을 앞두고 디지털 결제수단부터 인플레이션 헤지, 안전자산에 이르기까지 그동안 내세웠던 역할을 제대로 입증하지 못했다는 비판이 나왔다. 월스트리트저널(WSJ)은 31일(현지시각) 세바스티안 펠레헤로 칼럼니스트가 작성한 ‘비트코인은 모든 시험에서 낙제했다(Bitcoin Has Flunked…",
+      "published": "2026-12-31T19:12:01Z",
+      "published_kst": "2027-01-01 04:12",
+      "score": 16.5,
+      "sent": true
+    },
+    {
+      "id": "e589de99100c",
+      "cat": "coin",
+      "title": "미 국채금리 11일째 상승…비트코인 내년 1월 시험대",
+      "link": "https://www.blockmedia.co.kr/archives/1185769?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국 장기 국채금리가 36년 만에 최장 연속 상승 기록과 어깨를 나란히 한 가운데 스탠더드앤드푸어스(S&P)500지수도 6년 연속 연말 마지막 거래일 하락을 눈앞에 뒀다. 비트코인(BTC)은 채권시장 불안에도 반등했지만 내년 1월 미국 연방준비제도(Fed·연준)의 추가 금리 인상 가능성이 변수로 떠올랐다. 31일(현지시…",
+      "published": "2026-12-31T19:10:12Z",
+      "published_kst": "2027-01-01 04:10",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "24256a1626b6",
+      "cat": "coin",
+      "title": "메타 AI 수장 “인간은 너무 멍청해”…녹취 유출에 사과",
+      "link": "https://www.blockmedia.co.kr/archives/1185759?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "메타의 인공지능(AI) 사업을 총괄하는 알렉산더 왕 최고AI책임자(CAIO)가 인간의 지적 능력을 비하하고 AI가 기업가를 대체할 것이라는 취지로 발언한 녹취가 공개되면서 논란에 휩싸였다. 소수의 빅테크 기업이 전 세계 부를 흡수할 가능성도 언급했다. 지난 30일(현지시각) 디크립트에 따르면 왕은 올해 여름 스타트업 창…",
+      "published": "2026-12-31T19:07:56Z",
+      "published_kst": "2027-01-01 04:07",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "27663faff7d5",
+      "cat": "coin",
+      "title": "미 핀센, MEXC 자금이체 금지 내년 2월로 재연기",
+      "link": "https://www.blockmedia.co.kr/archives/1185752?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국 재무부 산하 금융범죄단속네트워크(FinCEN·핀센)가 글로벌 디지털자산 거래소 MEXC에 대한 자금이체 금지 조치 시행을 내년 2월8일로 연기했다. 이번이 두 번째 30일 유예다. 31일(현지시각) 크립토폴리탄에 따르면 핀센은 전날 수정 명령을 통해 내년 1월9일로 예정됐던 MEXC 관련 자금이체 금지 조치의 시행…",
+      "published": "2026-12-31T19:05:25Z",
+      "published_kst": "2027-01-01 04:05",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "58918bbf8517",
+      "cat": "coin",
+      "title": "세일러 “2140년 비트코인 발행 끝나도 네트워크 더 강해진다”",
+      "link": "https://www.blockmedia.co.kr/archives/1185746?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 대표적인 비트코인(BTC) 강세론자인 마이클 세일러 스트래티지 회장이 마지막 비트코인이 채굴되는 2140년에도 네트워크가 정상적으로 작동하며 보안은 더욱 강화될 것이라고 전망했다. 비트코인 창시자 사토시 나카모토의 것으로 추정되는 비트코인도 이동하지 않을 것으로 내다봤다. 31일(현지시각) 비트…",
+      "published": "2026-12-31T19:03:07Z",
+      "published_kst": "2027-01-01 04:03",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "dc9f42e259b8",
+      "cat": "coin",
+      "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+      "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+      "source": "The Block",
+      "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+      "published": "2026-12-31T19:01:38Z",
+      "published_kst": "2027-01-01 04:01",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "bb5c27bac2f9",
+      "cat": "coin",
+      "title": "트론, 내년 1월25일까지 노드 의무 업그레이드",
+      "link": "https://www.blockmedia.co.kr/archives/1185741?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "블록체인 플랫폼 트론(TRON)이 거래 보안과 네트워크 운영 효율성을 강화하기 위한 의무 업그레이드에 나섰다. 자체 내장형 거래소인 뱅코르(Bancor)의 단계적 폐쇄 방안도 추진한다. 31일(현지시각) 크립토폴리탄에 따르면 트론 개발자 커뮤니티는 지난 21일 새로운 노드 운영 소프트웨어인 ‘그레이트보야지(GreatVo…",
+      "published": "2026-12-31T19:01:14Z",
+      "published_kst": "2027-01-01 04:01",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "0c55de795b2b",
+      "cat": "coin",
+      "title": "비트코인 3배 수익 낸 서동주…미국선 부동산, 한국선 주식 투자로 '폭망'",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkp3LTdGYjlXd1RUeTRId1VVc21hY3R3UWJQa1VIOVhCbEU0REZ0d0NkTzJNSll3bXRJN0xlZ1R6dUlrSTd2SFd3bDJhLUZ4c0JKYVduUTREbEtyMThmQ0ZVVEM?oc=5",
+      "source": "뉴스1",
+      "summary": "",
+      "published": "2026-12-31T19:00:00Z",
+      "published_kst": "2027-01-01 04:00",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "138731a2be28",
+      "cat": "us",
+      "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
+      "link": "https://www.investing.com/news/stock-market-news/jetblue-and-frontier-plunge-over-11-as-oils-surge-hits-airline-and-cruise-stocks-5109014",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T18:56:05Z",
+      "published_kst": "2027-01-01 03:56",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "e9fd3af04b53",
+      "cat": "coin",
+      "title": "美 CME 비트코인 선물 미결제약정, 크리스마스 연휴 7% 감소…방향성 베팅은 오히려 증가",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tR29tQ1NIbWtjbkF2aFlCMElDdnJXUEF3YnhHNkMyMDJDS0NWemZNblVLTkpEUFJ3SW0yOF9jcXdFbTNBMEU0bUFsLU8xdXAw?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-31T18:51:01Z",
+      "published_kst": "2027-01-01 03:51",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "945ffe923543",
+      "cat": "coin",
+      "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
+      "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
+      "source": "CryptoSlate",
+      "summary": "Bithumb recorded just 1,541 XRP sold at that price while Upbit showed more available to sellers after eight trades. Read the full story on CryptoSlate Understand the crypto storie…",
+      "published": "2026-12-31T18:45:41Z",
+      "published_kst": "2027-01-01 03:45",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7768204f8975",
+      "cat": "us",
+      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+      "published": "2026-12-31T18:43:00Z",
+      "published_kst": "2027-01-01 03:43",
+      "score": 10.5,
+      "sent": true
+    },
+    {
+      "id": "3845f4e1161f",
+      "cat": "coin",
+      "title": "이란 공습 우려에 다우 710p 하락…비트코인 4만9000달러 방어",
+      "link": "https://www.blockmedia.co.kr/archives/1185811?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕증시가 미국의 이란 추가 공습 가능성과 국제유가 급등 여파로 나흘 연속 하락세를 이어갔다. 반면 비트코인은 장중 5만1000달러를 돌파한 뒤 상승폭을 일부 반납했지만 뉴욕증시와 차별화된 흐름을 나타냈다. CNBC에 따르면, 뉴욕증시 오후 1시 무렵…",
+      "published": "2026-12-31T18:18:06Z",
+      "published_kst": "2027-01-01 03:18",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "6e926590b27e",
+      "cat": "us",
+      "title": "How the stock market has been transformed heading into 2027",
+      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+      "published": "2026-12-31T18:16:00Z",
+      "published_kst": "2027-01-01 03:16",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "4257e25b6ebf",
+      "cat": "coin",
+      "title": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding",
+      "link": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/",
+      "source": "CryptoSlate",
+      "summary": "The slide on Bitstamp was five times the median hourly move over the previous 30 hours. Read the full story on CryptoSlate Understand the crypto stories that matter and what to wa…",
+      "published": "2026-12-31T18:15:01Z",
+      "published_kst": "2027-01-01 03:15",
+      "score": 7.5,
+      "sent": false
+    },
+    {
       "id": "900c63f3c66c",
       "cat": "coin",
       "title": "비트코인 20대 노트.2",
@@ -616,7 +808,7 @@
       "summary": "",
       "published": "2026-12-31T18:05:18Z",
       "published_kst": "2027-01-01 03:05",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,31 +820,7 @@
       "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
       "published": "2026-12-31T18:04:43Z",
       "published_kst": "2027-01-01 03:04",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "af7ca31e6ff2",
-      "cat": "coin",
-      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-      "source": "Decrypt",
-      "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
-      "published": "2026-12-31T18:01:03Z",
-      "published_kst": "2027-01-01 03:01",
-      "score": 14.5,
-      "sent": true
-    },
-    {
-      "id": "6a990aac3470",
-      "cat": "coin",
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
-      "published": "2026-12-31T18:00:00Z",
-      "published_kst": "2027-01-01 03:00",
-      "score": 14.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -664,68 +832,8 @@
       "summary": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
       "published": "2026-12-31T17:56:19Z",
       "published_kst": "2027-01-01 02:56",
-      "score": 9.0,
+      "score": 7.5,
       "sent": true
-    },
-    {
-      "id": "2a1dc0021c44",
-      "cat": "coin",
-      "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
-      "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
-      "source": "CryptoSlate",
-      "summary": "Including Micro futures reduced the gain outside reported spreads to just 0.3% in bitcoin terms over Christmas. Read the full story on CryptoSlate Understand the crypto stories th…",
-      "published": "2026-12-31T17:45:07Z",
-      "published_kst": "2027-01-01 02:45",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "c11bc14edd1b",
-      "cat": "coin",
-      "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
-      "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
-      "source": "The Block",
-      "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
-      "published": "2026-12-31T17:41:02Z",
-      "published_kst": "2027-01-01 02:41",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "3c35e908c756",
-      "cat": "coin",
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
-      "published": "2026-12-31T17:32:01Z",
-      "published_kst": "2027-01-01 02:32",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "47d3cafa1d60",
-      "cat": "coin",
-      "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
-      "link": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 리플이 미국 연방 신탁은행 인가를 획득하면서 엑스알피(XRP)의 연방준비제도(Fed·연준) 결제망 진입 가능성에 관심이 쏠리고 있다. 다만 이번 인가의 직접적인 수혜는 달러 기반 스테이블코인 리플USD(RLUSD)와 디지털자산(가상자산) 수탁 사업에 집중될 것이라는 분석이 나왔다. 31일(현지시…",
-      "published": "2026-12-31T17:26:53Z",
-      "published_kst": "2027-01-01 02:26",
-      "score": 16.5,
-      "sent": true
-    },
-    {
-      "id": "d25b516976f4",
-      "cat": "coin",
-      "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
-      "link": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
-      "source": "CryptoSlate",
-      "summary": "Bitcoin developers made a concession half an hour before the rally began. It may explain why investors took heart on a day the US government urged companies to move away from the…",
-      "published": "2026-12-31T17:15:27Z",
-      "published_kst": "2027-01-01 02:15",
-      "score": 7.0,
-      "sent": false
     },
     {
       "id": "1362b65da661",
@@ -736,7 +844,7 @@
       "summary": "",
       "published": "2026-12-31T17:08:57Z",
       "published_kst": "2027-01-01 02:08",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -752,66 +860,6 @@
       "sent": true
     },
     {
-      "id": "65fc81b4e7a5",
-      "cat": "coin",
-      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-      "source": "The Block",
-      "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the…",
-      "published": "2026-12-31T17:00:00Z",
-      "published_kst": "2027-01-01 02:00",
-      "score": 13.0,
-      "sent": true
-    },
-    {
-      "id": "0e8681ea5d4c",
-      "cat": "coin",
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
-      "published": "2026-12-31T16:59:29Z",
-      "published_kst": "2027-01-01 01:59",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "e92173b8dd63",
-      "cat": "coin",
-      "title": "비트코인, 4만9000달러선도 일시 반납…상승분 대부분 반납",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VdnB5UWdVMzI1QnNpX1o3RHI2RWEwRXBYQkpfZDFteUwwS09PNnVNVGJZVmk3T19FUDRqMDVieFNiZHA1NndDbXJiLWV3TTZX?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-31T16:59:14Z",
-      "published_kst": "2027-01-01 01:59",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "5069e7f08af4",
-      "cat": "coin",
-      "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
-      "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
-      "source": "CryptoSlate",
-      "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling…",
-      "published": "2026-12-31T16:45:02Z",
-      "published_kst": "2027-01-01 01:45",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "bca405f011dd",
-      "cat": "us",
-      "title": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-      "link": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Among the S&P 500’s worst 15 performers of 2026, Wall Street analysts expect four to roar back by over 50% in 2027.",
-      "published": "2026-12-31T16:43:00Z",
-      "published_kst": "2027-01-01 01:43",
-      "score": 15.0,
-      "sent": true
-    },
-    {
       "id": "2804761e6b3f",
       "cat": "us",
       "title": "Wall Street slides on final day of 2026 as oil prices, yields surge",
@@ -824,18 +872,6 @@
       "sent": false
     },
     {
-      "id": "c61422332936",
-      "cat": "coin",
-      "title": "세일러 \"2140년 마지막 비트코인 채굴 후에도 네트워크는 더욱 강해질 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0Rkw4V2JuSWtLYUE1MmEyVUFBcXFMMzBfZDJ2NERIdGJ2NzJ2N3phRG4zVkpHY0ZfNzRIYVc5NUVMaXZfQ21Nc2hFZTZpbjdC?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-31T16:39:31Z",
-      "published_kst": "2027-01-01 01:39",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "da532015ed06",
       "cat": "us",
       "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
@@ -844,7 +880,7 @@
       "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
       "published": "2026-12-31T16:15:11Z",
       "published_kst": "2027-01-01 01:15",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -856,19 +892,7 @@
       "summary": "Freight rates from the Persian Gulf to Asia exploded to more than $1 million per day in the fall as Iran escalated attacks on tankers transiting Hormuz.",
       "published": "2026-12-31T16:06:09Z",
       "published_kst": "2027-01-01 01:06",
-      "score": 3.5,
-      "sent": false
-    },
-    {
-      "id": "d791b4365089",
-      "cat": "coin",
-      "title": "비트코인 현물 ETF, 12월 순유출 15억 달러로 급감…11월 62억 달러의 4분의 1",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QY0FvUk9rcTBKRzdEYXRNeEdHQUxjWkFocTB0cEZjNHMyTVBKYndxZDhRWFRHcVhvNm1XcElMcjBNa1pUSkJMWF9oUS1RdXRFQkpMWjlB?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2026-12-31T16:05:00Z",
-      "published_kst": "2027-01-01 01:05",
-      "score": 9.5,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -880,7 +904,7 @@
       "summary": "",
       "published": "2026-12-31T16:00:04Z",
       "published_kst": "2027-01-01 01:00",
-      "score": 9.0,
+      "score": 7.5,
       "sent": true
     },
     {
@@ -892,7 +916,7 @@
       "summary": "Josh Brown explains Verisign’s stock breakout, how the .com and .net registry makes money and the price levels he’s watching.",
       "published": "2026-12-31T16:00:01Z",
       "published_kst": "2027-01-01 01:00",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -904,7 +928,7 @@
       "summary": "",
       "published": "2026-12-31T15:59:00Z",
       "published_kst": "2027-01-01 00:59",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -916,19 +940,7 @@
       "summary": "",
       "published": "2026-12-31T15:56:58Z",
       "published_kst": "2027-01-01 00:56",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "335c3efc40c4",
-      "cat": "us",
-      "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-      "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T15:54:23Z",
-      "published_kst": "2027-01-01 00:54",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -940,19 +952,7 @@
       "summary": "",
       "published": "2026-12-31T15:42:00Z",
       "published_kst": "2027-01-01 00:42",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "7449c44cce80",
-      "cat": "us",
-      "title": "Energy bills jump: how to switch providers and is it worth it?",
-      "link": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
-      "source": "The Guardian Business",
-      "summary": "It is possible to move to a better tariff and save money despite the 26% price rise in January Millions of UK households face ‘intolerable’ rise in energy bills Energy price cap e…",
-      "published": "2026-12-31T15:08:33Z",
-      "published_kst": "2027-01-01 00:08",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -1036,7 +1036,7 @@
       "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
       "published": "2026-12-31T07:09:57Z",
       "published_kst": "2026-12-31 16:09",
-      "score": 3.0,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -1048,7 +1048,7 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
       "published": "2026-12-31T07:06:16Z",
       "published_kst": "2026-12-31 16:06",
-      "score": 7.0,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1060,7 +1060,7 @@
       "summary": "(",
       "published": "2026-12-31T06:32:09Z",
       "published_kst": "2026-12-31 15:32",
-      "score": 3.0,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 3,
-    "candidates": 3,
+    "sent_this_run": 4,
+    "candidates": 4,
     "first_run": false,
     "errors": []
   }
