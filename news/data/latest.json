@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-31T17:14:53Z",
-  "generated_at_kst": "2027-01-01 02:14",
+  "generated_at": "2026-12-31T18:06:10Z",
+  "generated_at_kst": "2027-01-01 03:06",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49074.0,
-        "krw": 65284492,
-        "change_24h": 0.84
+        "usd": 49078.0,
+        "krw": 65318157,
+        "change_24h": 1.55
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1582.58,
-        "krw": 2105352,
-        "change_24h": 0.89
+        "usd": 1580.2,
+        "krw": 2103104,
+        "change_24h": 1.67
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.19,
-        "krw": 78741,
-        "change_24h": -0.4
+        "usd": 59.31,
+        "krw": 78934,
+        "change_24h": 0.99
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.73,
-        "krw": 976,
-        "change_24h": -1.69
+        "usd": 0.74,
+        "krw": 981,
+        "change_24h": -0.81
       }
     ],
     "fx": {
-      "usd_krw": 1329.81,
-      "change_pct": -0.37
+      "usd_krw": 1330.16,
+      "change_pct": -0.34
     },
     "indices": [
       {
@@ -52,17 +52,17 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "value": 7234.95,
-        "change_pct": -1.32
+        "value": 7232.48,
+        "change_pct": -1.35
       },
       {
         "symbol": "NASDAQ",
         "name": "나스닥",
-        "value": 24347.78,
-        "change_pct": -1.54
+        "value": 24339.09,
+        "change_pct": -1.58
       }
     ],
-    "updated_at": "2026-12-31T17:15:20Z"
+    "updated_at": "2026-12-31T18:06:34Z"
   },
   "categories": {
     "coin": {
@@ -72,16 +72,100 @@
       "count": 14,
       "items": [
         {
-          "id": "a8ef26961889",
+          "id": "900c63f3c66c",
           "cat": "coin",
-          "title": "비트코인 20대 노트.3",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kUGVnVDRLWElxTDVTRXB2VVl1NlpOZ3Znb2pHUDZ6NWJzU3R0bWIwRWZuQ0ppdTB6S082VmNXd2ZkMTNocm4zSGx0TXBkSktqczJBcDJTOVQ?oc=5",
+          "title": "비트코인 20대 노트.2",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RZGNCTHdpNlYtZTItaENMSHJTZmFLX2QzeERhVDdXbXdDWE5yV05GaDZiNjFVdm5yOVpRNWkxNzVYcTViWkk4OEZnejEyNWtoS3IwakZxcjM?oc=5",
           "source": "브런치",
           "summary": "",
-          "published": "2026-12-31T17:05:00Z",
-          "published_kst": "2027-01-01 02:05",
+          "published": "2026-12-31T18:05:18Z",
+          "published_kst": "2027-01-01 03:05",
           "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "af7ca31e6ff2",
+          "cat": "coin",
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+          "source": "Decrypt",
+          "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+          "published": "2026-12-31T18:01:03Z",
+          "published_kst": "2027-01-01 03:01",
+          "score": 14.5,
           "sent": true
+        },
+        {
+          "id": "6a990aac3470",
+          "cat": "coin",
+          "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+          "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+          "published": "2026-12-31T18:00:00Z",
+          "published_kst": "2027-01-01 03:00",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "2a1dc0021c44",
+          "cat": "coin",
+          "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
+          "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
+          "source": "CryptoSlate",
+          "summary": "Including Micro futures reduced the gain outside reported spreads to just 0.3% in bitcoin terms over Christmas. Read the full story on CryptoSlate Understand the crypto stories th…",
+          "published": "2026-12-31T17:45:07Z",
+          "published_kst": "2027-01-01 02:45",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "c11bc14edd1b",
+          "cat": "coin",
+          "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+          "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+          "source": "The Block",
+          "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
+          "published": "2026-12-31T17:41:02Z",
+          "published_kst": "2027-01-01 02:41",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "3c35e908c756",
+          "cat": "coin",
+          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+          "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+          "published": "2026-12-31T17:32:01Z",
+          "published_kst": "2027-01-01 02:32",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "47d3cafa1d60",
+          "cat": "coin",
+          "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
+          "link": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 리플이 미국 연방 신탁은행 인가를 획득하면서 엑스알피(XRP)의 연방준비제도(Fed·연준) 결제망 진입 가능성에 관심이 쏠리고 있다. 다만 이번 인가의 직접적인 수혜는 달러 기반 스테이블코인 리플USD(RLUSD)와 디지털자산(가상자산) 수탁 사업에 집중될 것이라는 분석이 나왔다. 31일(현지시…",
+          "published": "2026-12-31T17:26:53Z",
+          "published_kst": "2027-01-01 02:26",
+          "score": 16.5,
+          "sent": true
+        },
+        {
+          "id": "d25b516976f4",
+          "cat": "coin",
+          "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
+          "link": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
+          "source": "CryptoSlate",
+          "summary": "Bitcoin developers made a concession half an hour before the rally began. It may explain why investors took heart on a day the US government urged companies to move away from the…",
+          "published": "2026-12-31T17:15:27Z",
+          "published_kst": "2027-01-01 02:15",
+          "score": 7.0,
+          "sent": false
         },
         {
           "id": "65fc81b4e7a5",
@@ -92,7 +176,7 @@
           "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the…",
           "published": "2026-12-31T17:00:00Z",
           "published_kst": "2027-01-01 02:00",
-          "score": 14.5,
+          "score": 13.0,
           "sent": true
         },
         {
@@ -104,7 +188,7 @@
           "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
           "published": "2026-12-31T16:59:29Z",
           "published_kst": "2027-01-01 01:59",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -116,7 +200,7 @@
           "summary": "",
           "published": "2026-12-31T16:59:14Z",
           "published_kst": "2027-01-01 01:59",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +212,7 @@
           "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling…",
           "published": "2026-12-31T16:45:02Z",
           "published_kst": "2027-01-01 01:45",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -140,7 +224,7 @@
           "summary": "",
           "published": "2026-12-31T16:39:31Z",
           "published_kst": "2027-01-01 01:39",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -154,90 +238,6 @@
           "published_kst": "2027-01-01 01:05",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "c5dfb63ec938",
-          "cat": "coin",
-          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-          "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-          "source": "Decrypt",
-          "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
-          "published": "2026-12-31T16:01:03Z",
-          "published_kst": "2027-01-01 01:01",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "eabc5b55bfc0",
-          "cat": "coin",
-          "title": "비트코인, 5만달러선 일시 반납…상승폭 축소",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yZGNpalFqX2g3OVc0X1RYQjBFVlRzR3JKTTNoSVlTR2tlYm9ySzk0TE9QQW1NT2d1Q1BRakhTV0dXMHl2b0xSd1hsMnhOTkdu?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-31T16:00:42Z",
-          "published_kst": "2027-01-01 01:00",
-          "score": 9.5,
-          "sent": true
-        },
-        {
-          "id": "601408a2632d",
-          "cat": "coin",
-          "title": "[美특징주]비트코인 5만달러 위로…가상자산주 동반 강세",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalJ1ZWtCbXFqSEFmU0JQa01kLWtWYjh1c2hHbm9mU2tyR2NweUJvTU4xd0xIMEpSRGZoU2JuV29hR0pHdjI3SWdHM2VkOTZ6eHR5TkJlQmpTdUdwTzhmU09QZXAtZUlQWVhBMkVnUk5hTVF6VDJxTUJhWnpDaXNfMQ?oc=5",
-          "source": "이데일리",
-          "summary": "",
-          "published": "2026-12-31T15:52:36Z",
-          "published_kst": "2027-01-01 00:52",
-          "score": 11.5,
-          "sent": true
-        },
-        {
-          "id": "3e9019c07603",
-          "cat": "coin",
-          "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
-          "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
-          "source": "CryptoSlate",
-          "summary": "On Dec. 30, ETHA led US Ether ETFs in inflows while ETHB was the only fund to record a net outflow. Read the full story on CryptoSlate Understand the crypto stories that matter an…",
-          "published": "2026-12-31T15:45:23Z",
-          "published_kst": "2027-01-01 00:45",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "5ff754378bd1",
-          "cat": "coin",
-          "title": "이더리움 홈 노드, 신규 소프트웨어로 블록 중복 수신 58% 감소…처리 속도도 개선",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSRXA5bkw3MlVHNFd5dmlNbXFOaHFiMjdWbThUckRjbzVqa0pCZC1Rc2ZPMlVaQW9CLXFvZFlmS1J2cHRkX1I3ZWxzckZFV2lO?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2026-12-31T15:42:33Z",
-          "published_kst": "2027-01-01 00:42",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "6482ec7a5669",
-          "cat": "coin",
-          "title": "비영리 비트코인 지갑 Bither, 2027년 운영 종료…AI 시대 보안 비용 감당 못 해",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EYnhIZW53dzQxNEJPNzRvZnRjZmF6WWYzWjhQYTFnVExvbVd5QmlMZU5xZXJ0UjlpRmNLX3FkbWNJQlhYOVY5QUx2d1RXTmxPLWFneVlR?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2026-12-31T15:29:00Z",
-          "published_kst": "2027-01-01 00:29",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "8f293317d253",
-          "cat": "coin",
-          "title": "2만5000달러냐 15만달러냐…2027년 비트코인 전망 '극과 극'",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XTU5XaGtjcDVDT2pQZEZLaXR5LUpEWUtKNEpFRU90Y19YVWZLaDB1ZDVRMDNTZFFVRC1scTdmdjhSMW5FcV9ScDFwOXRJb05TbkJnY0ptZXFTRXRBLVFJX2YyVlhWVGpPN2FNdzZrazlpWVU?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2026-12-31T15:01:00Z",
-          "published_kst": "2027-01-01 00:01",
-          "score": 9.5,
-          "sent": true
         }
       ]
     },
@@ -388,7 +388,7 @@
           "summary": "",
           "published": "2026-12-31T05:42:55Z",
           "published_kst": "2026-12-31 14:42",
-          "score": 7.0,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -430,10 +430,22 @@
           "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
           "source": "CNBC Top News",
           "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-          "published": "2026-12-31T17:08:51Z",
-          "published_kst": "2027-01-01 02:08",
+          "published": "2026-12-31T18:04:43Z",
+          "published_kst": "2027-01-01 03:04",
           "score": 7.0,
           "sent": false
+        },
+        {
+          "id": "3e9aeca28d0e",
+          "cat": "us",
+          "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+          "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+          "source": "CNBC Markets",
+          "summary": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
+          "published": "2026-12-31T17:56:19Z",
+          "published_kst": "2027-01-01 02:56",
+          "score": 9.0,
+          "sent": true
         },
         {
           "id": "e51cdc9881b1",
@@ -444,7 +456,7 @@
           "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
           "published": "2026-12-31T17:02:05Z",
           "published_kst": "2027-01-01 02:02",
-          "score": 9.0,
+          "score": 7.5,
           "sent": true
         },
         {
@@ -456,7 +468,7 @@
           "summary": "Among the S&P 500’s worst 15 performers of 2026, Wall Street analysts expect four to roar back by over 50% in 2027.",
           "published": "2026-12-31T16:43:00Z",
           "published_kst": "2027-01-01 01:43",
-          "score": 16.5,
+          "score": 15.0,
           "sent": true
         },
         {
@@ -468,7 +480,7 @@
           "summary": "",
           "published": "2026-12-31T16:41:32Z",
           "published_kst": "2027-01-01 01:41",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -480,7 +492,7 @@
           "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
           "published": "2026-12-31T16:15:11Z",
           "published_kst": "2027-01-01 01:15",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -556,30 +568,6 @@
           "sent": false
         },
         {
-          "id": "18ff1295b0d0",
-          "cat": "us",
-          "title": "Greece stocks higher at close of trade; Athens General Composite up 0.12%",
-          "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-012-5108906",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T15:50:03Z",
-          "published_kst": "2027-01-01 00:50",
-          "score": 9.0,
-          "sent": true
-        },
-        {
-          "id": "dd108641deea",
-          "cat": "us",
-          "title": "Why is Shopify stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-shopify-stock-sliding-today-93CH-5108898",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T15:44:59Z",
-          "published_kst": "2027-01-01 00:44",
-          "score": 7.0,
-          "sent": false
-        },
-        {
           "id": "25479c8fe322",
           "cat": "us",
           "title": "뉴욕증시 주가 하락 출발…유가·구리 올라",
@@ -588,6 +576,18 @@
           "summary": "",
           "published": "2026-12-31T15:42:00Z",
           "published_kst": "2027-01-01 00:42",
+          "score": 5.5,
+          "sent": false
+        },
+        {
+          "id": "7449c44cce80",
+          "cat": "us",
+          "title": "Energy bills jump: how to switch providers and is it worth it?",
+          "link": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+          "source": "The Guardian Business",
+          "summary": "It is possible to move to a better tariff and save money despite the 26% price rise in January Millions of UK households face ‘intolerable’ rise in energy bills Energy price cap e…",
+          "published": "2026-12-31T15:08:33Z",
+          "published_kst": "2027-01-01 00:08",
           "score": 5.5,
           "sent": false
         }
@@ -608,6 +608,126 @@
       "sent": true
     },
     {
+      "id": "900c63f3c66c",
+      "cat": "coin",
+      "title": "비트코인 20대 노트.2",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RZGNCTHdpNlYtZTItaENMSHJTZmFLX2QzeERhVDdXbXdDWE5yV05GaDZiNjFVdm5yOVpRNWkxNzVYcTViWkk4OEZnejEyNWtoS3IwakZxcjM?oc=5",
+      "source": "브런치",
+      "summary": "",
+      "published": "2026-12-31T18:05:18Z",
+      "published_kst": "2027-01-01 03:05",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "6b5aff38864f",
+      "cat": "us",
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "source": "CNBC Top News",
+      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "published": "2026-12-31T18:04:43Z",
+      "published_kst": "2027-01-01 03:04",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "af7ca31e6ff2",
+      "cat": "coin",
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "source": "Decrypt",
+      "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+      "published": "2026-12-31T18:01:03Z",
+      "published_kst": "2027-01-01 03:01",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "6a990aac3470",
+      "cat": "coin",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+      "published": "2026-12-31T18:00:00Z",
+      "published_kst": "2027-01-01 03:00",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "3e9aeca28d0e",
+      "cat": "us",
+      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+      "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+      "source": "CNBC Markets",
+      "summary": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
+      "published": "2026-12-31T17:56:19Z",
+      "published_kst": "2027-01-01 02:56",
+      "score": 9.0,
+      "sent": true
+    },
+    {
+      "id": "2a1dc0021c44",
+      "cat": "coin",
+      "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
+      "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
+      "source": "CryptoSlate",
+      "summary": "Including Micro futures reduced the gain outside reported spreads to just 0.3% in bitcoin terms over Christmas. Read the full story on CryptoSlate Understand the crypto stories th…",
+      "published": "2026-12-31T17:45:07Z",
+      "published_kst": "2027-01-01 02:45",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "c11bc14edd1b",
+      "cat": "coin",
+      "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+      "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+      "source": "The Block",
+      "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
+      "published": "2026-12-31T17:41:02Z",
+      "published_kst": "2027-01-01 02:41",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "3c35e908c756",
+      "cat": "coin",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+      "published": "2026-12-31T17:32:01Z",
+      "published_kst": "2027-01-01 02:32",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "47d3cafa1d60",
+      "cat": "coin",
+      "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
+      "link": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 리플이 미국 연방 신탁은행 인가를 획득하면서 엑스알피(XRP)의 연방준비제도(Fed·연준) 결제망 진입 가능성에 관심이 쏠리고 있다. 다만 이번 인가의 직접적인 수혜는 달러 기반 스테이블코인 리플USD(RLUSD)와 디지털자산(가상자산) 수탁 사업에 집중될 것이라는 분석이 나왔다. 31일(현지시…",
+      "published": "2026-12-31T17:26:53Z",
+      "published_kst": "2027-01-01 02:26",
+      "score": 16.5,
+      "sent": true
+    },
+    {
+      "id": "d25b516976f4",
+      "cat": "coin",
+      "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
+      "link": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
+      "source": "CryptoSlate",
+      "summary": "Bitcoin developers made a concession half an hour before the rally began. It may explain why investors took heart on a day the US government urged companies to move away from the…",
+      "published": "2026-12-31T17:15:27Z",
+      "published_kst": "2027-01-01 02:15",
+      "score": 7.0,
+      "sent": false
+    },
+    {
       "id": "1362b65da661",
       "cat": "kr",
       "title": "[표] 외국환율고시표",
@@ -620,30 +740,6 @@
       "sent": false
     },
     {
-      "id": "6b5aff38864f",
-      "cat": "us",
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "source": "CNBC Top News",
-      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "published": "2026-12-31T17:08:51Z",
-      "published_kst": "2027-01-01 02:08",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "a8ef26961889",
-      "cat": "coin",
-      "title": "비트코인 20대 노트.3",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kUGVnVDRLWElxTDVTRXB2VVl1NlpOZ3Znb2pHUDZ6NWJzU3R0bWIwRWZuQ0ppdTB6S082VmNXd2ZkMTNocm4zSGx0TXBkSktqczJBcDJTOVQ?oc=5",
-      "source": "브런치",
-      "summary": "",
-      "published": "2026-12-31T17:05:00Z",
-      "published_kst": "2027-01-01 02:05",
-      "score": 11.0,
-      "sent": true
-    },
-    {
       "id": "e51cdc9881b1",
       "cat": "us",
       "title": "Energy investing outlook for 2027: Four themes to watch",
@@ -652,7 +748,7 @@
       "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
       "published": "2026-12-31T17:02:05Z",
       "published_kst": "2027-01-01 02:02",
-      "score": 9.0,
+      "score": 7.5,
       "sent": true
     },
     {
@@ -664,7 +760,7 @@
       "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the…",
       "published": "2026-12-31T17:00:00Z",
       "published_kst": "2027-01-01 02:00",
-      "score": 14.5,
+      "score": 13.0,
       "sent": true
     },
     {
@@ -676,7 +772,7 @@
       "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
       "published": "2026-12-31T16:59:29Z",
       "published_kst": "2027-01-01 01:59",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -688,7 +784,7 @@
       "summary": "",
       "published": "2026-12-31T16:59:14Z",
       "published_kst": "2027-01-01 01:59",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -700,7 +796,7 @@
       "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling…",
       "published": "2026-12-31T16:45:02Z",
       "published_kst": "2027-01-01 01:45",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -712,7 +808,7 @@
       "summary": "Among the S&P 500’s worst 15 performers of 2026, Wall Street analysts expect four to roar back by over 50% in 2027.",
       "published": "2026-12-31T16:43:00Z",
       "published_kst": "2027-01-01 01:43",
-      "score": 16.5,
+      "score": 15.0,
       "sent": true
     },
     {
@@ -724,7 +820,7 @@
       "summary": "",
       "published": "2026-12-31T16:41:32Z",
       "published_kst": "2027-01-01 01:41",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -736,7 +832,7 @@
       "summary": "",
       "published": "2026-12-31T16:39:31Z",
       "published_kst": "2027-01-01 01:39",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -748,7 +844,7 @@
       "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
       "published": "2026-12-31T16:15:11Z",
       "published_kst": "2027-01-01 01:15",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -774,30 +870,6 @@
       "published_kst": "2027-01-01 01:05",
       "score": 9.5,
       "sent": false
-    },
-    {
-      "id": "c5dfb63ec938",
-      "cat": "coin",
-      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-      "source": "Decrypt",
-      "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
-      "published": "2026-12-31T16:01:03Z",
-      "published_kst": "2027-01-01 01:01",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "eabc5b55bfc0",
-      "cat": "coin",
-      "title": "비트코인, 5만달러선 일시 반납…상승폭 축소",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yZGNpalFqX2g3OVc0X1RYQjBFVlRzR3JKTTNoSVlTR2tlYm9ySzk0TE9QQW1NT2d1Q1BRakhTV0dXMHl2b0xSd1hsMnhOTkdu?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-31T16:00:42Z",
-      "published_kst": "2027-01-01 01:00",
-      "score": 9.5,
-      "sent": true
     },
     {
       "id": "cde8638b14f7",
@@ -860,66 +932,6 @@
       "sent": false
     },
     {
-      "id": "601408a2632d",
-      "cat": "coin",
-      "title": "[美특징주]비트코인 5만달러 위로…가상자산주 동반 강세",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalJ1ZWtCbXFqSEFmU0JQa01kLWtWYjh1c2hHbm9mU2tyR2NweUJvTU4xd0xIMEpSRGZoU2JuV29hR0pHdjI3SWdHM2VkOTZ6eHR5TkJlQmpTdUdwTzhmU09QZXAtZUlQWVhBMkVnUk5hTVF6VDJxTUJhWnpDaXNfMQ?oc=5",
-      "source": "이데일리",
-      "summary": "",
-      "published": "2026-12-31T15:52:36Z",
-      "published_kst": "2027-01-01 00:52",
-      "score": 11.5,
-      "sent": true
-    },
-    {
-      "id": "18ff1295b0d0",
-      "cat": "us",
-      "title": "Greece stocks higher at close of trade; Athens General Composite up 0.12%",
-      "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-012-5108906",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T15:50:03Z",
-      "published_kst": "2027-01-01 00:50",
-      "score": 9.0,
-      "sent": true
-    },
-    {
-      "id": "3e9019c07603",
-      "cat": "coin",
-      "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
-      "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
-      "source": "CryptoSlate",
-      "summary": "On Dec. 30, ETHA led US Ether ETFs in inflows while ETHB was the only fund to record a net outflow. Read the full story on CryptoSlate Understand the crypto stories that matter an…",
-      "published": "2026-12-31T15:45:23Z",
-      "published_kst": "2027-01-01 00:45",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "dd108641deea",
-      "cat": "us",
-      "title": "Why is Shopify stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-shopify-stock-sliding-today-93CH-5108898",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T15:44:59Z",
-      "published_kst": "2027-01-01 00:44",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "5ff754378bd1",
-      "cat": "coin",
-      "title": "이더리움 홈 노드, 신규 소프트웨어로 블록 중복 수신 58% 감소…처리 속도도 개선",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSRXA5bkw3MlVHNFd5dmlNbXFOaHFiMjdWbThUckRjbzVqa0pCZC1Rc2ZPMlVaQW9CLXFvZFlmS1J2cHRkX1I3ZWxzckZFV2lO?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2026-12-31T15:42:33Z",
-      "published_kst": "2027-01-01 00:42",
-      "score": 7.5,
-      "sent": false
-    },
-    {
       "id": "25479c8fe322",
       "cat": "us",
       "title": "뉴욕증시 주가 하락 출발…유가·구리 올라",
@@ -932,28 +944,16 @@
       "sent": false
     },
     {
-      "id": "6482ec7a5669",
-      "cat": "coin",
-      "title": "비영리 비트코인 지갑 Bither, 2027년 운영 종료…AI 시대 보안 비용 감당 못 해",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EYnhIZW53dzQxNEJPNzRvZnRjZmF6WWYzWjhQYTFnVExvbVd5QmlMZU5xZXJ0UjlpRmNLX3FkbWNJQlhYOVY5QUx2d1RXTmxPLWFneVlR?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2026-12-31T15:29:00Z",
-      "published_kst": "2027-01-01 00:29",
-      "score": 9.5,
+      "id": "7449c44cce80",
+      "cat": "us",
+      "title": "Energy bills jump: how to switch providers and is it worth it?",
+      "link": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+      "source": "The Guardian Business",
+      "summary": "It is possible to move to a better tariff and save money despite the 26% price rise in January Millions of UK households face ‘intolerable’ rise in energy bills Energy price cap e…",
+      "published": "2026-12-31T15:08:33Z",
+      "published_kst": "2027-01-01 00:08",
+      "score": 5.5,
       "sent": false
-    },
-    {
-      "id": "8f293317d253",
-      "cat": "coin",
-      "title": "2만5000달러냐 15만달러냐…2027년 비트코인 전망 '극과 극'",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XTU5XaGtjcDVDT2pQZEZLaXR5LUpEWUtKNEpFRU90Y19YVWZLaDB1ZDVRMDNTZFFVRC1scTdmdjhSMW5FcV9ScDFwOXRJb05TbkJnY0ptZXFTRXRBLVFJX2YyVlhWVGpPN2FNdzZrazlpWVU?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2026-12-31T15:01:00Z",
-      "published_kst": "2027-01-01 00:01",
-      "score": 9.5,
-      "sent": true
     },
     {
       "id": "99ce35ca0613",
@@ -1072,7 +1072,7 @@
       "summary": "",
       "published": "2026-12-31T05:42:55Z",
       "published_kst": "2026-12-31 14:42",
-      "score": 7.0,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 4,
-    "candidates": 4,
+    "sent_this_run": 3,
+    "candidates": 3,
     "first_run": false,
     "errors": []
   }
