@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-31T21:06:56Z",
-  "generated_at_kst": "2027-01-01 06:06",
+  "generated_at": "2026-12-31T22:03:26Z",
+  "generated_at_kst": "2027-01-01 07:03",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49223.0,
-        "krw": 65512132,
-        "change_24h": 2.08
+        "usd": 49399.0,
+        "krw": 65741346,
+        "change_24h": 1.13
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1587.38,
-        "krw": 2112697,
-        "change_24h": 2.02
+        "usd": 1596.22,
+        "krw": 2124268,
+        "change_24h": 1.77
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.62,
-        "krw": 79356,
-        "change_24h": 1.54
+        "usd": 59.92,
+        "krw": 79737,
+        "change_24h": 1.45
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.74,
-        "krw": 985,
-        "change_24h": 0.01
+        "krw": 986,
+        "change_24h": -0.74
       }
     ],
     "fx": {
-      "usd_krw": 1330.47,
-      "change_pct": -0.32
+      "usd_krw": 1331.43,
+      "change_pct": -0.25
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2026-12-31T21:07:24Z"
+    "updated_at": "2026-12-31T22:03:53Z"
   },
   "categories": {
     "coin": {
@@ -72,15 +72,75 @@
       "count": 14,
       "items": [
         {
+          "id": "53e069faf58e",
+          "cat": "coin",
+          "title": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승",
+          "link": "https://www.blockmedia.co.kr/archives/1185852?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕 금융시장에서 미국 국채금리와 달러화, 국제 금값이 동반 상승했다. 미국의 이란 추가 공습 가능성으로 국제유가가 급등하면서 인플레이션 재확산 우려가 커졌다. 미국 연방준비제도(Fed·연준)의 추가 금리 인상 전망이 이어지는 가운데 달러화는 2015…",
+          "published": "2026-12-31T21:51:34Z",
+          "published_kst": "2027-01-01 06:51",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "1a62cfee3158",
+          "cat": "coin",
+          "title": "[오전 브리핑] 비트코인 6,685만원…백악관 양자내성 전환 권고",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WZmt4bHRjNklITkIxdkhJdU1PNF9zLTJVeWxHSHhjWVNTY1kzTXkycW9lQUFXcmxJTTNBX1pOaXhHamV4VUx4WUdB?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-31T21:35:18Z",
+          "published_kst": "2027-01-01 06:35",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "998b0b1b5648",
+          "cat": "coin",
+          "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+          "link": "https://www.blockmedia.co.kr/archives/1185845?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕증시가 미국의 이란 추가 공습 가능성과 국제유가 급등 여파로 나흘 연속 하락세를 이어갔다. 인공지능(AI) 투자 열풍의 지속 가능성과 고금리 장기화 우려가 겹치면서 연말 산타랠리에 대한 기대감도 크게 약화됐다. 다만 주요 3대 지수는 연간 기준으로…",
+          "published": "2026-12-31T21:13:05Z",
+          "published_kst": "2027-01-01 06:13",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "4989cdd5f71f",
+          "cat": "coin",
+          "title": "이더리움 재단 AI, ECDLP 벤치마크 돌파",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXQ2QWlZaEZrNzYyNHRhbzZLakt1aTVxWkR2Qy1sLWVXUDhDRDQyZDd5LUh0c2tNazhhWHh1Q1VDTDVYRTlEb21UR21sLWlfSlA1X0E4SWNYN2k3VzRncFhMcVZURXNmd0h1b2hyemxIclFUa3NveEtjMmVaSkM5Qm50T2M5UQ?oc=5",
+          "source": "Bitcoin News",
+          "summary": "",
+          "published": "2026-12-31T21:11:00Z",
+          "published_kst": "2027-01-01 06:11",
+          "score": 9.0,
+          "sent": false
+        },
+        {
           "id": "2c5b2bb8c1b3",
           "cat": "coin",
           "title": "[뉴욕 코인시황/마감] 비트코인 5만달러 돌파 후 반락…양자 대책에 숏스퀴즈",
-          "link": "https://www.blockmedia.co.kr/archives/1185842?utm_source=general&utm_medium=rss",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TGc0emdtZm5jLVVjeU05bWJDUnhtXzJ3Z1VucTNLNlVoUmlYQ1BmQlNQTVNreWhlVXpXcVZZaVQ4TFoxSU5FRnIxalBHWWRfYkJld2EzRzA?oc=5",
           "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 2026년 마지막 날인 31일(현지시각) 뉴욕 디지털자산(가상자산) 시장이 상승세를 나타냈다. 미국의 이란 추가 공습 가능성과 연방준비제도(Fed·연준)의 긴축 우려로 뉴욕증시가 하락한 가운데 비트코인은 장중 5만1000달러를 돌파하며 상대적 강세를 보였다. 양자컴퓨터 위협에 대한 대응 방안 공…",
+          "summary": "",
           "published": "2026-12-31T21:06:39Z",
           "published_kst": "2027-01-01 06:06",
-          "score": 16.5,
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "6e0e2f86663c",
+          "cat": "coin",
+          "title": "비트코인 웨이스톤, 양자 대응 새 주소에도 기존 서명 허용…개발진 한발 물러섰다",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wdHFlMGxDZVBuM0ZzWWpSZzVRRFl1N3pkYjFheWRuQ25jWkRDdktiYS1WdHJ4anlKNzdGNjVSU2pXYzJ6UWRFVW9BbTBZNmpKXzdBcUpwNWFOZXVER3VGUnE2aXk3d1U?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-31T20:56:20Z",
+          "published_kst": "2027-01-01 05:56",
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +152,7 @@
           "summary": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale. Read the full story on CryptoSlate Understan…",
           "published": "2026-12-31T20:50:03Z",
           "published_kst": "2027-01-01 05:50",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "미국 연방통신위원회(FCC)가 엔비디아의 투자를 받은 우주 기술 스타트업 스타클라우드(Starcloud)의 우주 데이터센터 구축 계획을 승인했다. 스페이스X에 이어 두 번째로 우주 궤도에 데이터센터 네트워크를 구축할 수 있도록 허가하면서 인공지능(AI) 연산 인프라 확보 경쟁이 우주로 확대되고 있다. 31일(현지시각)…",
           "published": "2026-12-31T20:22:38Z",
           "published_kst": "2027-01-01 05:22",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -116,7 +176,7 @@
           "summary": "",
           "published": "2026-12-31T20:15:48Z",
           "published_kst": "2027-01-01 05:15",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -128,7 +188,7 @@
           "summary": "[멕시코=심영재 특파원] 글로벌 디지털자산(가상자산) 기업 경영진들이 내년 핵심 과제로 스테이블코인의 일상화와 토큰화 자산의 활용 확대, 기관투자 환경 개선, 양자컴퓨팅 대응, 공동 보안체계 구축을 꼽았다. 31일(현지시각) 코인텔레그래프가 주요 디지털자산 기업 경영진과 창업자들을 대상으로 진행한 인터뷰에 따르면 이들은…",
           "published": "2026-12-31T20:09:31Z",
           "published_kst": "2027-01-01 05:09",
-          "score": 14.5,
+          "score": 13.0,
           "sent": false
         },
         {
@@ -178,66 +238,6 @@
           "published_kst": "2027-01-01 04:38",
           "score": 5.0,
           "sent": false
-        },
-        {
-          "id": "d94359897c57",
-          "cat": "coin",
-          "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-          "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
-          "source": "The Block",
-          "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
-          "published": "2026-12-31T19:31:02Z",
-          "published_kst": "2027-01-01 04:31",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "59d8a6cb48a0",
-          "cat": "coin",
-          "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
-          "link": "https://www.blockmedia.co.kr/archives/1185818?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "도널드 트럼프 미국 대통령이 수입 정제구리에 대해 신규 관세 부과를 결정하면서 국제 구리 가격이 급등했다. 인공지능(AI) 데이터센터와 전력망 구축에 필수적인 구리의 미국 내 공급 확대에 상당한 시간이 걸릴 것으로 예상되는 가운데 주요 광산주도 일제히 강세를 보였다. 31일(현지시각) 야후파이낸스에 따르면 트럼프 대통령…",
-          "published": "2026-12-31T19:22:06Z",
-          "published_kst": "2027-01-01 04:22",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "31a7395b0fa0",
-          "cat": "coin",
-          "title": "미국, 이란 연계 4억7500만달러 압류…테러 피해자 보상",
-          "link": "https://www.blockmedia.co.kr/archives/1185824?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 미국 정부가 올해 이란과 연계된 디지털자산(가상자산) 약 4억7500만달러를 압류하고 이란이 지원한 테러 공격으로 피해를 입은 미국인과 유가족을 대상으로 보상 절차에 착수했다. 31일(현지시각) 코인게이프에 따르면 미 중부사령부(CENTCOM)는 이날 공식 성명을 통해 정부 기관과 민간기업의 협…",
-          "published": "2026-12-31T19:21:28Z",
-          "published_kst": "2027-01-01 04:21",
-          "score": 11.0,
-          "sent": true
-        },
-        {
-          "id": "1f4423542d0e",
-          "cat": "coin",
-          "title": "월가 토큰화 확산…디지털자산 중심지 뉴욕 재부상",
-          "link": "https://www.blockmedia.co.kr/archives/1185816?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "[멕시코=심영재 특파원] 글로벌 디지털자산(가상자산) 산업의 중심축이 미국 뉴욕으로 다시 이동하고 있다. 개인투자자들의 관심이 줄어드는 가운데 월가 금융기관들이 자산 토큰화 사업을 확대하면서 디지털자산 기업들도 새로운 고객 확보를 위해 뉴욕으로 향하고 있다. 31일(현지시각) 코인데스크에 따르면 올해 디지털자산 가격 하…",
-          "published": "2026-12-31T19:20:35Z",
-          "published_kst": "2027-01-01 04:20",
-          "score": 11.0,
-          "sent": true
-        },
-        {
-          "id": "383f6943d27b",
-          "cat": "coin",
-          "title": "머스크 “클로드 무단 학습 보도는 거짓”…그록5 공개",
-          "link": "https://www.blockmedia.co.kr/archives/1185805?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "일론 머스크 스페이스X 최고경영자(CEO)가 인공지능(AI) 챗봇 그록(Grok)의 학습에 경쟁사 앤트로픽의 클로드(Claude)를 무단으로 활용했다는 의혹을 부인했다. 앤트로픽(앤스로픽)과의 협력 관계를 강조하는 한편 차세대 AI 모델인 그록5도 공개했다. 31일(현지시각) 코인게이프에 따르면 머스크는 X(옛 트위터)…",
-          "published": "2026-12-31T19:17:51Z",
-          "published_kst": "2027-01-01 04:17",
-          "score": 7.0,
-          "sent": false
         }
       ]
     },
@@ -260,6 +260,30 @@
           "sent": true
         },
         {
+          "id": "6d8baf9a5421",
+          "cat": "kr",
+          "title": "외국인 매도세 한풀 꺾여…2분기 이후 순매수 본격화 전망",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ed1NBRjRTSGZ5U1U5dnhXYXJ1UHBrMXpzV0ZST0h6NzJHejdRQUN3V2xlNzlEMEdENmxWUWNhU2pJdUF5NU9yR0ZsQQ?oc=5",
+          "source": "재경일보",
+          "summary": "",
+          "published": "2026-12-31T21:32:00Z",
+          "published_kst": "2027-01-01 06:32",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "90f7acb00295",
+          "cat": "kr",
+          "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+          "link": "https://www.yna.co.kr/view/AKR20261231077600008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 곽윤아 기자 = 지난해 상반기 8조원에 육박했던 국내 5대 증권사의 합산 지배주주 순이익이 하반기에는 2조원 안팎에 그칠 것으...",
+          "published": "2026-12-31T21:10:00Z",
+          "published_kst": "2027-01-01 06:10",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "73d8c8ff1924",
           "cat": "kr",
           "title": "[5대 금융회장 전망] ⑥ \"올해도 순익 성장…배당·자사주 소각 확대\"",
@@ -268,7 +292,7 @@
           "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장들은 올해도 안정적인 순이익 성장세를 이어갈 것으로 전망했다.",
           "published": "2026-12-31T21:01:07Z",
           "published_kst": "2027-01-01 06:01",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -280,7 +304,7 @@
           "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장 중 4명은 한국은행이 올해 기준금리를 한두 차례 더 올릴 것으로 내...",
           "published": "2026-12-31T21:01:02Z",
           "published_kst": "2027-01-01 06:01",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -292,19 +316,19 @@
           "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장은 올해 우리 경제의 4%대 성장 여부를 가를 주요 변수로 글로벌 빅테크...",
           "published": "2026-12-31T21:01:01Z",
           "published_kst": "2027-01-01 06:01",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
           "id": "ce4e2c59ac87",
           "cat": "kr",
           "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
-          "link": "https://www.yna.co.kr/view/AKR20261229128700008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 황철환 기자 = 작년 한 해 유가증권시장에서만 232조원을 순매도하며 역대급 '팔자' 행진을 이어갔던 외국인의 매도세가 주춤하...",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82ZmFTTi1EY1NabHZuMjd6eUdZYXJNNVZycWRaemZKYWE1aHBLTFZRRVNRMFdUUW5zRmw1blc3MnZXZzJBS29wVjlOeFZkNXRGZkE?oc=5",
+          "source": "매일경제 마켓",
+          "summary": "",
           "published": "2026-12-31T21:00:16Z",
           "published_kst": "2027-01-01 06:00",
-          "score": 13.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -316,7 +340,7 @@
           "summary": "ETF 시장 2026년 결산 및 2027년 전망 AI·반도체 성장주 담은 ETF 수익률 두각… 대표지수·반도체 ETF에 뭉칫돈 'ETF의 대중화·쏠림과 변동성·인컴(현금흐름)'. 사상 처음으로 순자산 500조원을 돌파한 2026년 ETF(상장지수펀드) 시장을 아우르는 3가지 키워드다. AI(인공지능) 관련 ETF가 수익…",
           "published": "2026-12-31T21:00:00Z",
           "published_kst": "2027-01-01 06:00",
-          "score": 16.5,
+          "score": 15.0,
           "sent": false
         },
         {
@@ -328,7 +352,7 @@
           "summary": "",
           "published": "2026-12-31T09:46:03Z",
           "published_kst": "2026-12-31 18:46",
-          "score": 6.5,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -390,30 +414,6 @@
           "published_kst": "2026-12-31 16:44",
           "score": 6.0,
           "sent": false
-        },
-        {
-          "id": "ebd17459a4b6",
-          "cat": "kr",
-          "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
-          "link": "https://www.yna.co.kr/view/AKR20261231126600002",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
-          "published": "2026-12-31T07:09:57Z",
-          "published_kst": "2026-12-31 16:09",
-          "score": 2.0,
-          "sent": false
-        },
-        {
-          "id": "8df5749daee6",
-          "cat": "kr",
-          "title": "미코 \"종속회사 현대중공업파워시스템 주식 453억원에 추가취득\"",
-          "link": "https://www.yna.co.kr/view/AKR20261231126100008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
-          "published": "2026-12-31T07:06:16Z",
-          "published_kst": "2026-12-31 16:06",
-          "score": 6.0,
-          "sent": false
         }
       ]
     },
@@ -424,39 +424,159 @@
       "count": 14,
       "items": [
         {
-          "id": "bb4ca6f46fc9",
+          "id": "0f93fbba3d16",
           "cat": "us",
-          "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
-          "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
-          "published": "2026-12-31T20:35:00Z",
-          "published_kst": "2027-01-01 05:35",
+          "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+          "link": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T21:47:49Z",
+          "published_kst": "2027-01-01 06:47",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "fe06e444f77a",
+          "cat": "us",
+          "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
+          "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T21:30:59Z",
+          "published_kst": "2027-01-01 06:30",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "bfb2741025a1",
+          "cat": "us",
+          "title": "[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTh3dk0zamhlbjNQeW1wenJCMlYwOThRdlhpdGp0T3pHVXRFSjEwVWNicHppbmg4cmVybGRKbVBtamUzTXNOTzM1YVRYbTBrOWlRMS1VbmZMZURWR2w3ZjVhdWNCMnhBd3gtMHprUDRVSXdfeTk0bnNFTnkyOU9tbw?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2026-12-31T21:30:53Z",
+          "published_kst": "2027-01-01 06:30",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "7dee218ad987",
+          "cat": "us",
+          "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
+          "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5109214",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T21:30:31Z",
+          "published_kst": "2027-01-01 06:30",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "4e80a45bcc7f",
+          "cat": "us",
+          "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.41%",
+          "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-041-5109191",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T21:30:04Z",
+          "published_kst": "2027-01-01 06:30",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "91bf0ff04eb7",
+          "cat": "us",
+          "title": "Colombia stocks lower at close of trade; COLCAP unchanged",
+          "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-unchanged-5109186",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T21:25:05Z",
+          "published_kst": "2027-01-01 06:25",
           "score": 10.5,
           "sent": false
         },
         {
-          "id": "69c838509fc2",
+          "id": "e8575a09aa55",
           "cat": "us",
-          "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
-          "link": "https://www.investing.com/news/stock-market-news/beyond-nvidia-and-anthropic-6-stocks-to-keep-on-your-radar-in-2027-5109045",
-          "source": "Investing.com",
+          "title": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydUJDOWlXVjBBeDJTenFwNGZRYTlwSkoxTkg4c0tCeUk1N2J4Z2RCWkJqUlhzMWdMTjVpU2pPYlJEeFllV0pFV0V0VFlMLVExUjQzWEVXcU9EaEJwSEVQT1FlalZUcm8?oc=5",
+          "source": "제민일보",
           "summary": "",
-          "published": "2026-12-31T19:44:57Z",
-          "published_kst": "2027-01-01 04:44",
-          "score": 11.0,
-          "sent": true
+          "published": "2026-12-31T21:20:42Z",
+          "published_kst": "2027-01-01 06:20",
+          "score": 9.0,
+          "sent": false
         },
         {
-          "id": "2804761e6b3f",
+          "id": "ebe66c37a538",
           "cat": "us",
-          "title": "Wall Street slides on final day of 2026 as oil prices, yields surge",
+          "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+          "link": "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T21:16:08Z",
+          "published_kst": "2027-01-01 06:16",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "2caa82311ec3",
+          "cat": "us",
+          "title": "S&P 500 up 6% for 2026 after two straight years of double-digit percentage gains",
           "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-31T19:36:25Z",
-          "published_kst": "2027-01-01 04:36",
-          "score": 7.0,
+          "published": "2026-12-31T21:12:32Z",
+          "published_kst": "2027-01-01 06:12",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "41422eddc4f2",
+          "cat": "us",
+          "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+          "link": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T21:08:14Z",
+          "published_kst": "2027-01-01 06:08",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "c29b13aa0b8c",
+          "cat": "us",
+          "title": "엔비디아, AI 투자 열풍 속 주가 조정…2027년 실적 성장 시험대",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXOUtCMWFoV00wV25xcUF4dHMxS3czX3hmQlN2cHdfWDExTWJqT0l6QlRDaVZVM0s2R2pWeHFVUVVWVkJLYi1Xck9oWVRmNTZVVHBjdUFKTEl3dFViaGU5VWJhcEE3QQ?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2026-12-31T20:56:12Z",
+          "published_kst": "2027-01-01 05:56",
+          "score": 7.5,
+          "sent": false
+        },
+        {
+          "id": "aa0b831cd3d5",
+          "cat": "us",
+          "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+          "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+          "published": "2026-12-31T20:35:00Z",
+          "published_kst": "2027-01-01 05:35",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "ca4afc9045ba",
+          "cat": "us",
+          "title": "엔비디아 주가, 2022년 이후 최악 해…$95 경고",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04VjNBN1JZVDVxR3IxUHVzV2RhQWI3UG5WcnkxU1NJdldtMFJZVHJVclJoZTc2OGNoNkM2Y3NHVE1INkdQQ3RfMWprRFFlTFJBUTZDb29OcnFWVXdXX0RYNWx3MEVVbk5qMDFFQmp3?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2026-12-31T19:42:31Z",
+          "published_kst": "2027-01-01 04:42",
+          "score": 5.5,
           "sent": false
         },
         {
@@ -470,131 +590,23 @@
           "published_kst": "2027-01-01 04:29",
           "score": 7.5,
           "sent": true
-        },
-        {
-          "id": "1f7ac7c53d13",
-          "cat": "us",
-          "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-          "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-          "source": "CNBC Top News",
-          "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-          "published": "2026-12-31T19:21:31Z",
-          "published_kst": "2027-01-01 04:21",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "767a28636b09",
-          "cat": "us",
-          "title": "Why is Datadog stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-datadog-stock-sliding-today-93CH-5109037",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T19:19:22Z",
-          "published_kst": "2027-01-01 04:19",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "594ebb744b5f",
-          "cat": "us",
-          "title": "Why is Norwegian Cruise Line stock sliding today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-sliding-today-93CH-5109033",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T19:17:57Z",
-          "published_kst": "2027-01-01 04:17",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "7768204f8975",
-          "cat": "us",
-          "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-          "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-          "published": "2026-12-31T18:43:00Z",
-          "published_kst": "2027-01-01 03:43",
-          "score": 9.0,
-          "sent": true
-        },
-        {
-          "id": "6e926590b27e",
-          "cat": "us",
-          "title": "How the stock market has been transformed heading into 2027",
-          "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-          "published": "2026-12-31T18:16:00Z",
-          "published_kst": "2027-01-01 03:16",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "3e9aeca28d0e",
-          "cat": "us",
-          "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
-          "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
-          "source": "CNBC Markets",
-          "summary": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
-          "published": "2026-12-31T17:56:19Z",
-          "published_kst": "2027-01-01 02:56",
-          "score": 6.0,
-          "sent": true
-        },
-        {
-          "id": "e51cdc9881b1",
-          "cat": "us",
-          "title": "Energy investing outlook for 2027: Four themes to watch",
-          "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-          "source": "CNBC Top News",
-          "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
-          "published": "2026-12-31T17:02:05Z",
-          "published_kst": "2027-01-01 02:02",
-          "score": 6.0,
-          "sent": true
-        },
-        {
-          "id": "a434976c5845",
-          "cat": "us",
-          "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-          "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
-          "source": "CNBC Markets",
-          "summary": "Freight rates from the Persian Gulf to Asia exploded to more than $1 million per day in the fall as Iran escalated attacks on tankers transiting Hormuz.",
-          "published": "2026-12-31T16:06:09Z",
-          "published_kst": "2027-01-01 01:06",
-          "score": 2.0,
-          "sent": false
-        },
-        {
-          "id": "8c4847c98c0a",
-          "cat": "us",
-          "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
-          "link": "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html",
-          "source": "CNBC Markets",
-          "summary": "Josh Brown explains Verisign’s stock breakout, how the .com and .net registry makes money and the price levels he’s watching.",
-          "published": "2026-12-31T16:00:01Z",
-          "published_kst": "2027-01-01 01:00",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "25479c8fe322",
-          "cat": "us",
-          "title": "뉴욕증시 주가 하락 출발…유가·구리 올라",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lcEZPTkF4M2RpYVYzc0dnRzBDVlhwZkc0TldFM0pRanF1d05lT1BFU0REQ1BLZzRMTkxJZEtQVEt1Y3NQN1o3bFBtaw?oc=5",
-          "source": "재경일보",
-          "summary": "",
-          "published": "2026-12-31T15:42:00Z",
-          "published_kst": "2027-01-01 00:42",
-          "score": 4.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "53e069faf58e",
+      "cat": "coin",
+      "title": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1185852?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕 금융시장에서 미국 국채금리와 달러화, 국제 금값이 동반 상승했다. 미국의 이란 추가 공습 가능성으로 국제유가가 급등하면서 인플레이션 재확산 우려가 커졌다. 미국 연방준비제도(Fed·연준)의 추가 금리 인상 전망이 이어지는 가운데 달러화는 2015…",
+      "published": "2026-12-31T21:51:34Z",
+      "published_kst": "2027-01-01 06:51",
+      "score": 6.5,
+      "sent": false
+    },
     {
       "id": "6b5d201906cd",
       "cat": "kr",
@@ -608,15 +620,195 @@
       "sent": true
     },
     {
+      "id": "0f93fbba3d16",
+      "cat": "us",
+      "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+      "link": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T21:47:49Z",
+      "published_kst": "2027-01-01 06:47",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "1a62cfee3158",
+      "cat": "coin",
+      "title": "[오전 브리핑] 비트코인 6,685만원…백악관 양자내성 전환 권고",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WZmt4bHRjNklITkIxdkhJdU1PNF9zLTJVeWxHSHhjWVNTY1kzTXkycW9lQUFXcmxJTTNBX1pOaXhHamV4VUx4WUdB?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-31T21:35:18Z",
+      "published_kst": "2027-01-01 06:35",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "6d8baf9a5421",
+      "cat": "kr",
+      "title": "외국인 매도세 한풀 꺾여…2분기 이후 순매수 본격화 전망",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ed1NBRjRTSGZ5U1U5dnhXYXJ1UHBrMXpzV0ZST0h6NzJHejdRQUN3V2xlNzlEMEdENmxWUWNhU2pJdUF5NU9yR0ZsQQ?oc=5",
+      "source": "재경일보",
+      "summary": "",
+      "published": "2026-12-31T21:32:00Z",
+      "published_kst": "2027-01-01 06:32",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "fe06e444f77a",
+      "cat": "us",
+      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T21:30:59Z",
+      "published_kst": "2027-01-01 06:30",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "bfb2741025a1",
+      "cat": "us",
+      "title": "[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTh3dk0zamhlbjNQeW1wenJCMlYwOThRdlhpdGp0T3pHVXRFSjEwVWNicHppbmg4cmVybGRKbVBtamUzTXNOTzM1YVRYbTBrOWlRMS1VbmZMZURWR2w3ZjVhdWNCMnhBd3gtMHprUDRVSXdfeTk0bnNFTnkyOU9tbw?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2026-12-31T21:30:53Z",
+      "published_kst": "2027-01-01 06:30",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "7dee218ad987",
+      "cat": "us",
+      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
+      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5109214",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T21:30:31Z",
+      "published_kst": "2027-01-01 06:30",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "4e80a45bcc7f",
+      "cat": "us",
+      "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.41%",
+      "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-041-5109191",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T21:30:04Z",
+      "published_kst": "2027-01-01 06:30",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "91bf0ff04eb7",
+      "cat": "us",
+      "title": "Colombia stocks lower at close of trade; COLCAP unchanged",
+      "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-unchanged-5109186",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T21:25:05Z",
+      "published_kst": "2027-01-01 06:25",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "e8575a09aa55",
+      "cat": "us",
+      "title": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydUJDOWlXVjBBeDJTenFwNGZRYTlwSkoxTkg4c0tCeUk1N2J4Z2RCWkJqUlhzMWdMTjVpU2pPYlJEeFllV0pFV0V0VFlMLVExUjQzWEVXcU9EaEJwSEVQT1FlalZUcm8?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-31T21:20:42Z",
+      "published_kst": "2027-01-01 06:20",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "ebe66c37a538",
+      "cat": "us",
+      "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+      "link": "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T21:16:08Z",
+      "published_kst": "2027-01-01 06:16",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "998b0b1b5648",
+      "cat": "coin",
+      "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+      "link": "https://www.blockmedia.co.kr/archives/1185845?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕증시가 미국의 이란 추가 공습 가능성과 국제유가 급등 여파로 나흘 연속 하락세를 이어갔다. 인공지능(AI) 투자 열풍의 지속 가능성과 고금리 장기화 우려가 겹치면서 연말 산타랠리에 대한 기대감도 크게 약화됐다. 다만 주요 3대 지수는 연간 기준으로…",
+      "published": "2026-12-31T21:13:05Z",
+      "published_kst": "2027-01-01 06:13",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "2caa82311ec3",
+      "cat": "us",
+      "title": "S&P 500 up 6% for 2026 after two straight years of double-digit percentage gains",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T21:12:32Z",
+      "published_kst": "2027-01-01 06:12",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "4989cdd5f71f",
+      "cat": "coin",
+      "title": "이더리움 재단 AI, ECDLP 벤치마크 돌파",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXQ2QWlZaEZrNzYyNHRhbzZLakt1aTVxWkR2Qy1sLWVXUDhDRDQyZDd5LUh0c2tNazhhWHh1Q1VDTDVYRTlEb21UR21sLWlfSlA1X0E4SWNYN2k3VzRncFhMcVZURXNmd0h1b2hyemxIclFUa3NveEtjMmVaSkM5Qm50T2M5UQ?oc=5",
+      "source": "Bitcoin News",
+      "summary": "",
+      "published": "2026-12-31T21:11:00Z",
+      "published_kst": "2027-01-01 06:11",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "90f7acb00295",
+      "cat": "kr",
+      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+      "link": "https://www.yna.co.kr/view/AKR20261231077600008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 곽윤아 기자 = 지난해 상반기 8조원에 육박했던 국내 5대 증권사의 합산 지배주주 순이익이 하반기에는 2조원 안팎에 그칠 것으...",
+      "published": "2026-12-31T21:10:00Z",
+      "published_kst": "2027-01-01 06:10",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "41422eddc4f2",
+      "cat": "us",
+      "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T21:08:14Z",
+      "published_kst": "2027-01-01 06:08",
+      "score": 8.5,
+      "sent": false
+    },
+    {
       "id": "2c5b2bb8c1b3",
       "cat": "coin",
       "title": "[뉴욕 코인시황/마감] 비트코인 5만달러 돌파 후 반락…양자 대책에 숏스퀴즈",
-      "link": "https://www.blockmedia.co.kr/archives/1185842?utm_source=general&utm_medium=rss",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TGc0emdtZm5jLVVjeU05bWJDUnhtXzJ3Z1VucTNLNlVoUmlYQ1BmQlNQTVNreWhlVXpXcVZZaVQ4TFoxSU5FRnIxalBHWWRfYkJld2EzRzA?oc=5",
       "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 2026년 마지막 날인 31일(현지시각) 뉴욕 디지털자산(가상자산) 시장이 상승세를 나타냈다. 미국의 이란 추가 공습 가능성과 연방준비제도(Fed·연준)의 긴축 우려로 뉴욕증시가 하락한 가운데 비트코인은 장중 5만1000달러를 돌파하며 상대적 강세를 보였다. 양자컴퓨터 위협에 대한 대응 방안 공…",
+      "summary": "",
       "published": "2026-12-31T21:06:39Z",
       "published_kst": "2027-01-01 06:06",
-      "score": 16.5,
+      "score": 12.5,
       "sent": false
     },
     {
@@ -628,7 +820,7 @@
       "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장들은 올해도 안정적인 순이익 성장세를 이어갈 것으로 전망했다.",
       "published": "2026-12-31T21:01:07Z",
       "published_kst": "2027-01-01 06:01",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -640,7 +832,7 @@
       "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장 중 4명은 한국은행이 올해 기준금리를 한두 차례 더 올릴 것으로 내...",
       "published": "2026-12-31T21:01:02Z",
       "published_kst": "2027-01-01 06:01",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -652,19 +844,19 @@
       "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장은 올해 우리 경제의 4%대 성장 여부를 가를 주요 변수로 글로벌 빅테크...",
       "published": "2026-12-31T21:01:01Z",
       "published_kst": "2027-01-01 06:01",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
       "id": "ce4e2c59ac87",
       "cat": "kr",
       "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
-      "link": "https://www.yna.co.kr/view/AKR20261229128700008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 황철환 기자 = 작년 한 해 유가증권시장에서만 232조원을 순매도하며 역대급 '팔자' 행진을 이어갔던 외국인의 매도세가 주춤하...",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82ZmFTTi1EY1NabHZuMjd6eUdZYXJNNVZycWRaemZKYWE1aHBLTFZRRVNRMFdUUW5zRmw1blc3MnZXZzJBS29wVjlOeFZkNXRGZkE?oc=5",
+      "source": "매일경제 마켓",
+      "summary": "",
       "published": "2026-12-31T21:00:16Z",
       "published_kst": "2027-01-01 06:00",
-      "score": 13.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +868,31 @@
       "summary": "ETF 시장 2026년 결산 및 2027년 전망 AI·반도체 성장주 담은 ETF 수익률 두각… 대표지수·반도체 ETF에 뭉칫돈 'ETF의 대중화·쏠림과 변동성·인컴(현금흐름)'. 사상 처음으로 순자산 500조원을 돌파한 2026년 ETF(상장지수펀드) 시장을 아우르는 3가지 키워드다. AI(인공지능) 관련 ETF가 수익…",
       "published": "2026-12-31T21:00:00Z",
       "published_kst": "2027-01-01 06:00",
-      "score": 16.5,
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "6e0e2f86663c",
+      "cat": "coin",
+      "title": "비트코인 웨이스톤, 양자 대응 새 주소에도 기존 서명 허용…개발진 한발 물러섰다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wdHFlMGxDZVBuM0ZzWWpSZzVRRFl1N3pkYjFheWRuQ25jWkRDdktiYS1WdHJ4anlKNzdGNjVSU2pXYzJ6UWRFVW9BbTBZNmpKXzdBcUpwNWFOZXVER3VGUnE2aXk3d1U?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-31T20:56:20Z",
+      "published_kst": "2027-01-01 05:56",
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "c29b13aa0b8c",
+      "cat": "us",
+      "title": "엔비디아, AI 투자 열풍 속 주가 조정…2027년 실적 성장 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXOUtCMWFoV00wV25xcUF4dHMxS3czX3hmQlN2cHdfWDExTWJqT0l6QlRDaVZVM0s2R2pWeHFVUVVWVkJLYi1Xck9oWVRmNTZVVHBjdUFKTEl3dFViaGU5VWJhcEE3QQ?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2026-12-31T20:56:12Z",
+      "published_kst": "2027-01-01 05:56",
+      "score": 7.5,
       "sent": false
     },
     {
@@ -688,19 +904,19 @@
       "summary": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale. Read the full story on CryptoSlate Understan…",
       "published": "2026-12-31T20:50:03Z",
       "published_kst": "2027-01-01 05:50",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
-      "id": "bb4ca6f46fc9",
+      "id": "aa0b831cd3d5",
       "cat": "us",
-      "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
       "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
+      "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
       "published": "2026-12-31T20:35:00Z",
       "published_kst": "2027-01-01 05:35",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -712,7 +928,7 @@
       "summary": "미국 연방통신위원회(FCC)가 엔비디아의 투자를 받은 우주 기술 스타트업 스타클라우드(Starcloud)의 우주 데이터센터 구축 계획을 승인했다. 스페이스X에 이어 두 번째로 우주 궤도에 데이터센터 네트워크를 구축할 수 있도록 허가하면서 인공지능(AI) 연산 인프라 확보 경쟁이 우주로 확대되고 있다. 31일(현지시각)…",
       "published": "2026-12-31T20:22:38Z",
       "published_kst": "2027-01-01 05:22",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -724,7 +940,7 @@
       "summary": "",
       "published": "2026-12-31T20:15:48Z",
       "published_kst": "2027-01-01 05:15",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -736,7 +952,7 @@
       "summary": "[멕시코=심영재 특파원] 글로벌 디지털자산(가상자산) 기업 경영진들이 내년 핵심 과제로 스테이블코인의 일상화와 토큰화 자산의 활용 확대, 기관투자 환경 개선, 양자컴퓨팅 대응, 공동 보안체계 구축을 꼽았다. 31일(현지시각) 코인텔레그래프가 주요 디지털자산 기업 경영진과 창업자들을 대상으로 진행한 인터뷰에 따르면 이들은…",
       "published": "2026-12-31T20:09:31Z",
       "published_kst": "2027-01-01 05:09",
-      "score": 14.5,
+      "score": 13.0,
       "sent": false
     },
     {
@@ -776,16 +992,16 @@
       "sent": false
     },
     {
-      "id": "69c838509fc2",
+      "id": "ca4afc9045ba",
       "cat": "us",
-      "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
-      "link": "https://www.investing.com/news/stock-market-news/beyond-nvidia-and-anthropic-6-stocks-to-keep-on-your-radar-in-2027-5109045",
-      "source": "Investing.com",
+      "title": "엔비디아 주가, 2022년 이후 최악 해…$95 경고",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04VjNBN1JZVDVxR3IxUHVzV2RhQWI3UG5WcnkxU1NJdldtMFJZVHJVclJoZTc2OGNoNkM2Y3NHVE1INkdQQ3RfMWprRFFlTFJBUTZDb29OcnFWVXdXX0RYNWx3MEVVbk5qMDFFQmp3?oc=5",
+      "source": "BeInCrypto",
       "summary": "",
-      "published": "2026-12-31T19:44:57Z",
-      "published_kst": "2027-01-01 04:44",
-      "score": 11.0,
-      "sent": true
+      "published": "2026-12-31T19:42:31Z",
+      "published_kst": "2027-01-01 04:42",
+      "score": 5.5,
+      "sent": false
     },
     {
       "id": "3dcf2dc4ce9c",
@@ -797,30 +1013,6 @@
       "published": "2026-12-31T19:38:41Z",
       "published_kst": "2027-01-01 04:38",
       "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "2804761e6b3f",
-      "cat": "us",
-      "title": "Wall Street slides on final day of 2026 as oil prices, yields surge",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T19:36:25Z",
-      "published_kst": "2027-01-01 04:36",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "d94359897c57",
-      "cat": "coin",
-      "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-      "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
-      "source": "The Block",
-      "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
-      "published": "2026-12-31T19:31:02Z",
-      "published_kst": "2027-01-01 04:31",
-      "score": 7.0,
       "sent": false
     },
     {
@@ -836,174 +1028,6 @@
       "sent": true
     },
     {
-      "id": "59d8a6cb48a0",
-      "cat": "coin",
-      "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
-      "link": "https://www.blockmedia.co.kr/archives/1185818?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "도널드 트럼프 미국 대통령이 수입 정제구리에 대해 신규 관세 부과를 결정하면서 국제 구리 가격이 급등했다. 인공지능(AI) 데이터센터와 전력망 구축에 필수적인 구리의 미국 내 공급 확대에 상당한 시간이 걸릴 것으로 예상되는 가운데 주요 광산주도 일제히 강세를 보였다. 31일(현지시각) 야후파이낸스에 따르면 트럼프 대통령…",
-      "published": "2026-12-31T19:22:06Z",
-      "published_kst": "2027-01-01 04:22",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "1f7ac7c53d13",
-      "cat": "us",
-      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "source": "CNBC Top News",
-      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "published": "2026-12-31T19:21:31Z",
-      "published_kst": "2027-01-01 04:21",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "31a7395b0fa0",
-      "cat": "coin",
-      "title": "미국, 이란 연계 4억7500만달러 압류…테러 피해자 보상",
-      "link": "https://www.blockmedia.co.kr/archives/1185824?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 미국 정부가 올해 이란과 연계된 디지털자산(가상자산) 약 4억7500만달러를 압류하고 이란이 지원한 테러 공격으로 피해를 입은 미국인과 유가족을 대상으로 보상 절차에 착수했다. 31일(현지시각) 코인게이프에 따르면 미 중부사령부(CENTCOM)는 이날 공식 성명을 통해 정부 기관과 민간기업의 협…",
-      "published": "2026-12-31T19:21:28Z",
-      "published_kst": "2027-01-01 04:21",
-      "score": 11.0,
-      "sent": true
-    },
-    {
-      "id": "1f4423542d0e",
-      "cat": "coin",
-      "title": "월가 토큰화 확산…디지털자산 중심지 뉴욕 재부상",
-      "link": "https://www.blockmedia.co.kr/archives/1185816?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "[멕시코=심영재 특파원] 글로벌 디지털자산(가상자산) 산업의 중심축이 미국 뉴욕으로 다시 이동하고 있다. 개인투자자들의 관심이 줄어드는 가운데 월가 금융기관들이 자산 토큰화 사업을 확대하면서 디지털자산 기업들도 새로운 고객 확보를 위해 뉴욕으로 향하고 있다. 31일(현지시각) 코인데스크에 따르면 올해 디지털자산 가격 하…",
-      "published": "2026-12-31T19:20:35Z",
-      "published_kst": "2027-01-01 04:20",
-      "score": 11.0,
-      "sent": true
-    },
-    {
-      "id": "767a28636b09",
-      "cat": "us",
-      "title": "Why is Datadog stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-datadog-stock-sliding-today-93CH-5109037",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T19:19:22Z",
-      "published_kst": "2027-01-01 04:19",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "594ebb744b5f",
-      "cat": "us",
-      "title": "Why is Norwegian Cruise Line stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-sliding-today-93CH-5109033",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T19:17:57Z",
-      "published_kst": "2027-01-01 04:17",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "383f6943d27b",
-      "cat": "coin",
-      "title": "머스크 “클로드 무단 학습 보도는 거짓”…그록5 공개",
-      "link": "https://www.blockmedia.co.kr/archives/1185805?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "일론 머스크 스페이스X 최고경영자(CEO)가 인공지능(AI) 챗봇 그록(Grok)의 학습에 경쟁사 앤트로픽의 클로드(Claude)를 무단으로 활용했다는 의혹을 부인했다. 앤트로픽(앤스로픽)과의 협력 관계를 강조하는 한편 차세대 AI 모델인 그록5도 공개했다. 31일(현지시각) 코인게이프에 따르면 머스크는 X(옛 트위터)…",
-      "published": "2026-12-31T19:17:51Z",
-      "published_kst": "2027-01-01 04:17",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "7768204f8975",
-      "cat": "us",
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-      "published": "2026-12-31T18:43:00Z",
-      "published_kst": "2027-01-01 03:43",
-      "score": 9.0,
-      "sent": true
-    },
-    {
-      "id": "6e926590b27e",
-      "cat": "us",
-      "title": "How the stock market has been transformed heading into 2027",
-      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-      "published": "2026-12-31T18:16:00Z",
-      "published_kst": "2027-01-01 03:16",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "3e9aeca28d0e",
-      "cat": "us",
-      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
-      "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
-      "source": "CNBC Markets",
-      "summary": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
-      "published": "2026-12-31T17:56:19Z",
-      "published_kst": "2027-01-01 02:56",
-      "score": 6.0,
-      "sent": true
-    },
-    {
-      "id": "e51cdc9881b1",
-      "cat": "us",
-      "title": "Energy investing outlook for 2027: Four themes to watch",
-      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "source": "CNBC Top News",
-      "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
-      "published": "2026-12-31T17:02:05Z",
-      "published_kst": "2027-01-01 02:02",
-      "score": 6.0,
-      "sent": true
-    },
-    {
-      "id": "a434976c5845",
-      "cat": "us",
-      "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-      "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
-      "source": "CNBC Markets",
-      "summary": "Freight rates from the Persian Gulf to Asia exploded to more than $1 million per day in the fall as Iran escalated attacks on tankers transiting Hormuz.",
-      "published": "2026-12-31T16:06:09Z",
-      "published_kst": "2027-01-01 01:06",
-      "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "8c4847c98c0a",
-      "cat": "us",
-      "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
-      "link": "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html",
-      "source": "CNBC Markets",
-      "summary": "Josh Brown explains Verisign’s stock breakout, how the .com and .net registry makes money and the price levels he’s watching.",
-      "published": "2026-12-31T16:00:01Z",
-      "published_kst": "2027-01-01 01:00",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "25479c8fe322",
-      "cat": "us",
-      "title": "뉴욕증시 주가 하락 출발…유가·구리 올라",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lcEZPTkF4M2RpYVYzc0dnRzBDVlhwZkc0TldFM0pRanF1d05lT1BFU0REQ1BLZzRMTkxJZEtQVEt1Y3NQN1o3bFBtaw?oc=5",
-      "source": "재경일보",
-      "summary": "",
-      "published": "2026-12-31T15:42:00Z",
-      "published_kst": "2027-01-01 00:42",
-      "score": 4.0,
-      "sent": false
-    },
-    {
       "id": "99ce35ca0613",
       "cat": "kr",
       "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
@@ -1012,7 +1036,7 @@
       "summary": "",
       "published": "2026-12-31T09:46:03Z",
       "published_kst": "2026-12-31 18:46",
-      "score": 6.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -1072,30 +1096,6 @@
       "summary": "(서울=연합뉴스) 박초롱 기자 = 삼성전자와 SK하이닉스가 중국 반도체 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내 갱신하기 어려...",
       "published": "2026-12-31T07:44:24Z",
       "published_kst": "2026-12-31 16:44",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "ebd17459a4b6",
-      "cat": "kr",
-      "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
-      "link": "https://www.yna.co.kr/view/AKR20261231126600002",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
-      "published": "2026-12-31T07:09:57Z",
-      "published_kst": "2026-12-31 16:09",
-      "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "8df5749daee6",
-      "cat": "kr",
-      "title": "미코 \"종속회사 현대중공업파워시스템 주식 453억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231126100008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
-      "published": "2026-12-31T07:06:16Z",
-      "published_kst": "2026-12-31 16:06",
       "score": 6.0,
       "sent": false
     }
