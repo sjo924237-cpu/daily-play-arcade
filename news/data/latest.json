@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-31T12:05:37Z",
-  "generated_at_kst": "2026-12-31 21:05",
+  "generated_at": "2026-12-31T13:29:15Z",
+  "generated_at_kst": "2026-12-31 22:29",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 50953.0,
-        "krw": 67810253,
-        "change_24h": 4.71
+        "usd": 50851.0,
+        "krw": 67623167,
+        "change_24h": 4.76
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1637.63,
-        "krw": 2179415,
-        "change_24h": 3.76
+        "usd": 1634.08,
+        "krw": 2173049,
+        "change_24h": 3.9
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 61.31,
-        "krw": 81588,
-        "change_24h": 1.61
+        "usd": 62.31,
+        "krw": 82864,
+        "change_24h": 3.53
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.76,
-        "krw": 1008,
-        "change_24h": 0.24
+        "krw": 1007,
+        "change_24h": 0.46
       }
     ],
     "fx": {
-      "usd_krw": 1330.28,
-      "change_pct": -0.33
+      "usd_krw": 1329.43,
+      "change_pct": -0.4
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -0.83
       }
     ],
-    "updated_at": "2026-12-31T12:06:05Z"
+    "updated_at": "2026-12-31T13:29:41Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,90 @@
       "count": 14,
       "items": [
         {
+          "id": "6fd6e4c76e70",
+          "cat": "coin",
+          "title": "이더리움 검증자 BLS 서명, 5개 기관이 “즉시 완화”로 꼽은 페어링 암호와 같은 계열",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNaFlZcy14QVFPcTdnYV83MEM0X3hmTlg2cHJna2MxdGVLd0UyTXloYmhxNDlMVlBxS2xyVW1ULWE2T2VkQXdrMUdic2pDbWN1YS1zQzZ3?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2026-12-31T13:05:00Z",
+          "published_kst": "2026-12-31 22:05",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "926266befb24",
+          "cat": "coin",
+          "title": "[시세] 하이퍼리퀴드(HYPE) 9.61% 솟았다…BTC 5만 1,000달러 변수",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZUVRhRkFjMG5IcV81UjZHeVppTHdCWEtRTklGRUFXWUVPa2tKal8tUlI3TC1oYmM4RzBTbkdLLXlEMzNMWXJXNmpn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2026-12-31T13:02:48Z",
+          "published_kst": "2026-12-31 22:02",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "f1e124e22cec",
+          "cat": "coin",
+          "title": "비트겟, 내달 알트코인 4종 상장폐지…RT1 상장 10주만 퇴출",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsdTJ2Y3R1WmU1azd2ODhiRk1WVHVycjI3Z2psbEhZdVhabmIyQng0MzlTaFNVSlNpMm15XzlYU2g5d0ZFNERwcnhOeDAzYXdQ?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-31T12:57:58Z",
+          "published_kst": "2026-12-31 21:57",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "9eea9fe4a7dc",
+          "cat": "coin",
+          "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
+          "link": "https://cryptoslate.com/how-reversing-two-bitcoin-trades-can-change-a-canadian-investors-gain-by-c15000/",
+          "source": "CryptoSlate",
+          "summary": "Two hypothetical investors finish with one Bitcoin each, but the order of their trades changes the cost used to calculate their gains. Read the full story on CryptoSlate Understan…",
+          "published": "2026-12-31T12:45:19Z",
+          "published_kst": "2026-12-31 21:45",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "4c7851b1409b",
+          "cat": "coin",
+          "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+          "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+          "published": "2026-12-31T12:40:29Z",
+          "published_kst": "2026-12-31 21:40",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "ee0621bd984d",
+          "cat": "coin",
+          "title": "2026년 디지털자산 승자는 ‘바이백·프라이버시’⋯펀더멘털이 갈랐다",
+          "link": "https://www.blockmedia.co.kr/archives/1185499?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "2026년 디지털자산(가상자산) 시장에서 비트코인(BTC)보다 높은 수익률을 기록한 토큰은 분석 대상의 26%에 그쳤다. 시장 전반이 약세를 보인 가운데 자체 토큰 매입(바이백)과 거래 수수료 수익, 프라이버시 기능 등 뚜렷한 가치 창출 요인을 갖춘 프로젝트들이 상대적으로 선전했다. 비트코인이 시장의 방향을 결정했지만…",
+          "published": "2026-12-31T12:30:00Z",
+          "published_kst": "2026-12-31 21:30",
+          "score": 16.5,
+          "sent": false
+        },
+        {
+          "id": "e3a817f59680",
+          "cat": "coin",
+          "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+          "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+          "published": "2026-12-31T12:30:00Z",
+          "published_kst": "2026-12-31 21:30",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "3b16ecc0a288",
           "cat": "coin",
           "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
@@ -80,7 +164,7 @@
           "summary": "A quick January buyback can undo the benefit of moving Bitcoin proceeds into bank savings for the Dutch valuation date. Read the full story on CryptoSlate Understand the crypto st…",
           "published": "2026-12-31T12:00:46Z",
           "published_kst": "2026-12-31 21:00",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -92,7 +176,7 @@
           "summary": "",
           "published": "2026-12-31T11:51:00Z",
           "published_kst": "2026-12-31 20:51",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +188,7 @@
           "summary": "",
           "published": "2026-12-31T11:47:00Z",
           "published_kst": "2026-12-31 20:47",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +200,7 @@
           "summary": "",
           "published": "2026-12-31T11:42:00Z",
           "published_kst": "2026-12-31 20:42",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -128,7 +212,7 @@
           "summary": "At the first Dec. 30 rate reported by Fibonomy, a $100,000 long would have owed $6.10 regardless of its entry price. Read the full story on CryptoSlate Understand the crypto stori…",
           "published": "2026-12-31T11:35:04Z",
           "published_kst": "2026-12-31 20:35",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -140,7 +224,7 @@
           "summary": "",
           "published": "2026-12-31T11:34:00Z",
           "published_kst": "2026-12-31 20:34",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -152,91 +236,7 @@
           "summary": "",
           "published": "2026-12-31T11:30:49Z",
           "published_kst": "2026-12-31 20:30",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "81a916eb02ef",
-          "cat": "coin",
-          "title": "[코인 시황] 비트코인, 연준 매파 본색에도 5만1000달러 돌파…양자컴퓨터 공포 완화",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xY2g4S1NQcXJCYWphVGo3Tnp2cHhXWUszQ3JmYlQ0VHpPVmE1NDB3eDM3S0lfMk50Um1xZXV6T1ZLdVhQVXktZEJLOEFkWVVyV2NxNWRUT1l2a00z?oc=5",
-          "source": "뉴스핌",
-          "summary": "",
-          "published": "2026-12-31T11:12:00Z",
-          "published_kst": "2026-12-31 20:12",
           "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "99b5683c3b2c",
-          "cat": "coin",
-          "title": "비트코인 창시자가 쓴 채굴기는 ‘플스3’?… 17년 만에 나온 단서",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBicE0wRHRtUkRYelFCTWlQYzY3WUN5WmVaWEw1SG4yNmRtVVFKa2FiVnVKbXlVSHg1Rkc0QjlsSGcxTmFyS2dDQ3NTTzZ5QzdWQmdJS2kxZlhWMkRKdC1BM3lOX29wbUwwU2JPMXB5Wk7SAXRBVV95cUxNODhpbm5pOXdGUzhBMGpJMjdfVVA4N0Q5ZTlfYXpOSXRQWlFwSDJkb1NzM3QxYndGcHRWR2NEMTRzOGF6dkZEbFJvNEc2T1dRUFZCOVNEUlhkTWYyZWJ3a1h3eUl2ZVJMZmV5a01MOW5sMzRsLQ?oc=5",
-          "source": "IT조선",
-          "summary": "",
-          "published": "2026-12-31T11:10:46Z",
-          "published_kst": "2026-12-31 20:10",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "2933cd138c79",
-          "cat": "coin",
-          "title": "미나(MINA) 28.78% 급등…업비트 거래대금 697억원, 알트코인 쏠렸다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjQWtTaC12aTktM191V3hERm4xRDdQNnpYNVZseU0zY255UEJNazBvd2E1djZobVFYTG1BS2FadHR5dGtSMDYyNEFB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-31T11:01:42Z",
-          "published_kst": "2026-12-31 20:01",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "8ac2b99809f8",
-          "cat": "coin",
-          "title": "비트코인, AI 기업 암호 보안 발견 공개 뒤 12월 3일 15% 급락…양자 우려 번졌다",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUOWcyT2RjMHI2cmlsSUQwSU1GUEZ1eElWdVpHMWs4VTlJcDNuNWxZNGp6RXdUMklUb2pQQ3JWU1kydV9SVlozT3NOeTRDMzhHY096SHJn?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2026-12-31T11:01:00Z",
-          "published_kst": "2026-12-31 20:01",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "1c3c77ac11c5",
-          "cat": "coin",
-          "title": "미국 신규 알트코인 ETF도 ‘양극화’⋯지캐시 한 종목이 92% 독식",
-          "link": "https://www.blockmedia.co.kr/archives/1185536?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "미국 알트코인 현물 상장지수펀드(ETF) 시장에서 올해 신규 출시된 11개 상품의 12월 거래대금 가운데 97.1%를 지캐시와 니어프로토콜 관련 ETF가 차지한 것으로 나타났다. 31일(현지시각) 크립토슬레이트에 따르면 지난 1일부터 29일까지 20거래일 동안 미국 시장에 상장된 신규 알트코인 현물 ETF 11개의 추정…",
-          "published": "2026-12-31T10:30:56Z",
-          "published_kst": "2026-12-31 19:30",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "7d84bec5d208",
-          "cat": "coin",
-          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-          "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-          "published": "2026-12-31T10:25:50Z",
-          "published_kst": "2026-12-31 19:25",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "908d7098de61",
-          "cat": "coin",
-          "title": "[코인 예측] 비트코인(BTC) 5만 달러 되찾았지만…내년 15만 달러 확률 9%",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ubXctWXBQT01uTU5uNzV5aElFRW8xY25IQ01LMHcyZzBIcnBRQ3hvUzNQc1pKYXZCZHdJQXFveU1ESDdBNncxdEdR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-31T10:02:22Z",
-          "published_kst": "2026-12-31 19:02",
-          "score": 11.5,
           "sent": false
         }
       ]
@@ -268,7 +268,7 @@
           "summary": "",
           "published": "2026-12-31T09:46:03Z",
           "published_kst": "2026-12-31 18:46",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -281,18 +281,6 @@
           "published": "2026-12-31T09:00:00Z",
           "published_kst": "2026-12-31 18:00",
           "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "c2a9596029d2",
-          "cat": "kr",
-          "title": "중화권 증시 연간 10% 하락, 한해 마무리…日 휴장[Aisa마감]",
-          "link": "https://www.mt.co.kr/world/2026/12/31/2026123116340073324",
-          "source": "머니투데이",
-          "summary": "31일 아시아 주요 증시는 혼조세로 마감했다. 중국과 홍콩 증시는 상승한 반면 대만 증시는 하락하며 올해 마지막 거래를 마쳤다. 일본 증시는 휴장했다. 중국 본토 상하이종합지수는 전날 대비 0.76% 오른 3610.9718로 거래를 마쳤다. 홍콩 항셍지수도 0.22% 오른 2만2773.48을 기록했다. 홍콩 증시는 연말…",
-          "published": "2026-12-31T08:51:40Z",
-          "published_kst": "2026-12-31 17:51",
-          "score": 9.5,
           "sent": false
         },
         {
@@ -352,7 +340,7 @@
           "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
           "published": "2026-12-31T07:09:57Z",
           "published_kst": "2026-12-31 16:09",
-          "score": 4.0,
+          "score": 3.0,
           "sent": false
         },
         {
@@ -364,7 +352,7 @@
           "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
           "published": "2026-12-31T07:06:16Z",
           "published_kst": "2026-12-31 16:06",
-          "score": 8.0,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -376,7 +364,7 @@
           "summary": "(",
           "published": "2026-12-31T06:32:09Z",
           "published_kst": "2026-12-31 15:32",
-          "score": 4.0,
+          "score": 3.0,
           "sent": false
         },
         {
@@ -414,6 +402,18 @@
           "published_kst": "2026-12-31 13:48",
           "score": 7.0,
           "sent": false
+        },
+        {
+          "id": "a19bf5ea78ac",
+          "cat": "kr",
+          "title": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231075000008",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 강수지 기자 = 타임폴리오자산운용은 'TIME 미국나스닥100액티브'와 'TIME 미국S&P500액티브' 상장지수펀드(...",
+          "published": "2026-12-31T02:28:29Z",
+          "published_kst": "2026-12-31 11:28",
+          "score": 9.0,
+          "sent": false
         }
       ]
     },
@@ -424,6 +424,150 @@
       "count": 14,
       "items": [
         {
+          "id": "d7c6a931680a",
+          "cat": "us",
+          "title": "FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+          "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+          "source": "The Guardian Business",
+          "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Today’s jump means the price of Brent crude has gained around 46% so far this…",
+          "published": "2026-12-31T13:17:58Z",
+          "published_kst": "2026-12-31 22:17",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "335c3efc40c4",
+          "cat": "us",
+          "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+          "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T13:12:23Z",
+          "published_kst": "2026-12-31 22:12",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "6b5aff38864f",
+          "cat": "us",
+          "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+          "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "source": "CNBC Top News",
+          "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+          "published": "2026-12-31T13:11:15Z",
+          "published_kst": "2026-12-31 22:11",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "3b07f79c712f",
+          "cat": "us",
+          "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
+          "link": "https://www.investing.com/news/stock-market-news/tesla-2027-valuation-stress-test-momentum-rebuilds-but-premium-remains-demanding-93CH-5108724",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T13:02:23Z",
+          "published_kst": "2026-12-31 22:02",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "56264be5725a",
+          "cat": "us",
+          "title": "Top cybersecurity stocks to watch for 2027: PANW, CRWD and FTNT",
+          "link": "https://www.investing.com/news/stock-market-news/top-cybersecurity-stocks-to-watch-for-2027-panw-crwd-and-ftnt-93CH-5108715",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T12:58:18Z",
+          "published_kst": "2026-12-31 21:58",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "2b43805cc9bd",
+          "cat": "us",
+          "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
+          "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+          "published": "2026-12-31T12:48:00Z",
+          "published_kst": "2026-12-31 21:48",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "6f8548620c5f",
+          "cat": "us",
+          "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.17%",
+          "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-017-5108703",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T12:45:03Z",
+          "published_kst": "2026-12-31 21:45",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "3220791a0aab",
+          "cat": "us",
+          "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+          "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
+          "published": "2026-12-31T12:31:00Z",
+          "published_kst": "2026-12-31 21:31",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "3955934309f9",
+          "cat": "us",
+          "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
+          "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading",
+          "published": "2026-12-31T12:31:00Z",
+          "published_kst": "2026-12-31 21:31",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "562cbe246a56",
+          "cat": "us",
+          "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
+          "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage l…",
+          "published": "2026-12-31T12:30:00Z",
+          "published_kst": "2026-12-31 21:30",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "7e5178a7cac9",
+          "cat": "us",
+          "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+          "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+          "source": "CNBC Top News",
+          "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+          "published": "2026-12-31T12:27:24Z",
+          "published_kst": "2026-12-31 21:27",
+          "score": 5.5,
+          "sent": false
+        },
+        {
+          "id": "258d43766128",
+          "cat": "us",
+          "title": "[2026년 M7 결산] ‘황’ 당한 엔비디아 몸값, 브로드컴만큼만 쳐준다면?｜Global Money Club",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4U0xnNHp5VGpsaGd5TTdpRXFkbHJUWFlxci1zeG1GR0xmTVFQdGZBeEdrNUphbFVhak1XNExybk9FQWFjV01zV3hLbGY4S0xSVDNoSHZuaV93cEE?oc=5",
+          "source": "중앙일보",
+          "summary": "",
+          "published": "2026-12-31T12:11:00Z",
+          "published_kst": "2026-12-31 21:11",
+          "score": 7.5,
+          "sent": false
+        },
+        {
           "id": "6a818f81c55b",
           "cat": "us",
           "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
@@ -432,19 +576,7 @@
           "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
           "published": "2026-12-31T12:00:00Z",
           "published_kst": "2026-12-31 21:00",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "10f034394198",
-          "cat": "us",
-          "title": "Caris Life Sciences stock jumps on S&P SmallCap 600 addition",
-          "link": "https://www.investing.com/news/stock-market-news/caris-life-sciences-stock-jumps-on-sp-smallcap-600-addition-93CH-5108652",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T11:43:21Z",
-          "published_kst": "2026-12-31 20:43",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -456,139 +588,7 @@
           "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
           "published": "2026-12-31T11:40:00Z",
           "published_kst": "2026-12-31 20:40",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "cf5199ec0f2b",
-          "cat": "us",
-          "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-          "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-          "source": "The Guardian Business",
-          "summary": "London stock market on track for a record-equalling sixth annual gain in a row Today’s jump means the price of Brent crude has gained around 46% so far this year. That would be it…",
-          "published": "2026-12-31T11:30:57Z",
-          "published_kst": "2026-12-31 20:30",
           "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "3dc959a2941f",
-          "cat": "us",
-          "title": "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session",
-          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T11:07:23Z",
-          "published_kst": "2026-12-31 20:07",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "736bf1dae505",
-          "cat": "us",
-          "title": "FTSE 100 today: Stocks flat as Glencore leads miners; sixth yearly gain eyed",
-          "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T10:46:09Z",
-          "published_kst": "2026-12-31 19:46",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "f073e92ead97",
-          "cat": "us",
-          "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
-          "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
-          "published": "2026-12-31T09:59:00Z",
-          "published_kst": "2026-12-31 18:59",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "5cc9fc17c432",
-          "cat": "us",
-          "title": "미·중 ‘AI 핫라인’ 2027년 가동 가능성···엔비디아 주가 조정, 저가 매수 기회 될까",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdk9rdGcxaS1rVjU0MUZZVXBSUmxuaUgwNkhLSUZwVkFRSS1YeHgzb1h0V0VBZlN5YlZMMWU4dUJoZTJtbFFPZ2JRQ1kwQk9RUDJFcFF3bzdSUmxBbnpXcUp4dWk3LTFycFJqUllGUnktSkRsN0dESzQ1T240WWZXallnckZ1eTVBb1RGZDFwa29XaHNzeWQxM1l2bGhQelJ2WEtHNDN2TDUzT25ia1pIOUVvVmJ1bGR1Wi1vM3dYTkIyNzBXTFZPSm0tSXItUDB6WGtHZFVFbzRtNDdKTmlFM3NVSHRudW1jY2hvYXRYbDJPWWFNZnZQVmhFLXdwbkxTd1Vva1o2b0JVRVo0ejNuUG40WXVTTGdoTG14RS1KajVSWEpETXJxREU4Zw?oc=5",
-          "source": "Benzinga",
-          "summary": "",
-          "published": "2026-12-31T06:45:52Z",
-          "published_kst": "2026-12-31 15:45",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "6a2d947cec22",
-          "cat": "us",
-          "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-          "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-          "source": "CNBC Top News",
-          "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-          "published": "2026-12-31T06:00:01Z",
-          "published_kst": "2026-12-31 15:00",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "c08ebf69365c",
-          "cat": "us",
-          "title": "“괜히 샀나봐요”...테슬라, 올해 주가 14% ‘뚝’",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55MjZPbkhwd2FDWUVQY0pFT3ExNjRZWFlGNktoRFdBM2JPbWJpdV9rMHZBX3lHY1VBSHZpSXB5Q0tSbGJsSEp4NG5FN05HaDlrVWltSzh3?oc=5",
-          "source": "매일경제",
-          "summary": "",
-          "published": "2026-12-31T05:28:09Z",
-          "published_kst": "2026-12-31 14:28",
-          "score": 4.5,
-          "sent": false
-        },
-        {
-          "id": "5703dd661e74",
-          "cat": "us",
-          "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-          "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-          "published": "2026-12-31T05:01:00Z",
-          "published_kst": "2026-12-31 14:01",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "72b994864791",
-          "cat": "us",
-          "title": "엔비디아, 반도체 유통망 계약 철회 잇따라…주가 연초 대비 25% 급락",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CX0tFb21xY0pORGpJSmRZQ3ZwTUQ0Q09iWFNERlcxdGRYakpCTTdoVnVuMEo2aWhLal9NVlU0bDJ4VXVHcUZGOUdKLW10VjQ2TXVkdFNHa3lSUHBIdXJJZ05vRnBvQ3M?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2026-12-31T03:35:02Z",
-          "published_kst": "2026-12-31 12:35",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "f1a974fc2f8e",
-          "cat": "us",
-          "title": "엔비디아, 수요일 주가 2% 이상 하락한 이유는?",
-          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQV3J0OHNqOW83YjdYZURuTTlSTXdHbG1OU0hKWW9CUDEyWEQ5TFVJaFBtVm4zT1pKdTNvamJhVFdEZXFPYk5aMVJYOURGTHRFLThmamFpMHo2d1ZUUk1aODFlckQtdTZBNVBsQldHdnRwU1NscTFUR0lNLW9DTmRfay1IV0ViSnh0QTZTcGNwWTdIRzZVM2oyVmpUQjVlX25tMjMzQXlEcktXbjE3UW16OE9lOHJoN0NNYVFWSlpVZDFYcjhrZTZXRElFRlpIMlVEVzUtNnBUY0FsYnVaU21la3lhbnJKem5UcUQ3bEZOeWthcVFmVUZLTVB4T1FOSjY1czh0MzZoOTFKcDlQLXJ3TV9UMDcxQVktQ3d4Q3RjSlUycmhQaldLNHhn?oc=5",
-          "source": "Benzinga",
-          "summary": "",
-          "published": "2026-12-31T01:35:46Z",
-          "published_kst": "2026-12-31 10:35",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "c3ecd29d0bac",
-          "cat": "us",
-          "title": "테슬라, 4년 만에 연간 주가 하락 전망…AI 기대감 약화",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HaTZQYkxRR1d5WnJKeDgwMkdqMGl4QzE5OWw4QXo3UUsxNHdZQ1ZQbmlIbTlCT0psWU41ME45SXNuV1dIajVXMGMyeDRneG5IV1BabXFxamh4UzlVNXhEbVE4cTd1ek1GUm5hc1pabmbSAXRBVV95cUxOTVBZRnlma3h5UTFzdDlYbFBGT1dpN2EzZENiZUlWRHI2a1RLcHJ5N0tBbTFEelhVUlYyQmpYbnZDTlI3QnJNN1ZtQXpPRTE1S0h2dVFCamg1VEhIZ0M1RnVhWFZUa3FVb3MzTFNZYmNTOTBMWA?oc=5",
-          "source": "산경투데이",
-          "summary": "",
-          "published": "2026-12-31T00:55:35Z",
-          "published_kst": "2026-12-31 09:55",
-          "score": 3.0,
           "sent": false
         }
       ]
@@ -608,6 +608,234 @@
       "sent": false
     },
     {
+      "id": "d7c6a931680a",
+      "cat": "us",
+      "title": "FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+      "source": "The Guardian Business",
+      "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Today’s jump means the price of Brent crude has gained around 46% so far this…",
+      "published": "2026-12-31T13:17:58Z",
+      "published_kst": "2026-12-31 22:17",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "335c3efc40c4",
+      "cat": "us",
+      "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+      "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T13:12:23Z",
+      "published_kst": "2026-12-31 22:12",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "6b5aff38864f",
+      "cat": "us",
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "source": "CNBC Top News",
+      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "published": "2026-12-31T13:11:15Z",
+      "published_kst": "2026-12-31 22:11",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "6fd6e4c76e70",
+      "cat": "coin",
+      "title": "이더리움 검증자 BLS 서명, 5개 기관이 “즉시 완화”로 꼽은 페어링 암호와 같은 계열",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNaFlZcy14QVFPcTdnYV83MEM0X3hmTlg2cHJna2MxdGVLd0UyTXloYmhxNDlMVlBxS2xyVW1ULWE2T2VkQXdrMUdic2pDbWN1YS1zQzZ3?oc=5",
+      "source": "위키트리",
+      "summary": "",
+      "published": "2026-12-31T13:05:00Z",
+      "published_kst": "2026-12-31 22:05",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "926266befb24",
+      "cat": "coin",
+      "title": "[시세] 하이퍼리퀴드(HYPE) 9.61% 솟았다…BTC 5만 1,000달러 변수",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZUVRhRkFjMG5IcV81UjZHeVppTHdCWEtRTklGRUFXWUVPa2tKal8tUlI3TC1oYmM4RzBTbkdLLXlEMzNMWXJXNmpn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2026-12-31T13:02:48Z",
+      "published_kst": "2026-12-31 22:02",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "3b07f79c712f",
+      "cat": "us",
+      "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
+      "link": "https://www.investing.com/news/stock-market-news/tesla-2027-valuation-stress-test-momentum-rebuilds-but-premium-remains-demanding-93CH-5108724",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T13:02:23Z",
+      "published_kst": "2026-12-31 22:02",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "56264be5725a",
+      "cat": "us",
+      "title": "Top cybersecurity stocks to watch for 2027: PANW, CRWD and FTNT",
+      "link": "https://www.investing.com/news/stock-market-news/top-cybersecurity-stocks-to-watch-for-2027-panw-crwd-and-ftnt-93CH-5108715",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T12:58:18Z",
+      "published_kst": "2026-12-31 21:58",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "f1e124e22cec",
+      "cat": "coin",
+      "title": "비트겟, 내달 알트코인 4종 상장폐지…RT1 상장 10주만 퇴출",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsdTJ2Y3R1WmU1azd2ODhiRk1WVHVycjI3Z2psbEhZdVhabmIyQng0MzlTaFNVSlNpMm15XzlYU2g5d0ZFNERwcnhOeDAzYXdQ?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-31T12:57:58Z",
+      "published_kst": "2026-12-31 21:57",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "2b43805cc9bd",
+      "cat": "us",
+      "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
+      "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+      "published": "2026-12-31T12:48:00Z",
+      "published_kst": "2026-12-31 21:48",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "9eea9fe4a7dc",
+      "cat": "coin",
+      "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
+      "link": "https://cryptoslate.com/how-reversing-two-bitcoin-trades-can-change-a-canadian-investors-gain-by-c15000/",
+      "source": "CryptoSlate",
+      "summary": "Two hypothetical investors finish with one Bitcoin each, but the order of their trades changes the cost used to calculate their gains. Read the full story on CryptoSlate Understan…",
+      "published": "2026-12-31T12:45:19Z",
+      "published_kst": "2026-12-31 21:45",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "6f8548620c5f",
+      "cat": "us",
+      "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.17%",
+      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-017-5108703",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T12:45:03Z",
+      "published_kst": "2026-12-31 21:45",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "4c7851b1409b",
+      "cat": "coin",
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+      "published": "2026-12-31T12:40:29Z",
+      "published_kst": "2026-12-31 21:40",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "3220791a0aab",
+      "cat": "us",
+      "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+      "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
+      "published": "2026-12-31T12:31:00Z",
+      "published_kst": "2026-12-31 21:31",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "3955934309f9",
+      "cat": "us",
+      "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
+      "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading",
+      "published": "2026-12-31T12:31:00Z",
+      "published_kst": "2026-12-31 21:31",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "ee0621bd984d",
+      "cat": "coin",
+      "title": "2026년 디지털자산 승자는 ‘바이백·프라이버시’⋯펀더멘털이 갈랐다",
+      "link": "https://www.blockmedia.co.kr/archives/1185499?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "2026년 디지털자산(가상자산) 시장에서 비트코인(BTC)보다 높은 수익률을 기록한 토큰은 분석 대상의 26%에 그쳤다. 시장 전반이 약세를 보인 가운데 자체 토큰 매입(바이백)과 거래 수수료 수익, 프라이버시 기능 등 뚜렷한 가치 창출 요인을 갖춘 프로젝트들이 상대적으로 선전했다. 비트코인이 시장의 방향을 결정했지만…",
+      "published": "2026-12-31T12:30:00Z",
+      "published_kst": "2026-12-31 21:30",
+      "score": 16.5,
+      "sent": false
+    },
+    {
+      "id": "e3a817f59680",
+      "cat": "coin",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+      "published": "2026-12-31T12:30:00Z",
+      "published_kst": "2026-12-31 21:30",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "562cbe246a56",
+      "cat": "us",
+      "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
+      "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage l…",
+      "published": "2026-12-31T12:30:00Z",
+      "published_kst": "2026-12-31 21:30",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "7e5178a7cac9",
+      "cat": "us",
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "source": "CNBC Top News",
+      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "published": "2026-12-31T12:27:24Z",
+      "published_kst": "2026-12-31 21:27",
+      "score": 5.5,
+      "sent": false
+    },
+    {
+      "id": "258d43766128",
+      "cat": "us",
+      "title": "[2026년 M7 결산] ‘황’ 당한 엔비디아 몸값, 브로드컴만큼만 쳐준다면?｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4U0xnNHp5VGpsaGd5TTdpRXFkbHJUWFlxci1zeG1GR0xmTVFQdGZBeEdrNUphbFVhak1XNExybk9FQWFjV01zV3hLbGY4S0xSVDNoSHZuaV93cEE?oc=5",
+      "source": "중앙일보",
+      "summary": "",
+      "published": "2026-12-31T12:11:00Z",
+      "published_kst": "2026-12-31 21:11",
+      "score": 7.5,
+      "sent": false
+    },
+    {
       "id": "3b16ecc0a288",
       "cat": "coin",
       "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
@@ -616,7 +844,7 @@
       "summary": "A quick January buyback can undo the benefit of moving Bitcoin proceeds into bank savings for the Dutch valuation date. Read the full story on CryptoSlate Understand the crypto st…",
       "published": "2026-12-31T12:00:46Z",
       "published_kst": "2026-12-31 21:00",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -628,7 +856,7 @@
       "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
       "published": "2026-12-31T12:00:00Z",
       "published_kst": "2026-12-31 21:00",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -640,7 +868,7 @@
       "summary": "",
       "published": "2026-12-31T11:51:00Z",
       "published_kst": "2026-12-31 20:51",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -652,19 +880,7 @@
       "summary": "",
       "published": "2026-12-31T11:47:00Z",
       "published_kst": "2026-12-31 20:47",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "10f034394198",
-      "cat": "us",
-      "title": "Caris Life Sciences stock jumps on S&P SmallCap 600 addition",
-      "link": "https://www.investing.com/news/stock-market-news/caris-life-sciences-stock-jumps-on-sp-smallcap-600-addition-93CH-5108652",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T11:43:21Z",
-      "published_kst": "2026-12-31 20:43",
-      "score": 10.5,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +892,7 @@
       "summary": "",
       "published": "2026-12-31T11:42:00Z",
       "published_kst": "2026-12-31 20:42",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,7 +904,7 @@
       "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
       "published": "2026-12-31T11:40:00Z",
       "published_kst": "2026-12-31 20:40",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -700,7 +916,7 @@
       "summary": "At the first Dec. 30 rate reported by Fibonomy, a $100,000 long would have owed $6.10 regardless of its entry price. Read the full story on CryptoSlate Understand the crypto stori…",
       "published": "2026-12-31T11:35:04Z",
       "published_kst": "2026-12-31 20:35",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -712,19 +928,7 @@
       "summary": "",
       "published": "2026-12-31T11:34:00Z",
       "published_kst": "2026-12-31 20:34",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "cf5199ec0f2b",
-      "cat": "us",
-      "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-      "source": "The Guardian Business",
-      "summary": "London stock market on track for a record-equalling sixth annual gain in a row Today’s jump means the price of Brent crude has gained around 46% so far this year. That would be it…",
-      "published": "2026-12-31T11:30:57Z",
-      "published_kst": "2026-12-31 20:30",
-      "score": 9.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -736,127 +940,7 @@
       "summary": "",
       "published": "2026-12-31T11:30:49Z",
       "published_kst": "2026-12-31 20:30",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "81a916eb02ef",
-      "cat": "coin",
-      "title": "[코인 시황] 비트코인, 연준 매파 본색에도 5만1000달러 돌파…양자컴퓨터 공포 완화",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xY2g4S1NQcXJCYWphVGo3Tnp2cHhXWUszQ3JmYlQ0VHpPVmE1NDB3eDM3S0lfMk50Um1xZXV6T1ZLdVhQVXktZEJLOEFkWVVyV2NxNWRUT1l2a00z?oc=5",
-      "source": "뉴스핌",
-      "summary": "",
-      "published": "2026-12-31T11:12:00Z",
-      "published_kst": "2026-12-31 20:12",
       "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "99b5683c3b2c",
-      "cat": "coin",
-      "title": "비트코인 창시자가 쓴 채굴기는 ‘플스3’?… 17년 만에 나온 단서",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBicE0wRHRtUkRYelFCTWlQYzY3WUN5WmVaWEw1SG4yNmRtVVFKa2FiVnVKbXlVSHg1Rkc0QjlsSGcxTmFyS2dDQ3NTTzZ5QzdWQmdJS2kxZlhWMkRKdC1BM3lOX29wbUwwU2JPMXB5Wk7SAXRBVV95cUxNODhpbm5pOXdGUzhBMGpJMjdfVVA4N0Q5ZTlfYXpOSXRQWlFwSDJkb1NzM3QxYndGcHRWR2NEMTRzOGF6dkZEbFJvNEc2T1dRUFZCOVNEUlhkTWYyZWJ3a1h3eUl2ZVJMZmV5a01MOW5sMzRsLQ?oc=5",
-      "source": "IT조선",
-      "summary": "",
-      "published": "2026-12-31T11:10:46Z",
-      "published_kst": "2026-12-31 20:10",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "3dc959a2941f",
-      "cat": "us",
-      "title": "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T11:07:23Z",
-      "published_kst": "2026-12-31 20:07",
-      "score": 10.5,
-      "sent": false
-    },
-    {
-      "id": "2933cd138c79",
-      "cat": "coin",
-      "title": "미나(MINA) 28.78% 급등…업비트 거래대금 697억원, 알트코인 쏠렸다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjQWtTaC12aTktM191V3hERm4xRDdQNnpYNVZseU0zY255UEJNazBvd2E1djZobVFYTG1BS2FadHR5dGtSMDYyNEFB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-31T11:01:42Z",
-      "published_kst": "2026-12-31 20:01",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "8ac2b99809f8",
-      "cat": "coin",
-      "title": "비트코인, AI 기업 암호 보안 발견 공개 뒤 12월 3일 15% 급락…양자 우려 번졌다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUOWcyT2RjMHI2cmlsSUQwSU1GUEZ1eElWdVpHMWs4VTlJcDNuNWxZNGp6RXdUMklUb2pQQ3JWU1kydV9SVlozT3NOeTRDMzhHY096SHJn?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2026-12-31T11:01:00Z",
-      "published_kst": "2026-12-31 20:01",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "736bf1dae505",
-      "cat": "us",
-      "title": "FTSE 100 today: Stocks flat as Glencore leads miners; sixth yearly gain eyed",
-      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T10:46:09Z",
-      "published_kst": "2026-12-31 19:46",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "1c3c77ac11c5",
-      "cat": "coin",
-      "title": "미국 신규 알트코인 ETF도 ‘양극화’⋯지캐시 한 종목이 92% 독식",
-      "link": "https://www.blockmedia.co.kr/archives/1185536?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "미국 알트코인 현물 상장지수펀드(ETF) 시장에서 올해 신규 출시된 11개 상품의 12월 거래대금 가운데 97.1%를 지캐시와 니어프로토콜 관련 ETF가 차지한 것으로 나타났다. 31일(현지시각) 크립토슬레이트에 따르면 지난 1일부터 29일까지 20거래일 동안 미국 시장에 상장된 신규 알트코인 현물 ETF 11개의 추정…",
-      "published": "2026-12-31T10:30:56Z",
-      "published_kst": "2026-12-31 19:30",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "7d84bec5d208",
-      "cat": "coin",
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-      "published": "2026-12-31T10:25:50Z",
-      "published_kst": "2026-12-31 19:25",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "908d7098de61",
-      "cat": "coin",
-      "title": "[코인 예측] 비트코인(BTC) 5만 달러 되찾았지만…내년 15만 달러 확률 9%",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ubXctWXBQT01uTU5uNzV5aElFRW8xY25IQ01LMHcyZzBIcnBRQ3hvUzNQc1pKYXZCZHdJQXFveU1ESDdBNncxdEdR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-31T10:02:22Z",
-      "published_kst": "2026-12-31 19:02",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "f073e92ead97",
-      "cat": "us",
-      "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
-      "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
-      "published": "2026-12-31T09:59:00Z",
-      "published_kst": "2026-12-31 18:59",
-      "score": 7.0,
       "sent": false
     },
     {
@@ -868,7 +952,7 @@
       "summary": "",
       "published": "2026-12-31T09:46:03Z",
       "published_kst": "2026-12-31 18:46",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -881,18 +965,6 @@
       "published": "2026-12-31T09:00:00Z",
       "published_kst": "2026-12-31 18:00",
       "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "c2a9596029d2",
-      "cat": "kr",
-      "title": "중화권 증시 연간 10% 하락, 한해 마무리…日 휴장[Aisa마감]",
-      "link": "https://www.mt.co.kr/world/2026/12/31/2026123116340073324",
-      "source": "머니투데이",
-      "summary": "31일 아시아 주요 증시는 혼조세로 마감했다. 중국과 홍콩 증시는 상승한 반면 대만 증시는 하락하며 올해 마지막 거래를 마쳤다. 일본 증시는 휴장했다. 중국 본토 상하이종합지수는 전날 대비 0.76% 오른 3610.9718로 거래를 마쳤다. 홍콩 항셍지수도 0.22% 오른 2만2773.48을 기록했다. 홍콩 증시는 연말…",
-      "published": "2026-12-31T08:51:40Z",
-      "published_kst": "2026-12-31 17:51",
-      "score": 9.5,
       "sent": false
     },
     {
@@ -952,7 +1024,7 @@
       "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
       "published": "2026-12-31T07:09:57Z",
       "published_kst": "2026-12-31 16:09",
-      "score": 4.0,
+      "score": 3.0,
       "sent": false
     },
     {
@@ -964,19 +1036,7 @@
       "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
       "published": "2026-12-31T07:06:16Z",
       "published_kst": "2026-12-31 16:06",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "5cc9fc17c432",
-      "cat": "us",
-      "title": "미·중 ‘AI 핫라인’ 2027년 가동 가능성···엔비디아 주가 조정, 저가 매수 기회 될까",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdk9rdGcxaS1rVjU0MUZZVXBSUmxuaUgwNkhLSUZwVkFRSS1YeHgzb1h0V0VBZlN5YlZMMWU4dUJoZTJtbFFPZ2JRQ1kwQk9RUDJFcFF3bzdSUmxBbnpXcUp4dWk3LTFycFJqUllGUnktSkRsN0dESzQ1T240WWZXallnckZ1eTVBb1RGZDFwa29XaHNzeWQxM1l2bGhQelJ2WEtHNDN2TDUzT25ia1pIOUVvVmJ1bGR1Wi1vM3dYTkIyNzBXTFZPSm0tSXItUDB6WGtHZFVFbzRtNDdKTmlFM3NVSHRudW1jY2hvYXRYbDJPWWFNZnZQVmhFLXdwbkxTd1Vva1o2b0JVRVo0ejNuUG40WXVTTGdoTG14RS1KajVSWEpETXJxREU4Zw?oc=5",
-      "source": "Benzinga",
-      "summary": "",
-      "published": "2026-12-31T06:45:52Z",
-      "published_kst": "2026-12-31 15:45",
-      "score": 4.0,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -988,19 +1048,7 @@
       "summary": "(",
       "published": "2026-12-31T06:32:09Z",
       "published_kst": "2026-12-31 15:32",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "6a2d947cec22",
-      "cat": "us",
-      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-      "source": "CNBC Top News",
-      "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-      "published": "2026-12-31T06:00:01Z",
-      "published_kst": "2026-12-31 15:00",
-      "score": 5.0,
+      "score": 3.0,
       "sent": false
     },
     {
@@ -1016,18 +1064,6 @@
       "sent": false
     },
     {
-      "id": "c08ebf69365c",
-      "cat": "us",
-      "title": "“괜히 샀나봐요”...테슬라, 올해 주가 14% ‘뚝’",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55MjZPbkhwd2FDWUVQY0pFT3ExNjRZWFlGNktoRFdBM2JPbWJpdV9rMHZBX3lHY1VBSHZpSXB5Q0tSbGJsSEp4NG5FN05HaDlrVWltSzh3?oc=5",
-      "source": "매일경제",
-      "summary": "",
-      "published": "2026-12-31T05:28:09Z",
-      "published_kst": "2026-12-31 14:28",
-      "score": 4.5,
-      "sent": false
-    },
-    {
       "id": "71e019d81776",
       "cat": "kr",
       "title": "셀트리온 '스테키마' 자동주사제 국내 허가",
@@ -1037,18 +1073,6 @@
       "published": "2026-12-31T05:06:27Z",
       "published_kst": "2026-12-31 14:06",
       "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "5703dd661e74",
-      "cat": "us",
-      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-      "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-      "published": "2026-12-31T05:01:00Z",
-      "published_kst": "2026-12-31 14:01",
-      "score": 8.5,
       "sent": false
     },
     {
@@ -1064,39 +1088,15 @@
       "sent": false
     },
     {
-      "id": "72b994864791",
-      "cat": "us",
-      "title": "엔비디아, 반도체 유통망 계약 철회 잇따라…주가 연초 대비 25% 급락",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CX0tFb21xY0pORGpJSmRZQ3ZwTUQ0Q09iWFNERlcxdGRYakpCTTdoVnVuMEo2aWhLal9NVlU0bDJ4VXVHcUZGOUdKLW10VjQ2TXVkdFNHa3lSUHBIdXJJZ05vRnBvQ3M?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2026-12-31T03:35:02Z",
-      "published_kst": "2026-12-31 12:35",
-      "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "f1a974fc2f8e",
-      "cat": "us",
-      "title": "엔비디아, 수요일 주가 2% 이상 하락한 이유는?",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQV3J0OHNqOW83YjdYZURuTTlSTXdHbG1OU0hKWW9CUDEyWEQ5TFVJaFBtVm4zT1pKdTNvamJhVFdEZXFPYk5aMVJYOURGTHRFLThmamFpMHo2d1ZUUk1aODFlckQtdTZBNVBsQldHdnRwU1NscTFUR0lNLW9DTmRfay1IV0ViSnh0QTZTcGNwWTdIRzZVM2oyVmpUQjVlX25tMjMzQXlEcktXbjE3UW16OE9lOHJoN0NNYVFWSlpVZDFYcjhrZTZXRElFRlpIMlVEVzUtNnBUY0FsYnVaU21la3lhbnJKem5UcUQ3bEZOeWthcVFmVUZLTVB4T1FOSjY1czh0MzZoOTFKcDlQLXJ3TV9UMDcxQVktQ3d4Q3RjSlUycmhQaldLNHhn?oc=5",
-      "source": "Benzinga",
-      "summary": "",
-      "published": "2026-12-31T01:35:46Z",
-      "published_kst": "2026-12-31 10:35",
-      "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "c3ecd29d0bac",
-      "cat": "us",
-      "title": "테슬라, 4년 만에 연간 주가 하락 전망…AI 기대감 약화",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HaTZQYkxRR1d5WnJKeDgwMkdqMGl4QzE5OWw4QXo3UUsxNHdZQ1ZQbmlIbTlCT0psWU41ME45SXNuV1dIajVXMGMyeDRneG5IV1BabXFxamh4UzlVNXhEbVE4cTd1ek1GUm5hc1pabmbSAXRBVV95cUxOTVBZRnlma3h5UTFzdDlYbFBGT1dpN2EzZENiZUlWRHI2a1RLcHJ5N0tBbTFEelhVUlYyQmpYbnZDTlI3QnJNN1ZtQXpPRTE1S0h2dVFCamg1VEhIZ0M1RnVhWFZUa3FVb3MzTFNZYmNTOTBMWA?oc=5",
-      "source": "산경투데이",
-      "summary": "",
-      "published": "2026-12-31T00:55:35Z",
-      "published_kst": "2026-12-31 09:55",
-      "score": 3.0,
+      "id": "a19bf5ea78ac",
+      "cat": "kr",
+      "title": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231075000008",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 강수지 기자 = 타임폴리오자산운용은 'TIME 미국나스닥100액티브'와 'TIME 미국S&P500액티브' 상장지수펀드(...",
+      "published": "2026-12-31T02:28:29Z",
+      "published_kst": "2026-12-31 11:28",
+      "score": 9.0,
       "sent": false
     }
   ],
