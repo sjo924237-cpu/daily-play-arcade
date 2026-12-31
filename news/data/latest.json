@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-31T13:29:15Z",
-  "generated_at_kst": "2026-12-31 22:29",
+  "generated_at": "2026-12-31T14:25:57Z",
+  "generated_at_kst": "2026-12-31 23:25",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 50851.0,
-        "krw": 67623167,
-        "change_24h": 4.76
+        "usd": 50739.0,
+        "krw": 67349686,
+        "change_24h": 3.6
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1634.08,
-        "krw": 2173049,
-        "change_24h": 3.9
+        "usd": 1638.66,
+        "krw": 2175107,
+        "change_24h": 3.06
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 62.31,
-        "krw": 82864,
-        "change_24h": 3.53
+        "usd": 62.46,
+        "krw": 82912,
+        "change_24h": 2.99
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.76,
-        "krw": 1007,
-        "change_24h": 0.46
+        "krw": 1004,
+        "change_24h": -0.22
       }
     ],
     "fx": {
-      "usd_krw": 1329.43,
-      "change_pct": -0.4
+      "usd_krw": 1328.23,
+      "change_pct": -0.49
     },
     "indices": [
       {
@@ -62,7 +62,7 @@
         "change_pct": -0.83
       }
     ],
-    "updated_at": "2026-12-31T13:29:41Z"
+    "updated_at": "2026-12-31T14:26:21Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,102 @@
       "count": 14,
       "items": [
         {
+          "id": "82be068ac9e2",
+          "cat": "coin",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+          "published": "2026-12-31T14:10:18Z",
+          "published_kst": "2026-12-31 23:10",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "dc1b6f93ce30",
+          "cat": "coin",
+          "title": "비트코인 5만달러 회복에도 활성 주소 8년 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vOFdyRmwyVDg3b1JBZ0ZjV0xZQXhMZnFWdkxpNjB4UHExRTd2MV9vandwcmRZSl9qd0pTY3ZibE1kRUdrOXVacm5vRXVRbkxuSTdYbEZWMkQ?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-31T14:09:14Z",
+          "published_kst": "2026-12-31 23:09",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "bb4a4c5f810f",
+          "cat": "coin",
+          "title": "美 자산운용사 회장 \"비트코인, 양자대응 합의시 신고가 경신\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02dnBuTGtNNzl6c0wyUDdrMVVrdndHMEUyQ2hIcDlRMWdfS0NPVk1FVWdBQmhEQXhJLVdBUjZWZEdBSjBpWVVjdElkSThwclBh?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2026-12-31T14:08:04Z",
+          "published_kst": "2026-12-31 23:08",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "94c7d40fbe7c",
+          "cat": "coin",
+          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+          "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+          "source": "Decrypt",
+          "summary": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+          "published": "2026-12-31T14:01:02Z",
+          "published_kst": "2026-12-31 23:01",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "ad86df3a91c1",
+          "cat": "coin",
+          "title": "비트코인, 미 이란 공습 검토에도 5만달러선 유지(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvRldqRmFhMmlONlE1NTF3WUJsNW03cEM2WlVzSzdfRUdWVVB1VlZ4ZVhaOFlVYmtlWDF5VVpCc0tJS25WNlZ6NUwtVGM5anc1Vmh1TGswVjg?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-31T13:57:57Z",
+          "published_kst": "2026-12-31 22:57",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "488c344731dd",
+          "cat": "coin",
+          "title": "세일러의 2140년 비트코인 전망: 사토시 비축분 유지, 마지막 코인 채굴, 네트워크 강화",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzJZRHZsMXo0aHhWaFBtN1ZLcmh6M1A1MU9RNmZxdThsV2FkdXhaYkhQczE2cEhOSVd0R0lIS0lOREJWajEyYWp2Z29IaUZ5RzJiLUM0TWdnUWJFc0pObVlrQlJ0TV9WN2paRnMxNjd0UXJ4S08tX2J5cUx4WjhuT1AxWS1ITmlhZXRqVFNZUjFUY3dLbmFaU3ZPMmZZZDdlV0habEtFZTVCVlpKYS16WThHem0xMHVsdllCR2pjNjR3YlUzZHcxbklsTHZYS2w1WEh2VWZB?oc=5",
+          "source": "Bitcoin News",
+          "summary": "",
+          "published": "2026-12-31T13:55:57Z",
+          "published_kst": "2026-12-31 22:55",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "dbf3299a580f",
+          "cat": "coin",
+          "title": "All 200 AI respondents said they left during Hurricane Irma. Among humans, 63% did",
+          "link": "https://cryptoslate.com/all-200-ai-respondents-said-they-left-during-hurricane-irma-among-humans-63-did/",
+          "source": "CryptoSlate",
+          "summary": "Astra’s simulated answers obscured a gap in reported evacuation rates that ranged from 26% to 88% by perceived flood risk. Read the full story on CryptoSlate Understand the crypto…",
+          "published": "2026-12-31T13:45:31Z",
+          "published_kst": "2026-12-31 22:45",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "045052adc734",
+          "cat": "coin",
+          "title": "비트코인 거래 순서 따라 양도차익 ‘4배’ 차이",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04aEtxcVNoT3c2VW5mWTZTU1NheHVUNWtBWEh4bmpUZFFiLURsQTVwdXVWSVd0TXhWX1JLZFVCUWF6N1VfRFlxbjBBbkVodnFaUUZIQUptX0k?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2026-12-31T13:41:19Z",
+          "published_kst": "2026-12-31 22:41",
+          "score": 12.5,
+          "sent": false
+        },
+        {
           "id": "6fd6e4c76e70",
           "cat": "coin",
           "title": "이더리움 검증자 BLS 서명, 5개 기관이 “즉시 완화”로 꼽은 페어링 암호와 같은 계열",
@@ -80,7 +176,7 @@
           "summary": "",
           "published": "2026-12-31T13:05:00Z",
           "published_kst": "2026-12-31 22:05",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -92,7 +188,7 @@
           "summary": "",
           "published": "2026-12-31T13:02:48Z",
           "published_kst": "2026-12-31 22:02",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -104,7 +200,7 @@
           "summary": "",
           "published": "2026-12-31T12:57:58Z",
           "published_kst": "2026-12-31 21:57",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +212,7 @@
           "summary": "Two hypothetical investors finish with one Bitcoin each, but the order of their trades changes the cost used to calculate their gains. Read the full story on CryptoSlate Understan…",
           "published": "2026-12-31T12:45:19Z",
           "published_kst": "2026-12-31 21:45",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -128,7 +224,7 @@
           "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
           "published": "2026-12-31T12:40:29Z",
           "published_kst": "2026-12-31 21:40",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -140,103 +236,7 @@
           "summary": "2026년 디지털자산(가상자산) 시장에서 비트코인(BTC)보다 높은 수익률을 기록한 토큰은 분석 대상의 26%에 그쳤다. 시장 전반이 약세를 보인 가운데 자체 토큰 매입(바이백)과 거래 수수료 수익, 프라이버시 기능 등 뚜렷한 가치 창출 요인을 갖춘 프로젝트들이 상대적으로 선전했다. 비트코인이 시장의 방향을 결정했지만…",
           "published": "2026-12-31T12:30:00Z",
           "published_kst": "2026-12-31 21:30",
-          "score": 16.5,
-          "sent": false
-        },
-        {
-          "id": "e3a817f59680",
-          "cat": "coin",
-          "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-          "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
-          "published": "2026-12-31T12:30:00Z",
-          "published_kst": "2026-12-31 21:30",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "3b16ecc0a288",
-          "cat": "coin",
-          "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
-          "link": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
-          "source": "CryptoSlate",
-          "summary": "A quick January buyback can undo the benefit of moving Bitcoin proceeds into bank savings for the Dutch valuation date. Read the full story on CryptoSlate Understand the crypto st…",
-          "published": "2026-12-31T12:00:46Z",
-          "published_kst": "2026-12-31 21:00",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "f6eaa9a75a87",
-          "cat": "coin",
-          "title": "비트코인 42% 하락에도 3,200% 폭등한 코인…2026년 승자와 패자는?",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzdU5HaXN2UGFNM0RoczJna252QTEtUGVwaWZNYUhscWlIWU5vcW5tTTZQRWhaVUlvUGREMTdhcTBUYnFFNDhrMndR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-31T11:51:00Z",
-          "published_kst": "2026-12-31 20:51",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "d588719e060f",
-          "cat": "coin",
-          "title": "비트코인 현물 ETF서 74억 달러 증발…월가는 정말 비트코인 버렸나",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EXzRRdkZ5ZlRxQWhIMXYzaVM4OXB6QVBZWEc2MlJxQlhKTmFhc1N2S19TM01ibkhlbXlyZzNUdGIzVkNKbzFmcW9B?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-31T11:47:00Z",
-          "published_kst": "2026-12-31 20:47",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "f14715da274a",
-          "cat": "coin",
-          "title": "비트코인 2026년 마지막 날 극적 반등…양자 보안 우려 완화와 대규모 숏 청산",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5NU4zTkNDa0ptOWQ4cW03bzN1WHZpcTdxMTRKSVM0dlJ5dHkwM2NRSHp6bDUxRFRPTWNkV0JpbE1UNk5qc19oSF9R?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-31T11:42:00Z",
-          "published_kst": "2026-12-31 20:42",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "2e120762a152",
-          "cat": "coin",
-          "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
-          "link": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
-          "source": "CryptoSlate",
-          "summary": "At the first Dec. 30 rate reported by Fibonomy, a $100,000 long would have owed $6.10 regardless of its entry price. Read the full story on CryptoSlate Understand the crypto stori…",
-          "published": "2026-12-31T11:35:04Z",
-          "published_kst": "2026-12-31 20:35",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "d69c5a0ff644",
-          "cat": "coin",
-          "title": "양자컴퓨터 공포 완화에 비트코인 4주 최고치…지캐시 1,000달러 돌파",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81UGJGTXpnVHJWVlR2TVRPQVZGdUNreGNMS2xJU2hjbkFicVk1Z1NoQlBCT2xUYWhkMGx3bTlxbm9iMFZqeUNRQWdR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2026-12-31T11:34:00Z",
-          "published_kst": "2026-12-31 20:34",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "7cfc3e488b78",
-          "cat": "coin",
-          "title": "비트코인, 올해는 진짜 바닥?⋯크립토퀀트 \"내년 최대 9만9000달러 전망\"",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GakFxbUh4TnJwenY2N3pHbVl5V0l6bzlTOVByaFRZaUdUY2VoTDRxZ0tCMlQ4UXdrRjEyZS03bUNFN3hlUUEwbThubE9qQnFtU0lyZTB1NGc?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2026-12-31T11:30:49Z",
-          "published_kst": "2026-12-31 20:30",
-          "score": 11.0,
+          "score": 15.0,
           "sent": false
         }
       ]
@@ -304,7 +304,7 @@
           "summary": "(서울=연합뉴스) 강수지 기자 = 31일 국고채 금리는 보합으로 올해 거래를 마무리했다.",
           "published": "2026-12-31T07:52:02Z",
           "published_kst": "2026-12-31 16:52",
-          "score": 6.0,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -316,7 +316,7 @@
           "summary": "",
           "published": "2026-12-31T07:45:00Z",
           "published_kst": "2026-12-31 16:45",
-          "score": 6.0,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -328,7 +328,7 @@
           "summary": "(서울=연합뉴스) 박초롱 기자 = 삼성전자와 SK하이닉스가 중국 반도체 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내 갱신하기 어려...",
           "published": "2026-12-31T07:44:24Z",
           "published_kst": "2026-12-31 16:44",
-          "score": 8.0,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -426,13 +426,61 @@
         {
           "id": "d7c6a931680a",
           "cat": "us",
-          "title": "FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+          "title": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
           "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
           "source": "The Guardian Business",
           "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Today’s jump means the price of Brent crude has gained around 46% so far this…",
-          "published": "2026-12-31T13:17:58Z",
-          "published_kst": "2026-12-31 22:17",
+          "published": "2026-12-31T14:10:06Z",
+          "published_kst": "2026-12-31 23:10",
           "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "a434976c5845",
+          "cat": "us",
+          "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+          "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
+          "source": "CNBC Markets",
+          "summary": "Freight rates from the Persian Gulf to Asia exploded to more than $1 million per day in the fall as Iran escalated attacks on tankers transiting Hormuz.",
+          "published": "2026-12-31T14:00:49Z",
+          "published_kst": "2026-12-31 23:00",
+          "score": 5.0,
+          "sent": false
+        },
+        {
+          "id": "da48f8ea4131",
+          "cat": "us",
+          "title": "Wall Street set to kick off final trading day of 2026 with losses",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T13:50:18Z",
+          "published_kst": "2026-12-31 22:50",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "ad983a6502b9",
+          "cat": "us",
+          "title": "Jefferies on Copper Tariffs: ’Bottom line: buy FCX’",
+          "link": "https://www.investing.com/news/stock-market-news/jefferies-on-copper-tariffs-bottom-line-buy-fcx-93CH-5108750",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T13:38:16Z",
+          "published_kst": "2026-12-31 22:38",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "bcedbdcf7175",
+          "cat": "us",
+          "title": "FTSE 100 today: Stocks inch up as Antofagasta leads miners; posts 6th yearly gain",
+          "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2026-12-31T13:30:28Z",
+          "published_kst": "2026-12-31 22:30",
+          "score": 10.5,
           "sent": false
         },
         {
@@ -442,8 +490,8 @@
           "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
           "source": "Investing.com",
           "summary": "",
-          "published": "2026-12-31T13:12:23Z",
-          "published_kst": "2026-12-31 22:12",
+          "published": "2026-12-31T13:30:20Z",
+          "published_kst": "2026-12-31 22:30",
           "score": 8.5,
           "sent": false
         },
@@ -456,7 +504,7 @@
           "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
           "published": "2026-12-31T13:11:15Z",
           "published_kst": "2026-12-31 22:11",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -468,7 +516,7 @@
           "summary": "",
           "published": "2026-12-31T13:02:23Z",
           "published_kst": "2026-12-31 22:02",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -480,7 +528,7 @@
           "summary": "",
           "published": "2026-12-31T12:58:18Z",
           "published_kst": "2026-12-31 21:58",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -492,31 +540,7 @@
           "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
           "published": "2026-12-31T12:48:00Z",
           "published_kst": "2026-12-31 21:48",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "6f8548620c5f",
-          "cat": "us",
-          "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.17%",
-          "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-017-5108703",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T12:45:03Z",
-          "published_kst": "2026-12-31 21:45",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "3220791a0aab",
-          "cat": "us",
-          "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-          "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
-          "published": "2026-12-31T12:31:00Z",
-          "published_kst": "2026-12-31 21:31",
-          "score": 14.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -528,19 +552,7 @@
           "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading",
           "published": "2026-12-31T12:31:00Z",
           "published_kst": "2026-12-31 21:31",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "562cbe246a56",
-          "cat": "us",
-          "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-          "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage l…",
-          "published": "2026-12-31T12:30:00Z",
-          "published_kst": "2026-12-31 21:30",
-          "score": 10.5,
+          "score": 9.0,
           "sent": false
         },
         {
@@ -568,27 +580,15 @@
           "sent": false
         },
         {
-          "id": "6a818f81c55b",
+          "id": "5cc9fc17c432",
           "cat": "us",
-          "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-          "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
-          "published": "2026-12-31T12:00:00Z",
-          "published_kst": "2026-12-31 21:00",
-          "score": 9.0,
-          "sent": false
-        },
-        {
-          "id": "6885252dc4ca",
-          "cat": "us",
-          "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-          "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-          "published": "2026-12-31T11:40:00Z",
-          "published_kst": "2026-12-31 20:40",
-          "score": 9.0,
+          "title": "미·중 ‘AI 핫라인’ 2027년 가동 가능성···엔비디아 주가 조정, 저가 매수 기회 될까",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdk9rdGcxaS1rVjU0MUZZVXBSUmxuaUgwNkhLSUZwVkFRSS1YeHgzb1h0V0VBZlN5YlZMMWU4dUJoZTJtbFFPZ2JRQ1kwQk9RUDJFcFF3bzdSUmxBbnpXcUp4dWk3LTFycFJqUllGUnktSkRsN0dESzQ1T240WWZXallnckZ1eTVBb1RGZDFwa29XaHNzeWQxM1l2bGhQelJ2WEtHNDN2TDUzT25ia1pIOUVvVmJ1bGR1Wi1vM3dYTkIyNzBXTFZPSm0tSXItUDB6WGtHZFVFbzRtNDdKTmlFM3NVSHRudW1jY2hvYXRYbDJPWWFNZnZQVmhFLXdwbkxTd1Vva1o2b0JVRVo0ejNuUG40WXVTTGdoTG14RS1KajVSWEpETXJxREU4Zw?oc=5",
+          "source": "Benzinga",
+          "summary": "",
+          "published": "2026-12-31T06:45:52Z",
+          "published_kst": "2026-12-31 15:45",
+          "score": 3.0,
           "sent": false
         }
       ]
@@ -608,15 +608,159 @@
       "sent": false
     },
     {
+      "id": "82be068ac9e2",
+      "cat": "coin",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "2026-12-31T14:10:18Z",
+      "published_kst": "2026-12-31 23:10",
+      "score": 14.5,
+      "sent": false
+    },
+    {
       "id": "d7c6a931680a",
       "cat": "us",
-      "title": "FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+      "title": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
       "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
       "source": "The Guardian Business",
       "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Today’s jump means the price of Brent crude has gained around 46% so far this…",
-      "published": "2026-12-31T13:17:58Z",
-      "published_kst": "2026-12-31 22:17",
+      "published": "2026-12-31T14:10:06Z",
+      "published_kst": "2026-12-31 23:10",
       "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "dc1b6f93ce30",
+      "cat": "coin",
+      "title": "비트코인 5만달러 회복에도 활성 주소 8년 만에 최저",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vOFdyRmwyVDg3b1JBZ0ZjV0xZQXhMZnFWdkxpNjB4UHExRTd2MV9vandwcmRZSl9qd0pTY3ZibE1kRUdrOXVacm5vRXVRbkxuSTdYbEZWMkQ?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-31T14:09:14Z",
+      "published_kst": "2026-12-31 23:09",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "bb4a4c5f810f",
+      "cat": "coin",
+      "title": "美 자산운용사 회장 \"비트코인, 양자대응 합의시 신고가 경신\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02dnBuTGtNNzl6c0wyUDdrMVVrdndHMEUyQ2hIcDlRMWdfS0NPVk1FVWdBQmhEQXhJLVdBUjZWZEdBSjBpWVVjdElkSThwclBh?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2026-12-31T14:08:04Z",
+      "published_kst": "2026-12-31 23:08",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "94c7d40fbe7c",
+      "cat": "coin",
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "source": "Decrypt",
+      "summary": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+      "published": "2026-12-31T14:01:02Z",
+      "published_kst": "2026-12-31 23:01",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "a434976c5845",
+      "cat": "us",
+      "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+      "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
+      "source": "CNBC Markets",
+      "summary": "Freight rates from the Persian Gulf to Asia exploded to more than $1 million per day in the fall as Iran escalated attacks on tankers transiting Hormuz.",
+      "published": "2026-12-31T14:00:49Z",
+      "published_kst": "2026-12-31 23:00",
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "ad86df3a91c1",
+      "cat": "coin",
+      "title": "비트코인, 미 이란 공습 검토에도 5만달러선 유지(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvRldqRmFhMmlONlE1NTF3WUJsNW03cEM2WlVzSzdfRUdWVVB1VlZ4ZVhaOFlVYmtlWDF5VVpCc0tJS25WNlZ6NUwtVGM5anc1Vmh1TGswVjg?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-31T13:57:57Z",
+      "published_kst": "2026-12-31 22:57",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "488c344731dd",
+      "cat": "coin",
+      "title": "세일러의 2140년 비트코인 전망: 사토시 비축분 유지, 마지막 코인 채굴, 네트워크 강화",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTzJZRHZsMXo0aHhWaFBtN1ZLcmh6M1A1MU9RNmZxdThsV2FkdXhaYkhQczE2cEhOSVd0R0lIS0lOREJWajEyYWp2Z29IaUZ5RzJiLUM0TWdnUWJFc0pObVlrQlJ0TV9WN2paRnMxNjd0UXJ4S08tX2J5cUx4WjhuT1AxWS1ITmlhZXRqVFNZUjFUY3dLbmFaU3ZPMmZZZDdlV0habEtFZTVCVlpKYS16WThHem0xMHVsdllCR2pjNjR3YlUzZHcxbklsTHZYS2w1WEh2VWZB?oc=5",
+      "source": "Bitcoin News",
+      "summary": "",
+      "published": "2026-12-31T13:55:57Z",
+      "published_kst": "2026-12-31 22:55",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "da48f8ea4131",
+      "cat": "us",
+      "title": "Wall Street set to kick off final trading day of 2026 with losses",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T13:50:18Z",
+      "published_kst": "2026-12-31 22:50",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "dbf3299a580f",
+      "cat": "coin",
+      "title": "All 200 AI respondents said they left during Hurricane Irma. Among humans, 63% did",
+      "link": "https://cryptoslate.com/all-200-ai-respondents-said-they-left-during-hurricane-irma-among-humans-63-did/",
+      "source": "CryptoSlate",
+      "summary": "Astra’s simulated answers obscured a gap in reported evacuation rates that ranged from 26% to 88% by perceived flood risk. Read the full story on CryptoSlate Understand the crypto…",
+      "published": "2026-12-31T13:45:31Z",
+      "published_kst": "2026-12-31 22:45",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "045052adc734",
+      "cat": "coin",
+      "title": "비트코인 거래 순서 따라 양도차익 ‘4배’ 차이",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04aEtxcVNoT3c2VW5mWTZTU1NheHVUNWtBWEh4bmpUZFFiLURsQTVwdXVWSVd0TXhWX1JLZFVCUWF6N1VfRFlxbjBBbkVodnFaUUZIQUptX0k?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2026-12-31T13:41:19Z",
+      "published_kst": "2026-12-31 22:41",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "ad983a6502b9",
+      "cat": "us",
+      "title": "Jefferies on Copper Tariffs: ’Bottom line: buy FCX’",
+      "link": "https://www.investing.com/news/stock-market-news/jefferies-on-copper-tariffs-bottom-line-buy-fcx-93CH-5108750",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T13:38:16Z",
+      "published_kst": "2026-12-31 22:38",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "bcedbdcf7175",
+      "cat": "us",
+      "title": "FTSE 100 today: Stocks inch up as Antofagasta leads miners; posts 6th yearly gain",
+      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2026-12-31T13:30:28Z",
+      "published_kst": "2026-12-31 22:30",
+      "score": 10.5,
       "sent": false
     },
     {
@@ -626,8 +770,8 @@
       "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
       "source": "Investing.com",
       "summary": "",
-      "published": "2026-12-31T13:12:23Z",
-      "published_kst": "2026-12-31 22:12",
+      "published": "2026-12-31T13:30:20Z",
+      "published_kst": "2026-12-31 22:30",
       "score": 8.5,
       "sent": false
     },
@@ -640,7 +784,7 @@
       "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
       "published": "2026-12-31T13:11:15Z",
       "published_kst": "2026-12-31 22:11",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -652,7 +796,7 @@
       "summary": "",
       "published": "2026-12-31T13:05:00Z",
       "published_kst": "2026-12-31 22:05",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -664,7 +808,7 @@
       "summary": "",
       "published": "2026-12-31T13:02:48Z",
       "published_kst": "2026-12-31 22:02",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -676,7 +820,7 @@
       "summary": "",
       "published": "2026-12-31T13:02:23Z",
       "published_kst": "2026-12-31 22:02",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -688,7 +832,7 @@
       "summary": "",
       "published": "2026-12-31T12:58:18Z",
       "published_kst": "2026-12-31 21:58",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -700,7 +844,7 @@
       "summary": "",
       "published": "2026-12-31T12:57:58Z",
       "published_kst": "2026-12-31 21:57",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -712,7 +856,7 @@
       "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
       "published": "2026-12-31T12:48:00Z",
       "published_kst": "2026-12-31 21:48",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -724,19 +868,7 @@
       "summary": "Two hypothetical investors finish with one Bitcoin each, but the order of their trades changes the cost used to calculate their gains. Read the full story on CryptoSlate Understan…",
       "published": "2026-12-31T12:45:19Z",
       "published_kst": "2026-12-31 21:45",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "6f8548620c5f",
-      "cat": "us",
-      "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.17%",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-017-5108703",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T12:45:03Z",
-      "published_kst": "2026-12-31 21:45",
-      "score": 10.5,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -748,19 +880,7 @@
       "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
       "published": "2026-12-31T12:40:29Z",
       "published_kst": "2026-12-31 21:40",
-      "score": 6.5,
-      "sent": false
-    },
-    {
-      "id": "3220791a0aab",
-      "cat": "us",
-      "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-      "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
-      "published": "2026-12-31T12:31:00Z",
-      "published_kst": "2026-12-31 21:31",
-      "score": 14.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -772,7 +892,7 @@
       "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading",
       "published": "2026-12-31T12:31:00Z",
       "published_kst": "2026-12-31 21:31",
-      "score": 10.5,
+      "score": 9.0,
       "sent": false
     },
     {
@@ -784,31 +904,7 @@
       "summary": "2026년 디지털자산(가상자산) 시장에서 비트코인(BTC)보다 높은 수익률을 기록한 토큰은 분석 대상의 26%에 그쳤다. 시장 전반이 약세를 보인 가운데 자체 토큰 매입(바이백)과 거래 수수료 수익, 프라이버시 기능 등 뚜렷한 가치 창출 요인을 갖춘 프로젝트들이 상대적으로 선전했다. 비트코인이 시장의 방향을 결정했지만…",
       "published": "2026-12-31T12:30:00Z",
       "published_kst": "2026-12-31 21:30",
-      "score": 16.5,
-      "sent": false
-    },
-    {
-      "id": "e3a817f59680",
-      "cat": "coin",
-      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
-      "published": "2026-12-31T12:30:00Z",
-      "published_kst": "2026-12-31 21:30",
-      "score": 8.5,
-      "sent": false
-    },
-    {
-      "id": "562cbe246a56",
-      "cat": "us",
-      "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-      "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage l…",
-      "published": "2026-12-31T12:30:00Z",
-      "published_kst": "2026-12-31 21:30",
-      "score": 10.5,
+      "score": 15.0,
       "sent": false
     },
     {
@@ -833,114 +929,6 @@
       "published": "2026-12-31T12:11:00Z",
       "published_kst": "2026-12-31 21:11",
       "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "3b16ecc0a288",
-      "cat": "coin",
-      "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
-      "link": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
-      "source": "CryptoSlate",
-      "summary": "A quick January buyback can undo the benefit of moving Bitcoin proceeds into bank savings for the Dutch valuation date. Read the full story on CryptoSlate Understand the crypto st…",
-      "published": "2026-12-31T12:00:46Z",
-      "published_kst": "2026-12-31 21:00",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "6a818f81c55b",
-      "cat": "us",
-      "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-      "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
-      "published": "2026-12-31T12:00:00Z",
-      "published_kst": "2026-12-31 21:00",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "f6eaa9a75a87",
-      "cat": "coin",
-      "title": "비트코인 42% 하락에도 3,200% 폭등한 코인…2026년 승자와 패자는?",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzdU5HaXN2UGFNM0RoczJna252QTEtUGVwaWZNYUhscWlIWU5vcW5tTTZQRWhaVUlvUGREMTdhcTBUYnFFNDhrMndR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-31T11:51:00Z",
-      "published_kst": "2026-12-31 20:51",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "d588719e060f",
-      "cat": "coin",
-      "title": "비트코인 현물 ETF서 74억 달러 증발…월가는 정말 비트코인 버렸나",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EXzRRdkZ5ZlRxQWhIMXYzaVM4OXB6QVBZWEc2MlJxQlhKTmFhc1N2S19TM01ibkhlbXlyZzNUdGIzVkNKbzFmcW9B?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-31T11:47:00Z",
-      "published_kst": "2026-12-31 20:47",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "f14715da274a",
-      "cat": "coin",
-      "title": "비트코인 2026년 마지막 날 극적 반등…양자 보안 우려 완화와 대규모 숏 청산",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5NU4zTkNDa0ptOWQ4cW03bzN1WHZpcTdxMTRKSVM0dlJ5dHkwM2NRSHp6bDUxRFRPTWNkV0JpbE1UNk5qc19oSF9R?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-31T11:42:00Z",
-      "published_kst": "2026-12-31 20:42",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "6885252dc4ca",
-      "cat": "us",
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-      "published": "2026-12-31T11:40:00Z",
-      "published_kst": "2026-12-31 20:40",
-      "score": 9.0,
-      "sent": false
-    },
-    {
-      "id": "2e120762a152",
-      "cat": "coin",
-      "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
-      "link": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
-      "source": "CryptoSlate",
-      "summary": "At the first Dec. 30 rate reported by Fibonomy, a $100,000 long would have owed $6.10 regardless of its entry price. Read the full story on CryptoSlate Understand the crypto stori…",
-      "published": "2026-12-31T11:35:04Z",
-      "published_kst": "2026-12-31 20:35",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "d69c5a0ff644",
-      "cat": "coin",
-      "title": "양자컴퓨터 공포 완화에 비트코인 4주 최고치…지캐시 1,000달러 돌파",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81UGJGTXpnVHJWVlR2TVRPQVZGdUNreGNMS2xJU2hjbkFicVk1Z1NoQlBCT2xUYWhkMGx3bTlxbm9iMFZqeUNRQWdR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2026-12-31T11:34:00Z",
-      "published_kst": "2026-12-31 20:34",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "7cfc3e488b78",
-      "cat": "coin",
-      "title": "비트코인, 올해는 진짜 바닥?⋯크립토퀀트 \"내년 최대 9만9000달러 전망\"",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GakFxbUh4TnJwenY2N3pHbVl5V0l6bzlTOVByaFRZaUdUY2VoTDRxZ0tCMlQ4UXdrRjEyZS03bUNFN3hlUUEwbThubE9qQnFtU0lyZTB1NGc?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2026-12-31T11:30:49Z",
-      "published_kst": "2026-12-31 20:30",
-      "score": 11.0,
       "sent": false
     },
     {
@@ -988,7 +976,7 @@
       "summary": "(서울=연합뉴스) 강수지 기자 = 31일 국고채 금리는 보합으로 올해 거래를 마무리했다.",
       "published": "2026-12-31T07:52:02Z",
       "published_kst": "2026-12-31 16:52",
-      "score": 6.0,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -1000,7 +988,7 @@
       "summary": "",
       "published": "2026-12-31T07:45:00Z",
       "published_kst": "2026-12-31 16:45",
-      "score": 6.0,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -1012,7 +1000,7 @@
       "summary": "(서울=연합뉴스) 박초롱 기자 = 삼성전자와 SK하이닉스가 중국 반도체 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내 갱신하기 어려...",
       "published": "2026-12-31T07:44:24Z",
       "published_kst": "2026-12-31 16:44",
-      "score": 8.0,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -1037,6 +1025,18 @@
       "published": "2026-12-31T07:06:16Z",
       "published_kst": "2026-12-31 16:06",
       "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "5cc9fc17c432",
+      "cat": "us",
+      "title": "미·중 ‘AI 핫라인’ 2027년 가동 가능성···엔비디아 주가 조정, 저가 매수 기회 될까",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdk9rdGcxaS1rVjU0MUZZVXBSUmxuaUgwNkhLSUZwVkFRSS1YeHgzb1h0V0VBZlN5YlZMMWU4dUJoZTJtbFFPZ2JRQ1kwQk9RUDJFcFF3bzdSUmxBbnpXcUp4dWk3LTFycFJqUllGUnktSkRsN0dESzQ1T240WWZXallnckZ1eTVBb1RGZDFwa29XaHNzeWQxM1l2bGhQelJ2WEtHNDN2TDUzT25ia1pIOUVvVmJ1bGR1Wi1vM3dYTkIyNzBXTFZPSm0tSXItUDB6WGtHZFVFbzRtNDdKTmlFM3NVSHRudW1jY2hvYXRYbDJPWWFNZnZQVmhFLXdwbkxTd1Vva1o2b0JVRVo0ejNuUG40WXVTTGdoTG14RS1KajVSWEpETXJxREU4Zw?oc=5",
+      "source": "Benzinga",
+      "summary": "",
+      "published": "2026-12-31T06:45:52Z",
+      "published_kst": "2026-12-31 15:45",
+      "score": 3.0,
       "sent": false
     },
     {
