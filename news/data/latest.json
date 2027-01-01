@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T20:29:49Z",
-  "generated_at_kst": "2027-01-02 05:29",
+  "generated_at": "2027-01-01T21:11:23Z",
+  "generated_at_kst": "2027-01-02 06:11",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48924.0,
-        "krw": 65109223,
-        "change_24h": -0.69
+        "usd": 48373.0,
+        "krw": 64361471,
+        "change_24h": -1.59
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1606.57,
-        "krw": 2138046,
-        "change_24h": 1.26
+        "usd": 1586.53,
+        "krw": 2110919,
+        "change_24h": 0.1
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.57,
-        "krw": 80609,
-        "change_24h": 2.01
+        "usd": 59.84,
+        "krw": 79622,
+        "change_24h": 0.57
       },
       {
         "symbol": "XRP",
         "name": "리플",
-        "usd": 0.75,
-        "krw": 996,
-        "change_24h": 0.98
+        "usd": 0.74,
+        "krw": 988,
+        "change_24h": 0.43
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T20:30:13Z"
+    "updated_at": "2027-01-01T21:11:51Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,18 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "cf49e035d5d0",
+          "cat": "coin",
+          "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+          "link": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+          "source": "CryptoSlate",
+          "summary": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Unders…",
+          "published": "2027-01-01T20:30:32Z",
+          "published_kst": "2027-01-02 05:30",
+          "score": 11.0,
+          "sent": true
+        },
         {
           "id": "8914520d04f1",
           "cat": "coin",
@@ -92,7 +104,7 @@
           "summary": "",
           "published": "2027-01-01T20:10:18Z",
           "published_kst": "2027-01-02 05:10",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -104,7 +116,7 @@
           "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
           "published": "2027-01-01T20:04:02Z",
           "published_kst": "2027-01-02 05:04",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -116,7 +128,7 @@
           "summary": "",
           "published": "2027-01-01T20:02:26Z",
           "published_kst": "2027-01-02 05:02",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
         },
         {
@@ -128,7 +140,7 @@
           "summary": "",
           "published": "2027-01-01T19:49:39Z",
           "published_kst": "2027-01-02 04:49",
-          "score": 15.0,
+          "score": 13.5,
           "sent": true
         },
         {
@@ -140,7 +152,7 @@
           "summary": "",
           "published": "2027-01-01T19:40:59Z",
           "published_kst": "2027-01-02 04:40",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -152,7 +164,7 @@
           "summary": "Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted. Read the full story on CryptoSlate Understand t…",
           "published": "2027-01-01T19:30:09Z",
           "published_kst": "2027-01-02 04:30",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -165,6 +177,18 @@
           "published": "2027-01-01T19:06:00Z",
           "published_kst": "2027-01-02 04:06",
           "score": 9.5,
+          "sent": false
+        },
+        {
+          "id": "dea75dea6188",
+          "cat": "coin",
+          "title": "이더리움 2026년 46% 하락…고래 매수",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmM0ZDaXFRX3dkWVNmb05DLU5haXVvYS1wTFAzc08xRE94d1NuRUs5M0ZPUzVLSEpxZ3ZPZl95TGxaVGVXUVkydE5WVFhmMGo0cFg2MS1qdFNjd1d6eFJIQlNrb3diNDZoUmxBdTNBdFMwQk0?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2027-01-01T18:47:23Z",
+          "published_kst": "2027-01-02 03:47",
+          "score": 7.5,
           "sent": false
         },
         {
@@ -200,7 +224,7 @@
           "summary": "",
           "published": "2027-01-01T18:09:08Z",
           "published_kst": "2027-01-02 03:09",
-          "score": 9.5,
+          "score": 8.0,
           "sent": true
         },
         {
@@ -212,32 +236,8 @@
           "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and…",
           "published": "2027-01-01T18:01:03Z",
           "published_kst": "2027-01-02 03:01",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
-        },
-        {
-          "id": "b0d2bcdb88b5",
-          "cat": "coin",
-          "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
-          "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
-          "source": "The Block",
-          "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
-          "published": "2027-01-01T18:01:02Z",
-          "published_kst": "2027-01-02 03:01",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "3a93d6f58105",
-          "cat": "coin",
-          "title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2027-01-01T17:35:52Z",
-          "published_kst": "2027-01-02 02:35",
-          "score": 9.5,
-          "sent": true
         }
       ]
     },
@@ -248,16 +248,28 @@
       "count": 14,
       "items": [
         {
-          "id": "680f876a3bdf",
+          "id": "3a3656b3a8e4",
           "cat": "kr",
-          "title": "칼 든 채 '관세인하' 당근 내민 트럼프 … 고민 깊어지는 현대차",
-          "link": "https://www.mk.co.kr/news/world/12247819",
-          "source": "매일경제",
-          "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
-          "published": "2027-01-01T17:25:18Z",
-          "published_kst": "2027-01-02 02:25",
-          "score": 5.5,
-          "sent": false
+          "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+          "link": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
+          "source": "머니투데이",
+          "summary": "2026년 코스피 종목 연간 등락률 증시는 살아 있는 생명체와 같아서 늘 시시각각 변합니다. '김근희의 증시 랩업'은 한 주간 상승·하락한 종목들과 증시 주요 이벤트 등을 살펴보며 시장의 흐름을 짚고, 투자자들이 현명한 투자 전략을 짤 수 있도록 돕겠습니다. 2026년 코스피에서 가장 크게 뛴 종목은 가온전선이다. 4만…",
+          "published": "2027-01-01T21:00:00Z",
+          "published_kst": "2027-01-02 06:00",
+          "score": 14.5,
+          "sent": true
+        },
+        {
+          "id": "53ff10de35ce",
+          "cat": "kr",
+          "title": "[KDF 시황] 5000선에서 한 해 마무리한 코스피…2027년 향방은",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aS3F3NmItU0tQR0t4NXlXXzE2RExhd2JjRlQ1cFdyTHM1NzJWMFlXa3dUc1hGdE1DN1B1U3VTeVhRdzhpUW1fczVZQmxvY1A0TDYzcFNwT0U1RzUyMXhkdXAwOVc1MUpaNlE?oc=5",
+          "source": "한국면세뉴스",
+          "summary": "",
+          "published": "2027-01-01T21:00:00Z",
+          "published_kst": "2027-01-02 06:00",
+          "score": 7.0,
+          "sent": true
         },
         {
           "id": "c281881bf5d8",
@@ -268,7 +280,7 @@
           "summary": "도널드 트럼프 미국 대통령이 미국에 공장을 신설하거나 증설하는 자동차업체에 수입 관세 인하 혜택을 부여하겠다고 발표했다. 한국을 포함한 글로벌 완성차업체들의 글로벌 생산 전략과 대미(對美) 투자 계획에 적잖은 파장이 예상된다. 1일(현지시간) 블룸버그 통신 등 미국 매체에 따르면 트럼프 대통령은 지난달 31일 발표한 포…",
           "published": "2027-01-01T14:53:37Z",
           "published_kst": "2027-01-01 23:53",
-          "score": 5.5,
+          "score": 4.5,
           "sent": true
         },
         {
@@ -292,7 +304,7 @@
           "summary": "",
           "published": "2027-01-01T08:40:00Z",
           "published_kst": "2027-01-01 17:40",
-          "score": 5.0,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -402,18 +414,6 @@
           "published_kst": "2026-12-31 18:46",
           "score": 5.5,
           "sent": false
-        },
-        {
-          "id": "46aad0878efa",
-          "cat": "kr",
-          "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
-          "source": "헤럴드경제 미주판",
-          "summary": "",
-          "published": "2026-12-31T09:03:00Z",
-          "published_kst": "2026-12-31 18:03",
-          "score": 4.0,
-          "sent": false
         }
       ]
     },
@@ -444,7 +444,7 @@
           "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
           "published": "2027-01-01T18:04:00Z",
           "published_kst": "2027-01-02 03:04",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -456,7 +456,7 @@
           "summary": "",
           "published": "2027-01-01T17:54:10Z",
           "published_kst": "2027-01-02 02:54",
-          "score": 9.0,
+          "score": 7.5,
           "sent": true
         },
         {
@@ -596,6 +596,42 @@
   },
   "items": [
     {
+      "id": "3a3656b3a8e4",
+      "cat": "kr",
+      "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+      "link": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
+      "source": "머니투데이",
+      "summary": "2026년 코스피 종목 연간 등락률 증시는 살아 있는 생명체와 같아서 늘 시시각각 변합니다. '김근희의 증시 랩업'은 한 주간 상승·하락한 종목들과 증시 주요 이벤트 등을 살펴보며 시장의 흐름을 짚고, 투자자들이 현명한 투자 전략을 짤 수 있도록 돕겠습니다. 2026년 코스피에서 가장 크게 뛴 종목은 가온전선이다. 4만…",
+      "published": "2027-01-01T21:00:00Z",
+      "published_kst": "2027-01-02 06:00",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "53ff10de35ce",
+      "cat": "kr",
+      "title": "[KDF 시황] 5000선에서 한 해 마무리한 코스피…2027년 향방은",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aS3F3NmItU0tQR0t4NXlXXzE2RExhd2JjRlQ1cFdyTHM1NzJWMFlXa3dUc1hGdE1DN1B1U3VTeVhRdzhpUW1fczVZQmxvY1A0TDYzcFNwT0U1RzUyMXhkdXAwOVc1MUpaNlE?oc=5",
+      "source": "한국면세뉴스",
+      "summary": "",
+      "published": "2027-01-01T21:00:00Z",
+      "published_kst": "2027-01-02 06:00",
+      "score": 7.0,
+      "sent": true
+    },
+    {
+      "id": "cf49e035d5d0",
+      "cat": "coin",
+      "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+      "link": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+      "source": "CryptoSlate",
+      "summary": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Unders…",
+      "published": "2027-01-01T20:30:32Z",
+      "published_kst": "2027-01-02 05:30",
+      "score": 11.0,
+      "sent": true
+    },
+    {
       "id": "8914520d04f1",
       "cat": "coin",
       "title": "美 IRS, 외국인 스테이킹 보상 원천징수 완화…이더리움 ETF 투자자 수혜 기대",
@@ -616,7 +652,7 @@
       "summary": "",
       "published": "2027-01-01T20:10:18Z",
       "published_kst": "2027-01-02 05:10",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -628,7 +664,7 @@
       "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
       "published": "2027-01-01T20:04:02Z",
       "published_kst": "2027-01-02 05:04",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -640,7 +676,7 @@
       "summary": "",
       "published": "2027-01-01T20:02:26Z",
       "published_kst": "2027-01-02 05:02",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
     },
     {
@@ -652,7 +688,7 @@
       "summary": "",
       "published": "2027-01-01T19:49:39Z",
       "published_kst": "2027-01-02 04:49",
-      "score": 15.0,
+      "score": 13.5,
       "sent": true
     },
     {
@@ -664,7 +700,7 @@
       "summary": "",
       "published": "2027-01-01T19:40:59Z",
       "published_kst": "2027-01-02 04:40",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +712,7 @@
       "summary": "Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted. Read the full story on CryptoSlate Understand t…",
       "published": "2027-01-01T19:30:09Z",
       "published_kst": "2027-01-02 04:30",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -702,6 +738,18 @@
       "published_kst": "2027-01-02 04:00",
       "score": 7.0,
       "sent": true
+    },
+    {
+      "id": "dea75dea6188",
+      "cat": "coin",
+      "title": "이더리움 2026년 46% 하락…고래 매수",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmM0ZDaXFRX3dkWVNmb05DLU5haXVvYS1wTFAzc08xRE94d1NuRUs5M0ZPUzVLSEpxZ3ZPZl95TGxaVGVXUVkydE5WVFhmMGo0cFg2MS1qdFNjd1d6eFJIQlNrb3diNDZoUmxBdTNBdFMwQk0?oc=5",
+      "source": "BeInCrypto",
+      "summary": "",
+      "published": "2027-01-01T18:47:23Z",
+      "published_kst": "2027-01-02 03:47",
+      "score": 7.5,
+      "sent": false
     },
     {
       "id": "f8d14554decd",
@@ -736,7 +784,7 @@
       "summary": "",
       "published": "2027-01-01T18:09:08Z",
       "published_kst": "2027-01-02 03:09",
-      "score": 9.5,
+      "score": 8.0,
       "sent": true
     },
     {
@@ -748,7 +796,7 @@
       "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
       "published": "2027-01-01T18:04:00Z",
       "published_kst": "2027-01-02 03:04",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -760,19 +808,7 @@
       "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and…",
       "published": "2027-01-01T18:01:03Z",
       "published_kst": "2027-01-02 03:01",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "b0d2bcdb88b5",
-      "cat": "coin",
-      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
-      "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
-      "source": "The Block",
-      "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
-      "published": "2027-01-01T18:01:02Z",
-      "published_kst": "2027-01-02 03:01",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -784,32 +820,8 @@
       "summary": "",
       "published": "2027-01-01T17:54:10Z",
       "published_kst": "2027-01-02 02:54",
-      "score": 9.0,
+      "score": 7.5,
       "sent": true
-    },
-    {
-      "id": "3a93d6f58105",
-      "cat": "coin",
-      "title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2027-01-01T17:35:52Z",
-      "published_kst": "2027-01-02 02:35",
-      "score": 9.5,
-      "sent": true
-    },
-    {
-      "id": "680f876a3bdf",
-      "cat": "kr",
-      "title": "칼 든 채 '관세인하' 당근 내민 트럼프 … 고민 깊어지는 현대차",
-      "link": "https://www.mk.co.kr/news/world/12247819",
-      "source": "매일경제",
-      "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
-      "published": "2027-01-01T17:25:18Z",
-      "published_kst": "2027-01-02 02:25",
-      "score": 5.5,
-      "sent": false
     },
     {
       "id": "8ee34229d024",
@@ -844,7 +856,7 @@
       "summary": "도널드 트럼프 미국 대통령이 미국에 공장을 신설하거나 증설하는 자동차업체에 수입 관세 인하 혜택을 부여하겠다고 발표했다. 한국을 포함한 글로벌 완성차업체들의 글로벌 생산 전략과 대미(對美) 투자 계획에 적잖은 파장이 예상된다. 1일(현지시간) 블룸버그 통신 등 미국 매체에 따르면 트럼프 대통령은 지난달 31일 발표한 포…",
       "published": "2027-01-01T14:53:37Z",
       "published_kst": "2027-01-01 23:53",
-      "score": 5.5,
+      "score": 4.5,
       "sent": true
     },
     {
@@ -892,7 +904,7 @@
       "summary": "",
       "published": "2027-01-01T08:40:00Z",
       "published_kst": "2027-01-01 17:40",
-      "score": 5.0,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -1086,18 +1098,6 @@
       "published_kst": "2026-12-31 18:46",
       "score": 5.5,
       "sent": false
-    },
-    {
-      "id": "46aad0878efa",
-      "cat": "kr",
-      "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
-      "source": "헤럴드경제 미주판",
-      "summary": "",
-      "published": "2026-12-31T09:03:00Z",
-      "published_kst": "2026-12-31 18:03",
-      "score": 4.0,
-      "sent": false
     }
   ],
   "footer_links": [
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 2,
-    "candidates": 2,
+    "sent_this_run": 3,
+    "candidates": 3,
     "first_run": false,
     "errors": []
   }
