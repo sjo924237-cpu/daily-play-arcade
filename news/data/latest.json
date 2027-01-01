@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T11:13:05Z",
-  "generated_at_kst": "2027-01-01 20:13",
+  "generated_at": "2027-01-01T12:05:10Z",
+  "generated_at_kst": "2027-01-01 21:05",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49576.0,
-        "krw": 65976061,
-        "change_24h": -2.83
+        "usd": 49444.0,
+        "krw": 65800217,
+        "change_24h": -2.97
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1618.76,
-        "krw": 2154269,
-        "change_24h": -1.05
+        "usd": 1613.03,
+        "krw": 2146639,
+        "change_24h": -1.51
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.98,
-        "krw": 81147,
-        "change_24h": 0.18
+        "usd": 60.7,
+        "krw": 80781,
+        "change_24h": -0.99
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 999,
-        "change_24h": -0.99
+        "krw": 998,
+        "change_24h": -1.03
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T11:13:35Z"
+    "updated_at": "2027-01-01T12:05:36Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,30 @@
       "count": 14,
       "items": [
         {
+          "id": "e9b2abfc402d",
+          "cat": "coin",
+          "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+          "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+          "published": "2027-01-01T11:43:13Z",
+          "published_kst": "2027-01-01 20:43",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "26fba3a143b5",
+          "cat": "coin",
+          "title": "마이클 터핀 \"비트코인, 올해 말 9만달러까지 반등 가능할 것\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQURaelJQY3FVNkV5ZGs0RlFJSHFEUjFHTWxXTEVYUzZQbEFRbHRQdkczWWZpbWp6LUo2TmFyWmpnSF9HaGRpcnptYVhCQWI4?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T11:26:24Z",
+          "published_kst": "2027-01-01 20:26",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "9db4130ca2f8",
           "cat": "coin",
           "title": "메타다오(META2) 19.71%·리추얼(RITUAL) 12.81% 급등…업비트 알트코인 거래대금 쏠렸다",
@@ -80,7 +104,7 @@
           "summary": "",
           "published": "2027-01-01T11:01:38Z",
           "published_kst": "2027-01-01 20:01",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +116,7 @@
           "summary": "엑스알피(XRP)는 2년 연속 하락했다. 2027년 반등을 예상한 시장 분석가와 트레이더의 목표가는 1.20달러부터 21.50달러까지 벌어졌다. 월봉 저항선을 돌파하면 큰 폭의 상승이 가능하다는 분석이 나오는 한편, 2027년은 바닥을 다지는 해가 될 수 있다는 관측도 제기됐다. 1일(현지시각) 디지털자산 전문매체 크립…",
           "published": "2027-01-01T10:37:33Z",
           "published_kst": "2027-01-01 19:37",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -104,7 +128,7 @@
           "summary": "",
           "published": "2027-01-01T10:37:00Z",
           "published_kst": "2027-01-01 19:37",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -152,7 +176,7 @@
           "summary": "",
           "published": "2027-01-01T08:52:00Z",
           "published_kst": "2027-01-01 17:52",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -164,7 +188,7 @@
           "summary": "Someone who started 2026 with 1,000 shares in Grayscale's XRP ETF had about 40 fewer XRP backing those shares by the end of September, even if they hadn't sold a single one. It's…",
           "published": "2027-01-01T08:30:20Z",
           "published_kst": "2027-01-01 17:30",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -176,7 +200,19 @@
           "summary": "",
           "published": "2027-01-01T08:15:24Z",
           "published_kst": "2027-01-01 17:15",
-          "score": 9.5,
+          "score": 8.0,
+          "sent": false
+        },
+        {
+          "id": "393be3ecb528",
+          "cat": "coin",
+          "title": "비트코인 언제 회복? 두 보고서 같은 달 지목",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkNVg3dXVLTTk4a2Y5MFJ3aVRfTkhPalVXWlpqVDBvYVl3WGRhUjZrOW96YXhCSHpPeHdXZy1zWldsYkdCZDkzTm1kMjhMOERiZ28xaVhYZjZGUnVkRDh6VGx4NWpPNXU4ZXVPdkpCOWo5Ql9GNGc?oc=5",
+          "source": "BeInCrypto",
+          "summary": "",
+          "published": "2027-01-01T08:15:24Z",
+          "published_kst": "2027-01-01 17:15",
+          "score": 8.0,
           "sent": false
         },
         {
@@ -202,42 +238,6 @@
           "published_kst": "2027-01-01 17:01",
           "score": 8.0,
           "sent": false
-        },
-        {
-          "id": "5e91e3a2c923",
-          "cat": "coin",
-          "title": "작년 43% 폭락한 비트코인, 새해엔 1억원 회복할까…반등 열쇠는 ‘이것’ [크립토360]",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yd3hFTVM0bG1hZDZXRDlyek13TVNKZ2NnZnRpbXFidl9aU2dVY2dJMl9MQXZBRXdoWFl0eC1PZC03U2c3d2tTZ3g5S2JaYXUtT2FJaXlB?oc=5",
-          "source": "헤럴드경제",
-          "summary": "",
-          "published": "2027-01-01T07:38:00Z",
-          "published_kst": "2027-01-01 16:38",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "dea75dea6188",
-          "cat": "coin",
-          "title": "이더리움 2026년 46% 하락…고래 매수",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmM0ZDaXFRX3dkWVNmb05DLU5haXVvYS1wTFAzc08xRE94d1NuRUs5M0ZPUzVLSEpxZ3ZPZl95TGxaVGVXUVkydE5WVFhmMGo0cFg2MS1qdFNjd1d6eFJIQlNrb3diNDZoUmxBdTNBdFMwQk0?oc=5",
-          "source": "BeInCrypto",
-          "summary": "",
-          "published": "2027-01-01T07:26:17Z",
-          "published_kst": "2027-01-01 16:26",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "fd78f2332253",
-          "cat": "coin",
-          "title": "템플턴의 14가지 예측, “사토시 정체 밝혀진다”",
-          "link": "https://www.blockmedia.co.kr/archives/1185941?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "프랭클린 템플턴은 2027년 인공지능(AI)이 비트코인 창시자 사토시 나카모토의 정체를 밝혀낼 수 있다고 내다봤다. 토큰화 머니마켓펀드(MMF)의 운용자산은 500억달러를 넘고, 주요 청산소는 은행 영업시간이 끝난 뒤에도 토큰화 펀드 지분을 담보로 받을 수 있다고 봤다. 프랭클린 템플턴은 2026년 12월30일 공개한…",
-          "published": "2027-01-01T06:53:20Z",
-          "published_kst": "2027-01-01 15:53",
-          "score": 9.5,
-          "sent": false
         }
       ]
     },
@@ -248,6 +248,42 @@
       "count": 14,
       "items": [
         {
+          "id": "97162b4a910f",
+          "cat": "kr",
+          "title": "민심은 아니라는데 … 與 새해에도 '국민배당·曺탄핵' 마이웨이",
+          "link": "https://www.mk.co.kr/news/politics/12247830",
+          "source": "매일경제",
+          "summary": "김민석 더불어민주당 대표가 새해 첫날 반도체 호황에 따른 추가 세수를 국민에게 돌려주는 이른바 '국민배당'과 조희대 대법원장 탄핵을 당의 신년 첫 과제로 제시했다. 그러나 같은 날..",
+          "published": "2027-01-01T17:32:24Z",
+          "published_kst": "2027-01-02 02:32",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "680f876a3bdf",
+          "cat": "kr",
+          "title": "칼 든 채 '관세인하' 당근 내민 트럼프 … 고민 깊어지는 현대차",
+          "link": "https://www.mk.co.kr/news/world/12247819",
+          "source": "매일경제",
+          "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
+          "published": "2027-01-01T17:25:18Z",
+          "published_kst": "2027-01-02 02:25",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "1362b65da661",
+          "cat": "kr",
+          "title": "[표] 외국환율고시표",
+          "link": "https://www.mk.co.kr/news/economy/12247809",
+          "source": "매일경제",
+          "summary": "",
+          "published": "2027-01-01T17:15:28Z",
+          "published_kst": "2027-01-02 02:15",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "ff4346e11a2a",
           "cat": "kr",
           "title": "외국인 232조 팔아치웠는데…그 와중에 주식 쓸어 담은 ‘뜻밖의 큰손’ [투자360]",
@@ -256,7 +292,7 @@
           "summary": "",
           "published": "2027-01-01T08:40:00Z",
           "published_kst": "2027-01-01 17:40",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -292,7 +328,7 @@
           "summary": "",
           "published": "2026-12-31T23:51:09Z",
           "published_kst": "2027-01-01 08:51",
-          "score": 7.0,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -359,12 +395,12 @@
           "id": "ce4e2c59ac87",
           "cat": "kr",
           "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
-          "link": "https://www.yna.co.kr/view/AKR20261229128700008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 황철환 기자 = 작년 한 해 유가증권시장에서만 232조원을 순매도하며 역대급 '팔자' 행진을 이어갔던 외국인의 매도세가 주춤하...",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82ZmFTTi1EY1NabHZuMjd6eUdZYXJNNVZycWRaemZKYWE1aHBLTFZRRVNRMFdUUW5zRmw1blc3MnZXZzJBS29wVjlOeFZkNXRGZkE?oc=5",
+          "source": "매일경제 마켓",
+          "summary": "",
           "published": "2026-12-31T21:00:16Z",
           "published_kst": "2027-01-01 06:00",
-          "score": 8.0,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -378,42 +414,6 @@
           "published_kst": "2026-12-31 18:46",
           "score": 5.5,
           "sent": false
-        },
-        {
-          "id": "46aad0878efa",
-          "cat": "kr",
-          "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
-          "source": "헤럴드경제 미주판",
-          "summary": "",
-          "published": "2026-12-31T09:03:00Z",
-          "published_kst": "2026-12-31 18:03",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "d092b88c8c2e",
-          "cat": "kr",
-          "title": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzFJNFZISUdybEd5ZGxFdlZRb2g1Z0pId1VOT1RleWVaT19hbTNCeHhKWmpEZFQ0dGxBbVFfcW9TaHcwbktnemhnM3ZITlJDRXNJN3dxR2dNZmctUDhUWXI3ZmNCWnk1MHhGNVpB?oc=5",
-          "source": "데일리25",
-          "summary": "",
-          "published": "2026-12-31T09:00:00Z",
-          "published_kst": "2026-12-31 18:00",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "8a5ba63e46aa",
-          "cat": "kr",
-          "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
-          "link": "https://www.yna.co.kr/view/AKR20261231145000004",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 윤민혁 기자 = 정부가 보복성 조치로 한국은행을 지방 이전 대상에 포함했다는 취지의 영상을 유포한 유튜버에 대해 경찰이 입건 ...",
-          "published": "2026-12-31T08:45:58Z",
-          "published_kst": "2026-12-31 17:45",
-          "score": 2.0,
-          "sent": false
         }
       ]
     },
@@ -423,6 +423,18 @@
       "emoji": "🇺🇸",
       "count": 14,
       "items": [
+        {
+          "id": "6ef86b79e677",
+          "cat": "us",
+          "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+          "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2027-01-01T11:00:16Z",
+          "published_kst": "2027-01-01 20:00",
+          "score": 7.0,
+          "sent": false
+        },
         {
           "id": "c94461247fc0",
           "cat": "us",
@@ -578,23 +590,71 @@
           "published_kst": "2027-01-01 09:54",
           "score": 5.0,
           "sent": false
-        },
-        {
-          "id": "d7bf727a3a19",
-          "cat": "us",
-          "title": "[서학개미 레이더] 버크셔 주가 18.2%, 아벨 첫해 S&P500 눌렀다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jQVpxMXFGdU5yVWtCNktZTjNORlRxS1dkWEFaVUs0RmU2U0x4M3p3WGVnWjMyOU53WTNJemkzZ3RKdEdpX0dTSW13?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2027-01-01T00:03:08Z",
-          "published_kst": "2027-01-01 09:03",
-          "score": 5.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "97162b4a910f",
+      "cat": "kr",
+      "title": "민심은 아니라는데 … 與 새해에도 '국민배당·曺탄핵' 마이웨이",
+      "link": "https://www.mk.co.kr/news/politics/12247830",
+      "source": "매일경제",
+      "summary": "김민석 더불어민주당 대표가 새해 첫날 반도체 호황에 따른 추가 세수를 국민에게 돌려주는 이른바 '국민배당'과 조희대 대법원장 탄핵을 당의 신년 첫 과제로 제시했다. 그러나 같은 날..",
+      "published": "2027-01-01T17:32:24Z",
+      "published_kst": "2027-01-02 02:32",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "680f876a3bdf",
+      "cat": "kr",
+      "title": "칼 든 채 '관세인하' 당근 내민 트럼프 … 고민 깊어지는 현대차",
+      "link": "https://www.mk.co.kr/news/world/12247819",
+      "source": "매일경제",
+      "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
+      "published": "2027-01-01T17:25:18Z",
+      "published_kst": "2027-01-02 02:25",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "1362b65da661",
+      "cat": "kr",
+      "title": "[표] 외국환율고시표",
+      "link": "https://www.mk.co.kr/news/economy/12247809",
+      "source": "매일경제",
+      "summary": "",
+      "published": "2027-01-01T17:15:28Z",
+      "published_kst": "2027-01-02 02:15",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "e9b2abfc402d",
+      "cat": "coin",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+      "published": "2027-01-01T11:43:13Z",
+      "published_kst": "2027-01-01 20:43",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "26fba3a143b5",
+      "cat": "coin",
+      "title": "마이클 터핀 \"비트코인, 올해 말 9만달러까지 반등 가능할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQURaelJQY3FVNkV5ZGs0RlFJSHFEUjFHTWxXTEVYUzZQbEFRbHRQdkczWWZpbWp6LUo2TmFyWmpnSF9HaGRpcnptYVhCQWI4?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T11:26:24Z",
+      "published_kst": "2027-01-01 20:26",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "9db4130ca2f8",
       "cat": "coin",
@@ -604,7 +664,19 @@
       "summary": "",
       "published": "2027-01-01T11:01:38Z",
       "published_kst": "2027-01-01 20:01",
-      "score": 11.0,
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "6ef86b79e677",
+      "cat": "us",
+      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+      "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2027-01-01T11:00:16Z",
+      "published_kst": "2027-01-01 20:00",
+      "score": 7.0,
       "sent": false
     },
     {
@@ -616,7 +688,7 @@
       "summary": "엑스알피(XRP)는 2년 연속 하락했다. 2027년 반등을 예상한 시장 분석가와 트레이더의 목표가는 1.20달러부터 21.50달러까지 벌어졌다. 월봉 저항선을 돌파하면 큰 폭의 상승이 가능하다는 분석이 나오는 한편, 2027년은 바닥을 다지는 해가 될 수 있다는 관측도 제기됐다. 1일(현지시각) 디지털자산 전문매체 크립…",
       "published": "2027-01-01T10:37:33Z",
       "published_kst": "2027-01-01 19:37",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -628,7 +700,7 @@
       "summary": "",
       "published": "2027-01-01T10:37:00Z",
       "published_kst": "2027-01-01 19:37",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +748,7 @@
       "summary": "",
       "published": "2027-01-01T08:52:00Z",
       "published_kst": "2027-01-01 17:52",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -688,7 +760,7 @@
       "summary": "",
       "published": "2027-01-01T08:40:00Z",
       "published_kst": "2027-01-01 17:40",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -700,7 +772,7 @@
       "summary": "Someone who started 2026 with 1,000 shares in Grayscale's XRP ETF had about 40 fewer XRP backing those shares by the end of September, even if they hadn't sold a single one. It's…",
       "published": "2027-01-01T08:30:20Z",
       "published_kst": "2027-01-01 17:30",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -712,7 +784,19 @@
       "summary": "",
       "published": "2027-01-01T08:15:24Z",
       "published_kst": "2027-01-01 17:15",
-      "score": 9.5,
+      "score": 8.0,
+      "sent": false
+    },
+    {
+      "id": "393be3ecb528",
+      "cat": "coin",
+      "title": "비트코인 언제 회복? 두 보고서 같은 달 지목",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkNVg3dXVLTTk4a2Y5MFJ3aVRfTkhPalVXWlpqVDBvYVl3WGRhUjZrOW96YXhCSHpPeHdXZy1zWldsYkdCZDkzTm1kMjhMOERiZ28xaVhYZjZGUnVkRDh6VGx4NWpPNXU4ZXVPdkpCOWo5Ql9GNGc?oc=5",
+      "source": "BeInCrypto",
+      "summary": "",
+      "published": "2027-01-01T08:15:24Z",
+      "published_kst": "2027-01-01 17:15",
+      "score": 8.0,
       "sent": false
     },
     {
@@ -740,30 +824,6 @@
       "sent": false
     },
     {
-      "id": "5e91e3a2c923",
-      "cat": "coin",
-      "title": "작년 43% 폭락한 비트코인, 새해엔 1억원 회복할까…반등 열쇠는 ‘이것’ [크립토360]",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yd3hFTVM0bG1hZDZXRDlyek13TVNKZ2NnZnRpbXFidl9aU2dVY2dJMl9MQXZBRXdoWFl0eC1PZC03U2c3d2tTZ3g5S2JaYXUtT2FJaXlB?oc=5",
-      "source": "헤럴드경제",
-      "summary": "",
-      "published": "2027-01-01T07:38:00Z",
-      "published_kst": "2027-01-01 16:38",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "dea75dea6188",
-      "cat": "coin",
-      "title": "이더리움 2026년 46% 하락…고래 매수",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmM0ZDaXFRX3dkWVNmb05DLU5haXVvYS1wTFAzc08xRE94d1NuRUs5M0ZPUzVLSEpxZ3ZPZl95TGxaVGVXUVkydE5WVFhmMGo0cFg2MS1qdFNjd1d6eFJIQlNrb3diNDZoUmxBdTNBdFMwQk0?oc=5",
-      "source": "BeInCrypto",
-      "summary": "",
-      "published": "2027-01-01T07:26:17Z",
-      "published_kst": "2027-01-01 16:26",
-      "score": 6.0,
-      "sent": false
-    },
-    {
       "id": "c94461247fc0",
       "cat": "us",
       "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
@@ -773,18 +833,6 @@
       "published": "2027-01-01T07:06:48Z",
       "published_kst": "2027-01-01 16:06",
       "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "fd78f2332253",
-      "cat": "coin",
-      "title": "템플턴의 14가지 예측, “사토시 정체 밝혀진다”",
-      "link": "https://www.blockmedia.co.kr/archives/1185941?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "프랭클린 템플턴은 2027년 인공지능(AI)이 비트코인 창시자 사토시 나카모토의 정체를 밝혀낼 수 있다고 내다봤다. 토큰화 머니마켓펀드(MMF)의 운용자산은 500억달러를 넘고, 주요 청산소는 은행 영업시간이 끝난 뒤에도 토큰화 펀드 지분을 담보로 받을 수 있다고 봤다. 프랭클린 템플턴은 2026년 12월30일 공개한…",
-      "published": "2027-01-01T06:53:20Z",
-      "published_kst": "2027-01-01 15:53",
-      "score": 9.5,
       "sent": false
     },
     {
@@ -956,18 +1004,6 @@
       "sent": false
     },
     {
-      "id": "d7bf727a3a19",
-      "cat": "us",
-      "title": "[서학개미 레이더] 버크셔 주가 18.2%, 아벨 첫해 S&P500 눌렀다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jQVpxMXFGdU5yVWtCNktZTjNORlRxS1dkWEFaVUs0RmU2U0x4M3p3WGVnWjMyOU53WTNJemkzZ3RKdEdpX0dTSW13?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2027-01-01T00:03:08Z",
-      "published_kst": "2027-01-01 09:03",
-      "score": 5.0,
-      "sent": false
-    },
-    {
       "id": "cb8920013e1b",
       "cat": "kr",
       "title": "[증시전망대] 외국인 ‘셀코리아’ 숨 고르기…“연준 금리인상 끝나야 진짜 ‘사자’ 온다”",
@@ -976,7 +1012,7 @@
       "summary": "",
       "published": "2026-12-31T23:51:09Z",
       "published_kst": "2027-01-01 08:51",
-      "score": 7.0,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1043,12 +1079,12 @@
       "id": "ce4e2c59ac87",
       "cat": "kr",
       "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
-      "link": "https://www.yna.co.kr/view/AKR20261229128700008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 황철환 기자 = 작년 한 해 유가증권시장에서만 232조원을 순매도하며 역대급 '팔자' 행진을 이어갔던 외국인의 매도세가 주춤하...",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82ZmFTTi1EY1NabHZuMjd6eUdZYXJNNVZycWRaemZKYWE1aHBLTFZRRVNRMFdUUW5zRmw1blc3MnZXZzJBS29wVjlOeFZkNXRGZkE?oc=5",
+      "source": "매일경제 마켓",
+      "summary": "",
       "published": "2026-12-31T21:00:16Z",
       "published_kst": "2027-01-01 06:00",
-      "score": 8.0,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -1061,42 +1097,6 @@
       "published": "2026-12-31T09:46:03Z",
       "published_kst": "2026-12-31 18:46",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "46aad0878efa",
-      "cat": "kr",
-      "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
-      "source": "헤럴드경제 미주판",
-      "summary": "",
-      "published": "2026-12-31T09:03:00Z",
-      "published_kst": "2026-12-31 18:03",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "d092b88c8c2e",
-      "cat": "kr",
-      "title": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzFJNFZISUdybEd5ZGxFdlZRb2g1Z0pId1VOT1RleWVaT19hbTNCeHhKWmpEZFQ0dGxBbVFfcW9TaHcwbktnemhnM3ZITlJDRXNJN3dxR2dNZmctUDhUWXI3ZmNCWnk1MHhGNVpB?oc=5",
-      "source": "데일리25",
-      "summary": "",
-      "published": "2026-12-31T09:00:00Z",
-      "published_kst": "2026-12-31 18:00",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "8a5ba63e46aa",
-      "cat": "kr",
-      "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
-      "link": "https://www.yna.co.kr/view/AKR20261231145000004",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 윤민혁 기자 = 정부가 보복성 조치로 한국은행을 지방 이전 대상에 포함했다는 취지의 영상을 유포한 유튜버에 대해 경찰이 입건 ...",
-      "published": "2026-12-31T08:45:58Z",
-      "published_kst": "2026-12-31 17:45",
-      "score": 2.0,
       "sent": false
     }
   ],
