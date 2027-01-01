@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T03:48:50Z",
-  "generated_at_kst": "2027-01-01 12:48",
+  "generated_at": "2027-01-01T04:52:17Z",
+  "generated_at_kst": "2027-01-01 13:52",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49236.0,
-        "krw": 65524009,
-        "change_24h": -3.47
+        "usd": 49114.0,
+        "krw": 65360898,
+        "change_24h": -4.16
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1591.75,
-        "krw": 2118315,
-        "change_24h": -3.13
+        "usd": 1588.56,
+        "krw": 2114077,
+        "change_24h": -3.5
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.02,
-        "krw": 79876,
-        "change_24h": -1.92
+        "usd": 59.86,
+        "krw": 79660,
+        "change_24h": -2.28
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.74,
-        "krw": 986,
-        "change_24h": -3.5
+        "krw": 984,
+        "change_24h": -3.77
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T03:49:17Z"
+    "updated_at": "2027-01-01T04:52:44Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,78 @@
       "count": 14,
       "items": [
         {
+          "id": "8beacbdaf2e8",
+          "cat": "coin",
+          "title": "비트코인 한 달째 박스권…2027년 가상자산 시장, 美 금리·양자컴퓨터 보안 위협이 변수",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XU0NjX3RrRXJHcy1KOWlwQnZSWU83SE85cVdGSnBycnVVTjdWSlJuQU9zVWstNlJncHZVTl9JdDdQZHNfMEJySFZHSXZ3SklpaUxzOXQwTEJhMS1ocFhzZjF1OWRjQllOaFh4ZTRR?oc=5",
+          "source": "폴리뉴스 Polinews",
+          "summary": "",
+          "published": "2027-01-01T04:32:21Z",
+          "published_kst": "2027-01-01 13:32",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "d00f01c05674",
+          "cat": "coin",
+          "title": "[데스크칼럼] 비트코인, 양자컴퓨터 공포에서 ‘합의의 힘’으로",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWG56WlZIem43b2hTN0NWeEVTRGtubjRPX0NIZ3dzVmZ2SVVXOXU0cWhwZWwtSHBKcUMybHNURnhhZUVZdlZQSW5BOGVDUm1uWGRTdEFZYVNZT0YwQkhvZ3d2QV9CdE0?oc=5",
+          "source": "서울STV뉴스",
+          "summary": "",
+          "published": "2027-01-01T04:31:16Z",
+          "published_kst": "2027-01-01 13:31",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "2d56dbfea964",
+          "cat": "coin",
+          "title": "비트코인 선물, 1억938만달러 청산…롱 비중 83.6%",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LSDBTd29uaFZHZXA3ZmsyQlZSZlNodW5ieDNURURrYVFtel9YVHlGM0UzQkNFdHRYZEVRbms1SlFncno1NDQtaDF3Y05lUGdt?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T04:20:13Z",
+          "published_kst": "2027-01-01 13:20",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "4aca44b9fcdb",
+          "cat": "coin",
+          "title": "[코인 예측] 비트코인(BTC) 5만 달러 내줬다…4만 8,000달러 터치 확률 55%",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Ca3hfa3RJVUJzVlE3VkxmMnRmTGxNYmRYWmgyWkY0ZWtLOU54alBVbU9rYUlNNVlqR3RvOU1BUDl4cno4VzhlenR3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2027-01-01T04:02:18Z",
+          "published_kst": "2027-01-01 13:02",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "8ab18af30edc",
+          "cat": "coin",
+          "title": "[청산 리포트] 비트코인(BTC) 롱 83.64% 청산…세 코인 하루 1억8,589만달러",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1SRGF6OVJycmRURk5tOEdHM2dsUjU2ZXl3SVhyWGJZbXBiUkw5S0dNUWo3SXZnWkVsYndreHU5VXV4YWdnbVBHMnhn?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2027-01-01T04:00:57Z",
+          "published_kst": "2027-01-01 13:00",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "ad258ca03414",
+          "cat": "coin",
+          "title": "캄보디아서 25세 북한 국적자 구속…12억 달러 비트코인 거래 확인",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wYWFfS1ZYMTVDdmF0bVlJYW8yOERlTVE1TDMwM0FnblZSdlpGZnVaLVBLOWpRTmlHY2RaTDgzQXJwUnVvM3o3R25fRlBJdWlMdHhnWjRR?oc=5",
+          "source": "인터내셔널포커스",
+          "summary": "",
+          "published": "2027-01-01T03:56:58Z",
+          "published_kst": "2027-01-01 12:56",
+          "score": 11.0,
+          "sent": false
+        },
+        {
           "id": "e69f39230d48",
           "cat": "coin",
           "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망",
@@ -80,7 +152,7 @@
           "summary": "월가 주요 금융사들이 2027년 말 S&P500지수 목표치를 7700~9000포인트로 제시했다. 도이체방크가 9000포인트로 가장 높았다. 물가가 둔화하는 가운데 인공지능(AI) 투자와 소비가 버텨야 상승세가 이어질 수 있다는 분석이다. 뉴욕타임스(NYT)에 따르면 31일(현지시각) S&P500 지수는 7265포인트로…",
           "published": "2027-01-01T03:38:53Z",
           "published_kst": "2027-01-01 12:38",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -92,7 +164,7 @@
           "summary": "",
           "published": "2027-01-01T03:25:00Z",
           "published_kst": "2027-01-01 12:25",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +176,7 @@
           "summary": "",
           "published": "2027-01-01T03:16:24Z",
           "published_kst": "2027-01-01 12:16",
-          "score": 13.0,
+          "score": 11.5,
           "sent": false
         },
         {
@@ -116,19 +188,7 @@
           "summary": "",
           "published": "2027-01-01T03:02:50Z",
           "published_kst": "2027-01-01 12:02",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "a2e4f163519e",
-          "cat": "coin",
-          "title": "[오후 시세브리핑] 암호화폐 시장 하락세… 비트코인 49,283달러, 이더리움 1,593달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMRzAzM0o0eW1GYnlfMW5saUFsMWEzYV9Wd244aFJzbUFKaHZUSEZkRDFMVnZmLW1fWlVpcW53cFUyMHNxdmFYYjI3SzZUTmJ6YVNSVzBMZzLSAV5BVV95cUxPWmhZUzRVamhYT0lkTWpObm1XRTlZell4RkRLdm42Tm1ISzFSSmdHbThwUW5oNFRyM2RiR1N0TlBCNTExOXktMDVwa3RqNTRRZVZINnZZd0ZEbTBOaHpB?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2027-01-01T03:02:23Z",
-          "published_kst": "2027-01-01 12:02",
-          "score": 15.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -140,7 +200,7 @@
           "summary": "",
           "published": "2027-01-01T02:52:11Z",
           "published_kst": "2027-01-01 11:52",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -178,66 +238,6 @@
           "published_kst": "2027-01-01 11:10",
           "score": 7.5,
           "sent": false
-        },
-        {
-          "id": "600ebb7c2029",
-          "cat": "coin",
-          "title": "박스권 갖힌 비트코인…새해 변수는",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qOWp2R0tURWFtWG55dlAxV2lBbkRxM0dPSm9iZHJrS2YyUkZ3eVh5dlNzaV8tcEowU29yOFNETFF5YURLUUhlS0NEclhNV0VnYk5GLXF4YUttT0JmSWpYZDkxaHJ6TUdScWc?oc=5",
-          "source": "비즈워치",
-          "summary": "",
-          "published": "2027-01-01T02:00:02Z",
-          "published_kst": "2027-01-01 11:00",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "014c22d07ae2",
-          "cat": "coin",
-          "title": "비트코인·크립토 싱크탱크 ‘메타노미아’, 데일리 브리핑 코너 ‘크립토 모닝’ 신설",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rVDZhSDlGZ1VVcXBLYmEwLVl1M0ozWl9VV0xNMXVMamlBNzFpU1N4eGJZY3RwenNVcjc5ckkzRTh1cm54SWdqNDk0czBPb3dYTmp3eGNuY2llc19hVk9HWmVRUnY2QzkwLUhVZWtMMTQ?oc=5",
-          "source": "모빅경제",
-          "summary": "",
-          "published": "2027-01-01T01:57:14Z",
-          "published_kst": "2027-01-01 10:57",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "25e2e3cb2285",
-          "cat": "coin",
-          "title": "가상자산 해킹 피해 100억 달러 사상 최대…비트코인도 올해 42% 하락",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tZ1ZOZjctaGpDRTA5LXpFcURsY3BUa1pNWmJjTld2Q01GVWY3dFN3cXphXzFsYVFlYkJFZnprbC1hTUZ4V3V6VzZuWnJJcGM1cHVTRnRzZFRHRUlsUk1lY0wwdnFJMXdhUFNTVQ?oc=5",
-          "source": "파이낸스투데이",
-          "summary": "",
-          "published": "2027-01-01T01:32:04Z",
-          "published_kst": "2027-01-01 10:32",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "a2eab021579b",
-          "cat": "coin",
-          "title": "이더리움 연구자, 익명 송금 서비스 3곳에서 자금 빼라고 권고",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FTjg0bFh0dTZBREtvSEVrZWVpT25DUHhqWC10VGw2WVI5VDc0Y2d1Vm9uSDJja24zd3ZGMURaeG9lOXVaN3FuYTlhLUVsTkJSUlM5Vw?oc=5",
-          "source": "AI 매터스",
-          "summary": "",
-          "published": "2027-01-01T01:30:52Z",
-          "published_kst": "2027-01-01 10:30",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "6f87fc68237d",
-          "cat": "coin",
-          "title": "비트코인(BTC) 30일 실현 변동성 93.6%…2022년 7월 이후 최고",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdDJwSnZsMW5TWEhheHVTR3RwejYzMUtGaTNhZ3ZiZDBYdHBKSS15ZkViejVXUjYxM3ZxMzd3V2pkMDN2Mnlqc29sLVZfVndjUzJWSW90S3k1dTdSd19rR0tfRXZCUTQ?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2027-01-01T01:26:06Z",
-          "published_kst": "2027-01-01 10:26",
-          "score": 11.5,
-          "sent": false
         }
       ]
     },
@@ -248,30 +248,6 @@
       "count": 14,
       "items": [
         {
-          "id": "692c7263990d",
-          "cat": "kr",
-          "title": "주식 수 줄었지만 지분율 그대로…가업상속공제 유지될까 [바른 상속·기업승계 리포트]",
-          "link": "https://www.mk.co.kr/news/society/12247015",
-          "source": "매일경제",
-          "summary": "김지은 법무법인 바른 변호사가업상속공제는 단순히 상속세 부담을 덜어주는 제도가 아니다. 대법원은 가업상속 및 가업승계에 대한 과세특례의 취지가 “중소기업의 영속성을 유지하고 경제 ..",
-          "published": "2027-01-01T07:00:00Z",
-          "published_kst": "2027-01-01 16:00",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "22ffa996f261",
-          "cat": "kr",
-          "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
-          "link": "https://www.mk.co.kr/news/stock/12247586",
-          "source": "매일경제",
-          "summary": "대장ETF, 66개서 85개로 늘어나 순자산규모 20조 넘는 상품도 2종 조선·방산·中 전기차는 타이틀 반납 HANARO Fn K-반도체 수익률 1위2026년 국내 증시에서 반도체..",
-          "published": "2027-01-01T06:51:02Z",
-          "published_kst": "2027-01-01 15:51",
-          "score": 14.5,
-          "sent": false
-        },
-        {
           "id": "126858129306",
           "cat": "kr",
           "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
@@ -280,7 +256,7 @@
           "summary": "(서울=연합뉴스) 박초롱 기자 = 노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다.",
           "published": "2027-01-01T01:10:52Z",
           "published_kst": "2027-01-01 10:10",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -316,7 +292,7 @@
           "summary": "방송인 홍진경이 주식 투자 실패에 대해 언급했다. 지난 31일 유튜브 채널 '공부왕찐천재 홍진경'에는 홍진경의 생일 일상이 담긴 영상이 공개됐다. 영상에서 홍진경은 어머니 김진숙 씨와 남동생 홍경한 씨, 올케 설아름 씨를 집으로 초대해 함께 식사했다. 홍진경의 어머니는 식사 자리에서 \"너도 너무 힘들게만 얘기하지 말아라…",
           "published": "2026-12-31T22:36:28Z",
           "published_kst": "2027-01-01 07:36",
-          "score": 5.5,
+          "score": 4.5,
           "sent": false
         },
         {
@@ -414,6 +390,30 @@
           "published_kst": "2026-12-31 18:03",
           "score": 4.0,
           "sent": false
+        },
+        {
+          "id": "d092b88c8c2e",
+          "cat": "kr",
+          "title": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzFJNFZISUdybEd5ZGxFdlZRb2g1Z0pId1VOT1RleWVaT19hbTNCeHhKWmpEZFQ0dGxBbVFfcW9TaHcwbktnemhnM3ZITlJDRXNJN3dxR2dNZmctUDhUWXI3ZmNCWnk1MHhGNVpB?oc=5",
+          "source": "데일리25",
+          "summary": "",
+          "published": "2026-12-31T09:00:00Z",
+          "published_kst": "2026-12-31 18:00",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "8a5ba63e46aa",
+          "cat": "kr",
+          "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
+          "link": "https://www.yna.co.kr/view/AKR20261231145000004",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 윤민혁 기자 = 정부가 보복성 조치로 한국은행을 지방 이전 대상에 포함했다는 취지의 영상을 유포한 유튜버에 대해 경찰이 입건 ...",
+          "published": "2026-12-31T08:45:58Z",
+          "published_kst": "2026-12-31 17:45",
+          "score": 2.0,
+          "sent": false
         }
       ]
     },
@@ -423,6 +423,42 @@
       "emoji": "🇺🇸",
       "count": 14,
       "items": [
+        {
+          "id": "ab67a41a9031",
+          "cat": "us",
+          "title": "엔비디아 주가 지난해 27.7% 급락...월가는 올해 66% 반등 기대",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWm50ajJnLTlyLUJKcy13ZzlMVjlNZTk5SXdFR2Z4bzE4X2FyNzN0R015Qzl4RlR1am9qQk1LaXp3Vm55VmtpQnZMSkRrOUo3ODZvUHhzSG5IOGU4Zm03N3o3Rm92NVU?oc=5",
+          "source": "M이코노미뉴스",
+          "summary": "",
+          "published": "2027-01-01T04:28:19Z",
+          "published_kst": "2027-01-01 13:28",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "f75ebcee39f0",
+          "cat": "us",
+          "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
+          "source": "조선일보",
+          "summary": "",
+          "published": "2027-01-01T04:28:00Z",
+          "published_kst": "2027-01-01 13:28",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "7be1e4b16cae",
+          "cat": "us",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "published": "2027-01-01T04:10:27Z",
+          "published_kst": "2027-01-01 13:10",
+          "score": 7.0,
+          "sent": false
+        },
         {
           "id": "c19cec34e08a",
           "cat": "us",
@@ -492,7 +528,7 @@
           "summary": "",
           "published": "2027-01-01T01:44:54Z",
           "published_kst": "2027-01-01 10:44",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -504,7 +540,7 @@
           "summary": "",
           "published": "2027-01-01T01:44:30Z",
           "published_kst": "2027-01-01 10:44",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -516,7 +552,7 @@
           "summary": "",
           "published": "2027-01-01T00:54:18Z",
           "published_kst": "2027-01-01 09:54",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -544,18 +580,6 @@
           "sent": false
         },
         {
-          "id": "7be1e4b16cae",
-          "cat": "us",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-          "published": "2026-12-31T23:49:15Z",
-          "published_kst": "2027-01-01 08:49",
-          "score": 4.0,
-          "sent": false
-        },
-        {
           "id": "dd39c773284f",
           "cat": "us",
           "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
@@ -566,57 +590,117 @@
           "published_kst": "2027-01-01 08:48",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "cb8d462673e7",
-          "cat": "us",
-          "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
-          "link": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
-          "source": "Investing.com",
-          "summary": "",
-          "published": "2026-12-31T23:39:26Z",
-          "published_kst": "2027-01-01 08:39",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "cdbd5d83c176",
-          "cat": "us",
-          "title": "Trump hikes Canada auto tariffs to 35%",
-          "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-          "source": "CNBC Top News",
-          "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-          "published": "2026-12-31T23:22:08Z",
-          "published_kst": "2027-01-01 08:22",
-          "score": 4.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
     {
-      "id": "692c7263990d",
-      "cat": "kr",
-      "title": "주식 수 줄었지만 지분율 그대로…가업상속공제 유지될까 [바른 상속·기업승계 리포트]",
-      "link": "https://www.mk.co.kr/news/society/12247015",
-      "source": "매일경제",
-      "summary": "김지은 법무법인 바른 변호사가업상속공제는 단순히 상속세 부담을 덜어주는 제도가 아니다. 대법원은 가업상속 및 가업승계에 대한 과세특례의 취지가 “중소기업의 영속성을 유지하고 경제 ..",
-      "published": "2027-01-01T07:00:00Z",
-      "published_kst": "2027-01-01 16:00",
-      "score": 10.5,
+      "id": "8beacbdaf2e8",
+      "cat": "coin",
+      "title": "비트코인 한 달째 박스권…2027년 가상자산 시장, 美 금리·양자컴퓨터 보안 위협이 변수",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XU0NjX3RrRXJHcy1KOWlwQnZSWU83SE85cVdGSnBycnVVTjdWSlJuQU9zVWstNlJncHZVTl9JdDdQZHNfMEJySFZHSXZ3SklpaUxzOXQwTEJhMS1ocFhzZjF1OWRjQllOaFh4ZTRR?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "summary": "",
+      "published": "2027-01-01T04:32:21Z",
+      "published_kst": "2027-01-01 13:32",
+      "score": 13.0,
       "sent": false
     },
     {
-      "id": "22ffa996f261",
-      "cat": "kr",
-      "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
-      "link": "https://www.mk.co.kr/news/stock/12247586",
-      "source": "매일경제",
-      "summary": "대장ETF, 66개서 85개로 늘어나 순자산규모 20조 넘는 상품도 2종 조선·방산·中 전기차는 타이틀 반납 HANARO Fn K-반도체 수익률 1위2026년 국내 증시에서 반도체..",
-      "published": "2027-01-01T06:51:02Z",
-      "published_kst": "2027-01-01 15:51",
-      "score": 14.5,
+      "id": "d00f01c05674",
+      "cat": "coin",
+      "title": "[데스크칼럼] 비트코인, 양자컴퓨터 공포에서 ‘합의의 힘’으로",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWG56WlZIem43b2hTN0NWeEVTRGtubjRPX0NIZ3dzVmZ2SVVXOXU0cWhwZWwtSHBKcUMybHNURnhhZUVZdlZQSW5BOGVDUm1uWGRTdEFZYVNZT0YwQkhvZ3d2QV9CdE0?oc=5",
+      "source": "서울STV뉴스",
+      "summary": "",
+      "published": "2027-01-01T04:31:16Z",
+      "published_kst": "2027-01-01 13:31",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "ab67a41a9031",
+      "cat": "us",
+      "title": "엔비디아 주가 지난해 27.7% 급락...월가는 올해 66% 반등 기대",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWm50ajJnLTlyLUJKcy13ZzlMVjlNZTk5SXdFR2Z4bzE4X2FyNzN0R015Qzl4RlR1am9qQk1LaXp3Vm55VmtpQnZMSkRrOUo3ODZvUHhzSG5IOGU4Zm03N3o3Rm92NVU?oc=5",
+      "source": "M이코노미뉴스",
+      "summary": "",
+      "published": "2027-01-01T04:28:19Z",
+      "published_kst": "2027-01-01 13:28",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "f75ebcee39f0",
+      "cat": "us",
+      "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
+      "source": "조선일보",
+      "summary": "",
+      "published": "2027-01-01T04:28:00Z",
+      "published_kst": "2027-01-01 13:28",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "2d56dbfea964",
+      "cat": "coin",
+      "title": "비트코인 선물, 1억938만달러 청산…롱 비중 83.6%",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LSDBTd29uaFZHZXA3ZmsyQlZSZlNodW5ieDNURURrYVFtel9YVHlGM0UzQkNFdHRYZEVRbms1SlFncno1NDQtaDF3Y05lUGdt?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T04:20:13Z",
+      "published_kst": "2027-01-01 13:20",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "7be1e4b16cae",
+      "cat": "us",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "published": "2027-01-01T04:10:27Z",
+      "published_kst": "2027-01-01 13:10",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "4aca44b9fcdb",
+      "cat": "coin",
+      "title": "[코인 예측] 비트코인(BTC) 5만 달러 내줬다…4만 8,000달러 터치 확률 55%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Ca3hfa3RJVUJzVlE3VkxmMnRmTGxNYmRYWmgyWkY0ZWtLOU54alBVbU9rYUlNNVlqR3RvOU1BUDl4cno4VzhlenR3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2027-01-01T04:02:18Z",
+      "published_kst": "2027-01-01 13:02",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "8ab18af30edc",
+      "cat": "coin",
+      "title": "[청산 리포트] 비트코인(BTC) 롱 83.64% 청산…세 코인 하루 1억8,589만달러",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1SRGF6OVJycmRURk5tOEdHM2dsUjU2ZXl3SVhyWGJZbXBiUkw5S0dNUWo3SXZnWkVsYndreHU5VXV4YWdnbVBHMnhn?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2027-01-01T04:00:57Z",
+      "published_kst": "2027-01-01 13:00",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "ad258ca03414",
+      "cat": "coin",
+      "title": "캄보디아서 25세 북한 국적자 구속…12억 달러 비트코인 거래 확인",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wYWFfS1ZYMTVDdmF0bVlJYW8yOERlTVE1TDMwM0FnblZSdlpGZnVaLVBLOWpRTmlHY2RaTDgzQXJwUnVvM3o3R25fRlBJdWlMdHhnWjRR?oc=5",
+      "source": "인터내셔널포커스",
+      "summary": "",
+      "published": "2027-01-01T03:56:58Z",
+      "published_kst": "2027-01-01 12:56",
+      "score": 11.0,
       "sent": false
     },
     {
@@ -628,7 +712,7 @@
       "summary": "월가 주요 금융사들이 2027년 말 S&P500지수 목표치를 7700~9000포인트로 제시했다. 도이체방크가 9000포인트로 가장 높았다. 물가가 둔화하는 가운데 인공지능(AI) 투자와 소비가 버텨야 상승세가 이어질 수 있다는 분석이다. 뉴욕타임스(NYT)에 따르면 31일(현지시각) S&P500 지수는 7265포인트로…",
       "published": "2027-01-01T03:38:53Z",
       "published_kst": "2027-01-01 12:38",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -640,7 +724,7 @@
       "summary": "",
       "published": "2027-01-01T03:25:00Z",
       "published_kst": "2027-01-01 12:25",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -652,7 +736,7 @@
       "summary": "",
       "published": "2027-01-01T03:16:24Z",
       "published_kst": "2027-01-01 12:16",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -664,19 +748,7 @@
       "summary": "",
       "published": "2027-01-01T03:02:50Z",
       "published_kst": "2027-01-01 12:02",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "a2e4f163519e",
-      "cat": "coin",
-      "title": "[오후 시세브리핑] 암호화폐 시장 하락세… 비트코인 49,283달러, 이더리움 1,593달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMRzAzM0o0eW1GYnlfMW5saUFsMWEzYV9Wd244aFJzbUFKaHZUSEZkRDFMVnZmLW1fWlVpcW53cFUyMHNxdmFYYjI3SzZUTmJ6YVNSVzBMZzLSAV5BVV95cUxPWmhZUzRVamhYT0lkTWpObm1XRTlZell4RkRLdm42Tm1ISzFSSmdHbThwUW5oNFRyM2RiR1N0TlBCNTExOXktMDVwa3RqNTRRZVZINnZZd0ZEbTBOaHpB?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2027-01-01T03:02:23Z",
-      "published_kst": "2027-01-01 12:02",
-      "score": 15.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -688,7 +760,7 @@
       "summary": "",
       "published": "2027-01-01T02:52:11Z",
       "published_kst": "2027-01-01 11:52",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -788,30 +860,6 @@
       "sent": false
     },
     {
-      "id": "600ebb7c2029",
-      "cat": "coin",
-      "title": "박스권 갖힌 비트코인…새해 변수는",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qOWp2R0tURWFtWG55dlAxV2lBbkRxM0dPSm9iZHJrS2YyUkZ3eVh5dlNzaV8tcEowU29yOFNETFF5YURLUUhlS0NEclhNV0VnYk5GLXF4YUttT0JmSWpYZDkxaHJ6TUdScWc?oc=5",
-      "source": "비즈워치",
-      "summary": "",
-      "published": "2027-01-01T02:00:02Z",
-      "published_kst": "2027-01-01 11:00",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "014c22d07ae2",
-      "cat": "coin",
-      "title": "비트코인·크립토 싱크탱크 ‘메타노미아’, 데일리 브리핑 코너 ‘크립토 모닝’ 신설",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rVDZhSDlGZ1VVcXBLYmEwLVl1M0ozWl9VV0xNMXVMamlBNzFpU1N4eGJZY3RwenNVcjc5ckkzRTh1cm54SWdqNDk0czBPb3dYTmp3eGNuY2llc19hVk9HWmVRUnY2QzkwLUhVZWtMMTQ?oc=5",
-      "source": "모빅경제",
-      "summary": "",
-      "published": "2027-01-01T01:57:14Z",
-      "published_kst": "2027-01-01 10:57",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "8c45e482be1f",
       "cat": "us",
       "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
@@ -820,7 +868,7 @@
       "summary": "",
       "published": "2027-01-01T01:44:54Z",
       "published_kst": "2027-01-01 10:44",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -832,43 +880,7 @@
       "summary": "",
       "published": "2027-01-01T01:44:30Z",
       "published_kst": "2027-01-01 10:44",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "25e2e3cb2285",
-      "cat": "coin",
-      "title": "가상자산 해킹 피해 100억 달러 사상 최대…비트코인도 올해 42% 하락",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tZ1ZOZjctaGpDRTA5LXpFcURsY3BUa1pNWmJjTld2Q01GVWY3dFN3cXphXzFsYVFlYkJFZnprbC1hTUZ4V3V6VzZuWnJJcGM1cHVTRnRzZFRHRUlsUk1lY0wwdnFJMXdhUFNTVQ?oc=5",
-      "source": "파이낸스투데이",
-      "summary": "",
-      "published": "2027-01-01T01:32:04Z",
-      "published_kst": "2027-01-01 10:32",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "a2eab021579b",
-      "cat": "coin",
-      "title": "이더리움 연구자, 익명 송금 서비스 3곳에서 자금 빼라고 권고",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FTjg0bFh0dTZBREtvSEVrZWVpT25DUHhqWC10VGw2WVI5VDc0Y2d1Vm9uSDJja24zd3ZGMURaeG9lOXVaN3FuYTlhLUVsTkJSUlM5Vw?oc=5",
-      "source": "AI 매터스",
-      "summary": "",
-      "published": "2027-01-01T01:30:52Z",
-      "published_kst": "2027-01-01 10:30",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "6f87fc68237d",
-      "cat": "coin",
-      "title": "비트코인(BTC) 30일 실현 변동성 93.6%…2022년 7월 이후 최고",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdDJwSnZsMW5TWEhheHVTR3RwejYzMUtGaTNhZ3ZiZDBYdHBKSS15ZkViejVXUjYxM3ZxMzd3V2pkMDN2Mnlqc29sLVZfVndjUzJWSW90S3k1dTdSd19rR0tfRXZCUTQ?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2027-01-01T01:26:06Z",
-      "published_kst": "2027-01-01 10:26",
-      "score": 11.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -880,7 +892,7 @@
       "summary": "(서울=연합뉴스) 박초롱 기자 = 노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다.",
       "published": "2027-01-01T01:10:52Z",
       "published_kst": "2027-01-01 10:10",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -892,7 +904,7 @@
       "summary": "",
       "published": "2027-01-01T00:54:18Z",
       "published_kst": "2027-01-01 09:54",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -944,18 +956,6 @@
       "sent": false
     },
     {
-      "id": "7be1e4b16cae",
-      "cat": "us",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "published": "2026-12-31T23:49:15Z",
-      "published_kst": "2027-01-01 08:49",
-      "score": 4.0,
-      "sent": false
-    },
-    {
       "id": "dd39c773284f",
       "cat": "us",
       "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
@@ -968,30 +968,6 @@
       "sent": false
     },
     {
-      "id": "cb8d462673e7",
-      "cat": "us",
-      "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
-      "source": "Investing.com",
-      "summary": "",
-      "published": "2026-12-31T23:39:26Z",
-      "published_kst": "2027-01-01 08:39",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "cdbd5d83c176",
-      "cat": "us",
-      "title": "Trump hikes Canada auto tariffs to 35%",
-      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "source": "CNBC Top News",
-      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-      "published": "2026-12-31T23:22:08Z",
-      "published_kst": "2027-01-01 08:22",
-      "score": 4.0,
-      "sent": false
-    },
-    {
       "id": "16eb631b3c8e",
       "cat": "kr",
       "title": "홍진경, 주식 -97% 고백 후 근황…\"전 재산 날린거 아냐\"",
@@ -1000,7 +976,7 @@
       "summary": "방송인 홍진경이 주식 투자 실패에 대해 언급했다. 지난 31일 유튜브 채널 '공부왕찐천재 홍진경'에는 홍진경의 생일 일상이 담긴 영상이 공개됐다. 영상에서 홍진경은 어머니 김진숙 씨와 남동생 홍경한 씨, 올케 설아름 씨를 집으로 초대해 함께 식사했다. 홍진경의 어머니는 식사 자리에서 \"너도 너무 힘들게만 얘기하지 말아라…",
       "published": "2026-12-31T22:36:28Z",
       "published_kst": "2027-01-01 07:36",
-      "score": 5.5,
+      "score": 4.5,
       "sent": false
     },
     {
@@ -1097,6 +1073,30 @@
       "published": "2026-12-31T09:03:00Z",
       "published_kst": "2026-12-31 18:03",
       "score": 4.0,
+      "sent": false
+    },
+    {
+      "id": "d092b88c8c2e",
+      "cat": "kr",
+      "title": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzFJNFZISUdybEd5ZGxFdlZRb2g1Z0pId1VOT1RleWVaT19hbTNCeHhKWmpEZFQ0dGxBbVFfcW9TaHcwbktnemhnM3ZITlJDRXNJN3dxR2dNZmctUDhUWXI3ZmNCWnk1MHhGNVpB?oc=5",
+      "source": "데일리25",
+      "summary": "",
+      "published": "2026-12-31T09:00:00Z",
+      "published_kst": "2026-12-31 18:00",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "8a5ba63e46aa",
+      "cat": "kr",
+      "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
+      "link": "https://www.yna.co.kr/view/AKR20261231145000004",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 윤민혁 기자 = 정부가 보복성 조치로 한국은행을 지방 이전 대상에 포함했다는 취지의 영상을 유포한 유튜버에 대해 경찰이 입건 ...",
+      "published": "2026-12-31T08:45:58Z",
+      "published_kst": "2026-12-31 17:45",
+      "score": 2.0,
       "sent": false
     }
   ],
