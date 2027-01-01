@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T21:11:23Z",
-  "generated_at_kst": "2027-01-02 06:11",
+  "generated_at": "2027-01-01T22:01:46Z",
+  "generated_at_kst": "2027-01-02 07:01",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 48373.0,
-        "krw": 64361471,
-        "change_24h": -1.59
+        "usd": 47796.0,
+        "krw": 63593839,
+        "change_24h": -3.25
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1586.53,
-        "krw": 2110919,
-        "change_24h": 0.1
+        "usd": 1569.36,
+        "krw": 2088078,
+        "change_24h": -1.64
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 59.84,
-        "krw": 79622,
-        "change_24h": 0.57
+        "usd": 59.37,
+        "krw": 78989,
+        "change_24h": -0.88
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.74,
-        "krw": 988,
-        "change_24h": 0.43
+        "krw": 983,
+        "change_24h": -0.34
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T21:11:51Z"
+    "updated_at": "2027-01-01T22:02:09Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,30 @@
       "count": 14,
       "items": [
         {
+          "id": "bbd21ad26b66",
+          "cat": "coin",
+          "title": "[오전 브리핑] 비트코인 6,499만원…4만8,000달러 하회, 선물 강제청산",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YTNCV0l2LTR6eko5eDBkSlVEQUdzMllhWmhOaVg5WG1sTW5tT3MyQndsNHZlTTJQVkdZMk1uRnJ0WDNZMWpkVTV3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2027-01-01T21:25:19Z",
+          "published_kst": "2027-01-02 06:25",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "6d70ab2be8d2",
+          "cat": "coin",
+          "title": "[주간코인시황] 비트코인, 새해에도 끙끙… 6600만원선서 허덕",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81QU02X2pGb0tuc2p0M0xDclUyRlB1dU1tUFNGV2ZyeE1wQl9SS2luc1A0S0JDZ2g5SElyc0lENExacnFLZXJMalRJMEtkOXQ4TUtNZ2tLWUVYTG05TWd1WFo0djRnVGJvMV9sdnBoRGzSAXRBVV95cUxNa2J2cDVQbnNKOFI3Q2d3b1dxN0U3VGFrU0xMV2Q5Vm1udHlHMjRfSDg1SDVvbm1QaHNIZ3ZDM2d1MXJiX1NMenJpVHJfemRtY3hGbC1nNUd2eUZJb1lGT2YwTGkyRlBhVk92QWVrUUNYOUVtcw?oc=5",
+          "source": "IT조선",
+          "summary": "",
+          "published": "2027-01-01T21:20:00Z",
+          "published_kst": "2027-01-02 06:20",
+          "score": 11.0,
+          "sent": true
+        },
+        {
           "id": "cf49e035d5d0",
           "cat": "coin",
           "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
@@ -80,7 +104,7 @@
           "summary": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Unders…",
           "published": "2027-01-01T20:30:32Z",
           "published_kst": "2027-01-02 05:30",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -92,7 +116,7 @@
           "summary": "",
           "published": "2027-01-01T20:11:48Z",
           "published_kst": "2027-01-02 05:11",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -188,7 +212,7 @@
           "summary": "",
           "published": "2027-01-01T18:47:23Z",
           "published_kst": "2027-01-02 03:47",
-          "score": 7.5,
+          "score": 6.0,
           "sent": false
         },
         {
@@ -200,7 +224,7 @@
           "summary": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen’s account. Read the full story on CryptoSlate Understand the crypto stories th…",
           "published": "2027-01-01T18:30:09Z",
           "published_kst": "2027-01-02 03:30",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -212,32 +236,8 @@
           "summary": "",
           "published": "2027-01-01T18:25:31Z",
           "published_kst": "2027-01-02 03:25",
-          "score": 9.5,
-          "sent": true
-        },
-        {
-          "id": "b0495aaeecce",
-          "cat": "coin",
-          "title": "비트코인 옵션 변동폭 추정치, 고용·물가 지표 주간 81달러 차",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tLXVYQk9RVWpLX3U0U1hSS3BDR2YtaW01QXBTNHVOMnZiVWk5WFR1OG9oeWpwYTJlMndoRTNGTHhHY0xTTHV4WThEamFyZURqSTA2SGo3M0NBLTVJWDk2aNIBZkFVX3lxTE43MDNLajVIN0p0a0FKeTZQN2pwdVdfcFg5dDBZV2hBOWlzYld4VkpJR3dPMUxuWTZxc1RPYUsxeGdNd0JlRUhMUzRqVE5CMnp6a29ISmJKTzY3TUdabE5WeEk4cm8xdw?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2027-01-01T18:09:08Z",
-          "published_kst": "2027-01-02 03:09",
           "score": 8.0,
           "sent": true
-        },
-        {
-          "id": "a9ca5f6a0ec7",
-          "cat": "coin",
-          "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-          "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
-          "source": "Decrypt",
-          "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and…",
-          "published": "2027-01-01T18:01:03Z",
-          "published_kst": "2027-01-02 03:01",
-          "score": 5.5,
-          "sent": false
         }
       ]
     },
@@ -256,7 +256,7 @@
           "summary": "2026년 코스피 종목 연간 등락률 증시는 살아 있는 생명체와 같아서 늘 시시각각 변합니다. '김근희의 증시 랩업'은 한 주간 상승·하락한 종목들과 증시 주요 이벤트 등을 살펴보며 시장의 흐름을 짚고, 투자자들이 현명한 투자 전략을 짤 수 있도록 돕겠습니다. 2026년 코스피에서 가장 크게 뛴 종목은 가온전선이다. 4만…",
           "published": "2027-01-01T21:00:00Z",
           "published_kst": "2027-01-02 06:00",
-          "score": 14.5,
+          "score": 13.0,
           "sent": true
         },
         {
@@ -268,7 +268,7 @@
           "summary": "",
           "published": "2027-01-01T21:00:00Z",
           "published_kst": "2027-01-02 06:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": true
         },
         {
@@ -432,7 +432,7 @@
           "summary": "",
           "published": "2027-01-01T19:00:49Z",
           "published_kst": "2027-01-02 04:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": true
         },
         {
@@ -480,7 +480,7 @@
           "summary": "",
           "published": "2027-01-01T15:55:02Z",
           "published_kst": "2027-01-02 00:55",
-          "score": 7.5,
+          "score": 6.5,
           "sent": true
         },
         {
@@ -596,6 +596,30 @@
   },
   "items": [
     {
+      "id": "bbd21ad26b66",
+      "cat": "coin",
+      "title": "[오전 브리핑] 비트코인 6,499만원…4만8,000달러 하회, 선물 강제청산",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YTNCV0l2LTR6eko5eDBkSlVEQUdzMllhWmhOaVg5WG1sTW5tT3MyQndsNHZlTTJQVkdZMk1uRnJ0WDNZMWpkVTV3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2027-01-01T21:25:19Z",
+      "published_kst": "2027-01-02 06:25",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "6d70ab2be8d2",
+      "cat": "coin",
+      "title": "[주간코인시황] 비트코인, 새해에도 끙끙… 6600만원선서 허덕",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81QU02X2pGb0tuc2p0M0xDclUyRlB1dU1tUFNGV2ZyeE1wQl9SS2luc1A0S0JDZ2g5SElyc0lENExacnFLZXJMalRJMEtkOXQ4TUtNZ2tLWUVYTG05TWd1WFo0djRnVGJvMV9sdnBoRGzSAXRBVV95cUxNa2J2cDVQbnNKOFI3Q2d3b1dxN0U3VGFrU0xMV2Q5Vm1udHlHMjRfSDg1SDVvbm1QaHNIZ3ZDM2d1MXJiX1NMenJpVHJfemRtY3hGbC1nNUd2eUZJb1lGT2YwTGkyRlBhVk92QWVrUUNYOUVtcw?oc=5",
+      "source": "IT조선",
+      "summary": "",
+      "published": "2027-01-01T21:20:00Z",
+      "published_kst": "2027-01-02 06:20",
+      "score": 11.0,
+      "sent": true
+    },
+    {
       "id": "3a3656b3a8e4",
       "cat": "kr",
       "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
@@ -604,7 +628,7 @@
       "summary": "2026년 코스피 종목 연간 등락률 증시는 살아 있는 생명체와 같아서 늘 시시각각 변합니다. '김근희의 증시 랩업'은 한 주간 상승·하락한 종목들과 증시 주요 이벤트 등을 살펴보며 시장의 흐름을 짚고, 투자자들이 현명한 투자 전략을 짤 수 있도록 돕겠습니다. 2026년 코스피에서 가장 크게 뛴 종목은 가온전선이다. 4만…",
       "published": "2027-01-01T21:00:00Z",
       "published_kst": "2027-01-02 06:00",
-      "score": 14.5,
+      "score": 13.0,
       "sent": true
     },
     {
@@ -616,7 +640,7 @@
       "summary": "",
       "published": "2027-01-01T21:00:00Z",
       "published_kst": "2027-01-02 06:00",
-      "score": 7.0,
+      "score": 5.5,
       "sent": true
     },
     {
@@ -628,7 +652,7 @@
       "summary": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Unders…",
       "published": "2027-01-01T20:30:32Z",
       "published_kst": "2027-01-02 05:30",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -640,7 +664,7 @@
       "summary": "",
       "published": "2027-01-01T20:11:48Z",
       "published_kst": "2027-01-02 05:11",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -736,7 +760,7 @@
       "summary": "",
       "published": "2027-01-01T19:00:49Z",
       "published_kst": "2027-01-02 04:00",
-      "score": 7.0,
+      "score": 5.5,
       "sent": true
     },
     {
@@ -748,7 +772,7 @@
       "summary": "",
       "published": "2027-01-01T18:47:23Z",
       "published_kst": "2027-01-02 03:47",
-      "score": 7.5,
+      "score": 6.0,
       "sent": false
     },
     {
@@ -760,7 +784,7 @@
       "summary": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen’s account. Read the full story on CryptoSlate Understand the crypto stories th…",
       "published": "2027-01-01T18:30:09Z",
       "published_kst": "2027-01-02 03:30",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -772,18 +796,6 @@
       "summary": "",
       "published": "2027-01-01T18:25:31Z",
       "published_kst": "2027-01-02 03:25",
-      "score": 9.5,
-      "sent": true
-    },
-    {
-      "id": "b0495aaeecce",
-      "cat": "coin",
-      "title": "비트코인 옵션 변동폭 추정치, 고용·물가 지표 주간 81달러 차",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tLXVYQk9RVWpLX3U0U1hSS3BDR2YtaW01QXBTNHVOMnZiVWk5WFR1OG9oeWpwYTJlMndoRTNGTHhHY0xTTHV4WThEamFyZURqSTA2SGo3M0NBLTVJWDk2aNIBZkFVX3lxTE43MDNLajVIN0p0a0FKeTZQN2pwdVdfcFg5dDBZV2hBOWlzYld4VkpJR3dPMUxuWTZxc1RPYUsxeGdNd0JlRUhMUzRqVE5CMnp6a29ISmJKTzY3TUdabE5WeEk4cm8xdw?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2027-01-01T18:09:08Z",
-      "published_kst": "2027-01-02 03:09",
       "score": 8.0,
       "sent": true
     },
@@ -797,18 +809,6 @@
       "published": "2027-01-01T18:04:00Z",
       "published_kst": "2027-01-02 03:04",
       "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "a9ca5f6a0ec7",
-      "cat": "coin",
-      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
-      "source": "Decrypt",
-      "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and…",
-      "published": "2027-01-01T18:01:03Z",
-      "published_kst": "2027-01-02 03:01",
-      "score": 5.5,
       "sent": false
     },
     {
@@ -844,7 +844,7 @@
       "summary": "",
       "published": "2027-01-01T15:55:02Z",
       "published_kst": "2027-01-02 00:55",
-      "score": 7.5,
+      "score": 6.5,
       "sent": true
     },
     {
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 3,
-    "candidates": 3,
+    "sent_this_run": 2,
+    "candidates": 2,
     "first_run": false,
     "errors": []
   }
