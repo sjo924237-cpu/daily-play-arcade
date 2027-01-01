@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T17:11:09Z",
-  "generated_at_kst": "2027-01-02 02:11",
+  "generated_at": "2027-01-01T17:59:48Z",
+  "generated_at_kst": "2027-01-02 02:59",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49243.0,
-        "krw": 65533103,
-        "change_24h": 0.46
+        "usd": 49147.0,
+        "krw": 65405925,
+        "change_24h": 0.19
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1623.75,
-        "krw": 2160911,
-        "change_24h": 2.67
+        "usd": 1618.57,
+        "krw": 2154009,
+        "change_24h": 2.43
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 61.0,
-        "krw": 81179,
-        "change_24h": 3.01
+        "usd": 60.94,
+        "krw": 81101,
+        "change_24h": 2.79
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 1003,
-        "change_24h": 2.71
+        "krw": 1001,
+        "change_24h": 2.14
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T17:11:39Z"
+    "updated_at": "2027-01-01T18:00:12Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "3a93d6f58105",
+          "cat": "coin",
+          "title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T17:35:52Z",
+          "published_kst": "2027-01-02 02:35",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "18b9a86da91a",
+          "cat": "coin",
+          "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+          "link": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
+          "source": "CryptoSlate",
+          "summary": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto…",
+          "published": "2027-01-01T17:30:03Z",
+          "published_kst": "2027-01-02 02:30",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "5f9984482d71",
+          "cat": "coin",
+          "title": "Where crypto’s biggest predictions went wrong in 2026",
+          "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+          "published": "2027-01-01T17:13:39Z",
+          "published_kst": "2027-01-02 02:13",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "1dd7d7440be8",
+          "cat": "coin",
+          "title": "비트코인 ETF, 첫 연간 순유출 72억 9,000만 달러…연초 유입분 모두 지웠다",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZY2liNnkwRmdMR0p3c2NSd0U5dVdNNTVNSUdwMmxqbDZrM1hQcnRESnpVUkRzYkhFSk04SHJkeDIzOXFGeWtfZWhnQWJpZW5xVFl3a2Z3?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2027-01-01T17:05:00Z",
+          "published_kst": "2027-01-02 02:05",
+          "score": 11.0,
+          "sent": true
+        },
+        {
           "id": "47933d4dbaa5",
           "cat": "coin",
           "title": "비트코인 채굴 난이도, 사상 첫 연간 하락…AI 사업 전환에 해시레이트 회복도 불투명",
@@ -80,7 +128,7 @@
           "summary": "",
           "published": "2027-01-01T16:41:22Z",
           "published_kst": "2027-01-02 01:41",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -92,7 +140,7 @@
           "summary": "",
           "published": "2027-01-01T16:31:20Z",
           "published_kst": "2027-01-02 01:31",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -104,7 +152,7 @@
           "summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million…",
           "published": "2027-01-01T16:30:28Z",
           "published_kst": "2027-01-02 01:30",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -116,7 +164,7 @@
           "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
           "published": "2027-01-01T16:14:13Z",
           "published_kst": "2027-01-02 01:14",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -190,54 +238,6 @@
           "published_kst": "2027-01-02 00:03",
           "score": 13.5,
           "sent": true
-        },
-        {
-          "id": "56c3452fd17a",
-          "cat": "coin",
-          "title": "전 세계 정부 비트코인 보유량, 45만개 돌파…지난해 1만743개↑",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MSXdVaU9faTR5UllGa0JGWWdUZjJ4ZWZQemR2NE9MRWZOdjE0N01ZOXVkcjZxU1lqZHprLXpDMU5hNVNyeVJCT0pSNW9DRWo3?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2027-01-01T15:02:21Z",
-          "published_kst": "2027-01-02 00:02",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "afae557f468b",
-          "cat": "coin",
-          "title": "Prediction market mania: Where do they go from here?",
-          "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
-          "source": "The Block",
-          "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
-          "published": "2027-01-01T15:01:02Z",
-          "published_kst": "2027-01-02 00:01",
-          "score": 5.0,
-          "sent": false
-        },
-        {
-          "id": "3aa8a7124f7c",
-          "cat": "coin",
-          "title": "비트코인 채굴 94% 완료…피델리티 \"2027년 가격, 공급보다 수요\"",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IV2hmcUlLa2NOdk5lWkRKa1d4Y1dCUGdIVUZNN3dMdUJUTk4wcjB5XzFzZTEyRk02SzlhcGw3dkNxOGdzazRYaG9rQndkR25zVnF6dEtaaS1IQ1dOdFI0dFdXTnk5RTVNb3c0UnBPSDFzLXM?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2027-01-01T15:01:00Z",
-          "published_kst": "2027-01-02 00:01",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "abe9ac1f8129",
-          "cat": "coin",
-          "title": "비트코인, 4만9000달러 하회",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OSHlyTkR6ckNJb3VlVjcxS3l5Zk5nemlleE42cS0zTFNrbWRUYVhhZ3dnZ2RhLWNQenltNUJVYmxTZEw0NDFITzE4ZHl1ZFRV?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2027-01-01T14:34:11Z",
-          "published_kst": "2027-01-01 23:34",
-          "score": 9.5,
-          "sent": false
         }
       ]
     },
@@ -268,7 +268,7 @@
           "summary": "도널드 트럼프 미국 대통령이 미국에 공장을 신설하거나 증설하는 자동차업체에 수입 관세 인하 혜택을 부여하겠다고 발표했다. 한국을 포함한 글로벌 완성차업체들의 글로벌 생산 전략과 대미(對美) 투자 계획에 적잖은 파장이 예상된다. 1일(현지시간) 블룸버그 통신 등 미국 매체에 따르면 트럼프 대통령은 지난달 31일 발표한 포…",
           "published": "2027-01-01T14:53:37Z",
           "published_kst": "2027-01-01 23:53",
-          "score": 7.0,
+          "score": 5.5,
           "sent": true
         },
         {
@@ -432,7 +432,7 @@
           "summary": "",
           "published": "2027-01-01T16:36:14Z",
           "published_kst": "2027-01-02 01:36",
-          "score": 14.5,
+          "score": 13.0,
           "sent": true
         },
         {
@@ -456,7 +456,7 @@
           "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
           "published": "2027-01-01T14:12:09Z",
           "published_kst": "2027-01-01 23:12",
-          "score": 5.5,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -596,6 +596,30 @@
   },
   "items": [
     {
+      "id": "3a93d6f58105",
+      "cat": "coin",
+      "title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T17:35:52Z",
+      "published_kst": "2027-01-02 02:35",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "18b9a86da91a",
+      "cat": "coin",
+      "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+      "link": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
+      "source": "CryptoSlate",
+      "summary": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto…",
+      "published": "2027-01-01T17:30:03Z",
+      "published_kst": "2027-01-02 02:30",
+      "score": 9.0,
+      "sent": false
+    },
+    {
       "id": "680f876a3bdf",
       "cat": "kr",
       "title": "칼 든 채 '관세인하' 당근 내민 트럼프 … 고민 깊어지는 현대차",
@@ -608,6 +632,30 @@
       "sent": false
     },
     {
+      "id": "5f9984482d71",
+      "cat": "coin",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+      "published": "2027-01-01T17:13:39Z",
+      "published_kst": "2027-01-02 02:13",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "1dd7d7440be8",
+      "cat": "coin",
+      "title": "비트코인 ETF, 첫 연간 순유출 72억 9,000만 달러…연초 유입분 모두 지웠다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZY2liNnkwRmdMR0p3c2NSd0U5dVdNNTVNSUdwMmxqbDZrM1hQcnRESnpVUkRzYkhFSk04SHJkeDIzOXFGeWtfZWhnQWJpZW5xVFl3a2Z3?oc=5",
+      "source": "위키트리",
+      "summary": "",
+      "published": "2027-01-01T17:05:00Z",
+      "published_kst": "2027-01-02 02:05",
+      "score": 11.0,
+      "sent": true
+    },
+    {
       "id": "47933d4dbaa5",
       "cat": "coin",
       "title": "비트코인 채굴 난이도, 사상 첫 연간 하락…AI 사업 전환에 해시레이트 회복도 불투명",
@@ -616,7 +664,7 @@
       "summary": "",
       "published": "2027-01-01T16:41:22Z",
       "published_kst": "2027-01-02 01:41",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -628,7 +676,7 @@
       "summary": "",
       "published": "2027-01-01T16:36:14Z",
       "published_kst": "2027-01-02 01:36",
-      "score": 14.5,
+      "score": 13.0,
       "sent": true
     },
     {
@@ -640,7 +688,7 @@
       "summary": "",
       "published": "2027-01-01T16:31:20Z",
       "published_kst": "2027-01-02 01:31",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -652,7 +700,7 @@
       "summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million…",
       "published": "2027-01-01T16:30:28Z",
       "published_kst": "2027-01-02 01:30",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -664,7 +712,7 @@
       "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
       "published": "2027-01-01T16:14:13Z",
       "published_kst": "2027-01-02 01:14",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -752,42 +800,6 @@
       "sent": true
     },
     {
-      "id": "56c3452fd17a",
-      "cat": "coin",
-      "title": "전 세계 정부 비트코인 보유량, 45만개 돌파…지난해 1만743개↑",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MSXdVaU9faTR5UllGa0JGWWdUZjJ4ZWZQemR2NE9MRWZOdjE0N01ZOXVkcjZxU1lqZHprLXpDMU5hNVNyeVJCT0pSNW9DRWo3?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2027-01-01T15:02:21Z",
-      "published_kst": "2027-01-02 00:02",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "afae557f468b",
-      "cat": "coin",
-      "title": "Prediction market mania: Where do they go from here?",
-      "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
-      "source": "The Block",
-      "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
-      "published": "2027-01-01T15:01:02Z",
-      "published_kst": "2027-01-02 00:01",
-      "score": 5.0,
-      "sent": false
-    },
-    {
-      "id": "3aa8a7124f7c",
-      "cat": "coin",
-      "title": "비트코인 채굴 94% 완료…피델리티 \"2027년 가격, 공급보다 수요\"",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IV2hmcUlLa2NOdk5lWkRKa1d4Y1dCUGdIVUZNN3dMdUJUTk4wcjB5XzFzZTEyRk02SzlhcGw3dkNxOGdzazRYaG9rQndkR25zVnF6dEtaaS1IQ1dOdFI0dFdXTnk5RTVNb3c0UnBPSDFzLXM?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2027-01-01T15:01:00Z",
-      "published_kst": "2027-01-02 00:01",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "c281881bf5d8",
       "cat": "kr",
       "title": "현대차 관세 15%→10% 낮아지나…트럼프 \"美공장 늘리면 인하 혜택\"",
@@ -796,20 +808,8 @@
       "summary": "도널드 트럼프 미국 대통령이 미국에 공장을 신설하거나 증설하는 자동차업체에 수입 관세 인하 혜택을 부여하겠다고 발표했다. 한국을 포함한 글로벌 완성차업체들의 글로벌 생산 전략과 대미(對美) 투자 계획에 적잖은 파장이 예상된다. 1일(현지시간) 블룸버그 통신 등 미국 매체에 따르면 트럼프 대통령은 지난달 31일 발표한 포…",
       "published": "2027-01-01T14:53:37Z",
       "published_kst": "2027-01-01 23:53",
-      "score": 7.0,
+      "score": 5.5,
       "sent": true
-    },
-    {
-      "id": "abe9ac1f8129",
-      "cat": "coin",
-      "title": "비트코인, 4만9000달러 하회",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OSHlyTkR6ckNJb3VlVjcxS3l5Zk5nemlleE42cS0zTFNrbWRUYVhhZ3dnZ2RhLWNQenltNUJVYmxTZEw0NDFITzE4ZHl1ZFRV?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2027-01-01T14:34:11Z",
-      "published_kst": "2027-01-01 23:34",
-      "score": 9.5,
-      "sent": false
     },
     {
       "id": "b5b30737e1ff",
@@ -820,7 +820,7 @@
       "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
       "published": "2027-01-01T14:12:09Z",
       "published_kst": "2027-01-01 23:12",
-      "score": 5.5,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 4,
-    "candidates": 4,
+    "sent_this_run": 2,
+    "candidates": 2,
     "first_run": false,
     "errors": []
   }
