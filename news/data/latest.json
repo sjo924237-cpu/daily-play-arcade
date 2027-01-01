@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T19:38:36Z",
-  "generated_at_kst": "2027-01-02 04:38",
+  "generated_at": "2027-01-01T20:29:49Z",
+  "generated_at_kst": "2027-01-02 05:29",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49103.0,
-        "krw": 65347255,
-        "change_24h": -0.48
+        "usd": 48924.0,
+        "krw": 65109223,
+        "change_24h": -0.69
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1612.76,
-        "krw": 2146280,
-        "change_24h": 1.51
+        "usd": 1606.57,
+        "krw": 2138046,
+        "change_24h": 1.26
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.8,
-        "krw": 80920,
-        "change_24h": 2.42
+        "usd": 60.57,
+        "krw": 80609,
+        "change_24h": 2.01
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 1001,
-        "change_24h": 1.63
+        "krw": 996,
+        "change_24h": 0.98
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T19:40:22Z"
+    "updated_at": "2027-01-01T20:30:13Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,78 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "8914520d04f1",
+          "cat": "coin",
+          "title": "美 IRS, 외국인 스테이킹 보상 원천징수 완화…이더리움 ETF 투자자 수혜 기대",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkTWlzY2NDNW10SEhOalZzU1JTd1JxaTJTU3czRno1eHZmZEd5N3FsTXU0X2JOd0JMUWFMZ0VoNndHWlRLaEZqejU0MTloOC1t?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T20:11:48Z",
+          "published_kst": "2027-01-02 05:11",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "d2a4639dd0bf",
+          "cat": "coin",
+          "title": "美 법무부, 엑스알피·비트코인 등 108억원 규모 가상자산 몰수 추진…89% 바이낸스서 압류",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoVy1LVEZQMnFhb0RhT3Jlci1XMllKcFRzSFpZZEdTN25Cbnd3WGMzdENNdGhqMzd3bGVIMFIzR2lVRVdHWWRzSkFQMF9HLWNZ?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T20:10:18Z",
+          "published_kst": "2027-01-02 05:10",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "5e384109496e",
+          "cat": "coin",
+          "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+          "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+          "source": "The Block",
+          "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+          "published": "2027-01-01T20:04:02Z",
+          "published_kst": "2027-01-02 05:04",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "e734209dd458",
+          "cat": "coin",
+          "title": "[모닝 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,058달러, 이더리움 1,610달러",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZcmwxSTNGODBtU1FHbkc4NFU2Ml9WcVlkenhCX3BoMWdaUlJkbTRDLTd2eVNfRnpYWEZsUXFaMmh1ZzB1LXdhcHVqWFVBeC15bFQ3clJTd1rSAV5BVV95cUxOeVRNNWlxVjhndUlfWWg1NDRVa2NZYXlLNU5ZNUZ0Ylc5Uk5rTVUtVmVMUVpuNEpVdV9LMHp3cExHVGhjS1RPWl9mbHJycWVKZThIdFpYUTVQbm9kYzJB?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2027-01-01T20:02:26Z",
+          "published_kst": "2027-01-02 05:02",
+          "score": 15.0,
+          "sent": true
+        },
+        {
+          "id": "87c6f390fa00",
+          "cat": "coin",
+          "title": "도지코인(DOGE) 공개키 72% 노출 경고…비트코인 2.6배, 매도 압력은 0.13%?",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfWmo4bEJneUV2QUthYzU0amYxQTV5WGhRam9OREM2ZF9lQWRNcGRfbXR0TEZRQ2txOXVOMXlGejJqZktkYV96NXYxMUhNU3dnTGdkWnhOc1dOS1c1VWU2U2pPVGdPaFk?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2027-01-01T19:49:39Z",
+          "published_kst": "2027-01-02 04:49",
+          "score": 15.0,
+          "sent": true
+        },
+        {
+          "id": "46fa4622b843",
+          "cat": "coin",
+          "title": "비트코인, 2026년 43.7% 하락으로 마감… 2022년 이후 최악의 한 해",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDRSdFFQcXZ1LWNVVUVRNk5pYktDb3U3NVduUW1TaS13Um5GVnVyX1ItYlpTUlZNWVc1NzBheWhfOGNkdS1Xd0dXN0Noam5WaDhxNGo4aWZjZmFSSlBERTNVb3lWa1lNbTFUbWl5dVk5SG11ck9ZTXVZdFk5Qk0xTXFWZ1VMVXEyeFZMYXVfcnU?oc=5",
+          "source": "Cryptonews",
+          "summary": "",
+          "published": "2027-01-01T19:40:59Z",
+          "published_kst": "2027-01-02 04:40",
+          "score": 11.0,
+          "sent": false
+        },
         {
           "id": "d5877050db80",
           "cat": "coin",
@@ -84,6 +156,18 @@
           "sent": true
         },
         {
+          "id": "352f7c8d9703",
+          "cat": "coin",
+          "title": "비트코인 개발자 1,140명이 커밋 4만 4,510건 남겨…17년 집계 사상 최고 활동",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45ZGdPTDVwelY0QjhhS1NFRGFQOFlSWWg5eEV1dUxCRXVrbjZVbVEzNmtneVdLd0hoQVM5cjJCNURmLVlCaDFfTU1ld0s3UkY1Sm5HQ1NB?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2027-01-01T19:06:00Z",
+          "published_kst": "2027-01-02 04:06",
+          "score": 9.5,
+          "sent": false
+        },
+        {
           "id": "f8d14554decd",
           "cat": "coin",
           "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
@@ -94,6 +178,30 @@
           "published_kst": "2027-01-02 03:30",
           "score": 5.5,
           "sent": false
+        },
+        {
+          "id": "ad26da41f16e",
+          "cat": "coin",
+          "title": "사토시 시대 비트코인 지갑들, 2026년 잇따라 깨어났다…17년 만에 이동한 물량도",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kQ010SEdHby1JZS1BX3pfcHp5VHFCTnhfbmNxMTg4eDFya3dyWXV5eVNERHNkel80SEVtS1p1Z09yQ24xR0VObnZhcVdKLS1C?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T18:25:31Z",
+          "published_kst": "2027-01-02 03:25",
+          "score": 9.5,
+          "sent": true
+        },
+        {
+          "id": "b0495aaeecce",
+          "cat": "coin",
+          "title": "비트코인 옵션 변동폭 추정치, 고용·물가 지표 주간 81달러 차",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tLXVYQk9RVWpLX3U0U1hSS3BDR2YtaW01QXBTNHVOMnZiVWk5WFR1OG9oeWpwYTJlMndoRTNGTHhHY0xTTHV4WThEamFyZURqSTA2SGo3M0NBLTVJWDk2aNIBZkFVX3lxTE43MDNLajVIN0p0a0FKeTZQN2pwdVdfcFg5dDBZV2hBOWlzYld4VkpJR3dPMUxuWTZxc1RPYUsxeGdNd0JlRUhMUzRqVE5CMnp6a29ISmJKTzY3TUdabE5WeEk4cm8xdw?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2027-01-01T18:09:08Z",
+          "published_kst": "2027-01-02 03:09",
+          "score": 9.5,
+          "sent": true
         },
         {
           "id": "a9ca5f6a0ec7",
@@ -120,124 +228,16 @@
           "sent": false
         },
         {
-          "id": "18b9a86da91a",
+          "id": "3a93d6f58105",
           "cat": "coin",
-          "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
-          "link": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
-          "source": "CryptoSlate",
-          "summary": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto…",
-          "published": "2027-01-01T17:30:03Z",
-          "published_kst": "2027-01-02 02:30",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "5f9984482d71",
-          "cat": "coin",
-          "title": "Where crypto’s biggest predictions went wrong in 2026",
-          "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
-          "published": "2027-01-01T17:13:39Z",
-          "published_kst": "2027-01-02 02:13",
-          "score": 7.0,
-          "sent": false
-        },
-        {
-          "id": "e659aed7ccd4",
-          "cat": "coin",
-          "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
-          "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
-          "source": "CryptoSlate",
-          "summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million…",
-          "published": "2027-01-01T16:30:28Z",
-          "published_kst": "2027-01-02 01:30",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "e1d191b9e6fe",
-          "cat": "coin",
-          "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-          "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
-          "published": "2027-01-01T16:14:13Z",
-          "published_kst": "2027-01-02 01:14",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "4e03a11cb3f3",
-          "cat": "coin",
-          "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
-          "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
-          "source": "Decrypt",
-          "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
-          "published": "2027-01-01T16:01:04Z",
-          "published_kst": "2027-01-02 01:01",
-          "score": 5.5,
-          "sent": true
-        },
-        {
-          "id": "d7b526cb2ba2",
-          "cat": "coin",
-          "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
-          "link": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
-          "source": "CryptoSlate",
-          "summary": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the cr…",
-          "published": "2027-01-01T15:30:01Z",
-          "published_kst": "2027-01-02 00:30",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "afae557f468b",
-          "cat": "coin",
-          "title": "Prediction market mania: Where do they go from here?",
-          "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
-          "source": "The Block",
-          "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
-          "published": "2027-01-01T15:01:02Z",
-          "published_kst": "2027-01-02 00:01",
-          "score": 3.5,
-          "sent": false
-        },
-        {
-          "id": "cc1ee89dd89e",
-          "cat": "coin",
-          "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
-          "link": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
-          "source": "CryptoSlate",
-          "summary": "Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone. Read the full story on CryptoSlat…",
-          "published": "2027-01-01T14:30:06Z",
-          "published_kst": "2027-01-01 23:30",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "6bfabe38ef3d",
-          "cat": "coin",
-          "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-          "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
-          "source": "Decrypt",
-          "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
-          "published": "2027-01-01T14:01:03Z",
-          "published_kst": "2027-01-01 23:01",
+          "title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T17:35:52Z",
+          "published_kst": "2027-01-02 02:35",
           "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "f13098f58095",
-          "cat": "coin",
-          "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-          "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
-          "published": "2027-01-01T13:33:03Z",
-          "published_kst": "2027-01-01 22:33",
-          "score": 4.5,
-          "sent": false
+          "sent": true
         }
       ]
     },
@@ -256,7 +256,7 @@
           "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
           "published": "2027-01-01T17:25:18Z",
           "published_kst": "2027-01-02 02:25",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -272,6 +272,30 @@
           "sent": true
         },
         {
+          "id": "2ff7254e1831",
+          "cat": "kr",
+          "title": "지난해 외국인 코스피 232조 순매도…연말엔 매도세 주춤",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJUGNZX2lvM0JMckZFaDJfeVYydGh0VW93Rk1VNTcwemdmSm1FdWV6anNsMUk3dkx0Zl9rdG5CeGxQSXRUUnI5dHJUX2xPLTN6YTZEQnYxTDFkMGJUd1NHZ1BjN3VyR01y?oc=5",
+          "source": "공감신문",
+          "summary": "",
+          "published": "2027-01-01T10:49:43Z",
+          "published_kst": "2027-01-01 19:49",
+          "score": 7.0,
+          "sent": true
+        },
+        {
+          "id": "ff4346e11a2a",
+          "cat": "kr",
+          "title": "외국인 232조 팔아치웠는데…그 와중에 주식 쓸어 담은 ‘뜻밖의 큰손’ [투자360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBudEE5UW1QR2tTVDBVY2FPa3RKeEtvaVc3T0VnMHJFMFh5dGpGTFVaVFNWQ3dHcDhrQWpIQW5LMlVQN1dkZVRBV0ROYXVkdy1JUjJzamNn?oc=5",
+          "source": "헤럴드경제",
+          "summary": "",
+          "published": "2027-01-01T08:40:00Z",
+          "published_kst": "2027-01-01 17:40",
+          "score": 5.0,
+          "sent": false
+        },
+        {
           "id": "126858129306",
           "cat": "kr",
           "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
@@ -281,6 +305,30 @@
           "published": "2027-01-01T01:10:52Z",
           "published_kst": "2027-01-01 10:10",
           "score": 2.0,
+          "sent": false
+        },
+        {
+          "id": "73125994795d",
+          "cat": "kr",
+          "title": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYzRUM2xfenVLa0FtS202SURiR1BJcnZoWGNmWGFuS0lCS01uZnBtZDVyMkhJQV94cUVkSFV2MGdnck1jWkxJekF3SEpXMVgtYzlYT3dkR0RqS1ZTSHJRUmFhbC01T19sTzVmT0lqTFR3UUtu?oc=5",
+          "source": "부산일보",
+          "summary": "",
+          "published": "2027-01-01T00:36:06Z",
+          "published_kst": "2027-01-01 09:36",
+          "score": 4.0,
+          "sent": false
+        },
+        {
+          "id": "cb8920013e1b",
+          "cat": "kr",
+          "title": "[증시전망대] 외국인 ‘셀코리아’ 숨 고르기…“연준 금리인상 끝나야 진짜 ‘사자’ 온다”",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWbnYwRWR1T0dQWnVZa2hyU0tBeTFUdm1kU05aQV9CTnZQUU83c1lPZzJlUG1IMWk3WGRCWmhGYTI2cE5Vb0ZwQzdCSFg3TWhlNEJJQWplVVpMdk9hdjhvN1NoYVBYQ1poUTFZ0gFvQVVfeXFMTlBGYnQ2U1ctckdTdE1jZ0NqNlB0cVNReWg0cWJWbFJXRklRSlkyYWtYZFlmcDROZ3lLdGhxSmlTbjZtVXpKbEdHbjlPY011ek54Nk1FOTRpdkpfR2RySjVFWVl3OXYzcTlhZXlKc3ZF?oc=5",
+          "source": "뉴스로드",
+          "summary": "",
+          "published": "2026-12-31T23:51:09Z",
+          "published_kst": "2027-01-01 08:51",
+          "score": 6.0,
           "sent": false
         },
         {
@@ -335,84 +383,36 @@
           "id": "ce4e2c59ac87",
           "cat": "kr",
           "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
-          "link": "https://www.yna.co.kr/view/AKR20261229128700008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 황철환 기자 = 작년 한 해 유가증권시장에서만 232조원을 순매도하며 역대급 '팔자' 행진을 이어갔던 외국인의 매도세가 주춤하...",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82ZmFTTi1EY1NabHZuMjd6eUdZYXJNNVZycWRaemZKYWE1aHBLTFZRRVNRMFdUUW5zRmw1blc3MnZXZzJBS29wVjlOeFZkNXRGZkE?oc=5",
+          "source": "매일경제 마켓",
+          "summary": "",
           "published": "2026-12-31T21:00:16Z",
           "published_kst": "2027-01-01 06:00",
-          "score": 8.0,
+          "score": 6.0,
           "sent": false
         },
         {
           "id": "99ce35ca0613",
           "cat": "kr",
           "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
-          "link": "https://www.yna.co.kr/view/AKR20261231152800002",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 채새롬 기자 = 외환당국이 올해 3분기 외환시장에서 시장 안정 조치 내역 공개 이후 최대 규모인 180억달러를 순매수한 것으로...",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UUWxld2VDc0J4R05qdndGWElfVWl6Znp1VTdsZDgxVmFmclJZbTdCRTVkQ1FnWVdNT3B3MFRPWTN2ZXpVUTlGSlc3WkdCSEdZZUJ6bmhsTmtFcWvSAWBBVV95cUxOLUFfRTlhT2RVX3pWbTU0U2VPWGZzUjM1OEVJeUFLZ1FLbDNpMTF4dUdsa1RkalhPYWhsV09jajhKSXk1WmNVcXR0SlRWMTByc0M5S255ekdWMUtfWGVMZE0?oc=5",
+          "source": "연합뉴스",
+          "summary": "",
           "published": "2026-12-31T09:46:03Z",
           "published_kst": "2026-12-31 18:46",
+          "score": 5.5,
+          "sent": false
+        },
+        {
+          "id": "46aad0878efa",
+          "cat": "kr",
+          "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
+          "source": "헤럴드경제 미주판",
+          "summary": "",
+          "published": "2026-12-31T09:03:00Z",
+          "published_kst": "2026-12-31 18:03",
           "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "8a5ba63e46aa",
-          "cat": "kr",
-          "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
-          "link": "https://www.yna.co.kr/view/AKR20261231145000004",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 윤민혁 기자 = 정부가 보복성 조치로 한국은행을 지방 이전 대상에 포함했다는 취지의 영상을 유포한 유튜버에 대해 경찰이 입건 ...",
-          "published": "2026-12-31T08:45:58Z",
-          "published_kst": "2026-12-31 17:45",
-          "score": 2.0,
-          "sent": false
-        },
-        {
-          "id": "c99e6be2bf74",
-          "cat": "kr",
-          "title": "국고채 금리 일제히 보합 …3년물 올해 56bp 상승",
-          "link": "https://www.yna.co.kr/view/AKR20261231135551008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 강수지 기자 = 31일 국고채 금리는 보합으로 올해 거래를 마무리했다.",
-          "published": "2026-12-31T07:52:02Z",
-          "published_kst": "2026-12-31 16:52",
-          "score": 4.0,
-          "sent": false
-        },
-        {
-          "id": "e693a5658ce1",
-          "cat": "kr",
-          "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
-          "link": "https://www.yna.co.kr/view/AKR20261231123500003",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 박초롱 기자 = 삼성전자와 SK하이닉스가 중국 반도체 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내 갱신하기 어려...",
-          "published": "2026-12-31T07:44:24Z",
-          "published_kst": "2026-12-31 16:44",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "ebd17459a4b6",
-          "cat": "kr",
-          "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
-          "link": "https://www.yna.co.kr/view/AKR20261231126600002",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
-          "published": "2026-12-31T07:09:57Z",
-          "published_kst": "2026-12-31 16:09",
-          "score": 2.0,
-          "sent": false
-        },
-        {
-          "id": "8df5749daee6",
-          "cat": "kr",
-          "title": "미코 \"종속회사 현대중공업파워시스템 주식 453억원에 추가취득\"",
-          "link": "https://www.yna.co.kr/view/AKR20261231126100008",
-          "source": "연합뉴스 경제",
-          "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
-          "published": "2026-12-31T07:06:16Z",
-          "published_kst": "2026-12-31 16:06",
-          "score": 6.0,
           "sent": false
         }
       ]
@@ -432,7 +432,7 @@
           "summary": "",
           "published": "2027-01-01T19:00:49Z",
           "published_kst": "2027-01-02 04:00",
-          "score": 8.5,
+          "score": 7.0,
           "sent": true
         },
         {
@@ -492,7 +492,7 @@
           "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
           "published": "2027-01-01T14:12:09Z",
           "published_kst": "2027-01-01 23:12",
-          "score": 4.0,
+          "score": 3.0,
           "sent": false
         },
         {
@@ -508,6 +508,18 @@
           "sent": false
         },
         {
+          "id": "c94461247fc0",
+          "cat": "us",
+          "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVRQQWFiTDRKTGtUWWtDblpJT3BuMGlsSV85NGVNTmdQX1BOX256cVU3VHVQWUROSkdRLVYxdFVIbXFtaGtxbXF2d3VJM2NPbW5QbTFMaEVpT3BsZFlmN1FwWi02V0gtcG1SUzRsb1dMekw0N0pGckNkSnpzOEhqaw?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2027-01-01T07:06:48Z",
+          "published_kst": "2027-01-01 16:06",
+          "score": 2.0,
+          "sent": false
+        },
+        {
           "id": "ac466d11df5b",
           "cat": "us",
           "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
@@ -517,6 +529,30 @@
           "published": "2027-01-01T05:00:10Z",
           "published_kst": "2027-01-01 14:00",
           "score": 2.0,
+          "sent": false
+        },
+        {
+          "id": "f75ebcee39f0",
+          "cat": "us",
+          "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
+          "source": "조선일보",
+          "summary": "",
+          "published": "2027-01-01T04:36:43Z",
+          "published_kst": "2027-01-01 13:36",
+          "score": 4.0,
+          "sent": false
+        },
+        {
+          "id": "ab67a41a9031",
+          "cat": "us",
+          "title": "엔비디아 주가 지난해 27.7% 급락...월가는 올해 66% 반등 기대",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWm50ajJnLTlyLUJKcy13ZzlMVjlNZTk5SXdFR2Z4bzE4X2FyNzN0R015Qzl4RlR1am9qQk1LaXp3Vm55VmtpQnZMSkRrOUo3ODZvUHhzSG5IOGU4Zm03N3o3Rm92NVU?oc=5",
+          "source": "M이코노미뉴스",
+          "summary": "",
+          "published": "2027-01-01T04:28:19Z",
+          "published_kst": "2027-01-01 13:28",
+          "score": 4.0,
           "sent": false
         },
         {
@@ -532,69 +568,105 @@
           "sent": false
         },
         {
-          "id": "cdbd5d83c176",
+          "id": "b2c36931764d",
           "cat": "us",
-          "title": "Trump hikes Canada auto tariffs to 35%",
-          "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-          "source": "CNBC Top News",
-          "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-          "published": "2026-12-31T23:22:08Z",
-          "published_kst": "2027-01-01 08:22",
-          "score": 2.0,
+          "title": "주가 44% 빠진 엔비디아에 무슨 배짱…월가가 찍은 목표가 '223달러'",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbklRdHVJRm1MZnlic2xWOEFKT1c0bGIwTkNkV2ZOWWVteVpHY2xKRjdfcmEtRzJVMEw0Wm1mdzNVUXJkNEpzMmVlTEFjVXl6TUZxQ0xING1SWlV5cUNMag?oc=5",
+          "source": "아시아경제",
+          "summary": "",
+          "published": "2027-01-01T02:33:17Z",
+          "published_kst": "2027-01-01 11:33",
+          "score": 6.0,
           "sent": false
         },
         {
-          "id": "307e4aa3e771",
+          "id": "8c4f39df7455",
           "cat": "us",
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "source": "The Guardian Business",
-          "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive part…",
-          "published": "2026-12-31T23:20:27Z",
-          "published_kst": "2027-01-01 08:20",
-          "score": 2.0,
-          "sent": false
-        },
-        {
-          "id": "bbcd7cbc31f6",
-          "cat": "us",
-          "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-          "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-          "source": "CNBC Top News",
-          "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-          "published": "2026-12-31T19:29:07Z",
-          "published_kst": "2027-01-01 04:29",
+          "title": "엔비디아 30% 가까이 빠졌는데…그래도 '사라'는 월가, 왜?",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiOW5BZVRpWXZtZkVHdlluNXZDRjg0WjR3OTQ4QUdTbTJOYjFUYmpuUE40Q1YtaUpZRlBicGRpSzl6MnhrQ3NiSXZHYWRNNEEy?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T02:21:23Z",
+          "published_kst": "2027-01-01 11:21",
           "score": 4.0,
-          "sent": true
-        },
-        {
-          "id": "1f7ac7c53d13",
-          "cat": "us",
-          "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-          "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-          "source": "CNBC Top News",
-          "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-          "published": "2026-12-31T19:21:31Z",
-          "published_kst": "2027-01-01 04:21",
-          "score": 2.0,
           "sent": false
-        },
-        {
-          "id": "3e9aeca28d0e",
-          "cat": "us",
-          "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
-          "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
-          "source": "CNBC Markets",
-          "summary": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
-          "published": "2026-12-31T17:56:19Z",
-          "published_kst": "2027-01-01 02:56",
-          "score": 4.0,
-          "sent": true
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "8914520d04f1",
+      "cat": "coin",
+      "title": "美 IRS, 외국인 스테이킹 보상 원천징수 완화…이더리움 ETF 투자자 수혜 기대",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkTWlzY2NDNW10SEhOalZzU1JTd1JxaTJTU3czRno1eHZmZEd5N3FsTXU0X2JOd0JMUWFMZ0VoNndHWlRLaEZqejU0MTloOC1t?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T20:11:48Z",
+      "published_kst": "2027-01-02 05:11",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "d2a4639dd0bf",
+      "cat": "coin",
+      "title": "美 법무부, 엑스알피·비트코인 등 108억원 규모 가상자산 몰수 추진…89% 바이낸스서 압류",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoVy1LVEZQMnFhb0RhT3Jlci1XMllKcFRzSFpZZEdTN25Cbnd3WGMzdENNdGhqMzd3bGVIMFIzR2lVRVdHWWRzSkFQMF9HLWNZ?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T20:10:18Z",
+      "published_kst": "2027-01-02 05:10",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "5e384109496e",
+      "cat": "coin",
+      "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+      "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+      "source": "The Block",
+      "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+      "published": "2027-01-01T20:04:02Z",
+      "published_kst": "2027-01-02 05:04",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "e734209dd458",
+      "cat": "coin",
+      "title": "[모닝 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,058달러, 이더리움 1,610달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZcmwxSTNGODBtU1FHbkc4NFU2Ml9WcVlkenhCX3BoMWdaUlJkbTRDLTd2eVNfRnpYWEZsUXFaMmh1ZzB1LXdhcHVqWFVBeC15bFQ3clJTd1rSAV5BVV95cUxOeVRNNWlxVjhndUlfWWg1NDRVa2NZYXlLNU5ZNUZ0Ylc5Uk5rTVUtVmVMUVpuNEpVdV9LMHp3cExHVGhjS1RPWl9mbHJycWVKZThIdFpYUTVQbm9kYzJB?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2027-01-01T20:02:26Z",
+      "published_kst": "2027-01-02 05:02",
+      "score": 15.0,
+      "sent": true
+    },
+    {
+      "id": "87c6f390fa00",
+      "cat": "coin",
+      "title": "도지코인(DOGE) 공개키 72% 노출 경고…비트코인 2.6배, 매도 압력은 0.13%?",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfWmo4bEJneUV2QUthYzU0amYxQTV5WGhRam9OREM2ZF9lQWRNcGRfbXR0TEZRQ2txOXVOMXlGejJqZktkYV96NXYxMUhNU3dnTGdkWnhOc1dOS1c1VWU2U2pPVGdPaFk?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2027-01-01T19:49:39Z",
+      "published_kst": "2027-01-02 04:49",
+      "score": 15.0,
+      "sent": true
+    },
+    {
+      "id": "46fa4622b843",
+      "cat": "coin",
+      "title": "비트코인, 2026년 43.7% 하락으로 마감… 2022년 이후 최악의 한 해",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDRSdFFQcXZ1LWNVVUVRNk5pYktDb3U3NVduUW1TaS13Um5GVnVyX1ItYlpTUlZNWVc1NzBheWhfOGNkdS1Xd0dXN0Noam5WaDhxNGo4aWZjZmFSSlBERTNVb3lWa1lNbTFUbWl5dVk5SG11ck9ZTXVZdFk5Qk0xTXFWZ1VMVXEyeFZMYXVfcnU?oc=5",
+      "source": "Cryptonews",
+      "summary": "",
+      "published": "2027-01-01T19:40:59Z",
+      "published_kst": "2027-01-02 04:40",
+      "score": 11.0,
+      "sent": false
+    },
     {
       "id": "d5877050db80",
       "cat": "coin",
@@ -608,6 +680,18 @@
       "sent": true
     },
     {
+      "id": "352f7c8d9703",
+      "cat": "coin",
+      "title": "비트코인 개발자 1,140명이 커밋 4만 4,510건 남겨…17년 집계 사상 최고 활동",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45ZGdPTDVwelY0QjhhS1NFRGFQOFlSWWg5eEV1dUxCRXVrbjZVbVEzNmtneVdLd0hoQVM5cjJCNURmLVlCaDFfTU1ld0s3UkY1Sm5HQ1NB?oc=5",
+      "source": "위키트리",
+      "summary": "",
+      "published": "2027-01-01T19:06:00Z",
+      "published_kst": "2027-01-02 04:06",
+      "score": 9.5,
+      "sent": false
+    },
+    {
       "id": "cff12f8b4e30",
       "cat": "us",
       "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
@@ -616,7 +700,7 @@
       "summary": "",
       "published": "2027-01-01T19:00:49Z",
       "published_kst": "2027-01-02 04:00",
-      "score": 8.5,
+      "score": 7.0,
       "sent": true
     },
     {
@@ -630,6 +714,30 @@
       "published_kst": "2027-01-02 03:30",
       "score": 5.5,
       "sent": false
+    },
+    {
+      "id": "ad26da41f16e",
+      "cat": "coin",
+      "title": "사토시 시대 비트코인 지갑들, 2026년 잇따라 깨어났다…17년 만에 이동한 물량도",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kQ010SEdHby1JZS1BX3pfcHp5VHFCTnhfbmNxMTg4eDFya3dyWXV5eVNERHNkel80SEVtS1p1Z09yQ24xR0VObnZhcVdKLS1C?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T18:25:31Z",
+      "published_kst": "2027-01-02 03:25",
+      "score": 9.5,
+      "sent": true
+    },
+    {
+      "id": "b0495aaeecce",
+      "cat": "coin",
+      "title": "비트코인 옵션 변동폭 추정치, 고용·물가 지표 주간 81달러 차",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tLXVYQk9RVWpLX3U0U1hSS3BDR2YtaW01QXBTNHVOMnZiVWk5WFR1OG9oeWpwYTJlMndoRTNGTHhHY0xTTHV4WThEamFyZURqSTA2SGo3M0NBLTVJWDk2aNIBZkFVX3lxTE43MDNLajVIN0p0a0FKeTZQN2pwdVdfcFg5dDBZV2hBOWlzYld4VkpJR3dPMUxuWTZxc1RPYUsxeGdNd0JlRUhMUzRqVE5CMnp6a29ISmJKTzY3TUdabE5WeEk4cm8xdw?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2027-01-01T18:09:08Z",
+      "published_kst": "2027-01-02 03:09",
+      "score": 9.5,
+      "sent": true
     },
     {
       "id": "e19fea21150c",
@@ -680,16 +788,16 @@
       "sent": true
     },
     {
-      "id": "18b9a86da91a",
+      "id": "3a93d6f58105",
       "cat": "coin",
-      "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
-      "link": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
-      "source": "CryptoSlate",
-      "summary": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto…",
-      "published": "2027-01-01T17:30:03Z",
-      "published_kst": "2027-01-02 02:30",
-      "score": 7.5,
-      "sent": false
+      "title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T17:35:52Z",
+      "published_kst": "2027-01-02 02:35",
+      "score": 9.5,
+      "sent": true
     },
     {
       "id": "680f876a3bdf",
@@ -700,19 +808,7 @@
       "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
       "published": "2027-01-01T17:25:18Z",
       "published_kst": "2027-01-02 02:25",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "5f9984482d71",
-      "cat": "coin",
-      "title": "Where crypto’s biggest predictions went wrong in 2026",
-      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
-      "published": "2027-01-01T17:13:39Z",
-      "published_kst": "2027-01-02 02:13",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -728,42 +824,6 @@
       "sent": true
     },
     {
-      "id": "e659aed7ccd4",
-      "cat": "coin",
-      "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
-      "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
-      "source": "CryptoSlate",
-      "summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million…",
-      "published": "2027-01-01T16:30:28Z",
-      "published_kst": "2027-01-02 01:30",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "e1d191b9e6fe",
-      "cat": "coin",
-      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
-      "published": "2027-01-01T16:14:13Z",
-      "published_kst": "2027-01-02 01:14",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "4e03a11cb3f3",
-      "cat": "coin",
-      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
-      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
-      "source": "Decrypt",
-      "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
-      "published": "2027-01-01T16:01:04Z",
-      "published_kst": "2027-01-02 01:01",
-      "score": 5.5,
-      "sent": true
-    },
-    {
       "id": "3129d0df7e54",
       "cat": "us",
       "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
@@ -774,30 +834,6 @@
       "published_kst": "2027-01-02 00:55",
       "score": 7.5,
       "sent": true
-    },
-    {
-      "id": "d7b526cb2ba2",
-      "cat": "coin",
-      "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
-      "link": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
-      "source": "CryptoSlate",
-      "summary": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the cr…",
-      "published": "2027-01-01T15:30:01Z",
-      "published_kst": "2027-01-02 00:30",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "afae557f468b",
-      "cat": "coin",
-      "title": "Prediction market mania: Where do they go from here?",
-      "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
-      "source": "The Block",
-      "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
-      "published": "2027-01-01T15:01:02Z",
-      "published_kst": "2027-01-02 00:01",
-      "score": 3.5,
-      "sent": false
     },
     {
       "id": "c281881bf5d8",
@@ -812,18 +848,6 @@
       "sent": true
     },
     {
-      "id": "cc1ee89dd89e",
-      "cat": "coin",
-      "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
-      "link": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
-      "source": "CryptoSlate",
-      "summary": "Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone. Read the full story on CryptoSlat…",
-      "published": "2027-01-01T14:30:06Z",
-      "published_kst": "2027-01-01 23:30",
-      "score": 8.0,
-      "sent": false
-    },
-    {
       "id": "b5b30737e1ff",
       "cat": "us",
       "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
@@ -832,31 +856,7 @@
       "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
       "published": "2027-01-01T14:12:09Z",
       "published_kst": "2027-01-01 23:12",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "6bfabe38ef3d",
-      "cat": "coin",
-      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
-      "source": "Decrypt",
-      "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
-      "published": "2027-01-01T14:01:03Z",
-      "published_kst": "2027-01-01 23:01",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "f13098f58095",
-      "cat": "coin",
-      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
-      "published": "2027-01-01T13:33:03Z",
-      "published_kst": "2027-01-01 22:33",
-      "score": 4.5,
+      "score": 3.0,
       "sent": false
     },
     {
@@ -872,6 +872,42 @@
       "sent": false
     },
     {
+      "id": "2ff7254e1831",
+      "cat": "kr",
+      "title": "지난해 외국인 코스피 232조 순매도…연말엔 매도세 주춤",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJUGNZX2lvM0JMckZFaDJfeVYydGh0VW93Rk1VNTcwemdmSm1FdWV6anNsMUk3dkx0Zl9rdG5CeGxQSXRUUnI5dHJUX2xPLTN6YTZEQnYxTDFkMGJUd1NHZ1BjN3VyR01y?oc=5",
+      "source": "공감신문",
+      "summary": "",
+      "published": "2027-01-01T10:49:43Z",
+      "published_kst": "2027-01-01 19:49",
+      "score": 7.0,
+      "sent": true
+    },
+    {
+      "id": "ff4346e11a2a",
+      "cat": "kr",
+      "title": "외국인 232조 팔아치웠는데…그 와중에 주식 쓸어 담은 ‘뜻밖의 큰손’ [투자360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBudEE5UW1QR2tTVDBVY2FPa3RKeEtvaVc3T0VnMHJFMFh5dGpGTFVaVFNWQ3dHcDhrQWpIQW5LMlVQN1dkZVRBV0ROYXVkdy1JUjJzamNn?oc=5",
+      "source": "헤럴드경제",
+      "summary": "",
+      "published": "2027-01-01T08:40:00Z",
+      "published_kst": "2027-01-01 17:40",
+      "score": 5.0,
+      "sent": false
+    },
+    {
+      "id": "c94461247fc0",
+      "cat": "us",
+      "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVRQQWFiTDRKTGtUWWtDblpJT3BuMGlsSV85NGVNTmdQX1BOX256cVU3VHVQWUROSkdRLVYxdFVIbXFtaGtxbXF2d3VJM2NPbW5QbTFMaEVpT3BsZFlmN1FwWi02V0gtcG1SUzRsb1dMekw0N0pGckNkSnpzOEhqaw?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2027-01-01T07:06:48Z",
+      "published_kst": "2027-01-01 16:06",
+      "score": 2.0,
+      "sent": false
+    },
+    {
       "id": "ac466d11df5b",
       "cat": "us",
       "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
@@ -881,6 +917,30 @@
       "published": "2027-01-01T05:00:10Z",
       "published_kst": "2027-01-01 14:00",
       "score": 2.0,
+      "sent": false
+    },
+    {
+      "id": "f75ebcee39f0",
+      "cat": "us",
+      "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
+      "source": "조선일보",
+      "summary": "",
+      "published": "2027-01-01T04:36:43Z",
+      "published_kst": "2027-01-01 13:36",
+      "score": 4.0,
+      "sent": false
+    },
+    {
+      "id": "ab67a41a9031",
+      "cat": "us",
+      "title": "엔비디아 주가 지난해 27.7% 급락...월가는 올해 66% 반등 기대",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWm50ajJnLTlyLUJKcy13ZzlMVjlNZTk5SXdFR2Z4bzE4X2FyNzN0R015Qzl4RlR1am9qQk1LaXp3Vm55VmtpQnZMSkRrOUo3ODZvUHhzSG5IOGU4Zm03N3o3Rm92NVU?oc=5",
+      "source": "M이코노미뉴스",
+      "summary": "",
+      "published": "2027-01-01T04:28:19Z",
+      "published_kst": "2027-01-01 13:28",
+      "score": 4.0,
       "sent": false
     },
     {
@@ -896,6 +956,30 @@
       "sent": false
     },
     {
+      "id": "b2c36931764d",
+      "cat": "us",
+      "title": "주가 44% 빠진 엔비디아에 무슨 배짱…월가가 찍은 목표가 '223달러'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbklRdHVJRm1MZnlic2xWOEFKT1c0bGIwTkNkV2ZOWWVteVpHY2xKRjdfcmEtRzJVMEw0Wm1mdzNVUXJkNEpzMmVlTEFjVXl6TUZxQ0xING1SWlV5cUNMag?oc=5",
+      "source": "아시아경제",
+      "summary": "",
+      "published": "2027-01-01T02:33:17Z",
+      "published_kst": "2027-01-01 11:33",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "8c4f39df7455",
+      "cat": "us",
+      "title": "엔비디아 30% 가까이 빠졌는데…그래도 '사라'는 월가, 왜?",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiOW5BZVRpWXZtZkVHdlluNXZDRjg0WjR3OTQ4QUdTbTJOYjFUYmpuUE40Q1YtaUpZRlBicGRpSzl6MnhrQ3NiSXZHYWRNNEEy?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T02:21:23Z",
+      "published_kst": "2027-01-01 11:21",
+      "score": 4.0,
+      "sent": false
+    },
+    {
       "id": "126858129306",
       "cat": "kr",
       "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
@@ -908,27 +992,27 @@
       "sent": false
     },
     {
-      "id": "cdbd5d83c176",
-      "cat": "us",
-      "title": "Trump hikes Canada auto tariffs to 35%",
-      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "source": "CNBC Top News",
-      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-      "published": "2026-12-31T23:22:08Z",
-      "published_kst": "2027-01-01 08:22",
-      "score": 2.0,
+      "id": "73125994795d",
+      "cat": "kr",
+      "title": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYzRUM2xfenVLa0FtS202SURiR1BJcnZoWGNmWGFuS0lCS01uZnBtZDVyMkhJQV94cUVkSFV2MGdnck1jWkxJekF3SEpXMVgtYzlYT3dkR0RqS1ZTSHJRUmFhbC01T19sTzVmT0lqTFR3UUtu?oc=5",
+      "source": "부산일보",
+      "summary": "",
+      "published": "2027-01-01T00:36:06Z",
+      "published_kst": "2027-01-01 09:36",
+      "score": 4.0,
       "sent": false
     },
     {
-      "id": "307e4aa3e771",
-      "cat": "us",
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "source": "The Guardian Business",
-      "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive part…",
-      "published": "2026-12-31T23:20:27Z",
-      "published_kst": "2027-01-01 08:20",
-      "score": 2.0,
+      "id": "cb8920013e1b",
+      "cat": "kr",
+      "title": "[증시전망대] 외국인 ‘셀코리아’ 숨 고르기…“연준 금리인상 끝나야 진짜 ‘사자’ 온다”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWbnYwRWR1T0dQWnVZa2hyU0tBeTFUdm1kU05aQV9CTnZQUU83c1lPZzJlUG1IMWk3WGRCWmhGYTI2cE5Vb0ZwQzdCSFg3TWhlNEJJQWplVVpMdk9hdjhvN1NoYVBYQ1poUTFZ0gFvQVVfeXFMTlBGYnQ2U1ctckdTdE1jZ0NqNlB0cVNReWg0cWJWbFJXRklRSlkyYWtYZFlmcDROZ3lLdGhxSmlTbjZtVXpKbEdHbjlPY011ek54Nk1FOTRpdkpfR2RySjVFWVl3OXYzcTlhZXlKc3ZF?oc=5",
+      "source": "뉴스로드",
+      "summary": "",
+      "published": "2026-12-31T23:51:09Z",
+      "published_kst": "2027-01-01 08:51",
+      "score": 6.0,
       "sent": false
     },
     {
@@ -983,120 +1067,36 @@
       "id": "ce4e2c59ac87",
       "cat": "kr",
       "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
-      "link": "https://www.yna.co.kr/view/AKR20261229128700008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 황철환 기자 = 작년 한 해 유가증권시장에서만 232조원을 순매도하며 역대급 '팔자' 행진을 이어갔던 외국인의 매도세가 주춤하...",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82ZmFTTi1EY1NabHZuMjd6eUdZYXJNNVZycWRaemZKYWE1aHBLTFZRRVNRMFdUUW5zRmw1blc3MnZXZzJBS29wVjlOeFZkNXRGZkE?oc=5",
+      "source": "매일경제 마켓",
+      "summary": "",
       "published": "2026-12-31T21:00:16Z",
       "published_kst": "2027-01-01 06:00",
-      "score": 8.0,
+      "score": 6.0,
       "sent": false
-    },
-    {
-      "id": "bbcd7cbc31f6",
-      "cat": "us",
-      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-      "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-      "source": "CNBC Top News",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "published": "2026-12-31T19:29:07Z",
-      "published_kst": "2027-01-01 04:29",
-      "score": 4.0,
-      "sent": true
-    },
-    {
-      "id": "1f7ac7c53d13",
-      "cat": "us",
-      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "source": "CNBC Top News",
-      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "published": "2026-12-31T19:21:31Z",
-      "published_kst": "2027-01-01 04:21",
-      "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "3e9aeca28d0e",
-      "cat": "us",
-      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
-      "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
-      "source": "CNBC Markets",
-      "summary": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
-      "published": "2026-12-31T17:56:19Z",
-      "published_kst": "2027-01-01 02:56",
-      "score": 4.0,
-      "sent": true
     },
     {
       "id": "99ce35ca0613",
       "cat": "kr",
       "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
-      "link": "https://www.yna.co.kr/view/AKR20261231152800002",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 채새롬 기자 = 외환당국이 올해 3분기 외환시장에서 시장 안정 조치 내역 공개 이후 최대 규모인 180억달러를 순매수한 것으로...",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UUWxld2VDc0J4R05qdndGWElfVWl6Znp1VTdsZDgxVmFmclJZbTdCRTVkQ1FnWVdNT3B3MFRPWTN2ZXpVUTlGSlc3WkdCSEdZZUJ6bmhsTmtFcWvSAWBBVV95cUxOLUFfRTlhT2RVX3pWbTU0U2VPWGZzUjM1OEVJeUFLZ1FLbDNpMTF4dUdsa1RkalhPYWhsV09jajhKSXk1WmNVcXR0SlRWMTByc0M5S255ekdWMUtfWGVMZE0?oc=5",
+      "source": "연합뉴스",
+      "summary": "",
       "published": "2026-12-31T09:46:03Z",
       "published_kst": "2026-12-31 18:46",
+      "score": 5.5,
+      "sent": false
+    },
+    {
+      "id": "46aad0878efa",
+      "cat": "kr",
+      "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
+      "source": "헤럴드경제 미주판",
+      "summary": "",
+      "published": "2026-12-31T09:03:00Z",
+      "published_kst": "2026-12-31 18:03",
       "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "8a5ba63e46aa",
-      "cat": "kr",
-      "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
-      "link": "https://www.yna.co.kr/view/AKR20261231145000004",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 윤민혁 기자 = 정부가 보복성 조치로 한국은행을 지방 이전 대상에 포함했다는 취지의 영상을 유포한 유튜버에 대해 경찰이 입건 ...",
-      "published": "2026-12-31T08:45:58Z",
-      "published_kst": "2026-12-31 17:45",
-      "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "c99e6be2bf74",
-      "cat": "kr",
-      "title": "국고채 금리 일제히 보합 …3년물 올해 56bp 상승",
-      "link": "https://www.yna.co.kr/view/AKR20261231135551008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 강수지 기자 = 31일 국고채 금리는 보합으로 올해 거래를 마무리했다.",
-      "published": "2026-12-31T07:52:02Z",
-      "published_kst": "2026-12-31 16:52",
-      "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "e693a5658ce1",
-      "cat": "kr",
-      "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
-      "link": "https://www.yna.co.kr/view/AKR20261231123500003",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 박초롱 기자 = 삼성전자와 SK하이닉스가 중국 반도체 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내 갱신하기 어려...",
-      "published": "2026-12-31T07:44:24Z",
-      "published_kst": "2026-12-31 16:44",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "ebd17459a4b6",
-      "cat": "kr",
-      "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
-      "link": "https://www.yna.co.kr/view/AKR20261231126600002",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 올해 마지막 거래일인 31일 오후 3시 30분 1,325.9원을 기록했다.",
-      "published": "2026-12-31T07:09:57Z",
-      "published_kst": "2026-12-31 16:09",
-      "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "8df5749daee6",
-      "cat": "kr",
-      "title": "미코 \"종속회사 현대중공업파워시스템 주식 453억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231126100008",
-      "source": "연합뉴스 경제",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
-      "published": "2026-12-31T07:06:16Z",
-      "published_kst": "2026-12-31 16:06",
-      "score": 6.0,
       "sent": false
     }
   ],
