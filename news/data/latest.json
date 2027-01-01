@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T16:14:14Z",
-  "generated_at_kst": "2027-01-02 01:14",
+  "generated_at": "2027-01-01T17:11:09Z",
+  "generated_at_kst": "2027-01-02 02:11",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49127.0,
-        "krw": 65379246,
-        "change_24h": -0.68
+        "usd": 49243.0,
+        "krw": 65533103,
+        "change_24h": 0.46
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1618.8,
-        "krw": 2154318,
-        "change_24h": 1.15
+        "usd": 1623.75,
+        "krw": 2160911,
+        "change_24h": 2.67
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.75,
-        "krw": 80851,
-        "change_24h": 1.92
+        "usd": 61.0,
+        "krw": 81179,
+        "change_24h": 3.01
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 998,
-        "change_24h": 1.21
+        "krw": 1003,
+        "change_24h": 2.71
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T16:14:38Z"
+    "updated_at": "2027-01-01T17:11:39Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "47933d4dbaa5",
+          "cat": "coin",
+          "title": "비트코인 채굴 난이도, 사상 첫 연간 하락…AI 사업 전환에 해시레이트 회복도 불투명",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWTlRZjYzMjJMVnUzTllMS1lzX0xyNW5fQlZqbVc3TVpMUS13Nk9lSGU4WDJRRTI4bUFOS19zV2FmdkgtT09SbnRxeUN1QWkz?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T16:41:22Z",
+          "published_kst": "2027-01-02 01:41",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "f9e5da50478c",
+          "cat": "coin",
+          "title": "美 비트코인 현물 ETF, 출시 이후 첫 연간 순유출…지난해 약 80억달러 이탈",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FY05MS0JmOGdMdUFoYzFwQjVMSEZxRFZKM3RIbEN4eklMdEJPOGtfV0hZdU82V0RsWVRISWI2QzNLSHk2OTAtV0hVVExWQktV?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T16:31:20Z",
+          "published_kst": "2027-01-02 01:31",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "e659aed7ccd4",
+          "cat": "coin",
+          "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
+          "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+          "source": "CryptoSlate",
+          "summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million…",
+          "published": "2027-01-01T16:30:28Z",
+          "published_kst": "2027-01-02 01:30",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "e1d191b9e6fe",
+          "cat": "coin",
+          "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+          "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+          "published": "2027-01-01T16:14:13Z",
+          "published_kst": "2027-01-02 01:14",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "4e03a11cb3f3",
           "cat": "coin",
           "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
@@ -80,7 +128,7 @@
           "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
           "published": "2027-01-01T16:01:04Z",
           "published_kst": "2027-01-02 01:01",
-          "score": 8.5,
+          "score": 7.0,
           "sent": true
         },
         {
@@ -92,7 +140,7 @@
           "summary": "",
           "published": "2027-01-01T15:48:46Z",
           "published_kst": "2027-01-02 00:48",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -104,7 +152,7 @@
           "summary": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the cr…",
           "published": "2027-01-01T15:30:01Z",
           "published_kst": "2027-01-02 00:30",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -116,7 +164,7 @@
           "summary": "",
           "published": "2027-01-01T15:25:32Z",
           "published_kst": "2027-01-02 00:25",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -190,54 +238,6 @@
           "published_kst": "2027-01-01 23:34",
           "score": 9.5,
           "sent": false
-        },
-        {
-          "id": "cc1ee89dd89e",
-          "cat": "coin",
-          "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
-          "link": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
-          "source": "CryptoSlate",
-          "summary": "Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone. Read the full story on CryptoSlat…",
-          "published": "2027-01-01T14:30:06Z",
-          "published_kst": "2027-01-01 23:30",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "7575ff1d1d67",
-          "cat": "coin",
-          "title": "비트코인 현물 ETF, 어제 3233만6900달러 순유출…12개 ETF 전원 순유입 없어",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwLTc0ODdnNDMxZmgyWnctNmlaRDVpOTNIdVFpaVR0OF9fWWpLSDB6LURodU1CRDBVWHZMSFpJVWhMYlB2Vk1LdGhLbEZzbWhvVnhLUTJwQnNITXRIMlFVRndnTl94c3hpdW1rbjE1NVpaSzFNd01aUTZSZlBTMGs?oc=5",
-          "source": "PANews",
-          "summary": "",
-          "published": "2027-01-01T14:28:55Z",
-          "published_kst": "2027-01-01 23:28",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "d468c54c0614",
-          "cat": "coin",
-          "title": "발추나스 “비트코인, 17년간 50% 폭락 7번 버텼다”…ETF가 ‘중개인 문제’ 풀었다",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fR0c3LWJvUE5Ia1V2aU8xaExmZFBZdEUyUGhyRUkyM1Y2WFRtVEM2V1Z6YmZUal9WUjREYWd4LWJBRUtPWk1EUEFoYnV2bjlaNHlDaUxB?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2027-01-01T14:02:00Z",
-          "published_kst": "2027-01-01 23:02",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "6bfabe38ef3d",
-          "cat": "coin",
-          "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-          "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
-          "source": "Decrypt",
-          "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
-          "published": "2027-01-01T14:01:03Z",
-          "published_kst": "2027-01-01 23:01",
-          "score": 11.0,
-          "sent": false
         }
       ]
     },
@@ -280,7 +280,7 @@
           "summary": "",
           "published": "2027-01-01T10:49:43Z",
           "published_kst": "2027-01-01 19:49",
-          "score": 8.0,
+          "score": 7.0,
           "sent": true
         },
         {
@@ -424,6 +424,30 @@
       "count": 14,
       "items": [
         {
+          "id": "8ee34229d024",
+          "cat": "us",
+          "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+          "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2027-01-01T16:36:14Z",
+          "published_kst": "2027-01-02 01:36",
+          "score": 14.5,
+          "sent": true
+        },
+        {
+          "id": "3129d0df7e54",
+          "cat": "us",
+          "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
+          "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2027-01-01T15:55:02Z",
+          "published_kst": "2027-01-02 00:55",
+          "score": 9.0,
+          "sent": true
+        },
+        {
           "id": "b5b30737e1ff",
           "cat": "us",
           "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
@@ -444,7 +468,7 @@
           "summary": "",
           "published": "2027-01-01T11:00:16Z",
           "published_kst": "2027-01-01 20:00",
-          "score": 5.5,
+          "score": 4.5,
           "sent": false
         },
         {
@@ -468,7 +492,7 @@
           "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady…",
           "published": "2027-01-01T05:00:10Z",
           "published_kst": "2027-01-01 14:00",
-          "score": 3.0,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -480,7 +504,7 @@
           "summary": "",
           "published": "2027-01-01T04:36:43Z",
           "published_kst": "2027-01-01 13:36",
-          "score": 5.0,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -492,7 +516,7 @@
           "summary": "",
           "published": "2027-01-01T04:28:19Z",
           "published_kst": "2027-01-01 13:28",
-          "score": 5.0,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -566,30 +590,6 @@
           "published_kst": "2027-01-01 11:00",
           "score": 4.0,
           "sent": false
-        },
-        {
-          "id": "8c45e482be1f",
-          "cat": "us",
-          "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rm1QQjdSa1d4NjA2dVFRZjNXZ2gwcGVITTFDMjZ1REd3dGNaTDBZSzJLMzc3MHU0Vk9rVkZieFFMZDVwSGxsa1JoOEJwR2tYWUd1emxGR0JjVHfSAWBBVV95cUxQZjZ5b2VmdjR6Nm5QdW1TUDM5Yy1HSnJhOE90d1M1R2JHdjY0Ny13YjhwcGx6T3p4UXpyLWk5ZEdjd1BnaGN3RnlnWDVrTXRzVk5OUDdZWGhOVFRuLVMwY1g?oc=5",
-          "source": "연합뉴스",
-          "summary": "",
-          "published": "2027-01-01T01:44:54Z",
-          "published_kst": "2027-01-01 10:44",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "4e4a50b18566",
-          "cat": "us",
-          "title": "IBM, 연말 뉴욕증시 약세에 주가 하락…AI 투자 수익성에 쏠린 관심",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qeXFhUDBhX1c5akM2c3JoeFJsVDItdEpDVzgtOUZNem1rZVkwSlhoeUtCWXg4MDNHTFZXNTZGeU54UGFST2w0MmlhUmtqYzdpTlB5MWJsR25vVndxNFc4bmlDSlg5VVk?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2027-01-01T01:44:30Z",
-          "published_kst": "2027-01-01 10:44",
-          "score": 2.0,
-          "sent": false
         }
       ]
     }
@@ -608,6 +608,66 @@
       "sent": false
     },
     {
+      "id": "47933d4dbaa5",
+      "cat": "coin",
+      "title": "비트코인 채굴 난이도, 사상 첫 연간 하락…AI 사업 전환에 해시레이트 회복도 불투명",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWTlRZjYzMjJMVnUzTllMS1lzX0xyNW5fQlZqbVc3TVpMUS13Nk9lSGU4WDJRRTI4bUFOS19zV2FmdkgtT09SbnRxeUN1QWkz?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T16:41:22Z",
+      "published_kst": "2027-01-02 01:41",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "8ee34229d024",
+      "cat": "us",
+      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+      "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2027-01-01T16:36:14Z",
+      "published_kst": "2027-01-02 01:36",
+      "score": 14.5,
+      "sent": true
+    },
+    {
+      "id": "f9e5da50478c",
+      "cat": "coin",
+      "title": "美 비트코인 현물 ETF, 출시 이후 첫 연간 순유출…지난해 약 80억달러 이탈",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FY05MS0JmOGdMdUFoYzFwQjVMSEZxRFZKM3RIbEN4eklMdEJPOGtfV0hZdU82V0RsWVRISWI2QzNLSHk2OTAtV0hVVExWQktV?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T16:31:20Z",
+      "published_kst": "2027-01-02 01:31",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "e659aed7ccd4",
+      "cat": "coin",
+      "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
+      "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+      "source": "CryptoSlate",
+      "summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million…",
+      "published": "2027-01-01T16:30:28Z",
+      "published_kst": "2027-01-02 01:30",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "e1d191b9e6fe",
+      "cat": "coin",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+      "published": "2027-01-01T16:14:13Z",
+      "published_kst": "2027-01-02 01:14",
+      "score": 8.5,
+      "sent": false
+    },
+    {
       "id": "4e03a11cb3f3",
       "cat": "coin",
       "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
@@ -616,7 +676,19 @@
       "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
       "published": "2027-01-01T16:01:04Z",
       "published_kst": "2027-01-02 01:01",
-      "score": 8.5,
+      "score": 7.0,
+      "sent": true
+    },
+    {
+      "id": "3129d0df7e54",
+      "cat": "us",
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
+      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2027-01-01T15:55:02Z",
+      "published_kst": "2027-01-02 00:55",
+      "score": 9.0,
       "sent": true
     },
     {
@@ -628,7 +700,7 @@
       "summary": "",
       "published": "2027-01-01T15:48:46Z",
       "published_kst": "2027-01-02 00:48",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -640,7 +712,7 @@
       "summary": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the cr…",
       "published": "2027-01-01T15:30:01Z",
       "published_kst": "2027-01-02 00:30",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -652,7 +724,7 @@
       "summary": "",
       "published": "2027-01-01T15:25:32Z",
       "published_kst": "2027-01-02 00:25",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -740,30 +812,6 @@
       "sent": false
     },
     {
-      "id": "cc1ee89dd89e",
-      "cat": "coin",
-      "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
-      "link": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
-      "source": "CryptoSlate",
-      "summary": "Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone. Read the full story on CryptoSlat…",
-      "published": "2027-01-01T14:30:06Z",
-      "published_kst": "2027-01-01 23:30",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "7575ff1d1d67",
-      "cat": "coin",
-      "title": "비트코인 현물 ETF, 어제 3233만6900달러 순유출…12개 ETF 전원 순유입 없어",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwLTc0ODdnNDMxZmgyWnctNmlaRDVpOTNIdVFpaVR0OF9fWWpLSDB6LURodU1CRDBVWHZMSFpJVWhMYlB2Vk1LdGhLbEZzbWhvVnhLUTJwQnNITXRIMlFVRndnTl94c3hpdW1rbjE1NVpaSzFNd01aUTZSZlBTMGs?oc=5",
-      "source": "PANews",
-      "summary": "",
-      "published": "2027-01-01T14:28:55Z",
-      "published_kst": "2027-01-01 23:28",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "b5b30737e1ff",
       "cat": "us",
       "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
@@ -776,30 +824,6 @@
       "sent": false
     },
     {
-      "id": "d468c54c0614",
-      "cat": "coin",
-      "title": "발추나스 “비트코인, 17년간 50% 폭락 7번 버텼다”…ETF가 ‘중개인 문제’ 풀었다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fR0c3LWJvUE5Ia1V2aU8xaExmZFBZdEUyUGhyRUkyM1Y2WFRtVEM2V1Z6YmZUal9WUjREYWd4LWJBRUtPWk1EUEFoYnV2bjlaNHlDaUxB?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2027-01-01T14:02:00Z",
-      "published_kst": "2027-01-01 23:02",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "6bfabe38ef3d",
-      "cat": "coin",
-      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
-      "source": "Decrypt",
-      "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
-      "published": "2027-01-01T14:01:03Z",
-      "published_kst": "2027-01-01 23:01",
-      "score": 11.0,
-      "sent": false
-    },
-    {
       "id": "6ef86b79e677",
       "cat": "us",
       "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
@@ -808,7 +832,7 @@
       "summary": "",
       "published": "2027-01-01T11:00:16Z",
       "published_kst": "2027-01-01 20:00",
-      "score": 5.5,
+      "score": 4.5,
       "sent": false
     },
     {
@@ -820,7 +844,7 @@
       "summary": "",
       "published": "2027-01-01T10:49:43Z",
       "published_kst": "2027-01-01 19:49",
-      "score": 8.0,
+      "score": 7.0,
       "sent": true
     },
     {
@@ -856,7 +880,7 @@
       "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady…",
       "published": "2027-01-01T05:00:10Z",
       "published_kst": "2027-01-01 14:00",
-      "score": 3.0,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -868,7 +892,7 @@
       "summary": "",
       "published": "2027-01-01T04:36:43Z",
       "published_kst": "2027-01-01 13:36",
-      "score": 5.0,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -880,7 +904,7 @@
       "summary": "",
       "published": "2027-01-01T04:28:19Z",
       "published_kst": "2027-01-01 13:28",
-      "score": 5.0,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -953,30 +977,6 @@
       "published": "2027-01-01T02:00:55Z",
       "published_kst": "2027-01-01 11:00",
       "score": 4.0,
-      "sent": false
-    },
-    {
-      "id": "8c45e482be1f",
-      "cat": "us",
-      "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rm1QQjdSa1d4NjA2dVFRZjNXZ2gwcGVITTFDMjZ1REd3dGNaTDBZSzJLMzc3MHU0Vk9rVkZieFFMZDVwSGxsa1JoOEJwR2tYWUd1emxGR0JjVHfSAWBBVV95cUxQZjZ5b2VmdjR6Nm5QdW1TUDM5Yy1HSnJhOE90d1M1R2JHdjY0Ny13YjhwcGx6T3p4UXpyLWk5ZEdjd1BnaGN3RnlnWDVrTXRzVk5OUDdZWGhOVFRuLVMwY1g?oc=5",
-      "source": "연합뉴스",
-      "summary": "",
-      "published": "2027-01-01T01:44:54Z",
-      "published_kst": "2027-01-01 10:44",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "4e4a50b18566",
-      "cat": "us",
-      "title": "IBM, 연말 뉴욕증시 약세에 주가 하락…AI 투자 수익성에 쏠린 관심",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qeXFhUDBhX1c5akM2c3JoeFJsVDItdEpDVzgtOUZNem1rZVkwSlhoeUtCWXg4MDNHTFZXNTZGeU54UGFST2w0MmlhUmtqYzdpTlB5MWJsR25vVndxNFc4bmlDSlg5VVk?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2027-01-01T01:44:30Z",
-      "published_kst": "2027-01-01 10:44",
-      "score": 2.0,
       "sent": false
     },
     {
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 2,
-    "candidates": 2,
+    "sent_this_run": 4,
+    "candidates": 4,
     "first_run": false,
     "errors": []
   }
