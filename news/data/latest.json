@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T13:28:44Z",
-  "generated_at_kst": "2027-01-01 22:28",
+  "generated_at": "2027-01-01T14:23:18Z",
+  "generated_at_kst": "2027-01-01 23:23",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49491.0,
-        "krw": 65863578,
-        "change_24h": -2.68
+        "usd": 49329.0,
+        "krw": 65647764,
+        "change_24h": -2.91
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1622.91,
-        "krw": 2159792,
-        "change_24h": -0.69
+        "usd": 1617.32,
+        "krw": 2152353,
+        "change_24h": -1.36
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
         "usd": 60.95,
-        "krw": 81110,
-        "change_24h": -2.22
+        "krw": 81115,
+        "change_24h": -2.51
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 999,
-        "change_24h": -0.87
+        "krw": 996,
+        "change_24h": -1.09
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T13:29:08Z"
+    "updated_at": "2027-01-01T14:23:45Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,66 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "d468c54c0614",
+          "cat": "coin",
+          "title": "발추나스 “비트코인, 17년간 50% 폭락 7번 버텼다”…ETF가 ‘중개인 문제’ 풀었다",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fR0c3LWJvUE5Ia1V2aU8xaExmZFBZdEUyUGhyRUkyM1Y2WFRtVEM2V1Z6YmZUal9WUjREYWd4LWJBRUtPWk1EUEFoYnV2bjlaNHlDaUxB?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2027-01-01T14:02:00Z",
+          "published_kst": "2027-01-01 23:02",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "6bfabe38ef3d",
+          "cat": "coin",
+          "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+          "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+          "source": "Decrypt",
+          "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+          "published": "2027-01-01T14:01:03Z",
+          "published_kst": "2027-01-01 23:01",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "f13098f58095",
+          "cat": "coin",
+          "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+          "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+          "published": "2027-01-01T13:33:03Z",
+          "published_kst": "2027-01-01 22:33",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "82be068ac9e2",
+          "cat": "coin",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+          "published": "2027-01-01T13:31:03Z",
+          "published_kst": "2027-01-01 22:31",
+          "score": 14.5,
+          "sent": false
+        },
+        {
+          "id": "bbdb79b9b24a",
+          "cat": "coin",
+          "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
+          "link": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+          "source": "CryptoSlate",
+          "summary": "The desktop wallet again creates files older co-signers can open. External signing software still needs to read the newer format. Read the full story on CryptoSlate Understand the…",
+          "published": "2027-01-01T13:30:26Z",
+          "published_kst": "2027-01-01 22:30",
+          "score": 9.0,
+          "sent": false
+        },
         {
           "id": "0fd2fe809e8f",
           "cat": "coin",
@@ -92,7 +152,7 @@
           "summary": "Almost all crypto companies and asset managers entered 2026 arguing that Bitcoin had outgrown its four-year cycle and could reach a new all-time high during the year. Needless to…",
           "published": "2027-01-01T12:30:23Z",
           "published_kst": "2027-01-01 21:30",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -178,66 +238,6 @@
           "published_kst": "2027-01-01 20:43",
           "score": 5.0,
           "sent": false
-        },
-        {
-          "id": "26fba3a143b5",
-          "cat": "coin",
-          "title": "마이클 터핀 \"비트코인, 올해 말 9만달러까지 반등 가능할 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQURaelJQY3FVNkV5ZGs0RlFJSHFEUjFHTWxXTEVYUzZQbEFRbHRQdkczWWZpbWp6LUo2TmFyWmpnSF9HaGRpcnptYVhCQWI4?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2027-01-01T11:26:24Z",
-          "published_kst": "2027-01-01 20:26",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "9db4130ca2f8",
-          "cat": "coin",
-          "title": "메타다오(META2) 19.71%·리추얼(RITUAL) 12.81% 급등…업비트 알트코인 거래대금 쏠렸다",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xSzB1eDdvaWFKOVRmcEpNbEdTc2ZYTXlqZTY2bi1tRFJSYjZVa1RhcEVqY2dKaS1VNzMxWlZsRHlhUFROWkJvR0VB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2027-01-01T11:01:38Z",
-          "published_kst": "2027-01-01 20:01",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "ff4a59c259c8",
-          "cat": "coin",
-          "title": "엑스알피 2027년 전망 1.20~21.50달러, 전문가 편차 여전히 커",
-          "link": "https://www.blockmedia.co.kr/archives/1185957?utm_source=general&utm_medium=rss",
-          "source": "블록미디어",
-          "summary": "엑스알피(XRP)는 2년 연속 하락했다. 2027년 반등을 예상한 시장 분석가와 트레이더의 목표가는 1.20달러부터 21.50달러까지 벌어졌다. 월봉 저항선을 돌파하면 큰 폭의 상승이 가능하다는 분석이 나오는 한편, 2027년은 바닥을 다지는 해가 될 수 있다는 관측도 제기됐다. 1일(현지시각) 디지털자산 전문매체 크립…",
-          "published": "2027-01-01T10:37:33Z",
-          "published_kst": "2027-01-01 19:37",
-          "score": 11.0,
-          "sent": false
-        },
-        {
-          "id": "b1a34e6acc55",
-          "cat": "coin",
-          "title": "역사적 사이클 무너진 비트코인…2027년에도 하락세 이어질까",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6d1VXc0dkTWl0Z1dSYTVDRl9pemZwTW1hNWhmQk02WlhiRWZzTzZTSnVpeXFPZUFoVXo0c0tnNC1oYThTZk9lTDdR?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2027-01-01T10:37:00Z",
-          "published_kst": "2027-01-01 19:37",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "d1b673e58ddb",
-          "cat": "coin",
-          "title": "[코인 예측] 비트코인(BTC) 5만 2,000달러 확률 19%…하루 새 48%p 급락",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aV19GdnhPRGQzZlYzTHhNUEQydVlOeWtQV2o5T1FRQU4yUVIxRjFwaERKZ2lyc0NrdXlTWGJjcGgwR2lqUWFET2dn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2027-01-01T10:02:30Z",
-          "published_kst": "2027-01-01 19:02",
-          "score": 10.0,
-          "sent": false
         }
       ]
     },
@@ -248,18 +248,6 @@
       "count": 14,
       "items": [
         {
-          "id": "97162b4a910f",
-          "cat": "kr",
-          "title": "민심은 아니라는데 … 與 새해에도 '국민배당·曺탄핵' 마이웨이",
-          "link": "https://www.mk.co.kr/news/politics/12247830",
-          "source": "매일경제",
-          "summary": "김민석 더불어민주당 대표가 새해 첫날 반도체 호황에 따른 추가 세수를 국민에게 돌려주는 이른바 '국민배당'과 조희대 대법원장 탄핵을 당의 신년 첫 과제로 제시했다. 그러나 같은 날..",
-          "published": "2027-01-01T17:32:24Z",
-          "published_kst": "2027-01-02 02:32",
-          "score": 10.5,
-          "sent": false
-        },
-        {
           "id": "680f876a3bdf",
           "cat": "kr",
           "title": "칼 든 채 '관세인하' 당근 내민 트럼프 … 고민 깊어지는 현대차",
@@ -268,18 +256,6 @@
           "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
           "published": "2027-01-01T17:25:18Z",
           "published_kst": "2027-01-02 02:25",
-          "score": 8.5,
-          "sent": false
-        },
-        {
-          "id": "1362b65da661",
-          "cat": "kr",
-          "title": "[표] 외국환율고시표",
-          "link": "https://www.mk.co.kr/news/economy/12247809",
-          "source": "매일경제",
-          "summary": "",
-          "published": "2027-01-01T17:15:28Z",
-          "published_kst": "2027-01-02 02:15",
           "score": 8.5,
           "sent": false
         },
@@ -328,18 +304,6 @@
           "summary": "",
           "published": "2026-12-31T23:51:09Z",
           "published_kst": "2027-01-01 08:51",
-          "score": 6.0,
-          "sent": false
-        },
-        {
-          "id": "6d8baf9a5421",
-          "cat": "kr",
-          "title": "외국인 매도세 한풀 꺾여…2분기 이후 순매수 본격화 전망",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ed1NBRjRTSGZ5U1U5dnhXYXJ1UHBrMXpzV0ZST0h6NzJHejdRQUN3V2xlNzlEMEdENmxWUWNhU2pJdUF5NU9yR0ZsQQ?oc=5",
-          "source": "재경일보",
-          "summary": "",
-          "published": "2026-12-31T21:32:00Z",
-          "published_kst": "2027-01-01 06:32",
           "score": 6.0,
           "sent": false
         },
@@ -414,6 +378,42 @@
           "published_kst": "2026-12-31 18:46",
           "score": 5.5,
           "sent": false
+        },
+        {
+          "id": "46aad0878efa",
+          "cat": "kr",
+          "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
+          "source": "헤럴드경제 미주판",
+          "summary": "",
+          "published": "2026-12-31T09:03:00Z",
+          "published_kst": "2026-12-31 18:03",
+          "score": 4.0,
+          "sent": false
+        },
+        {
+          "id": "d092b88c8c2e",
+          "cat": "kr",
+          "title": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzFJNFZISUdybEd5ZGxFdlZRb2g1Z0pId1VOT1RleWVaT19hbTNCeHhKWmpEZFQ0dGxBbVFfcW9TaHcwbktnemhnM3ZITlJDRXNJN3dxR2dNZmctUDhUWXI3ZmNCWnk1MHhGNVpB?oc=5",
+          "source": "데일리25",
+          "summary": "",
+          "published": "2026-12-31T09:00:00Z",
+          "published_kst": "2026-12-31 18:00",
+          "score": 6.0,
+          "sent": false
+        },
+        {
+          "id": "8a5ba63e46aa",
+          "cat": "kr",
+          "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
+          "link": "https://www.yna.co.kr/view/AKR20261231145000004",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 윤민혁 기자 = 정부가 보복성 조치로 한국은행을 지방 이전 대상에 포함했다는 취지의 영상을 유포한 유튜버에 대해 경찰이 입건 ...",
+          "published": "2026-12-31T08:45:58Z",
+          "published_kst": "2026-12-31 17:45",
+          "score": 2.0,
+          "sent": false
         }
       ]
     },
@@ -424,6 +424,18 @@
       "count": 14,
       "items": [
         {
+          "id": "b5b30737e1ff",
+          "cat": "us",
+          "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+          "link": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+          "source": "CNBC Markets",
+          "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
+          "published": "2027-01-01T14:12:09Z",
+          "published_kst": "2027-01-01 23:12",
+          "score": 7.0,
+          "sent": false
+        },
+        {
           "id": "6ef86b79e677",
           "cat": "us",
           "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
@@ -432,7 +444,7 @@
           "summary": "",
           "published": "2027-01-01T11:00:16Z",
           "published_kst": "2027-01-01 20:00",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -516,7 +528,7 @@
           "summary": "",
           "published": "2027-01-01T02:21:23Z",
           "published_kst": "2027-01-01 11:21",
-          "score": 5.0,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -528,7 +540,7 @@
           "summary": "",
           "published": "2027-01-01T02:10:17Z",
           "published_kst": "2027-01-01 11:10",
-          "score": 4.5,
+          "score": 3.5,
           "sent": false
         },
         {
@@ -540,7 +552,7 @@
           "summary": "",
           "published": "2027-01-01T02:02:31Z",
           "published_kst": "2027-01-01 11:02",
-          "score": 3.0,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -552,7 +564,7 @@
           "summary": "",
           "published": "2027-01-01T02:00:55Z",
           "published_kst": "2027-01-01 11:00",
-          "score": 5.0,
+          "score": 4.0,
           "sent": false
         },
         {
@@ -564,7 +576,7 @@
           "summary": "",
           "published": "2027-01-01T01:44:54Z",
           "published_kst": "2027-01-01 10:44",
-          "score": 6.5,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -576,37 +588,13 @@
           "summary": "",
           "published": "2027-01-01T01:44:30Z",
           "published_kst": "2027-01-01 10:44",
-          "score": 3.0,
-          "sent": false
-        },
-        {
-          "id": "ddbc9139e9cc",
-          "cat": "us",
-          "title": "엔비디아 주가는 2026년에 28% 하락하여 시가총액이 1조 3천억 달러 감소할 것으로 예상됩니다.",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWhHVVpGSnRjbExERnZsLWhLOW9QZ1hCTVl1VmUwQThOZUoyT2RQbUVfQi1HOTEycl9HaFIzN1BGQWN2Sk50QVdDa01hQU9lM205X0lNR2pUWGZVS0hEb1FWWUNrTXFFMVJIVWRCZW93NllseTNJRElhWjFQMDh1U3JwSkFBRkZmOUo1dFVCTTFSd1Y0eGdrUmtGaEhGX0p3TlE?oc=5",
-          "source": "Vietnam.vn",
-          "summary": "",
-          "published": "2027-01-01T00:54:18Z",
-          "published_kst": "2027-01-01 09:54",
-          "score": 4.0,
+          "score": 2.0,
           "sent": false
         }
       ]
     }
   },
   "items": [
-    {
-      "id": "97162b4a910f",
-      "cat": "kr",
-      "title": "민심은 아니라는데 … 與 새해에도 '국민배당·曺탄핵' 마이웨이",
-      "link": "https://www.mk.co.kr/news/politics/12247830",
-      "source": "매일경제",
-      "summary": "김민석 더불어민주당 대표가 새해 첫날 반도체 호황에 따른 추가 세수를 국민에게 돌려주는 이른바 '국민배당'과 조희대 대법원장 탄핵을 당의 신년 첫 과제로 제시했다. 그러나 같은 날..",
-      "published": "2027-01-01T17:32:24Z",
-      "published_kst": "2027-01-02 02:32",
-      "score": 10.5,
-      "sent": false
-    },
     {
       "id": "680f876a3bdf",
       "cat": "kr",
@@ -620,15 +608,75 @@
       "sent": false
     },
     {
-      "id": "1362b65da661",
-      "cat": "kr",
-      "title": "[표] 외국환율고시표",
-      "link": "https://www.mk.co.kr/news/economy/12247809",
-      "source": "매일경제",
+      "id": "b5b30737e1ff",
+      "cat": "us",
+      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+      "link": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+      "source": "CNBC Markets",
+      "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
+      "published": "2027-01-01T14:12:09Z",
+      "published_kst": "2027-01-01 23:12",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "d468c54c0614",
+      "cat": "coin",
+      "title": "발추나스 “비트코인, 17년간 50% 폭락 7번 버텼다”…ETF가 ‘중개인 문제’ 풀었다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fR0c3LWJvUE5Ia1V2aU8xaExmZFBZdEUyUGhyRUkyM1Y2WFRtVEM2V1Z6YmZUal9WUjREYWd4LWJBRUtPWk1EUEFoYnV2bjlaNHlDaUxB?oc=5",
+      "source": "위키트리",
       "summary": "",
-      "published": "2027-01-01T17:15:28Z",
-      "published_kst": "2027-01-02 02:15",
+      "published": "2027-01-01T14:02:00Z",
+      "published_kst": "2027-01-01 23:02",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "6bfabe38ef3d",
+      "cat": "coin",
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "source": "Decrypt",
+      "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+      "published": "2027-01-01T14:01:03Z",
+      "published_kst": "2027-01-01 23:01",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "f13098f58095",
+      "cat": "coin",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+      "published": "2027-01-01T13:33:03Z",
+      "published_kst": "2027-01-01 22:33",
       "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "82be068ac9e2",
+      "cat": "coin",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "2027-01-01T13:31:03Z",
+      "published_kst": "2027-01-01 22:31",
+      "score": 14.5,
+      "sent": false
+    },
+    {
+      "id": "bbdb79b9b24a",
+      "cat": "coin",
+      "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
+      "link": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+      "source": "CryptoSlate",
+      "summary": "The desktop wallet again creates files older co-signers can open. External signing software still needs to read the newer format. Read the full story on CryptoSlate Understand the…",
+      "published": "2027-01-01T13:30:26Z",
+      "published_kst": "2027-01-01 22:30",
+      "score": 9.0,
       "sent": false
     },
     {
@@ -652,7 +700,7 @@
       "summary": "Almost all crypto companies and asset managers entered 2026 arguing that Bitcoin had outgrown its four-year cycle and could reach a new all-time high during the year. Needless to…",
       "published": "2027-01-01T12:30:23Z",
       "published_kst": "2027-01-01 21:30",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -740,30 +788,6 @@
       "sent": false
     },
     {
-      "id": "26fba3a143b5",
-      "cat": "coin",
-      "title": "마이클 터핀 \"비트코인, 올해 말 9만달러까지 반등 가능할 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQURaelJQY3FVNkV5ZGs0RlFJSHFEUjFHTWxXTEVYUzZQbEFRbHRQdkczWWZpbWp6LUo2TmFyWmpnSF9HaGRpcnptYVhCQWI4?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2027-01-01T11:26:24Z",
-      "published_kst": "2027-01-01 20:26",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "9db4130ca2f8",
-      "cat": "coin",
-      "title": "메타다오(META2) 19.71%·리추얼(RITUAL) 12.81% 급등…업비트 알트코인 거래대금 쏠렸다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xSzB1eDdvaWFKOVRmcEpNbEdTc2ZYTXlqZTY2bi1tRFJSYjZVa1RhcEVqY2dKaS1VNzMxWlZsRHlhUFROWkJvR0VB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2027-01-01T11:01:38Z",
-      "published_kst": "2027-01-01 20:01",
-      "score": 9.5,
-      "sent": false
-    },
-    {
       "id": "6ef86b79e677",
       "cat": "us",
       "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
@@ -772,43 +796,7 @@
       "summary": "",
       "published": "2027-01-01T11:00:16Z",
       "published_kst": "2027-01-01 20:00",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "ff4a59c259c8",
-      "cat": "coin",
-      "title": "엑스알피 2027년 전망 1.20~21.50달러, 전문가 편차 여전히 커",
-      "link": "https://www.blockmedia.co.kr/archives/1185957?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "summary": "엑스알피(XRP)는 2년 연속 하락했다. 2027년 반등을 예상한 시장 분석가와 트레이더의 목표가는 1.20달러부터 21.50달러까지 벌어졌다. 월봉 저항선을 돌파하면 큰 폭의 상승이 가능하다는 분석이 나오는 한편, 2027년은 바닥을 다지는 해가 될 수 있다는 관측도 제기됐다. 1일(현지시각) 디지털자산 전문매체 크립…",
-      "published": "2027-01-01T10:37:33Z",
-      "published_kst": "2027-01-01 19:37",
-      "score": 11.0,
-      "sent": false
-    },
-    {
-      "id": "b1a34e6acc55",
-      "cat": "coin",
-      "title": "역사적 사이클 무너진 비트코인…2027년에도 하락세 이어질까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6d1VXc0dkTWl0Z1dSYTVDRl9pemZwTW1hNWhmQk02WlhiRWZzTzZTSnVpeXFPZUFoVXo0c0tnNC1oYThTZk9lTDdR?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2027-01-01T10:37:00Z",
-      "published_kst": "2027-01-01 19:37",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "d1b673e58ddb",
-      "cat": "coin",
-      "title": "[코인 예측] 비트코인(BTC) 5만 2,000달러 확률 19%…하루 새 48%p 급락",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aV19GdnhPRGQzZlYzTHhNUEQydVlOeWtQV2o5T1FRQU4yUVIxRjFwaERKZ2lyc0NrdXlTWGJjcGgwR2lqUWFET2dn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2027-01-01T10:02:30Z",
-      "published_kst": "2027-01-01 19:02",
-      "score": 10.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -904,7 +892,7 @@
       "summary": "",
       "published": "2027-01-01T02:21:23Z",
       "published_kst": "2027-01-01 11:21",
-      "score": 5.0,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -916,7 +904,7 @@
       "summary": "",
       "published": "2027-01-01T02:10:17Z",
       "published_kst": "2027-01-01 11:10",
-      "score": 4.5,
+      "score": 3.5,
       "sent": false
     },
     {
@@ -928,7 +916,7 @@
       "summary": "",
       "published": "2027-01-01T02:02:31Z",
       "published_kst": "2027-01-01 11:02",
-      "score": 3.0,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -940,7 +928,7 @@
       "summary": "",
       "published": "2027-01-01T02:00:55Z",
       "published_kst": "2027-01-01 11:00",
-      "score": 5.0,
+      "score": 4.0,
       "sent": false
     },
     {
@@ -952,7 +940,7 @@
       "summary": "",
       "published": "2027-01-01T01:44:54Z",
       "published_kst": "2027-01-01 10:44",
-      "score": 6.5,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -964,7 +952,7 @@
       "summary": "",
       "published": "2027-01-01T01:44:30Z",
       "published_kst": "2027-01-01 10:44",
-      "score": 3.0,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -977,18 +965,6 @@
       "published": "2027-01-01T01:10:52Z",
       "published_kst": "2027-01-01 10:10",
       "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "ddbc9139e9cc",
-      "cat": "us",
-      "title": "엔비디아 주가는 2026년에 28% 하락하여 시가총액이 1조 3천억 달러 감소할 것으로 예상됩니다.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWhHVVpGSnRjbExERnZsLWhLOW9QZ1hCTVl1VmUwQThOZUoyT2RQbUVfQi1HOTEycl9HaFIzN1BGQWN2Sk50QVdDa01hQU9lM205X0lNR2pUWGZVS0hEb1FWWUNrTXFFMVJIVWRCZW93NllseTNJRElhWjFQMDh1U3JwSkFBRkZmOUo1dFVCTTFSd1Y0eGdrUmtGaEhGX0p3TlE?oc=5",
-      "source": "Vietnam.vn",
-      "summary": "",
-      "published": "2027-01-01T00:54:18Z",
-      "published_kst": "2027-01-01 09:54",
-      "score": 4.0,
       "sent": false
     },
     {
@@ -1012,18 +988,6 @@
       "summary": "",
       "published": "2026-12-31T23:51:09Z",
       "published_kst": "2027-01-01 08:51",
-      "score": 6.0,
-      "sent": false
-    },
-    {
-      "id": "6d8baf9a5421",
-      "cat": "kr",
-      "title": "외국인 매도세 한풀 꺾여…2분기 이후 순매수 본격화 전망",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ed1NBRjRTSGZ5U1U5dnhXYXJ1UHBrMXpzV0ZST0h6NzJHejdRQUN3V2xlNzlEMEdENmxWUWNhU2pJdUF5NU9yR0ZsQQ?oc=5",
-      "source": "재경일보",
-      "summary": "",
-      "published": "2026-12-31T21:32:00Z",
-      "published_kst": "2027-01-01 06:32",
       "score": 6.0,
       "sent": false
     },
@@ -1097,6 +1061,42 @@
       "published": "2026-12-31T09:46:03Z",
       "published_kst": "2026-12-31 18:46",
       "score": 5.5,
+      "sent": false
+    },
+    {
+      "id": "46aad0878efa",
+      "cat": "kr",
+      "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
+      "source": "헤럴드경제 미주판",
+      "summary": "",
+      "published": "2026-12-31T09:03:00Z",
+      "published_kst": "2026-12-31 18:03",
+      "score": 4.0,
+      "sent": false
+    },
+    {
+      "id": "d092b88c8c2e",
+      "cat": "kr",
+      "title": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzFJNFZISUdybEd5ZGxFdlZRb2g1Z0pId1VOT1RleWVaT19hbTNCeHhKWmpEZFQ0dGxBbVFfcW9TaHcwbktnemhnM3ZITlJDRXNJN3dxR2dNZmctUDhUWXI3ZmNCWnk1MHhGNVpB?oc=5",
+      "source": "데일리25",
+      "summary": "",
+      "published": "2026-12-31T09:00:00Z",
+      "published_kst": "2026-12-31 18:00",
+      "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "8a5ba63e46aa",
+      "cat": "kr",
+      "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
+      "link": "https://www.yna.co.kr/view/AKR20261231145000004",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 윤민혁 기자 = 정부가 보복성 조치로 한국은행을 지방 이전 대상에 포함했다는 취지의 영상을 유포한 유튜버에 대해 경찰이 입건 ...",
+      "published": "2026-12-31T08:45:58Z",
+      "published_kst": "2026-12-31 17:45",
+      "score": 2.0,
       "sent": false
     }
   ],
