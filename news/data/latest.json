@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T17:59:48Z",
-  "generated_at_kst": "2027-01-02 02:59",
+  "generated_at": "2027-01-01T18:44:58Z",
+  "generated_at_kst": "2027-01-02 03:44",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 49147.0,
-        "krw": 65405925,
-        "change_24h": 0.19
+        "usd": 49040.0,
+        "krw": 65263239,
+        "change_24h": -0.05
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1618.57,
-        "krw": 2154009,
-        "change_24h": 2.43
+        "usd": 1615.17,
+        "krw": 2149487,
+        "change_24h": 2.24
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 60.94,
-        "krw": 81101,
-        "change_24h": 2.79
+        "usd": 60.69,
+        "krw": 80767,
+        "change_24h": 2.63
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.75,
-        "krw": 1001,
-        "change_24h": 2.14
+        "krw": 1000,
+        "change_24h": 1.86
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-01T18:00:12Z"
+    "updated_at": "2027-01-01T18:45:26Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,66 @@
       "count": 14,
       "items": [
         {
+          "id": "f8d14554decd",
+          "cat": "coin",
+          "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
+          "link": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/",
+          "source": "CryptoSlate",
+          "summary": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen’s account. Read the full story on CryptoSlate Understand the crypto stories th…",
+          "published": "2027-01-01T18:30:09Z",
+          "published_kst": "2027-01-02 03:30",
+          "score": 7.0,
+          "sent": false
+        },
+        {
+          "id": "ad26da41f16e",
+          "cat": "coin",
+          "title": "사토시 시대 비트코인 지갑들, 2026년 잇따라 깨어났다…17년 만에 이동한 물량도",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kQ010SEdHby1JZS1BX3pfcHp5VHFCTnhfbmNxMTg4eDFya3dyWXV5eVNERHNkel80SEVtS1p1Z09yQ24xR0VObnZhcVdKLS1C?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-01T18:25:31Z",
+          "published_kst": "2027-01-02 03:25",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "b0495aaeecce",
+          "cat": "coin",
+          "title": "비트코인 옵션 변동폭 추정치, 고용·물가 지표 주간 81달러 차",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tLXVYQk9RVWpLX3U0U1hSS3BDR2YtaW01QXBTNHVOMnZiVWk5WFR1OG9oeWpwYTJlMndoRTNGTHhHY0xTTHV4WThEamFyZURqSTA2SGo3M0NBLTVJWDk2aNIBZkFVX3lxTE43MDNLajVIN0p0a0FKeTZQN2pwdVdfcFg5dDBZV2hBOWlzYld4VkpJR3dPMUxuWTZxc1RPYUsxeGdNd0JlRUhMUzRqVE5CMnp6a29ISmJKTzY3TUdabE5WeEk4cm8xdw?oc=5",
+          "source": "토큰포스트",
+          "summary": "",
+          "published": "2027-01-01T18:09:08Z",
+          "published_kst": "2027-01-02 03:09",
+          "score": 11.0,
+          "sent": true
+        },
+        {
+          "id": "a9ca5f6a0ec7",
+          "cat": "coin",
+          "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+          "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+          "source": "Decrypt",
+          "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and…",
+          "published": "2027-01-01T18:01:03Z",
+          "published_kst": "2027-01-02 03:01",
+          "score": 8.5,
+          "sent": false
+        },
+        {
+          "id": "b0d2bcdb88b5",
+          "cat": "coin",
+          "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+          "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+          "source": "The Block",
+          "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+          "published": "2027-01-01T18:01:02Z",
+          "published_kst": "2027-01-02 03:01",
+          "score": 8.5,
+          "sent": false
+        },
+        {
           "id": "3a93d6f58105",
           "cat": "coin",
           "title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원",
@@ -80,7 +140,7 @@
           "summary": "",
           "published": "2027-01-01T17:35:52Z",
           "published_kst": "2027-01-02 02:35",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -92,7 +152,7 @@
           "summary": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto…",
           "published": "2027-01-01T17:30:03Z",
           "published_kst": "2027-01-02 02:30",
-          "score": 9.0,
+          "score": 7.5,
           "sent": false
         },
         {
@@ -104,7 +164,7 @@
           "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
           "published": "2027-01-01T17:13:39Z",
           "published_kst": "2027-01-02 02:13",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -116,7 +176,7 @@
           "summary": "",
           "published": "2027-01-01T17:05:00Z",
           "published_kst": "2027-01-02 02:05",
-          "score": 11.0,
+          "score": 9.5,
           "sent": true
         },
         {
@@ -178,66 +238,6 @@
           "published_kst": "2027-01-02 01:01",
           "score": 7.0,
           "sent": true
-        },
-        {
-          "id": "5eae68748df0",
-          "cat": "coin",
-          "title": "비트코인, 새해에도 약세…4만9000달러선 일시 반납",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yUjFYUnc1UE1BT3dvNFZXeEU2Y2lpXzU2RGc3bHdpNXNYM090ZF9nRk44SjNTZkdaWHpRUUpGTWtxSWt0anpubW5FWU5NaU5r?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2027-01-01T15:48:46Z",
-          "published_kst": "2027-01-02 00:48",
-          "score": 9.5,
-          "sent": true
-        },
-        {
-          "id": "d7b526cb2ba2",
-          "cat": "coin",
-          "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
-          "link": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
-          "source": "CryptoSlate",
-          "summary": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the cr…",
-          "published": "2027-01-01T15:30:01Z",
-          "published_kst": "2027-01-02 00:30",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "8fcc60b0760c",
-          "cat": "coin",
-          "title": "2026년 가상자산 시장 덮친 혹한기…거래소 4곳 폐쇄·프로젝트 531개 퇴출",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51bXZjZURveG1zOXFEaE9RaFRfVkk2VXU4Q0NuS3hYcnJ6SUtuejBlZlFqM2NXc0hma1lsUzFWa3ZDdWpJazZsczhpUFdlY3NB?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2027-01-01T15:25:32Z",
-          "published_kst": "2027-01-02 00:25",
-          "score": 5.5,
-          "sent": false
-        },
-        {
-          "id": "1faa9a1dc155",
-          "cat": "coin",
-          "title": "비트코인 선물 미결제약정, 과거 하락 땐 16% 줄었지만 12월엔 9% 늘었다",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xc1hUNnVOYXZCTHcwdTlmWVdZVHJfRjlmMVp6Tm9QOHdhLURMckd0dFk1SXhxY0VpQWV0eEN4aEI2Y2JVT2J5WVpiM0ViUUF0VDMtazB3?oc=5",
-          "source": "위키트리",
-          "summary": "",
-          "published": "2027-01-01T15:06:00Z",
-          "published_kst": "2027-01-02 00:06",
-          "score": 9.5,
-          "sent": true
-        },
-        {
-          "id": "ca589442175b",
-          "cat": "coin",
-          "title": "[자정 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,911달러, 이더리움 1,608달러",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UU2YwVnQ5dHpsV3hlR2F2cVdZS2F6TWdQX092aTF0TENwSVJIeF9PU2VlNGlDcm0zVHhSOVR5eDdnMG9pR0FkVm9VUDFqX05XVFJaai1hSTLSAV5BVV95cUxNMzk1eGlzcmpWNVBmLWszYnNJMV9OMlNnSzBUdXlWX3pCbXBIVTVlYVNObS1LZDBfZVVyeEF2RENNMkgwTmI4ZWxqd3FlYmhEUjB0dUtIQnZMZHJ2VERR?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2027-01-01T15:03:50Z",
-          "published_kst": "2027-01-02 00:03",
-          "score": 13.5,
-          "sent": true
         }
       ]
     },
@@ -256,7 +256,7 @@
           "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
           "published": "2027-01-01T17:25:18Z",
           "published_kst": "2027-01-02 02:25",
-          "score": 8.5,
+          "score": 7.0,
           "sent": false
         },
         {
@@ -424,6 +424,30 @@
       "count": 14,
       "items": [
         {
+          "id": "e19fea21150c",
+          "cat": "us",
+          "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+          "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+          "published": "2027-01-01T18:04:00Z",
+          "published_kst": "2027-01-02 03:04",
+          "score": 10.5,
+          "sent": false
+        },
+        {
+          "id": "0e85d20e36d2",
+          "cat": "us",
+          "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+          "link": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+          "source": "Investing.com",
+          "summary": "",
+          "published": "2027-01-01T17:54:10Z",
+          "published_kst": "2027-01-02 02:54",
+          "score": 10.5,
+          "sent": true
+        },
+        {
           "id": "8ee34229d024",
           "cat": "us",
           "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
@@ -566,35 +590,95 @@
           "published_kst": "2027-01-01 11:10",
           "score": 3.5,
           "sent": false
-        },
-        {
-          "id": "2a9c90119590",
-          "cat": "us",
-          "title": "[서학개미 레이더] 엔비디아 주가 27.63% 털렸다…연초 매수자 손실",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FVThMTElDYVNuaHh4WTh3NVItVnBXVFI3WTk0NU9aOGVEQ3ZsZXRnbjl4b3J0LVQwTklFRkR2dFhGNkVNdVFEMWJn?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2027-01-01T02:02:31Z",
-          "published_kst": "2027-01-01 11:02",
-          "score": 2.0,
-          "sent": false
-        },
-        {
-          "id": "3b11cf812bde",
-          "cat": "us",
-          "title": "엔비디아 주가 1년 새 28% 하락…월가는 반등에 베팅",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WeUIxQmp6NENxT2x6NEdTNkhZdXpDbkU1dWRtUGRPekRJWExLeXZ6NGJkVGo5Z1hkLUJ0X3dRYXNXYXBtSldjWEFYbw?oc=5",
-          "source": "재경일보",
-          "summary": "",
-          "published": "2027-01-01T02:00:55Z",
-          "published_kst": "2027-01-01 11:00",
-          "score": 4.0,
-          "sent": false
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "f8d14554decd",
+      "cat": "coin",
+      "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
+      "link": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/",
+      "source": "CryptoSlate",
+      "summary": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen’s account. Read the full story on CryptoSlate Understand the crypto stories th…",
+      "published": "2027-01-01T18:30:09Z",
+      "published_kst": "2027-01-02 03:30",
+      "score": 7.0,
+      "sent": false
+    },
+    {
+      "id": "ad26da41f16e",
+      "cat": "coin",
+      "title": "사토시 시대 비트코인 지갑들, 2026년 잇따라 깨어났다…17년 만에 이동한 물량도",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kQ010SEdHby1JZS1BX3pfcHp5VHFCTnhfbmNxMTg4eDFya3dyWXV5eVNERHNkel80SEVtS1p1Z09yQ24xR0VObnZhcVdKLS1C?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-01T18:25:31Z",
+      "published_kst": "2027-01-02 03:25",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "b0495aaeecce",
+      "cat": "coin",
+      "title": "비트코인 옵션 변동폭 추정치, 고용·물가 지표 주간 81달러 차",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tLXVYQk9RVWpLX3U0U1hSS3BDR2YtaW01QXBTNHVOMnZiVWk5WFR1OG9oeWpwYTJlMndoRTNGTHhHY0xTTHV4WThEamFyZURqSTA2SGo3M0NBLTVJWDk2aNIBZkFVX3lxTE43MDNLajVIN0p0a0FKeTZQN2pwdVdfcFg5dDBZV2hBOWlzYld4VkpJR3dPMUxuWTZxc1RPYUsxeGdNd0JlRUhMUzRqVE5CMnp6a29ISmJKTzY3TUdabE5WeEk4cm8xdw?oc=5",
+      "source": "토큰포스트",
+      "summary": "",
+      "published": "2027-01-01T18:09:08Z",
+      "published_kst": "2027-01-02 03:09",
+      "score": 11.0,
+      "sent": true
+    },
+    {
+      "id": "e19fea21150c",
+      "cat": "us",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "published": "2027-01-01T18:04:00Z",
+      "published_kst": "2027-01-02 03:04",
+      "score": 10.5,
+      "sent": false
+    },
+    {
+      "id": "a9ca5f6a0ec7",
+      "cat": "coin",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "source": "Decrypt",
+      "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and…",
+      "published": "2027-01-01T18:01:03Z",
+      "published_kst": "2027-01-02 03:01",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "b0d2bcdb88b5",
+      "cat": "coin",
+      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+      "source": "The Block",
+      "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+      "published": "2027-01-01T18:01:02Z",
+      "published_kst": "2027-01-02 03:01",
+      "score": 8.5,
+      "sent": false
+    },
+    {
+      "id": "0e85d20e36d2",
+      "cat": "us",
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "link": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+      "source": "Investing.com",
+      "summary": "",
+      "published": "2027-01-01T17:54:10Z",
+      "published_kst": "2027-01-02 02:54",
+      "score": 10.5,
+      "sent": true
+    },
     {
       "id": "3a93d6f58105",
       "cat": "coin",
@@ -604,7 +688,7 @@
       "summary": "",
       "published": "2027-01-01T17:35:52Z",
       "published_kst": "2027-01-02 02:35",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -616,7 +700,7 @@
       "summary": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto…",
       "published": "2027-01-01T17:30:03Z",
       "published_kst": "2027-01-02 02:30",
-      "score": 9.0,
+      "score": 7.5,
       "sent": false
     },
     {
@@ -628,7 +712,7 @@
       "summary": "도널드 트럼프 미국 대통령이 지난달 31일(현지시간) 관세 인하를 '당근'으로 자동차 분야 대미 투자를 압박하고 나선 것은 관세 전쟁의 성과가 나타나고 있다는 판단에서다. 트럼프..",
       "published": "2027-01-01T17:25:18Z",
       "published_kst": "2027-01-02 02:25",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -640,7 +724,7 @@
       "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
       "published": "2027-01-01T17:13:39Z",
       "published_kst": "2027-01-02 02:13",
-      "score": 8.5,
+      "score": 7.0,
       "sent": false
     },
     {
@@ -652,7 +736,7 @@
       "summary": "",
       "published": "2027-01-01T17:05:00Z",
       "published_kst": "2027-01-02 02:05",
-      "score": 11.0,
+      "score": 9.5,
       "sent": true
     },
     {
@@ -737,66 +821,6 @@
       "published": "2027-01-01T15:55:02Z",
       "published_kst": "2027-01-02 00:55",
       "score": 9.0,
-      "sent": true
-    },
-    {
-      "id": "5eae68748df0",
-      "cat": "coin",
-      "title": "비트코인, 새해에도 약세…4만9000달러선 일시 반납",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yUjFYUnc1UE1BT3dvNFZXeEU2Y2lpXzU2RGc3bHdpNXNYM090ZF9nRk44SjNTZkdaWHpRUUpGTWtxSWt0anpubW5FWU5NaU5r?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2027-01-01T15:48:46Z",
-      "published_kst": "2027-01-02 00:48",
-      "score": 9.5,
-      "sent": true
-    },
-    {
-      "id": "d7b526cb2ba2",
-      "cat": "coin",
-      "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
-      "link": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
-      "source": "CryptoSlate",
-      "summary": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the cr…",
-      "published": "2027-01-01T15:30:01Z",
-      "published_kst": "2027-01-02 00:30",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "8fcc60b0760c",
-      "cat": "coin",
-      "title": "2026년 가상자산 시장 덮친 혹한기…거래소 4곳 폐쇄·프로젝트 531개 퇴출",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51bXZjZURveG1zOXFEaE9RaFRfVkk2VXU4Q0NuS3hYcnJ6SUtuejBlZlFqM2NXc0hma1lsUzFWa3ZDdWpJazZsczhpUFdlY3NB?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2027-01-01T15:25:32Z",
-      "published_kst": "2027-01-02 00:25",
-      "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "1faa9a1dc155",
-      "cat": "coin",
-      "title": "비트코인 선물 미결제약정, 과거 하락 땐 16% 줄었지만 12월엔 9% 늘었다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xc1hUNnVOYXZCTHcwdTlmWVdZVHJfRjlmMVp6Tm9QOHdhLURMckd0dFk1SXhxY0VpQWV0eEN4aEI2Y2JVT2J5WVpiM0ViUUF0VDMtazB3?oc=5",
-      "source": "위키트리",
-      "summary": "",
-      "published": "2027-01-01T15:06:00Z",
-      "published_kst": "2027-01-02 00:06",
-      "score": 9.5,
-      "sent": true
-    },
-    {
-      "id": "ca589442175b",
-      "cat": "coin",
-      "title": "[자정 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,911달러, 이더리움 1,608달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UU2YwVnQ5dHpsV3hlR2F2cVdZS2F6TWdQX092aTF0TENwSVJIeF9PU2VlNGlDcm0zVHhSOVR5eDdnMG9pR0FkVm9VUDFqX05XVFJaai1hSTLSAV5BVV95cUxNMzk1eGlzcmpWNVBmLWszYnNJMV9OMlNnSzBUdXlWX3pCbXBIVTVlYVNObS1LZDBfZVVyeEF2RENNMkgwTmI4ZWxqd3FlYmhEUjB0dUtIQnZMZHJ2VERR?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2027-01-01T15:03:50Z",
-      "published_kst": "2027-01-02 00:03",
-      "score": 13.5,
       "sent": true
     },
     {
@@ -956,30 +980,6 @@
       "sent": false
     },
     {
-      "id": "2a9c90119590",
-      "cat": "us",
-      "title": "[서학개미 레이더] 엔비디아 주가 27.63% 털렸다…연초 매수자 손실",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FVThMTElDYVNuaHh4WTh3NVItVnBXVFI3WTk0NU9aOGVEQ3ZsZXRnbjl4b3J0LVQwTklFRkR2dFhGNkVNdVFEMWJn?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2027-01-01T02:02:31Z",
-      "published_kst": "2027-01-01 11:02",
-      "score": 2.0,
-      "sent": false
-    },
-    {
-      "id": "3b11cf812bde",
-      "cat": "us",
-      "title": "엔비디아 주가 1년 새 28% 하락…월가는 반등에 베팅",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WeUIxQmp6NENxT2x6NEdTNkhZdXpDbkU1dWRtUGRPekRJWExLeXZ6NGJkVGo5Z1hkLUJ0X3dRYXNXYXBtSldjWEFYbw?oc=5",
-      "source": "재경일보",
-      "summary": "",
-      "published": "2027-01-01T02:00:55Z",
-      "published_kst": "2027-01-01 11:00",
-      "score": 4.0,
-      "sent": false
-    },
-    {
       "id": "126858129306",
       "cat": "kr",
       "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
@@ -1133,8 +1133,8 @@
     "title": "오루의 뉴스속보"
   },
   "dispatch": {
-    "sent_this_run": 2,
-    "candidates": 2,
+    "sent_this_run": 3,
+    "candidates": 3,
     "first_run": false,
     "errors": []
   }
