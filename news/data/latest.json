@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-02T01:49:31Z",
-  "generated_at_kst": "2027-01-02 10:49",
+  "generated_at": "2027-01-02T02:39:59Z",
+  "generated_at_kst": "2027-01-02 11:39",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 47170.0,
-        "krw": 62760868,
-        "change_24h": -4.06
+        "usd": 47255.0,
+        "krw": 62873679,
+        "change_24h": -4.02
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1546.58,
-        "krw": 2057768,
-        "change_24h": -2.53
+        "usd": 1545.63,
+        "krw": 2056500,
+        "change_24h": -2.84
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 58.15,
-        "krw": 77368,
-        "change_24h": -2.26
+        "usd": 58.08,
+        "krw": 77278,
+        "change_24h": -3.12
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.72,
-        "krw": 959,
-        "change_24h": -2.37
+        "krw": 963,
+        "change_24h": -2.25
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-02T01:49:58Z"
+    "updated_at": "2027-01-02T02:40:24Z"
   },
   "categories": {
     "coin": {
@@ -71,6 +71,78 @@
       "emoji": "🪙",
       "count": 14,
       "items": [
+        {
+          "id": "79092d95cfe6",
+          "cat": "coin",
+          "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rYW9ZWjJrUWVmRzBsMkxpaWJfZWNnVDQ5V2Itc3piN1NWZjVaWkNjQWx0LTU0Y3VhWURpQ2REaktGcWlWX0phQnVMZnZTS0VT?oc=5",
+          "source": "문화일보",
+          "summary": "",
+          "published": "2027-01-02T02:35:26Z",
+          "published_kst": "2027-01-02 11:35",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "b336baec367c",
+          "cat": "coin",
+          "title": "연말 잘 나가던 비트코인, 해킹·이란 공습에 연초 급락",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJbWhyU2xOQWxxNXBHRTBpMDYyX1hveXpDQ2hVc1VzQnZ6NGxsS29mek5sRllHTUt2R0lCRTdwRm5Kb2pNOWFVekgyZTVCRmFDdGc?oc=5",
+          "source": "매일경제",
+          "summary": "",
+          "published": "2027-01-02T02:35:05Z",
+          "published_kst": "2027-01-02 11:35",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "afea8a60798f",
+          "cat": "coin",
+          "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xQjBGbWRaemhNb1ItUE01cGRsRTl6Z0ZXMWxUTkhaU2U2T0JrVUdzZENrbVFXTHJkcHd6XzhSLWhLRE9FbVkyLWZ3?oc=5",
+          "source": "코인리더스",
+          "summary": "",
+          "published": "2027-01-02T02:33:10Z",
+          "published_kst": "2027-01-02 11:33",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "4479d5950549",
+          "cat": "coin",
+          "title": "전쟁 터지자 또 무너진 '디지털 금' … 비트코인 4만7000달러 붕괴",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxZHhYU3ZKODdHeDFoS0RtaE1HYWNPcTlYMW94VTdZekl3NEwtaS02Tjd1UDI4NHBJSnRTZHBBc1lRZ3ZnSi12TG01bVFzdmRTTU9McDZ4c1hPRFZWZ2JrbmdYY0d2OWdQb2lpS0JqUkNITUVyWlRUczM5WdIBgAFBVV95cUxNNlVSMzlmQWY0SkdQSThWZ09DZFhhTGhoTVR1MHNFQnVnQ212R0tOVWJ4bnFjSlNPeUliWDUyenpaOVd3OTIxcElfU2JSMFhaV0xQQlZCS1pQYk9Tek10d1I5cFE2VDBGMVRiU21uNUpLbTRObnhzN21FdEZkR3dHTw?oc=5",
+          "source": "뉴데일리 경제",
+          "summary": "",
+          "published": "2027-01-02T02:28:59Z",
+          "published_kst": "2027-01-02 11:28",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "391257806329",
+          "cat": "coin",
+          "title": "솔라나(SOL) RWA 시총 2.2배 커졌지만…코인 가격은 연간 52% 하락",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wY2hfWFpIa1RxLU9VNEtGZDZFMFJqeC1GejVSZ3NqUzQycUdvbm96ckhrNDdkV2Q5UllzNDg4WDdwMmN5VW4tamNXcndVSTAyd2s4a2MwbDNXRlZNb2pWMnNLdGdZQmM?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2027-01-02T02:16:46Z",
+          "published_kst": "2027-01-02 11:16",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "36f0f637c25d",
+          "cat": "coin",
+          "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+          "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+          "source": "Bitcoin Magazine",
+          "summary": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new str…",
+          "published": "2027-01-02T01:56:51Z",
+          "published_kst": "2027-01-02 10:56",
+          "score": 7.0,
+          "sent": false
+        },
         {
           "id": "61319e5c0356",
           "cat": "coin",
@@ -92,7 +164,7 @@
           "summary": "",
           "published": "2027-01-02T01:39:00Z",
           "published_kst": "2027-01-02 10:39",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +176,7 @@
           "summary": "",
           "published": "2027-01-02T01:35:19Z",
           "published_kst": "2027-01-02 10:35",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +188,7 @@
           "summary": "",
           "published": "2027-01-02T01:23:00Z",
           "published_kst": "2027-01-02 10:23",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -128,7 +200,7 @@
           "summary": "",
           "published": "2027-01-02T01:15:00Z",
           "published_kst": "2027-01-02 10:15",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -140,7 +212,7 @@
           "summary": "",
           "published": "2027-01-02T01:05:43Z",
           "published_kst": "2027-01-02 10:05",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -152,7 +224,7 @@
           "summary": "미국 대선 후보 중 한 명인 캘리포니아주 민주당 하원 의원 로 칸나(Ro Khanna)는 1일(현지시각) 소셜 미디어에 “이란과의 전쟁은 불법이다. 새 의회가 개원하는 일요일(3일)에 트럼프 대통령에 대한 탄핵 소추안을 제출하기 위해 곤잘레스-토레스 하원의원과 협력하고 있다”고 말했다. 칸나 의원은 “새로운 전쟁을 위한…",
           "published": "2027-01-02T00:57:54Z",
           "published_kst": "2027-01-02 09:57",
-          "score": 6.5,
+          "score": 5.0,
           "sent": false
         },
         {
@@ -164,79 +236,7 @@
           "summary": "",
           "published": "2027-01-02T00:54:37Z",
           "published_kst": "2027-01-02 09:54",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "9ad58d1cbf00",
-          "cat": "coin",
-          "title": "페페(PEPE), 2026년 7.66% 하락…이더리움보다 선방",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oNlhCNi16RFFBZzZPazFFdmNzTkVNajAwcTdjWW5vZXQya0c5eTZFM29hREhZTUhhYy1SdlkwSTRXSHNnbVVGbkZUUFhHcWxyLU9NSWgtYlUzTkVGRG9HTtIBZkFVX3lxTFBQUkp2SUFwQ3E2TXF4VDZvdzRQVEYtX1c1dGFiWC1GNi1hejhMU2h0UVlFT3FwX0VhYTNfMjlqbW5EZjJLU0d6MVJSVjNHeEx4a01WS1JzZjJDQ2tjQ2NRazZNMlpQQQ?oc=5",
-          "source": "토큰포스트",
-          "summary": "",
-          "published": "2027-01-02T00:39:14Z",
-          "published_kst": "2027-01-02 09:39",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "71c234787190",
-          "cat": "coin",
-          "title": "비트코인 10만달러 돌파·美 국채 금리 6%…2027년 이변 시나리오",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tdGttYUlpb0tkbUFMakVyMElCOUF4X0dIMzBKMzlScTNBSmtuWmJaSzYtdGhxR0d0RVJIaGdvSnJjODhfRnRocDNadlYxLW56Q1dWQ19Bc1JKekEyd0h1Z081VWJvUWRTRU15dUk1czhkeDA?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2027-01-02T00:36:12Z",
-          "published_kst": "2027-01-02 09:36",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "49350f048741",
-          "cat": "coin",
-          "title": "양자컴퓨터 대비 나선 이더리움…2027년 상반기 도입 목표",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzdEJzSGFoRjJsRjNnV2cxa0xIVThza1RXS3RiS1lWclFQQWJoN1BxZWFKNFRVc3lCemRxbFM3a1I2elYzSjljUDVCTUkwOUdiemx3akZMMDM0enhja09OZEV1U19NSmlGZGVYQ2VSXzNHR1U?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2027-01-02T00:34:16Z",
-          "published_kst": "2027-01-02 09:34",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "80df602f734b",
-          "cat": "coin",
-          "title": "비트코인 오픈소스 개발 17년 최고…1,140명이 4만4,510건 커밋",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03Nzg2SHRSbDlidDEzWXRsN3RGUFNRRlpFaElfNEdZblczMmJ5NVZhT2x5Vk9fdl9POFdyRG5JNXJfWGppbUEyVW1Jc1pjczM2NVBiV2tHclIyNlJaNzJXa3NGYjdoS00?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2027-01-02T00:31:02Z",
-          "published_kst": "2027-01-02 09:31",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "7e0f119edc2b",
-          "cat": "coin",
-          "title": "잠자던 비트코인 4만3079BTC 이동…매도 아닌 안전 보관",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiY2lSOWpZUGZad1lvcG9KcnZSaFlhaGE4eTVIcW13aW1DNEx5VWhZS3c4U2dQVXFtZ0hNWmdlNS1LVURSVzVaOC1lb2lJN0JlSGpBR1ZsNzlPd2hPMkZpc2ctWXNxLW1GakU3VmdxN05aUTA?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2027-01-02T00:30:27Z",
-          "published_kst": "2027-01-02 09:30",
           "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "cc914fca7cb2",
-          "cat": "coin",
-          "title": "비트코인 544만개, 양자컴퓨터 위험 노출…전체 공급량의 27%",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wTGFYc1YtSGNJTXQzSUZwWmJ2U2xBdG1wWWtBcFVYM2duN0hjZG9jMVNLZVdvNXV5NDJPckpuT3RnTUtNZUlYci13UXZ1bV9GSlJObGpiX3BqSkg2VUhNcTFLTUVYa3otMDE1cVEtLTBadU0?oc=5",
-          "source": "디지털투데이",
-          "summary": "",
-          "published": "2027-01-02T00:26:14Z",
-          "published_kst": "2027-01-02 09:26",
-          "score": 9.5,
           "sent": false
         }
       ]
@@ -257,30 +257,6 @@
           "published": "2027-01-02T06:50:36Z",
           "published_kst": "2027-01-02 15:50",
           "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "2674ae2d156e",
-          "cat": "kr",
-          "title": "“아이폰 전엔 스타텍이 왕이었소”…본업 망했는데 주가 폭등한 이유",
-          "link": "https://www.mk.co.kr/news/stock/12247901",
-          "source": "매일경제",
-          "summary": "모바일 버리고 B2B 기업 변신 블랙베리, OS 기술 車에 적용 차량용 SW로 사상 최대 매출 모토롤라, 기관 통신장비 집중 공공 부문 최대 수주잔액 기록한때 전 세계 통신 시장을..",
-          "published": "2027-01-02T06:03:00Z",
-          "published_kst": "2027-01-02 15:03",
-          "score": 10.5,
-          "sent": false
-        },
-        {
-          "id": "2ff80c507951",
-          "cat": "kr",
-          "title": "마운자로 열풍에 주가 95% 급락 ‘불똥’ … 빅사이즈 제국의 잔혹사",
-          "link": "https://www.mk.co.kr/news/business/12247703",
-          "source": "매일경제",
-          "summary": "데스티네이션 XL 그룹미국 매사추세츠주 캔턴에 본사를 둔 남성복 전문점 데스티네이션 XL 그룹(이하 DXL)은 한때 체격이 큰 미국 남성들의 성지였습니다. 일반 백화점에서 구하기 ..",
-          "published": "2027-01-02T05:30:00Z",
-          "published_kst": "2027-01-02 14:30",
-          "score": 8.5,
           "sent": false
         },
         {
@@ -342,6 +318,18 @@
           "published_kst": "2027-01-01 19:49",
           "score": 6.0,
           "sent": true
+        },
+        {
+          "id": "ff4346e11a2a",
+          "cat": "kr",
+          "title": "외국인 232조 팔아치웠는데…그 와중에 주식 쓸어 담은 ‘뜻밖의 큰손’ [투자360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBudEE5UW1QR2tTVDBVY2FPa3RKeEtvaVc3T0VnMHJFMFh5dGpGTFVaVFNWQ3dHcDhrQWpIQW5LMlVQN1dkZVRBV0ROYXVkdy1JUjJzamNn?oc=5",
+          "source": "헤럴드경제",
+          "summary": "",
+          "published": "2027-01-01T08:40:00Z",
+          "published_kst": "2027-01-01 17:40",
+          "score": 4.0,
+          "sent": false
         },
         {
           "id": "126858129306",
@@ -413,6 +401,18 @@
           "published": "2026-12-31T21:01:02Z",
           "published_kst": "2027-01-01 06:01",
           "score": 8.0,
+          "sent": false
+        },
+        {
+          "id": "59f62daceaf4",
+          "cat": "kr",
+          "title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231112600002",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장은 올해 우리 경제의 4%대 성장 여부를 가를 주요 변수로 글로벌 빅테크...",
+          "published": "2026-12-31T21:01:01Z",
+          "published_kst": "2027-01-01 06:01",
+          "score": 2.0,
           "sent": false
         }
       ]
@@ -504,7 +504,7 @@
           "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
           "published": "2027-01-01T14:12:09Z",
           "published_kst": "2027-01-01 23:12",
-          "score": 3.0,
+          "score": 2.0,
           "sent": false
         },
         {
@@ -608,27 +608,75 @@
       "sent": false
     },
     {
-      "id": "2674ae2d156e",
-      "cat": "kr",
-      "title": "“아이폰 전엔 스타텍이 왕이었소”…본업 망했는데 주가 폭등한 이유",
-      "link": "https://www.mk.co.kr/news/stock/12247901",
-      "source": "매일경제",
-      "summary": "모바일 버리고 B2B 기업 변신 블랙베리, OS 기술 車에 적용 차량용 SW로 사상 최대 매출 모토롤라, 기관 통신장비 집중 공공 부문 최대 수주잔액 기록한때 전 세계 통신 시장을..",
-      "published": "2027-01-02T06:03:00Z",
-      "published_kst": "2027-01-02 15:03",
-      "score": 10.5,
+      "id": "79092d95cfe6",
+      "cat": "coin",
+      "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rYW9ZWjJrUWVmRzBsMkxpaWJfZWNnVDQ5V2Itc3piN1NWZjVaWkNjQWx0LTU0Y3VhWURpQ2REaktGcWlWX0phQnVMZnZTS0VT?oc=5",
+      "source": "문화일보",
+      "summary": "",
+      "published": "2027-01-02T02:35:26Z",
+      "published_kst": "2027-01-02 11:35",
+      "score": 11.0,
       "sent": false
     },
     {
-      "id": "2ff80c507951",
-      "cat": "kr",
-      "title": "마운자로 열풍에 주가 95% 급락 ‘불똥’ … 빅사이즈 제국의 잔혹사",
-      "link": "https://www.mk.co.kr/news/business/12247703",
+      "id": "b336baec367c",
+      "cat": "coin",
+      "title": "연말 잘 나가던 비트코인, 해킹·이란 공습에 연초 급락",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJbWhyU2xOQWxxNXBHRTBpMDYyX1hveXpDQ2hVc1VzQnZ6NGxsS29mek5sRllHTUt2R0lCRTdwRm5Kb2pNOWFVekgyZTVCRmFDdGc?oc=5",
       "source": "매일경제",
-      "summary": "데스티네이션 XL 그룹미국 매사추세츠주 캔턴에 본사를 둔 남성복 전문점 데스티네이션 XL 그룹(이하 DXL)은 한때 체격이 큰 미국 남성들의 성지였습니다. 일반 백화점에서 구하기 ..",
-      "published": "2027-01-02T05:30:00Z",
-      "published_kst": "2027-01-02 14:30",
-      "score": 8.5,
+      "summary": "",
+      "published": "2027-01-02T02:35:05Z",
+      "published_kst": "2027-01-02 11:35",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "afea8a60798f",
+      "cat": "coin",
+      "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xQjBGbWRaemhNb1ItUE01cGRsRTl6Z0ZXMWxUTkhaU2U2T0JrVUdzZENrbVFXTHJkcHd6XzhSLWhLRE9FbVkyLWZ3?oc=5",
+      "source": "코인리더스",
+      "summary": "",
+      "published": "2027-01-02T02:33:10Z",
+      "published_kst": "2027-01-02 11:33",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "4479d5950549",
+      "cat": "coin",
+      "title": "전쟁 터지자 또 무너진 '디지털 금' … 비트코인 4만7000달러 붕괴",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxZHhYU3ZKODdHeDFoS0RtaE1HYWNPcTlYMW94VTdZekl3NEwtaS02Tjd1UDI4NHBJSnRTZHBBc1lRZ3ZnSi12TG01bVFzdmRTTU9McDZ4c1hPRFZWZ2JrbmdYY0d2OWdQb2lpS0JqUkNITUVyWlRUczM5WdIBgAFBVV95cUxNNlVSMzlmQWY0SkdQSThWZ09DZFhhTGhoTVR1MHNFQnVnQ212R0tOVWJ4bnFjSlNPeUliWDUyenpaOVd3OTIxcElfU2JSMFhaV0xQQlZCS1pQYk9Tek10d1I5cFE2VDBGMVRiU21uNUpLbTRObnhzN21FdEZkR3dHTw?oc=5",
+      "source": "뉴데일리 경제",
+      "summary": "",
+      "published": "2027-01-02T02:28:59Z",
+      "published_kst": "2027-01-02 11:28",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "391257806329",
+      "cat": "coin",
+      "title": "솔라나(SOL) RWA 시총 2.2배 커졌지만…코인 가격은 연간 52% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wY2hfWFpIa1RxLU9VNEtGZDZFMFJqeC1GejVSZ3NqUzQycUdvbm96ckhrNDdkV2Q5UllzNDg4WDdwMmN5VW4tamNXcndVSTAyd2s4a2MwbDNXRlZNb2pWMnNLdGdZQmM?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2027-01-02T02:16:46Z",
+      "published_kst": "2027-01-02 11:16",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "36f0f637c25d",
+      "cat": "coin",
+      "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+      "source": "Bitcoin Magazine",
+      "summary": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new str…",
+      "published": "2027-01-02T01:56:51Z",
+      "published_kst": "2027-01-02 10:56",
+      "score": 7.0,
       "sent": false
     },
     {
@@ -652,7 +700,7 @@
       "summary": "",
       "published": "2027-01-02T01:39:00Z",
       "published_kst": "2027-01-02 10:39",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -664,7 +712,7 @@
       "summary": "",
       "published": "2027-01-02T01:35:19Z",
       "published_kst": "2027-01-02 10:35",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +724,7 @@
       "summary": "",
       "published": "2027-01-02T01:23:00Z",
       "published_kst": "2027-01-02 10:23",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -688,7 +736,7 @@
       "summary": "",
       "published": "2027-01-02T01:15:00Z",
       "published_kst": "2027-01-02 10:15",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -700,7 +748,7 @@
       "summary": "",
       "published": "2027-01-02T01:05:43Z",
       "published_kst": "2027-01-02 10:05",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -712,7 +760,7 @@
       "summary": "미국 대선 후보 중 한 명인 캘리포니아주 민주당 하원 의원 로 칸나(Ro Khanna)는 1일(현지시각) 소셜 미디어에 “이란과의 전쟁은 불법이다. 새 의회가 개원하는 일요일(3일)에 트럼프 대통령에 대한 탄핵 소추안을 제출하기 위해 곤잘레스-토레스 하원의원과 협력하고 있다”고 말했다. 칸나 의원은 “새로운 전쟁을 위한…",
       "published": "2027-01-02T00:57:54Z",
       "published_kst": "2027-01-02 09:57",
-      "score": 6.5,
+      "score": 5.0,
       "sent": false
     },
     {
@@ -724,7 +772,7 @@
       "summary": "",
       "published": "2027-01-02T00:54:37Z",
       "published_kst": "2027-01-02 09:54",
-      "score": 13.0,
+      "score": 11.5,
       "sent": false
     },
     {
@@ -737,78 +785,6 @@
       "published": "2027-01-02T00:47:29Z",
       "published_kst": "2027-01-02 09:47",
       "score": 5.5,
-      "sent": false
-    },
-    {
-      "id": "9ad58d1cbf00",
-      "cat": "coin",
-      "title": "페페(PEPE), 2026년 7.66% 하락…이더리움보다 선방",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oNlhCNi16RFFBZzZPazFFdmNzTkVNajAwcTdjWW5vZXQya0c5eTZFM29hREhZTUhhYy1SdlkwSTRXSHNnbVVGbkZUUFhHcWxyLU9NSWgtYlUzTkVGRG9HTtIBZkFVX3lxTFBQUkp2SUFwQ3E2TXF4VDZvdzRQVEYtX1c1dGFiWC1GNi1hejhMU2h0UVlFT3FwX0VhYTNfMjlqbW5EZjJLU0d6MVJSVjNHeEx4a01WS1JzZjJDQ2tjQ2NRazZNMlpQQQ?oc=5",
-      "source": "토큰포스트",
-      "summary": "",
-      "published": "2027-01-02T00:39:14Z",
-      "published_kst": "2027-01-02 09:39",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "71c234787190",
-      "cat": "coin",
-      "title": "비트코인 10만달러 돌파·美 국채 금리 6%…2027년 이변 시나리오",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tdGttYUlpb0tkbUFMakVyMElCOUF4X0dIMzBKMzlScTNBSmtuWmJaSzYtdGhxR0d0RVJIaGdvSnJjODhfRnRocDNadlYxLW56Q1dWQ19Bc1JKekEyd0h1Z081VWJvUWRTRU15dUk1czhkeDA?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2027-01-02T00:36:12Z",
-      "published_kst": "2027-01-02 09:36",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "49350f048741",
-      "cat": "coin",
-      "title": "양자컴퓨터 대비 나선 이더리움…2027년 상반기 도입 목표",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzdEJzSGFoRjJsRjNnV2cxa0xIVThza1RXS3RiS1lWclFQQWJoN1BxZWFKNFRVc3lCemRxbFM3a1I2elYzSjljUDVCTUkwOUdiemx3akZMMDM0enhja09OZEV1U19NSmlGZGVYQ2VSXzNHR1U?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2027-01-02T00:34:16Z",
-      "published_kst": "2027-01-02 09:34",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "80df602f734b",
-      "cat": "coin",
-      "title": "비트코인 오픈소스 개발 17년 최고…1,140명이 4만4,510건 커밋",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03Nzg2SHRSbDlidDEzWXRsN3RGUFNRRlpFaElfNEdZblczMmJ5NVZhT2x5Vk9fdl9POFdyRG5JNXJfWGppbUEyVW1Jc1pjczM2NVBiV2tHclIyNlJaNzJXa3NGYjdoS00?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2027-01-02T00:31:02Z",
-      "published_kst": "2027-01-02 09:31",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "7e0f119edc2b",
-      "cat": "coin",
-      "title": "잠자던 비트코인 4만3079BTC 이동…매도 아닌 안전 보관",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiY2lSOWpZUGZad1lvcG9KcnZSaFlhaGE4eTVIcW13aW1DNEx5VWhZS3c4U2dQVXFtZ0hNWmdlNS1LVURSVzVaOC1lb2lJN0JlSGpBR1ZsNzlPd2hPMkZpc2ctWXNxLW1GakU3VmdxN05aUTA?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2027-01-02T00:30:27Z",
-      "published_kst": "2027-01-02 09:30",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "cc914fca7cb2",
-      "cat": "coin",
-      "title": "비트코인 544만개, 양자컴퓨터 위험 노출…전체 공급량의 27%",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wTGFYc1YtSGNJTXQzSUZwWmJ2U2xBdG1wWWtBcFVYM2duN0hjZG9jMVNLZVdvNXV5NDJPckpuT3RnTUtNZUlYci13UXZ1bV9GSlJObGpiX3BqSkg2VUhNcTFLTUVYa3otMDE1cVEtLTBadU0?oc=5",
-      "source": "디지털투데이",
-      "summary": "",
-      "published": "2027-01-02T00:26:14Z",
-      "published_kst": "2027-01-02 09:26",
-      "score": 9.5,
       "sent": false
     },
     {
@@ -928,7 +904,7 @@
       "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
       "published": "2027-01-01T14:12:09Z",
       "published_kst": "2027-01-01 23:12",
-      "score": 3.0,
+      "score": 2.0,
       "sent": false
     },
     {
@@ -942,6 +918,18 @@
       "published_kst": "2027-01-01 19:49",
       "score": 6.0,
       "sent": true
+    },
+    {
+      "id": "ff4346e11a2a",
+      "cat": "kr",
+      "title": "외국인 232조 팔아치웠는데…그 와중에 주식 쓸어 담은 ‘뜻밖의 큰손’ [투자360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBudEE5UW1QR2tTVDBVY2FPa3RKeEtvaVc3T0VnMHJFMFh5dGpGTFVaVFNWQ3dHcDhrQWpIQW5LMlVQN1dkZVRBV0ROYXVkdy1JUjJzamNn?oc=5",
+      "source": "헤럴드경제",
+      "summary": "",
+      "published": "2027-01-01T08:40:00Z",
+      "published_kst": "2027-01-01 17:40",
+      "score": 4.0,
+      "sent": false
     },
     {
       "id": "c94461247fc0",
@@ -1097,6 +1085,18 @@
       "published": "2026-12-31T21:01:02Z",
       "published_kst": "2027-01-01 06:01",
       "score": 8.0,
+      "sent": false
+    },
+    {
+      "id": "59f62daceaf4",
+      "cat": "kr",
+      "title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231112600002",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장은 올해 우리 경제의 4%대 성장 여부를 가를 주요 변수로 글로벌 빅테크...",
+      "published": "2026-12-31T21:01:01Z",
+      "published_kst": "2027-01-01 06:01",
+      "score": 2.0,
       "sent": false
     }
   ],
