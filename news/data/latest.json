@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-02T11:31:14Z",
-  "generated_at_kst": "2027-01-02 20:31",
+  "generated_at": "2027-01-02T12:35:25Z",
+  "generated_at_kst": "2027-01-02 21:35",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 47193.0,
-        "krw": 62821455,
-        "change_24h": -4.67
+        "usd": 47013.0,
+        "krw": 62581758,
+        "change_24h": -4.82
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1532.13,
-        "krw": 2039529,
-        "change_24h": -5.15
+        "usd": 1530.0,
+        "krw": 2036687,
+        "change_24h": -5.2
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 57.74,
-        "krw": 76856,
-        "change_24h": -4.89
+        "usd": 57.54,
+        "krw": 76598,
+        "change_24h": -5.2
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.72,
-        "krw": 959,
-        "change_24h": -3.9
+        "krw": 961,
+        "change_24h": -3.44
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-02T11:31:43Z"
+    "updated_at": "2027-01-02T12:35:52Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,54 @@
       "count": 14,
       "items": [
         {
+          "id": "3140a4797b2e",
+          "cat": "coin",
+          "title": "비트코인(BTC) 연말 종가 4만9,331달러…채굴업체 2분기 생산비보다 35% 낮아",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdzYzSHl5OWpOWU82N3o0ak4yLUZWUnVjalJaMTE2VVA5R3ZnUTBiemxuYlhWNjBsaTFXbkl5OVN2aTNIRkZXd2t5clJJRmNQWVloYlVWaU1fQm5tZGprMnJQeXJLRVE?oc=5",
+          "source": "제민일보",
+          "summary": "",
+          "published": "2027-01-02T12:16:07Z",
+          "published_kst": "2027-01-02 21:16",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "7da42d9de8ff",
+          "cat": "coin",
+          "title": "“비트코인 분할매수가 정답이다” 3가지 투자전략 시뮬레이션",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XY0MxZjdpSW8zVDBKOE5uV2dtTmlTdkw4bHVYb3dKMG9pYmJqVy1WQVo3cDhSV2dnT3JzOF9VXzE5OWd0Uld1LW1aRjVpYnFFT1A3MHFvcGY?oc=5",
+          "source": "블록미디어",
+          "summary": "",
+          "published": "2027-01-02T11:55:31Z",
+          "published_kst": "2027-01-02 20:55",
+          "score": 12.5,
+          "sent": false
+        },
+        {
+          "id": "21a5b633ee27",
+          "cat": "coin",
+          "title": "What happened to the bank bailout Satoshi immortalized in Bitcoin’s first block",
+          "link": "https://cryptoslate.com/bitcoin-18-genesis-block-bailout/",
+          "source": "CryptoSlate",
+          "summary": "Bitcoin turns 18 on Jan. 3. Britain has already sold its last shares in Royal Bank of Scotland, but the cash it got back fell about £10.5 billion short of what it put in. Bitcoin…",
+          "published": "2027-01-02T11:43:28Z",
+          "published_kst": "2027-01-02 20:43",
+          "score": 9.0,
+          "sent": false
+        },
+        {
+          "id": "641df3d825f9",
+          "cat": "coin",
+          "title": "양자내성 강화에 힘쓰는 이더리움…버그 신고 보상 5배로 확대",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CYV9PSnRlUkdENXJLVXhjSTlLQ0x6ajdDTXRGTFRnV18wYVdMVk93Y1lkREZRUVlBWmdSbVZjSXNvRHRteHN3TmJxMEIzTnk0?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-02T11:32:07Z",
+          "published_kst": "2027-01-02 20:32",
+          "score": 7.5,
+          "sent": false
+        },
+        {
           "id": "fc414628c9b0",
           "cat": "coin",
           "title": "비트코인 담보 디파이 프로토콜 긴도어, 이달 말 운영 종료",
@@ -80,7 +128,7 @@
           "summary": "",
           "published": "2027-01-02T11:20:33Z",
           "published_kst": "2027-01-02 20:20",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -92,7 +140,7 @@
           "summary": "Outstanding contracts surpassed their starting level in BTC while their value in USDT stayed below it. Read the full story on CryptoSlate Understand the crypto stories that matter…",
           "published": "2027-01-02T11:15:59Z",
           "published_kst": "2027-01-02 20:15",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +152,7 @@
           "summary": "",
           "published": "2027-01-02T11:00:00Z",
           "published_kst": "2027-01-02 20:00",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -116,7 +164,7 @@
           "summary": "Spreading $12,000 across 12 monthly Bitcoin purchases in 2026 left an investor $1,503 better off on Dec. 28 than someone who committed the entire sum on New Year's Day, though the…",
           "published": "2027-01-02T10:43:07Z",
           "published_kst": "2027-01-02 19:43",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -164,7 +212,7 @@
           "summary": "",
           "published": "2027-01-02T09:05:00Z",
           "published_kst": "2027-01-02 18:05",
-          "score": 9.5,
+          "score": 8.0,
           "sent": false
         },
         {
@@ -176,7 +224,7 @@
           "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
           "published": "2027-01-02T08:51:00Z",
           "published_kst": "2027-01-02 17:51",
-          "score": 7.0,
+          "score": 5.5,
           "sent": false
         },
         {
@@ -188,54 +236,6 @@
           "summary": "",
           "published": "2027-01-02T08:37:58Z",
           "published_kst": "2027-01-02 17:37",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "3112878f2103",
-          "cat": "coin",
-          "title": "사토시 비트코인 채굴서 엔비디아 GPU 사용 흔적 발견",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjUlBjZjJFV2o5NXdYUnh4bUNqZXNOcE9fTW41bjV5QUp2eUs0Znd5R1VkcHFIV3BlVHhKWnBwenFXUm5YU2JhUDBXcVRNdF84?oc=5",
-          "source": "블루밍비트",
-          "summary": "",
-          "published": "2027-01-02T08:09:00Z",
-          "published_kst": "2027-01-02 17:09",
-          "score": 8.0,
-          "sent": false
-        },
-        {
-          "id": "d54f0a49301e",
-          "cat": "coin",
-          "title": "헤이즈, 이란전에 HYPE VVV 등 알트코인 매각⋯“미 단기국채로 대기”",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DMHdZVU9ZbUxsTkJVRlBxb3RfTVdkd3d5VEhseUJwR3BhQzB4a0szSTM4VHdlUTJyVmVvalF5Z29TeXFKaWMxR2J2eF9fNTdHT190Mlk3Rks?oc=5",
-          "source": "블록미디어",
-          "summary": "",
-          "published": "2027-01-02T07:52:40Z",
-          "published_kst": "2027-01-02 16:52",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "b50e088e3144",
-          "cat": "coin",
-          "title": "China proposes AI law requiring companies to keep systems under control",
-          "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "Cointelegraph",
-          "summary": "The proposed framework combines safety duties with support for AI development.",
-          "published": "2027-01-02T07:31:00Z",
-          "published_kst": "2027-01-02 16:31",
-          "score": 3.5,
-          "sent": false
-        },
-        {
-          "id": "d834f204ac30",
-          "cat": "coin",
-          "title": "美 이란 공습 재개에 비트코인 약세…6300만원대 거래",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTzNJZjdHanF1YlpPSHVnOGRVQ1FBZ1FNYmlyT19MR1AyclMzNllpQ0RVVnozQ3dwXzF5Y0duZWZXcEsxVWxxVWRrdEh3M1gyLUJ5OU1IVlVjYTlBenRmVmZpVjU?oc=5",
-          "source": "매일일보",
-          "summary": "",
-          "published": "2027-01-02T07:26:50Z",
-          "published_kst": "2027-01-02 16:26",
           "score": 8.0,
           "sent": false
         }
@@ -248,27 +248,15 @@
       "count": 14,
       "items": [
         {
-          "id": "e7e221953d01",
+          "id": "43812bdb5434",
           "cat": "kr",
-          "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
-          "link": "https://www.mk.co.kr/news/business/12247967",
-          "source": "매일경제",
-          "summary": "작년 XLE 총수익률 40% S&P500은 6% 그쳐 대조 빅테크 부진 속 에너지 주도 배당주로 변동성 낮출 필요2026년 미국 증시에서 가장 돋보인 업종은 에너지였다. 인공지능(..",
-          "published": "2027-01-02T10:36:43Z",
-          "published_kst": "2027-01-02 19:36",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "b1c19d0b3655",
-          "cat": "kr",
-          "title": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건",
-          "link": "https://www.mk.co.kr/news/stock/12247966",
-          "source": "매일경제",
-          "summary": "미수거래 선택 안 해도 초과 주문 체결 금감원, 6월 증권사에 관행 자제 주문 경고창·추가 동의 등 보호장치 제각각 20세 미만 반대매매 상반기 19억원일부 증권사 모바일 앱에서 ..",
-          "published": "2027-01-02T10:22:44Z",
-          "published_kst": "2027-01-02 19:22",
-          "score": 9.0,
+          "title": "외국인들 1조원 넘게 쓸어 담았다…12월 국내 주식 순매수 'TOP 5' 보니",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPV3RWSnBTVXFXbWhsZElSM0JZT0dad0RiRmkzZUJ1X3NYQkd1Rm9nTFFMM0xrM1N0S0JGSVk4bWZIN0VrcS1mMTJMOVZXYTZuMld4cnVn?oc=5",
+          "source": "위키트리",
+          "summary": "",
+          "published": "2027-01-02T11:38:00Z",
+          "published_kst": "2027-01-02 20:38",
+          "score": 11.0,
           "sent": false
         },
         {
@@ -280,18 +268,6 @@
           "summary": "한국 경제가 미국의 이란 공습 재개로 새해부터 '고유가 복병'에 직면했다. 중동 상황 전개 양상에 따라 물가와 환율, 금리까지 연쇄적인 충격이 예상된다. 도널드 트럼프 미국 대통령은 1일(현지 시각) 트루스소셜을 통해 이란에 대한 대규모 공습을 재개했다고 밝혔다. 이란은 강력한 보복을 예고했다. 한동안 잠잠했던 중동 상…",
           "published": "2027-01-02T06:04:22Z",
           "published_kst": "2027-01-02 15:04",
-          "score": 7.5,
-          "sent": false
-        },
-        {
-          "id": "dca677482946",
-          "cat": "kr",
-          "title": "곽노정 SK하이닉스 대표 \"AI가 세상 바꾸는 속도보다 변화 빨라야\"",
-          "link": "https://www.mt.co.kr/industry/2027/01/02/2027010208511212412",
-          "source": "머니투데이",
-          "summary": "[2027년 신년사]신년사서 '거안사위·초심불망' 강조…\"다시 긴장의 끈 조일 때\" 곽노정 SK하이닉스 대표이사가 \"AI(인공지능)가 세상을 바꾸는 속도보다 우리의 변화는 더욱 빨라야 한다\"고 강조했다. AI 산업의 성장으로 메모리 반도체의 위상이 높아졌지만 시장의 불확실성도 커진 만큼 위기의식을 갖고 변화에 속도를 내…",
-          "published": "2027-01-02T00:01:20Z",
-          "published_kst": "2027-01-02 09:01",
           "score": 6.5,
           "sent": false
         },
@@ -414,6 +390,30 @@
           "published_kst": "2027-01-01 06:00",
           "score": 6.0,
           "sent": false
+        },
+        {
+          "id": "99ce35ca0613",
+          "cat": "kr",
+          "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UUWxld2VDc0J4R05qdndGWElfVWl6Znp1VTdsZDgxVmFmclJZbTdCRTVkQ1FnWVdNT3B3MFRPWTN2ZXpVUTlGSlc3WkdCSEdZZUJ6bmhsTmtFcWvSAWBBVV95cUxOLUFfRTlhT2RVX3pWbTU0U2VPWGZzUjM1OEVJeUFLZ1FLbDNpMTF4dUdsa1RkalhPYWhsV09jajhKSXk1WmNVcXR0SlRWMTByc0M5S255ekdWMUtfWGVMZE0?oc=5",
+          "source": "연합뉴스",
+          "summary": "",
+          "published": "2026-12-31T09:46:03Z",
+          "published_kst": "2026-12-31 18:46",
+          "score": 5.5,
+          "sent": false
+        },
+        {
+          "id": "46aad0878efa",
+          "cat": "kr",
+          "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
+          "source": "헤럴드경제 미주판",
+          "summary": "",
+          "published": "2026-12-31T09:03:00Z",
+          "published_kst": "2026-12-31 18:03",
+          "score": 4.0,
+          "sent": false
         }
       ]
     },
@@ -430,9 +430,9 @@
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYY0JPc1ZDZWlHME56eDhHMF9GX0VvSmZzakpOQTdfNGdZM3lvelIybGZMVFRncmUzSnJDUnF5S251aUdZUVdTZlhubw?oc=5",
           "source": "재경일보",
           "summary": "",
-          "published": "2027-01-02T06:10:22Z",
+          "published": "2027-01-02T06:10:00Z",
           "published_kst": "2027-01-02 15:10",
-          "score": 4.0,
+          "score": 3.0,
           "sent": false
         },
         {
@@ -596,6 +596,66 @@
   },
   "items": [
     {
+      "id": "3140a4797b2e",
+      "cat": "coin",
+      "title": "비트코인(BTC) 연말 종가 4만9,331달러…채굴업체 2분기 생산비보다 35% 낮아",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdzYzSHl5OWpOWU82N3o0ak4yLUZWUnVjalJaMTE2VVA5R3ZnUTBiemxuYlhWNjBsaTFXbkl5OVN2aTNIRkZXd2t5clJJRmNQWVloYlVWaU1fQm5tZGprMnJQeXJLRVE?oc=5",
+      "source": "제민일보",
+      "summary": "",
+      "published": "2027-01-02T12:16:07Z",
+      "published_kst": "2027-01-02 21:16",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "7da42d9de8ff",
+      "cat": "coin",
+      "title": "“비트코인 분할매수가 정답이다” 3가지 투자전략 시뮬레이션",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XY0MxZjdpSW8zVDBKOE5uV2dtTmlTdkw4bHVYb3dKMG9pYmJqVy1WQVo3cDhSV2dnT3JzOF9VXzE5OWd0Uld1LW1aRjVpYnFFT1A3MHFvcGY?oc=5",
+      "source": "블록미디어",
+      "summary": "",
+      "published": "2027-01-02T11:55:31Z",
+      "published_kst": "2027-01-02 20:55",
+      "score": 12.5,
+      "sent": false
+    },
+    {
+      "id": "21a5b633ee27",
+      "cat": "coin",
+      "title": "What happened to the bank bailout Satoshi immortalized in Bitcoin’s first block",
+      "link": "https://cryptoslate.com/bitcoin-18-genesis-block-bailout/",
+      "source": "CryptoSlate",
+      "summary": "Bitcoin turns 18 on Jan. 3. Britain has already sold its last shares in Royal Bank of Scotland, but the cash it got back fell about £10.5 billion short of what it put in. Bitcoin…",
+      "published": "2027-01-02T11:43:28Z",
+      "published_kst": "2027-01-02 20:43",
+      "score": 9.0,
+      "sent": false
+    },
+    {
+      "id": "43812bdb5434",
+      "cat": "kr",
+      "title": "외국인들 1조원 넘게 쓸어 담았다…12월 국내 주식 순매수 'TOP 5' 보니",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPV3RWSnBTVXFXbWhsZElSM0JZT0dad0RiRmkzZUJ1X3NYQkd1Rm9nTFFMM0xrM1N0S0JGSVk4bWZIN0VrcS1mMTJMOVZXYTZuMld4cnVn?oc=5",
+      "source": "위키트리",
+      "summary": "",
+      "published": "2027-01-02T11:38:00Z",
+      "published_kst": "2027-01-02 20:38",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "641df3d825f9",
+      "cat": "coin",
+      "title": "양자내성 강화에 힘쓰는 이더리움…버그 신고 보상 5배로 확대",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CYV9PSnRlUkdENXJLVXhjSTlLQ0x6ajdDTXRGTFRnV18wYVdMVk93Y1lkREZRUVlBWmdSbVZjSXNvRHRteHN3TmJxMEIzTnk0?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-02T11:32:07Z",
+      "published_kst": "2027-01-02 20:32",
+      "score": 7.5,
+      "sent": false
+    },
+    {
       "id": "fc414628c9b0",
       "cat": "coin",
       "title": "비트코인 담보 디파이 프로토콜 긴도어, 이달 말 운영 종료",
@@ -604,7 +664,7 @@
       "summary": "",
       "published": "2027-01-02T11:20:33Z",
       "published_kst": "2027-01-02 20:20",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -616,7 +676,7 @@
       "summary": "Outstanding contracts surpassed their starting level in BTC while their value in USDT stayed below it. Read the full story on CryptoSlate Understand the crypto stories that matter…",
       "published": "2027-01-02T11:15:59Z",
       "published_kst": "2027-01-02 20:15",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -628,7 +688,7 @@
       "summary": "",
       "published": "2027-01-02T11:00:00Z",
       "published_kst": "2027-01-02 20:00",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -640,31 +700,7 @@
       "summary": "Spreading $12,000 across 12 monthly Bitcoin purchases in 2026 left an investor $1,503 better off on Dec. 28 than someone who committed the entire sum on New Year's Day, though the…",
       "published": "2027-01-02T10:43:07Z",
       "published_kst": "2027-01-02 19:43",
-      "score": 7.0,
-      "sent": false
-    },
-    {
-      "id": "e7e221953d01",
-      "cat": "kr",
-      "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
-      "link": "https://www.mk.co.kr/news/business/12247967",
-      "source": "매일경제",
-      "summary": "작년 XLE 총수익률 40% S&P500은 6% 그쳐 대조 빅테크 부진 속 에너지 주도 배당주로 변동성 낮출 필요2026년 미국 증시에서 가장 돋보인 업종은 에너지였다. 인공지능(..",
-      "published": "2027-01-02T10:36:43Z",
-      "published_kst": "2027-01-02 19:36",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "b1c19d0b3655",
-      "cat": "kr",
-      "title": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건",
-      "link": "https://www.mk.co.kr/news/stock/12247966",
-      "source": "매일경제",
-      "summary": "미수거래 선택 안 해도 초과 주문 체결 금감원, 6월 증권사에 관행 자제 주문 경고창·추가 동의 등 보호장치 제각각 20세 미만 반대매매 상반기 19억원일부 증권사 모바일 앱에서 ..",
-      "published": "2027-01-02T10:22:44Z",
-      "published_kst": "2027-01-02 19:22",
-      "score": 9.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -712,7 +748,7 @@
       "summary": "",
       "published": "2027-01-02T09:05:00Z",
       "published_kst": "2027-01-02 18:05",
-      "score": 9.5,
+      "score": 8.0,
       "sent": false
     },
     {
@@ -724,7 +760,7 @@
       "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
       "published": "2027-01-02T08:51:00Z",
       "published_kst": "2027-01-02 17:51",
-      "score": 7.0,
+      "score": 5.5,
       "sent": false
     },
     {
@@ -736,54 +772,6 @@
       "summary": "",
       "published": "2027-01-02T08:37:58Z",
       "published_kst": "2027-01-02 17:37",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "3112878f2103",
-      "cat": "coin",
-      "title": "사토시 비트코인 채굴서 엔비디아 GPU 사용 흔적 발견",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjUlBjZjJFV2o5NXdYUnh4bUNqZXNOcE9fTW41bjV5QUp2eUs0Znd5R1VkcHFIV3BlVHhKWnBwenFXUm5YU2JhUDBXcVRNdF84?oc=5",
-      "source": "블루밍비트",
-      "summary": "",
-      "published": "2027-01-02T08:09:00Z",
-      "published_kst": "2027-01-02 17:09",
-      "score": 8.0,
-      "sent": false
-    },
-    {
-      "id": "d54f0a49301e",
-      "cat": "coin",
-      "title": "헤이즈, 이란전에 HYPE VVV 등 알트코인 매각⋯“미 단기국채로 대기”",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DMHdZVU9ZbUxsTkJVRlBxb3RfTVdkd3d5VEhseUJwR3BhQzB4a0szSTM4VHdlUTJyVmVvalF5Z29TeXFKaWMxR2J2eF9fNTdHT190Mlk3Rks?oc=5",
-      "source": "블록미디어",
-      "summary": "",
-      "published": "2027-01-02T07:52:40Z",
-      "published_kst": "2027-01-02 16:52",
-      "score": 7.5,
-      "sent": false
-    },
-    {
-      "id": "b50e088e3144",
-      "cat": "coin",
-      "title": "China proposes AI law requiring companies to keep systems under control",
-      "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "summary": "The proposed framework combines safety duties with support for AI development.",
-      "published": "2027-01-02T07:31:00Z",
-      "published_kst": "2027-01-02 16:31",
-      "score": 3.5,
-      "sent": false
-    },
-    {
-      "id": "d834f204ac30",
-      "cat": "coin",
-      "title": "美 이란 공습 재개에 비트코인 약세…6300만원대 거래",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTzNJZjdHanF1YlpPSHVnOGRVQ1FBZ1FNYmlyT19MR1AyclMzNllpQ0RVVnozQ3dwXzF5Y0duZWZXcEsxVWxxVWRrdEh3M1gyLUJ5OU1IVlVjYTlBenRmVmZpVjU?oc=5",
-      "source": "매일일보",
-      "summary": "",
-      "published": "2027-01-02T07:26:50Z",
-      "published_kst": "2027-01-02 16:26",
       "score": 8.0,
       "sent": false
     },
@@ -794,9 +782,9 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYY0JPc1ZDZWlHME56eDhHMF9GX0VvSmZzakpOQTdfNGdZM3lvelIybGZMVFRncmUzSnJDUnF5S251aUdZUVdTZlhubw?oc=5",
       "source": "재경일보",
       "summary": "",
-      "published": "2027-01-02T06:10:22Z",
+      "published": "2027-01-02T06:10:00Z",
       "published_kst": "2027-01-02 15:10",
-      "score": 4.0,
+      "score": 3.0,
       "sent": false
     },
     {
@@ -808,7 +796,7 @@
       "summary": "한국 경제가 미국의 이란 공습 재개로 새해부터 '고유가 복병'에 직면했다. 중동 상황 전개 양상에 따라 물가와 환율, 금리까지 연쇄적인 충격이 예상된다. 도널드 트럼프 미국 대통령은 1일(현지 시각) 트루스소셜을 통해 이란에 대한 대규모 공습을 재개했다고 밝혔다. 이란은 강력한 보복을 예고했다. 한동안 잠잠했던 중동 상…",
       "published": "2027-01-02T06:04:22Z",
       "published_kst": "2027-01-02 15:04",
-      "score": 7.5,
+      "score": 6.5,
       "sent": false
     },
     {
@@ -833,18 +821,6 @@
       "published": "2027-01-02T00:47:29Z",
       "published_kst": "2027-01-02 09:47",
       "score": 3.0,
-      "sent": false
-    },
-    {
-      "id": "dca677482946",
-      "cat": "kr",
-      "title": "곽노정 SK하이닉스 대표 \"AI가 세상 바꾸는 속도보다 변화 빨라야\"",
-      "link": "https://www.mt.co.kr/industry/2027/01/02/2027010208511212412",
-      "source": "머니투데이",
-      "summary": "[2027년 신년사]신년사서 '거안사위·초심불망' 강조…\"다시 긴장의 끈 조일 때\" 곽노정 SK하이닉스 대표이사가 \"AI(인공지능)가 세상을 바꾸는 속도보다 우리의 변화는 더욱 빨라야 한다\"고 강조했다. AI 산업의 성장으로 메모리 반도체의 위상이 높아졌지만 시장의 불확실성도 커진 만큼 위기의식을 갖고 변화에 속도를 내…",
-      "published": "2027-01-02T00:01:20Z",
-      "published_kst": "2027-01-02 09:01",
-      "score": 6.5,
       "sent": false
     },
     {
@@ -1097,6 +1073,30 @@
       "published": "2026-12-31T21:00:16Z",
       "published_kst": "2027-01-01 06:00",
       "score": 6.0,
+      "sent": false
+    },
+    {
+      "id": "99ce35ca0613",
+      "cat": "kr",
+      "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UUWxld2VDc0J4R05qdndGWElfVWl6Znp1VTdsZDgxVmFmclJZbTdCRTVkQ1FnWVdNT3B3MFRPWTN2ZXpVUTlGSlc3WkdCSEdZZUJ6bmhsTmtFcWvSAWBBVV95cUxOLUFfRTlhT2RVX3pWbTU0U2VPWGZzUjM1OEVJeUFLZ1FLbDNpMTF4dUdsa1RkalhPYWhsV09jajhKSXk1WmNVcXR0SlRWMTByc0M5S255ekdWMUtfWGVMZE0?oc=5",
+      "source": "연합뉴스",
+      "summary": "",
+      "published": "2026-12-31T09:46:03Z",
+      "published_kst": "2026-12-31 18:46",
+      "score": 5.5,
+      "sent": false
+    },
+    {
+      "id": "46aad0878efa",
+      "cat": "kr",
+      "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MR090OGRoQzA1eGYxN2ZHWUxfSDl3QURVaFBDTkNubFFZVTBUQ2NJTVJMZDlsXy1ERnE1UmRmbzIteC1acVBZMjhFdmVHLXlBV1pyNElEMWpocEFGOHRaVg?oc=5",
+      "source": "헤럴드경제 미주판",
+      "summary": "",
+      "published": "2026-12-31T09:03:00Z",
+      "published_kst": "2026-12-31 18:03",
+      "score": 4.0,
       "sent": false
     }
   ],
