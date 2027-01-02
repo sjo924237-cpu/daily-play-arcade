@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-02T04:39:14Z",
-  "generated_at_kst": "2027-01-02 13:39",
+  "generated_at": "2027-01-02T05:35:27Z",
+  "generated_at_kst": "2027-01-02 14:35",
   "quotes": {
     "crypto": [
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "usd": 47023.0,
-        "krw": 62565700,
-        "change_24h": -4.3
+        "usd": 46800.0,
+        "krw": 62268691,
+        "change_24h": -4.72
       },
       {
         "symbol": "ETH",
         "name": "이더리움",
-        "usd": 1535.88,
-        "krw": 2043526,
-        "change_24h": -3.26
+        "usd": 1521.88,
+        "krw": 2024896,
+        "change_24h": -4.42
       },
       {
         "symbol": "SOL",
         "name": "솔라나",
-        "usd": 57.74,
-        "krw": 76829,
-        "change_24h": -3.45
+        "usd": 57.28,
+        "krw": 76213,
+        "change_24h": -4.32
       },
       {
         "symbol": "XRP",
         "name": "리플",
         "usd": 0.72,
-        "krw": 960,
-        "change_24h": -2.41
+        "krw": 954,
+        "change_24h": -3.08
       }
     ],
     "fx": {
@@ -62,7 +62,7 @@
         "change_pct": -0.96
       }
     ],
-    "updated_at": "2027-01-02T04:39:41Z"
+    "updated_at": "2027-01-02T05:35:54Z"
   },
   "categories": {
     "coin": {
@@ -72,6 +72,114 @@
       "count": 14,
       "items": [
         {
+          "id": "63662f2ac097",
+          "cat": "coin",
+          "title": "비트코인 거래량 두 배 늘었는데…이더리움은 하루도 못 이겼다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fSW01X093OWxzWXRlNnVhNlZGZ3hTQzJmdDZfSTRoSUI4eXE3OFljMGZha3BCaWVyNnlDQ0RxU2FiMnF5RzVMaVBmLWNoSlN4YXlHVHVua0NwSVBoeWFhUm5RVF9uNHR3ZHRFVDd2eFZPWTQ?oc=5",
+          "source": "핀포인트뉴스",
+          "summary": "",
+          "published": "2027-01-02T05:17:53Z",
+          "published_kst": "2027-01-02 14:17",
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "52cb1438c1c1",
+          "cat": "coin",
+          "title": "이란 공습 재개, 유가 다시 100달러 우려⋯증시 전망도 불투명",
+          "link": "https://www.blockmedia.co.kr/archives/1186138?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국과 이스라엘의 이란 공습 재개로 국제 유가가 배럴당 100달러에 다시 접근할 수 있다는 전망이 나왔다. 전문가들은 이란의 보복이 걸프 지역 에너지 시설과 호르무즈 해협의 원유 수송에 얼마나 영향을 주느냐에 따라 시장 충격이 달라질 것으로 봤다. 유조선 통항이 유지되면 증시 충격은 짧을 수 있지만, 수송 차질이 수주간…",
+          "published": "2027-01-02T05:17:51Z",
+          "published_kst": "2027-01-02 14:17",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "1ce1799a6feb",
+          "cat": "coin",
+          "title": "톰 리 \"연준, 6개월 내 긴축 기조 완화…비트코인 반등 기회\"",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnSTlMZkpvajBSTlA2NkVkVFFUTUxEOWhiaHlXWFlLMTZ1ZzEyM01QZGJVMnRZQUlPWHlfbFNhdk9QMlY0RWc2Nno1MlB0a1ln?oc=5",
+          "source": "블루밍비트",
+          "summary": "",
+          "published": "2027-01-02T05:10:01Z",
+          "published_kst": "2027-01-02 14:10",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "0f36c9b8ed9b",
+          "cat": "coin",
+          "title": "코인 한파에 거래 판도 급변…비트코인·이더리움 희비",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweHQyS2JnN29odF96LUlMTEdMRk1LdUhmNjBBdWVjbHkwU3hiS0EzZ1FrNnoteVZUNV9JLWVCcjNfXzVHSTI3UExOWWNsRXo3SFdIVzl0dUQ5dw?oc=5",
+          "source": "경북매일",
+          "summary": "",
+          "published": "2027-01-02T05:10:00Z",
+          "published_kst": "2027-01-02 14:10",
+          "score": 15.0,
+          "sent": false
+        },
+        {
+          "id": "37bd0ec49a73",
+          "cat": "coin",
+          "title": "이란 공습에 가상자산 3억달러 청산…비트코인 어디까지 밀리나",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GY3hYVXBpWFZiMVA3cGx5Z0xiYWRYN3RhYUlxbUhEMk1jV2FTQnhqOTloemEwX1pCUlJqb211Q2lhQWZKRDlyclhFRnB5S09sTWdueElQLUVQT2dtN2wwaE9RLXVWWV9qNHlTWEQ2aEdOWkE?oc=5",
+          "source": "핀포인트뉴스",
+          "summary": "",
+          "published": "2027-01-02T05:06:47Z",
+          "published_kst": "2027-01-02 14:06",
+          "score": 13.0,
+          "sent": false
+        },
+        {
+          "id": "4f9ede539bc7",
+          "cat": "coin",
+          "title": "이란 전쟁 재개, 폴리마켓 62개 계정 44만달러 수익",
+          "link": "https://www.blockmedia.co.kr/archives/1186132?utm_source=general&utm_medium=rss",
+          "source": "블록미디어",
+          "summary": "미국과 이스라엘의 이란 공습을 앞두고 예측시장 폴리마켓의 62개 계정이 전쟁 재개에 베팅해 약 44만달러를 벌었다는 분석이 나왔다. 이 가운데 일부 계정은 지난해 2월 미국과 이스라엘의 이란 공격 시점을 맞혀 20만달러 넘는 수익을 거둔 것으로 파악됐다. 18만달러 넘게 베팅⋯당시 확률은 50% 미만 1일(현지시각) 예…",
+          "published": "2027-01-02T04:57:15Z",
+          "published_kst": "2027-01-02 13:57",
+          "score": 6.5,
+          "sent": false
+        },
+        {
+          "id": "8ebab6ed377e",
+          "cat": "coin",
+          "title": "美, 이란 공습 여파…비트코인 4%대 급락 4만7000달러대로",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LMDY1aFBIM1NISGdjYl96S1ZQNUM5RnE2cmNSZUNZVlZVSzdWbkpDUDBjNFd3amJQMzRaVjliZ0Z4RnhPVUdWWjNFdVpJYmQ2bkE3UzRBTk5HMjBMeTFDa2U0U0xIenoyR3c?oc=5",
+          "source": "www.hidomin.com",
+          "summary": "",
+          "published": "2027-01-02T04:45:07Z",
+          "published_kst": "2027-01-02 13:45",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "a39b6bbd2ddc",
+          "cat": "coin",
+          "title": "[美이란재공습] 24시간 거래 비트코인 4% 급락",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmpEakxUTmFkd2JHVDBoN0tQdDdvNHpyYlZjcnZkekRUN3NHMGRSNW80cC1QSUlETXoxQkFoWmxFVERnTFJ1a3ZmWW5tVERfazl5OU9BcHM5ZnlxUlZfSkxlSkd6UnBWUmR3dTJlQTNCN1RNR1g0Z05PdHN2Tm5Jag?oc=5",
+          "source": "이데일리",
+          "summary": "",
+          "published": "2027-01-02T04:41:09Z",
+          "published_kst": "2027-01-02 13:41",
+          "score": 11.0,
+          "sent": false
+        },
+        {
+          "id": "a5d99612bc2f",
+          "cat": "coin",
+          "title": "중동 확전에 가상자산 선제 급락...비트코인 4% 하락",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xZGNzY2lfb3pkS1N0Z0tmUjB6UzdCUW5kcUNRVExCUVZKalJrQ05zZXZ5WkVORVZzSWtjNE1uQVhlX3AwOUI5VUJqaExCYVVSLXRPVWtzaEVuVVJzZnRyOGZUMFdWZDQ0YkFfWWlTVzNxMEhuZXc?oc=5",
+          "source": "YTN",
+          "summary": "",
+          "published": "2027-01-02T04:36:00Z",
+          "published_kst": "2027-01-02 13:36",
+          "score": 13.0,
+          "sent": false
+        },
+        {
           "id": "454a492e796e",
           "cat": "coin",
           "title": "비트코인 4% 급락에 4만7000달러선 붕괴…국제유가 다시 뛰나[미, 이란戰 재개]",
@@ -80,7 +188,19 @@
           "summary": "",
           "published": "2027-01-02T04:28:40Z",
           "published_kst": "2027-01-02 13:28",
-          "score": 11.0,
+          "score": 9.5,
+          "sent": false
+        },
+        {
+          "id": "53223136dca9",
+          "cat": "coin",
+          "title": "코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XR01hdnhTQkJDMG05M2dBNVltcHlhSnJwNTVLNjd3OHBzWmMwdk8zSTNyeThwZFBHa1JNN05ET0g0dGdpakVLbWgwVm1GcnRjQTNn0gFYQVVfeXFMUEZ6bmFLbUtZXzB5VEVObkVEYnBDMGJ4d3FzcDh0R1lCUVZtWHhpSG1JSFhqTEo0RF9KODkwUHE0eUE4Ty1janl4UGozNzRlTWI5ZnZkNFQ1bw?oc=5",
+          "source": "SBS Biz",
+          "summary": "",
+          "published": "2027-01-02T04:23:00Z",
+          "published_kst": "2027-01-02 13:23",
+          "score": 13.5,
           "sent": false
         },
         {
@@ -92,7 +212,7 @@
           "summary": "",
           "published": "2027-01-02T04:19:23Z",
           "published_kst": "2027-01-02 13:19",
-          "score": 11.0,
+          "score": 9.5,
           "sent": false
         },
         {
@@ -104,7 +224,7 @@
           "summary": "",
           "published": "2027-01-02T04:17:03Z",
           "published_kst": "2027-01-02 13:17",
-          "score": 12.5,
+          "score": 11.0,
           "sent": false
         },
         {
@@ -116,127 +236,7 @@
           "summary": "",
           "published": "2027-01-02T04:09:55Z",
           "published_kst": "2027-01-02 13:09",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "de7d998a133b",
-          "cat": "coin",
-          "title": "[코인 예측] 비트코인(BTC) 4만 8,000달러 유지 확률 33%, 이란 공습에 46%p 하락",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XWU9iNGZTdldPSDU0T2NQRDJRUmFJNFdiNjZxaF9GcE42Q1lLdkNiRzc3c1BKbzRYc09fcmliOUMxRm9KNVl2ZmVB?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2027-01-02T04:02:43Z",
-          "published_kst": "2027-01-02 13:02",
-          "score": 13.0,
-          "sent": false
-        },
-        {
-          "id": "53223136dca9",
-          "cat": "coin",
-          "title": "[코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WM3lreVR5LXNGNEpkV0ZIaDBkMWd4SVlZTjI4UGNfNUxpcmlDSzh2MlEyQmdMeXlTb0ZhVDJMRjd3X3NIU2xLaWJQSEo0SGhZWkh3Wjd4ZC13bnfSAWBBVV95cUxQTXZmcUxPY094by1POFRmbUIxMFAwc2szd193eUk1NXVCUEtqZjJVYXhMZC1KVUw4RHdBSUJlREx4MzFOcWI4T0d0LWpWR2RrdGp6TG9PemhWbnFabE9jN1I?oc=5",
-          "source": "연합뉴스",
-          "summary": "",
-          "published": "2027-01-02T04:00:01Z",
-          "published_kst": "2027-01-02 13:00",
-          "score": 16.5,
-          "sent": false
-        },
-        {
-          "id": "4f0309597549",
-          "cat": "coin",
-          "title": "[美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRVTVQdHdSdHhXMThwRy0tZU9fUGF2eUZCQUhyNHZqeHU0cThmRWtWQWY0dHJRM0ZnMXk2aDBPTTJjS3Vzc19YLTZMWFg3OGdqTkp0N3d0N1Y3aW_SAWBBVV95cUxONDV0eFNwYWZLdnRzRWZtajRVdGNEaEkwLWlpaV8wdFhwZV80RGFkRmQtRV9pTW1mZ3l0R2hYUTN3MTd6cnlhRVdob0ZRbkNHVmdzSTRwa05kbGRaZko1cnY?oc=5",
-          "source": "연합뉴스",
-          "summary": "",
-          "published": "2027-01-02T03:56:09Z",
-          "published_kst": "2027-01-02 12:56",
-          "score": 12.5,
-          "sent": false
-        },
-        {
-          "id": "8fe8a09aa90c",
-          "cat": "coin",
-          "title": "크립토퀀트 “비트코인, 2026년 바닥 형성 가능성”···2027년 반등 가로막을 변수는?",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONGxDS1hLVWZPMV9DX0NoOUppemFDdml0R2t0Q25GMzBCcEFfYTRTdk0xbzJjSXpRTGI1cGdJQkVocy1CRDdCdHNnUDVGZl9XUmZyd0hxQ2l4cFhyUGJ0TVhzLTBGTHVydmRTX1RnWlE4WGF4dDk2OE9UTzBIbzd3TG45S3Y5M3plb0s4eEs0OUxoZERUSmJnNGdrYTA0WndKVU5INjV5SERsZXdjNlNKbWkxM0Q1QVZXMExOMnJEbGcxMjlRSVA0by1aejlLa3ZVc3hjaU16c3dKcGxBTUJZYTlPOFFVdGJmQXB3UGdaaHBpTXRxWlBfTGJXeXFiTW81S0twaW1kWlpiVlBiRVFhd0lfNm9XOHFJdmZ1MHo0b2NyZUE1MEY4MGNVYw?oc=5",
-          "source": "Benzinga",
-          "summary": "",
-          "published": "2027-01-02T03:11:15Z",
-          "published_kst": "2027-01-02 12:11",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "043a87acfbd8",
-          "cat": "coin",
-          "title": "[속보] 비트코인, 하루 만에 4% 넘게 빠지며 4만7,000달러대로…도지코인 5%↓",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVRzVNZTI3V0JsVXgyTWU1Z0JXUUpnZ0hNNEYyMy1oQVZ6SldoMXlScHlXTHhuTFFmZFlGeHlDUlA5S3pzNVNkVzVvcDdjaThDai10NlRlMVlqR3A0Nk9mc1dySzI3cTRX?oc=5",
-          "source": "CBC뉴스",
-          "summary": "",
-          "published": "2027-01-02T03:01:31Z",
-          "published_kst": "2027-01-02 12:01",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "79092d95cfe6",
-          "cat": "coin",
-          "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rYW9ZWjJrUWVmRzBsMkxpaWJfZWNnVDQ5V2Itc3piN1NWZjVaWkNjQWx0LTU0Y3VhWURpQ2REaktGcWlWX0phQnVMZnZTS0VT?oc=5",
-          "source": "문화일보",
-          "summary": "",
-          "published": "2027-01-02T02:35:26Z",
-          "published_kst": "2027-01-02 11:35",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "2eb9a0ecddc8",
-          "cat": "coin",
-          "title": "연말 겨우 반등한 비트코인이…해킹·이란 공습에 연초 급락",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUDd0clVDTVd6clRTbnNIcjN5X0lMaG9sMTNBUzFlR2J0TzhQZExSZ3ppS1d5QlFDN21tTGJpQjRldkUyTDctVW1iZ0NBWXhsSlE?oc=5",
-          "source": "매일경제 마켓",
-          "summary": "",
-          "published": "2027-01-02T02:35:05Z",
-          "published_kst": "2027-01-02 11:35",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "afea8a60798f",
-          "cat": "coin",
-          "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xQjBGbWRaemhNb1ItUE01cGRsRTl6Z0ZXMWxUTkhaU2U2T0JrVUdzZENrbVFXTHJkcHd6XzhSLWhLRE9FbVkyLWZ3?oc=5",
-          "source": "코인리더스",
-          "summary": "",
-          "published": "2027-01-02T02:33:10Z",
-          "published_kst": "2027-01-02 11:33",
-          "score": 11.5,
-          "sent": false
-        },
-        {
-          "id": "4479d5950549",
-          "cat": "coin",
-          "title": "전쟁 터지자 또 무너진 '디지털 금' … 비트코인 4만7000달러 붕괴",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxZHhYU3ZKODdHeDFoS0RtaE1HYWNPcTlYMW94VTdZekl3NEwtaS02Tjd1UDI4NHBJSnRTZHBBc1lRZ3ZnSi12TG01bVFzdmRTTU9McDZ4c1hPRFZWZ2JrbmdYY0d2OWdQb2lpS0JqUkNITUVyWlRUczM5WdIBgAFBVV95cUxNNlVSMzlmQWY0SkdQSThWZ09DZFhhTGhoTVR1MHNFQnVnQ212R0tOVWJ4bnFjSlNPeUliWDUyenpaOVd3OTIxcElfU2JSMFhaV0xQQlZCS1pQYk9Tek10d1I5cFE2VDBGMVRiU21uNUpLbTRObnhzN21FdEZkR3dHTw?oc=5",
-          "source": "뉴데일리 경제",
-          "summary": "",
-          "published": "2027-01-02T02:28:59Z",
-          "published_kst": "2027-01-02 11:28",
-          "score": 9.5,
-          "sent": false
-        },
-        {
-          "id": "391257806329",
-          "cat": "coin",
-          "title": "솔라나(SOL) RWA 시총 2.2배 커졌지만…코인 가격은 연간 52% 하락",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wY2hfWFpIa1RxLU9VNEtGZDZFMFJqeC1GejVSZ3NqUzQycUdvbm96ckhrNDdkV2Q5UllzNDg4WDdwMmN5VW4tamNXcndVSTAyd2s4a2MwbDNXRlZNb2pWMnNLdGdZQmM?oc=5",
-          "source": "제민일보",
-          "summary": "",
-          "published": "2027-01-02T02:16:46Z",
-          "published_kst": "2027-01-02 11:16",
-          "score": 9.5,
+          "score": 11.0,
           "sent": false
         }
       ]
@@ -320,18 +320,6 @@
           "sent": false
         },
         {
-          "id": "3a3656b3a8e4",
-          "cat": "kr",
-          "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-          "link": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
-          "source": "머니투데이",
-          "summary": "2026년 코스피 종목 연간 등락률 증시는 살아 있는 생명체와 같아서 늘 시시각각 변합니다. '김근희의 증시 랩업'은 한 주간 상승·하락한 종목들과 증시 주요 이벤트 등을 살펴보며 시장의 흐름을 짚고, 투자자들이 현명한 투자 전략을 짤 수 있도록 돕겠습니다. 2026년 코스피에서 가장 크게 뛴 종목은 가온전선이다. 4만…",
-          "published": "2027-01-01T21:00:00Z",
-          "published_kst": "2027-01-02 06:00",
-          "score": 10.5,
-          "sent": true
-        },
-        {
           "id": "53ff10de35ce",
           "cat": "kr",
           "title": "[KDF 시황] 5000선에서 한 해 마무리한 코스피…2027년 향방은",
@@ -413,6 +401,18 @@
           "published": "2026-12-31T21:01:07Z",
           "published_kst": "2027-01-01 06:01",
           "score": 2.0,
+          "sent": false
+        },
+        {
+          "id": "1ea545cbda74",
+          "cat": "kr",
+          "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231142000002",
+          "source": "연합뉴스 경제",
+          "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장 중 4명은 한국은행이 올해 기준금리를 한두 차례 더 올릴 것으로 내...",
+          "published": "2026-12-31T21:01:02Z",
+          "published_kst": "2027-01-01 06:01",
+          "score": 8.0,
           "sent": false
         }
       ]
@@ -644,6 +644,114 @@
       "sent": false
     },
     {
+      "id": "63662f2ac097",
+      "cat": "coin",
+      "title": "비트코인 거래량 두 배 늘었는데…이더리움은 하루도 못 이겼다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fSW01X093OWxzWXRlNnVhNlZGZ3hTQzJmdDZfSTRoSUI4eXE3OFljMGZha3BCaWVyNnlDQ0RxU2FiMnF5RzVMaVBmLWNoSlN4YXlHVHVua0NwSVBoeWFhUm5RVF9uNHR3ZHRFVDd2eFZPWTQ?oc=5",
+      "source": "핀포인트뉴스",
+      "summary": "",
+      "published": "2027-01-02T05:17:53Z",
+      "published_kst": "2027-01-02 14:17",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "52cb1438c1c1",
+      "cat": "coin",
+      "title": "이란 공습 재개, 유가 다시 100달러 우려⋯증시 전망도 불투명",
+      "link": "https://www.blockmedia.co.kr/archives/1186138?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국과 이스라엘의 이란 공습 재개로 국제 유가가 배럴당 100달러에 다시 접근할 수 있다는 전망이 나왔다. 전문가들은 이란의 보복이 걸프 지역 에너지 시설과 호르무즈 해협의 원유 수송에 얼마나 영향을 주느냐에 따라 시장 충격이 달라질 것으로 봤다. 유조선 통항이 유지되면 증시 충격은 짧을 수 있지만, 수송 차질이 수주간…",
+      "published": "2027-01-02T05:17:51Z",
+      "published_kst": "2027-01-02 14:17",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "1ce1799a6feb",
+      "cat": "coin",
+      "title": "톰 리 \"연준, 6개월 내 긴축 기조 완화…비트코인 반등 기회\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnSTlMZkpvajBSTlA2NkVkVFFUTUxEOWhiaHlXWFlLMTZ1ZzEyM01QZGJVMnRZQUlPWHlfbFNhdk9QMlY0RWc2Nno1MlB0a1ln?oc=5",
+      "source": "블루밍비트",
+      "summary": "",
+      "published": "2027-01-02T05:10:01Z",
+      "published_kst": "2027-01-02 14:10",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "0f36c9b8ed9b",
+      "cat": "coin",
+      "title": "코인 한파에 거래 판도 급변…비트코인·이더리움 희비",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweHQyS2JnN29odF96LUlMTEdMRk1LdUhmNjBBdWVjbHkwU3hiS0EzZ1FrNnoteVZUNV9JLWVCcjNfXzVHSTI3UExOWWNsRXo3SFdIVzl0dUQ5dw?oc=5",
+      "source": "경북매일",
+      "summary": "",
+      "published": "2027-01-02T05:10:00Z",
+      "published_kst": "2027-01-02 14:10",
+      "score": 15.0,
+      "sent": false
+    },
+    {
+      "id": "37bd0ec49a73",
+      "cat": "coin",
+      "title": "이란 공습에 가상자산 3억달러 청산…비트코인 어디까지 밀리나",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GY3hYVXBpWFZiMVA3cGx5Z0xiYWRYN3RhYUlxbUhEMk1jV2FTQnhqOTloemEwX1pCUlJqb211Q2lhQWZKRDlyclhFRnB5S09sTWdueElQLUVQT2dtN2wwaE9RLXVWWV9qNHlTWEQ2aEdOWkE?oc=5",
+      "source": "핀포인트뉴스",
+      "summary": "",
+      "published": "2027-01-02T05:06:47Z",
+      "published_kst": "2027-01-02 14:06",
+      "score": 13.0,
+      "sent": false
+    },
+    {
+      "id": "4f9ede539bc7",
+      "cat": "coin",
+      "title": "이란 전쟁 재개, 폴리마켓 62개 계정 44만달러 수익",
+      "link": "https://www.blockmedia.co.kr/archives/1186132?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "summary": "미국과 이스라엘의 이란 공습을 앞두고 예측시장 폴리마켓의 62개 계정이 전쟁 재개에 베팅해 약 44만달러를 벌었다는 분석이 나왔다. 이 가운데 일부 계정은 지난해 2월 미국과 이스라엘의 이란 공격 시점을 맞혀 20만달러 넘는 수익을 거둔 것으로 파악됐다. 18만달러 넘게 베팅⋯당시 확률은 50% 미만 1일(현지시각) 예…",
+      "published": "2027-01-02T04:57:15Z",
+      "published_kst": "2027-01-02 13:57",
+      "score": 6.5,
+      "sent": false
+    },
+    {
+      "id": "8ebab6ed377e",
+      "cat": "coin",
+      "title": "美, 이란 공습 여파…비트코인 4%대 급락 4만7000달러대로",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LMDY1aFBIM1NISGdjYl96S1ZQNUM5RnE2cmNSZUNZVlZVSzdWbkpDUDBjNFd3amJQMzRaVjliZ0Z4RnhPVUdWWjNFdVpJYmQ2bkE3UzRBTk5HMjBMeTFDa2U0U0xIenoyR3c?oc=5",
+      "source": "www.hidomin.com",
+      "summary": "",
+      "published": "2027-01-02T04:45:07Z",
+      "published_kst": "2027-01-02 13:45",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "a39b6bbd2ddc",
+      "cat": "coin",
+      "title": "[美이란재공습] 24시간 거래 비트코인 4% 급락",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmpEakxUTmFkd2JHVDBoN0tQdDdvNHpyYlZjcnZkekRUN3NHMGRSNW80cC1QSUlETXoxQkFoWmxFVERnTFJ1a3ZmWW5tVERfazl5OU9BcHM5ZnlxUlZfSkxlSkd6UnBWUmR3dTJlQTNCN1RNR1g0Z05PdHN2Tm5Jag?oc=5",
+      "source": "이데일리",
+      "summary": "",
+      "published": "2027-01-02T04:41:09Z",
+      "published_kst": "2027-01-02 13:41",
+      "score": 11.0,
+      "sent": false
+    },
+    {
+      "id": "a5d99612bc2f",
+      "cat": "coin",
+      "title": "중동 확전에 가상자산 선제 급락...비트코인 4% 하락",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xZGNzY2lfb3pkS1N0Z0tmUjB6UzdCUW5kcUNRVExCUVZKalJrQ05zZXZ5WkVORVZzSWtjNE1uQVhlX3AwOUI5VUJqaExCYVVSLXRPVWtzaEVuVVJzZnRyOGZUMFdWZDQ0YkFfWWlTVzNxMEhuZXc?oc=5",
+      "source": "YTN",
+      "summary": "",
+      "published": "2027-01-02T04:36:00Z",
+      "published_kst": "2027-01-02 13:36",
+      "score": 13.0,
+      "sent": false
+    },
+    {
       "id": "454a492e796e",
       "cat": "coin",
       "title": "비트코인 4% 급락에 4만7000달러선 붕괴…국제유가 다시 뛰나[미, 이란戰 재개]",
@@ -652,7 +760,19 @@
       "summary": "",
       "published": "2027-01-02T04:28:40Z",
       "published_kst": "2027-01-02 13:28",
-      "score": 11.0,
+      "score": 9.5,
+      "sent": false
+    },
+    {
+      "id": "53223136dca9",
+      "cat": "coin",
+      "title": "코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XR01hdnhTQkJDMG05M2dBNVltcHlhSnJwNTVLNjd3OHBzWmMwdk8zSTNyeThwZFBHa1JNN05ET0g0dGdpakVLbWgwVm1GcnRjQTNn0gFYQVVfeXFMUEZ6bmFLbUtZXzB5VEVObkVEYnBDMGJ4d3FzcDh0R1lCUVZtWHhpSG1JSFhqTEo0RF9KODkwUHE0eUE4Ty1janl4UGozNzRlTWI5ZnZkNFQ1bw?oc=5",
+      "source": "SBS Biz",
+      "summary": "",
+      "published": "2027-01-02T04:23:00Z",
+      "published_kst": "2027-01-02 13:23",
+      "score": 13.5,
       "sent": false
     },
     {
@@ -664,7 +784,7 @@
       "summary": "",
       "published": "2027-01-02T04:19:23Z",
       "published_kst": "2027-01-02 13:19",
-      "score": 11.0,
+      "score": 9.5,
       "sent": false
     },
     {
@@ -676,7 +796,7 @@
       "summary": "",
       "published": "2027-01-02T04:17:03Z",
       "published_kst": "2027-01-02 13:17",
-      "score": 12.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -688,67 +808,7 @@
       "summary": "",
       "published": "2027-01-02T04:09:55Z",
       "published_kst": "2027-01-02 13:09",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "de7d998a133b",
-      "cat": "coin",
-      "title": "[코인 예측] 비트코인(BTC) 4만 8,000달러 유지 확률 33%, 이란 공습에 46%p 하락",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XWU9iNGZTdldPSDU0T2NQRDJRUmFJNFdiNjZxaF9GcE42Q1lLdkNiRzc3c1BKbzRYc09fcmliOUMxRm9KNVl2ZmVB?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2027-01-02T04:02:43Z",
-      "published_kst": "2027-01-02 13:02",
-      "score": 13.0,
-      "sent": false
-    },
-    {
-      "id": "53223136dca9",
-      "cat": "coin",
-      "title": "[코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WM3lreVR5LXNGNEpkV0ZIaDBkMWd4SVlZTjI4UGNfNUxpcmlDSzh2MlEyQmdMeXlTb0ZhVDJMRjd3X3NIU2xLaWJQSEo0SGhZWkh3Wjd4ZC13bnfSAWBBVV95cUxQTXZmcUxPY094by1POFRmbUIxMFAwc2szd193eUk1NXVCUEtqZjJVYXhMZC1KVUw4RHdBSUJlREx4MzFOcWI4T0d0LWpWR2RrdGp6TG9PemhWbnFabE9jN1I?oc=5",
-      "source": "연합뉴스",
-      "summary": "",
-      "published": "2027-01-02T04:00:01Z",
-      "published_kst": "2027-01-02 13:00",
-      "score": 16.5,
-      "sent": false
-    },
-    {
-      "id": "4f0309597549",
-      "cat": "coin",
-      "title": "[美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRVTVQdHdSdHhXMThwRy0tZU9fUGF2eUZCQUhyNHZqeHU0cThmRWtWQWY0dHJRM0ZnMXk2aDBPTTJjS3Vzc19YLTZMWFg3OGdqTkp0N3d0N1Y3aW_SAWBBVV95cUxONDV0eFNwYWZLdnRzRWZtajRVdGNEaEkwLWlpaV8wdFhwZV80RGFkRmQtRV9pTW1mZ3l0R2hYUTN3MTd6cnlhRVdob0ZRbkNHVmdzSTRwa05kbGRaZko1cnY?oc=5",
-      "source": "연합뉴스",
-      "summary": "",
-      "published": "2027-01-02T03:56:09Z",
-      "published_kst": "2027-01-02 12:56",
-      "score": 12.5,
-      "sent": false
-    },
-    {
-      "id": "8fe8a09aa90c",
-      "cat": "coin",
-      "title": "크립토퀀트 “비트코인, 2026년 바닥 형성 가능성”···2027년 반등 가로막을 변수는?",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONGxDS1hLVWZPMV9DX0NoOUppemFDdml0R2t0Q25GMzBCcEFfYTRTdk0xbzJjSXpRTGI1cGdJQkVocy1CRDdCdHNnUDVGZl9XUmZyd0hxQ2l4cFhyUGJ0TVhzLTBGTHVydmRTX1RnWlE4WGF4dDk2OE9UTzBIbzd3TG45S3Y5M3plb0s4eEs0OUxoZERUSmJnNGdrYTA0WndKVU5INjV5SERsZXdjNlNKbWkxM0Q1QVZXMExOMnJEbGcxMjlRSVA0by1aejlLa3ZVc3hjaU16c3dKcGxBTUJZYTlPOFFVdGJmQXB3UGdaaHBpTXRxWlBfTGJXeXFiTW81S0twaW1kWlpiVlBiRVFhd0lfNm9XOHFJdmZ1MHo0b2NyZUE1MEY4MGNVYw?oc=5",
-      "source": "Benzinga",
-      "summary": "",
-      "published": "2027-01-02T03:11:15Z",
-      "published_kst": "2027-01-02 12:11",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "043a87acfbd8",
-      "cat": "coin",
-      "title": "[속보] 비트코인, 하루 만에 4% 넘게 빠지며 4만7,000달러대로…도지코인 5%↓",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVRzVNZTI3V0JsVXgyTWU1Z0JXUUpnZ0hNNEYyMy1oQVZ6SldoMXlScHlXTHhuTFFmZFlGeHlDUlA5S3pzNVNkVzVvcDdjaThDai10NlRlMVlqR3A0Nk9mc1dySzI3cTRX?oc=5",
-      "source": "CBC뉴스",
-      "summary": "",
-      "published": "2027-01-02T03:01:31Z",
-      "published_kst": "2027-01-02 12:01",
-      "score": 11.5,
+      "score": 11.0,
       "sent": false
     },
     {
@@ -760,66 +820,6 @@
       "summary": "",
       "published": "2027-01-02T02:40:00Z",
       "published_kst": "2027-01-02 11:40",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "79092d95cfe6",
-      "cat": "coin",
-      "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rYW9ZWjJrUWVmRzBsMkxpaWJfZWNnVDQ5V2Itc3piN1NWZjVaWkNjQWx0LTU0Y3VhWURpQ2REaktGcWlWX0phQnVMZnZTS0VT?oc=5",
-      "source": "문화일보",
-      "summary": "",
-      "published": "2027-01-02T02:35:26Z",
-      "published_kst": "2027-01-02 11:35",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "2eb9a0ecddc8",
-      "cat": "coin",
-      "title": "연말 겨우 반등한 비트코인이…해킹·이란 공습에 연초 급락",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUDd0clVDTVd6clRTbnNIcjN5X0lMaG9sMTNBUzFlR2J0TzhQZExSZ3ppS1d5QlFDN21tTGJpQjRldkUyTDctVW1iZ0NBWXhsSlE?oc=5",
-      "source": "매일경제 마켓",
-      "summary": "",
-      "published": "2027-01-02T02:35:05Z",
-      "published_kst": "2027-01-02 11:35",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "afea8a60798f",
-      "cat": "coin",
-      "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xQjBGbWRaemhNb1ItUE01cGRsRTl6Z0ZXMWxUTkhaU2U2T0JrVUdzZENrbVFXTHJkcHd6XzhSLWhLRE9FbVkyLWZ3?oc=5",
-      "source": "코인리더스",
-      "summary": "",
-      "published": "2027-01-02T02:33:10Z",
-      "published_kst": "2027-01-02 11:33",
-      "score": 11.5,
-      "sent": false
-    },
-    {
-      "id": "4479d5950549",
-      "cat": "coin",
-      "title": "전쟁 터지자 또 무너진 '디지털 금' … 비트코인 4만7000달러 붕괴",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxZHhYU3ZKODdHeDFoS0RtaE1HYWNPcTlYMW94VTdZekl3NEwtaS02Tjd1UDI4NHBJSnRTZHBBc1lRZ3ZnSi12TG01bVFzdmRTTU9McDZ4c1hPRFZWZ2JrbmdYY0d2OWdQb2lpS0JqUkNITUVyWlRUczM5WdIBgAFBVV95cUxNNlVSMzlmQWY0SkdQSThWZ09DZFhhTGhoTVR1MHNFQnVnQ212R0tOVWJ4bnFjSlNPeUliWDUyenpaOVd3OTIxcElfU2JSMFhaV0xQQlZCS1pQYk9Tek10d1I5cFE2VDBGMVRiU21uNUpLbTRObnhzN21FdEZkR3dHTw?oc=5",
-      "source": "뉴데일리 경제",
-      "summary": "",
-      "published": "2027-01-02T02:28:59Z",
-      "published_kst": "2027-01-02 11:28",
-      "score": 9.5,
-      "sent": false
-    },
-    {
-      "id": "391257806329",
-      "cat": "coin",
-      "title": "솔라나(SOL) RWA 시총 2.2배 커졌지만…코인 가격은 연간 52% 하락",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wY2hfWFpIa1RxLU9VNEtGZDZFMFJqeC1GejVSZ3NqUzQycUdvbm96ckhrNDdkV2Q5UllzNDg4WDdwMmN5VW4tamNXcndVSTAyd2s4a2MwbDNXRlZNb2pWMnNLdGdZQmM?oc=5",
-      "source": "제민일보",
-      "summary": "",
-      "published": "2027-01-02T02:16:46Z",
-      "published_kst": "2027-01-02 11:16",
       "score": 9.5,
       "sent": false
     },
@@ -858,18 +858,6 @@
       "published_kst": "2027-01-02 07:05",
       "score": 3.0,
       "sent": false
-    },
-    {
-      "id": "3a3656b3a8e4",
-      "cat": "kr",
-      "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-      "link": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
-      "source": "머니투데이",
-      "summary": "2026년 코스피 종목 연간 등락률 증시는 살아 있는 생명체와 같아서 늘 시시각각 변합니다. '김근희의 증시 랩업'은 한 주간 상승·하락한 종목들과 증시 주요 이벤트 등을 살펴보며 시장의 흐름을 짚고, 투자자들이 현명한 투자 전략을 짤 수 있도록 돕겠습니다. 2026년 코스피에서 가장 크게 뛴 종목은 가온전선이다. 4만…",
-      "published": "2027-01-01T21:00:00Z",
-      "published_kst": "2027-01-02 06:00",
-      "score": 10.5,
-      "sent": true
     },
     {
       "id": "53ff10de35ce",
@@ -1097,6 +1085,18 @@
       "published": "2026-12-31T21:01:07Z",
       "published_kst": "2027-01-01 06:01",
       "score": 2.0,
+      "sent": false
+    },
+    {
+      "id": "1ea545cbda74",
+      "cat": "kr",
+      "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231142000002",
+      "source": "연합뉴스 경제",
+      "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장 중 4명은 한국은행이 올해 기준금리를 한두 차례 더 올릴 것으로 내...",
+      "published": "2026-12-31T21:01:02Z",
+      "published_kst": "2027-01-01 06:01",
+      "score": 8.0,
       "sent": false
     }
   ],
